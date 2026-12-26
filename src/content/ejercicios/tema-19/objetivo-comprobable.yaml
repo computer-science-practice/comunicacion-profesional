@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivo-medible
+enunciado:
+  es: ¿Qué objetivo se puede comprobar?
+  en: Which objective can be checked?
+opciones:
+- texto:
+    es: Trabajar por una atención cercana y de calidad
+    en: Trabajar por una atención cercana y de calidad
+  porque:
+    es: No se puede medir.
+    en: It cannot be measured.
+- texto:
+    es: Mejorar mucho la atención a los usuarios
+    en: Mejorar mucho la atención a los usuarios
+  porque:
+    es: ¿Cuánto es mucho?
+    en: How much is "mucho"?
+- texto:
+    es: Ser la referencia en atención a los usuarios
+    en: Ser la referencia en atención a los usuarios
+  porque:
+    es: ¿Según quién?
+    en: According to whom?
+- texto:
+    es: Atender las dudas en menos de un día desde junio
+    en: Atender las dudas en menos de un día desde junio
+  correcta: true
+  porque:
+    es: Dice cuánto y para cuándo.
+    en: It says how much and by when.
+pistas:
+- es: ¿En cuál sabrías si lo has conseguido?
+  en: Which one would tell you whether you had achieved it?
+explicacion:
+  es: 'Qué, cuánto y para cuándo: ver [[objetivo-medible|objetivo]].'
+  en: 'What, how much and by when: see [[objetivo-medible|objective]].'

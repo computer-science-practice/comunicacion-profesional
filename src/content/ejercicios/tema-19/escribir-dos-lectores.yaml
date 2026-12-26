@@ -1,0 +1,52 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- solucion-propuesta
+- varios-lectores
+enunciado:
+  es: 'La propuesta de los avisos la leerán Marta, que decide, y Pablo, que la montará. Escribe la solución
+    en dos párrafos: uno para cada lector.'
+  en: The reminder proposal will be read by Marta, who decides, and Pablo, who will set it up. Write the
+    solution in two paragraphs, one for each reader.
+partida: '- aviso a las 18:00 h de la víspera
+
+  - mensaje con dos botones: "Iré" y "Cancelar"
+
+  - si cancela, la sala queda libre al momento
+
+  - programa que se ejecuta una vez al día en el servidor de la sede
+
+  - lee la tabla de reservas; guarda la respuesta
+
+  - quien no tiene teléfono, por correo'
+extension:
+  min: 65
+  max: 130
+criterios:
+- es: El primer párrafo cuenta lo que verá el usuario, sin términos técnicos.
+  en: The first paragraph tells what the user will see, without technical terms.
+- es: El segundo da los datos que necesita un técnico.
+  en: The second gives the facts a technician needs.
+- es: Está claro para quién es cada uno.
+  en: It is clear who each one is for.
+- es: No se repite lo mismo dos veces.
+  en: The same thing is not repeated twice.
+ejemplo: 'Cómo funcionará
+
+
+  A las seis de la tarde del día anterior, quien tenga una reserva recibirá un mensaje con dos botones:
+  "Iré" y "Cancelar". Si cancela, la sala queda libre en ese momento y otra persona puede reservarla.
+  A quien no haya dado su teléfono se le avisará por correo.
+
+
+  Detalles técnicos
+
+
+  Un programa se ejecutará una vez al día, a las 18:00 h, en el servidor de la sede. Leerá la tabla de
+  reservas del día siguiente, enviará los avisos y guardará cada respuesta en la misma tabla.'
+pistas:
+- es: Marta puede dejar de leer después del primer párrafo.
+  en: Marta can stop reading after the first paragraph.
+explicacion:
+  es: Los títulos dicen a cada uno qué parte es la suya, así que nadie tiene que leer lo que no entiende.
+  en: The headings tell each one which part is theirs, so nobody has to read what they do not understand.

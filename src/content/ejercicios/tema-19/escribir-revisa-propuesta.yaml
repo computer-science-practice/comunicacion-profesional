@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- alcance
+- objetivo-medible
+- presupuesto-de-la-propuesta
+enunciado:
+  es: Esta propuesta la va a rechazar cualquiera. Escríbele a su autor una respuesta con los tres cambios
+    más importantes.
+  en: Anyone would turn down this proposal. Write its author a reply with the three most important changes.
+partida: Queremos hacer una app para la biblioteca porque ahora todo va por apps. Será muy completa y
+  tendrá de todo. Costará lo que haga falta según se vaya viendo. Creemos que en unos meses podría estar.
+  Somos un equipo muy motivado.
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Los tres cambios son de contenido, no de estilo.
+  en: The three changes are about content, not style.
+- es: Van de más a menos importante.
+  en: They go from more to less important.
+- es: Cada uno dice cómo arreglarlo.
+  en: Each one says how to fix it.
+- es: 'El tono ayuda: habla del texto, no de su autor.'
+  en: 'The tone helps: it talks about the text, not its author.'
+ejemplo: 'Hola, Álvaro:
+
+
+  La idea puede funcionar, pero quien la lea no podrá decidir todavía. Yo cambiaría tres cosas:
+
+
+  1. Empezar por el problema. "Todo va por apps" no es un problema de la biblioteca. ¿Qué cuesta tiempo
+  o molesta ahora? Un dato bastaría.
+
+  2. Decir qué hará y qué no. Con "de todo" cada persona imaginará una cosa. Elige las tres funciones
+  que resuelvan ese problema.
+
+  3. Dar un precio y una fecha. Si aún no los sabes, propón una primera parte pequeña que sí puedas calcular.
+
+
+  Si quieres, lo vemos juntos mañana.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: ¿Qué impide decir que sí?
+  en: What stops someone from saying yes?
+explicacion:
+  es: Reconoce la idea sin alabar el texto, y el tercer punto ofrece una salida a quien aún no sabe el
+    precio.
+  en: It acknowledges the idea without praising the text, and the third point offers a way out to someone
+    who does not know the price yet.

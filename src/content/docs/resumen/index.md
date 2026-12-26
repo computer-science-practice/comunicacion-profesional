@@ -37,6 +37,6 @@ Versión condensada de cada tema, pensada para repasar.
 
 17. [El correo profesional](tema-17/)
 18. [La convocatoria y el acta de reunión](tema-18/)
-19. La propuesta de proyecto
+19. [La propuesta de proyecto](tema-19/)
 20. La memoria final
 21. Documentación técnica

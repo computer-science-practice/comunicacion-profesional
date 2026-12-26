@@ -1,0 +1,29 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- objetivo-medible
+enunciado:
+  es: Convierte estos deseos en objetivos que se puedan comprobar. Puedes inventar cifras razonables.
+  en: Turn these wishes into objectives that can be checked. You can make up reasonable figures.
+partida: '1. Que la gente use más la biblioteca
+
+  2. Mejorar la formación'
+extension:
+  min: 15
+  max: 50
+criterios:
+- es: Cada objetivo dice qué cambia, cuánto y para cuándo.
+  en: Each objective says what changes, how much and by when.
+- es: Son resultados, no tareas.
+  en: They are results, not tasks.
+- es: Los dos empiezan igual.
+  en: Both start in the same way.
+ejemplo: '1. Pasar de 300 a 360 visitas a la semana antes de diciembre.
+
+  2. Lograr que ocho de cada diez asistentes reserven sin ayuda al acabar la formación.'
+pistas:
+- es: ¿Cómo sabrías dentro de seis meses si se ha cumplido?
+  en: How would you know in six months whether it had been met?
+explicacion:
+  es: El segundo mide lo que la gente sabe hacer, no si le gustó la formación.
+  en: The second measures what people can do, not whether they liked the training.

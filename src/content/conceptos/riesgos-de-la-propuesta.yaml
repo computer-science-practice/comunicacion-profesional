@@ -1,0 +1,6 @@
+nombre: { es: "Riesgos", en: "Risks" }
+tipo: definicion
+definicion:
+  es: "Lo que podría salir mal, su efecto y lo que se hará en ese caso."
+  en: "What could go wrong, its effect and what will be done in that case."
+relacionados: [propuesta-de-proyecto, precision-y-prudencia]

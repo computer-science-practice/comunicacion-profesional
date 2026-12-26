@@ -1,0 +1,29 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- convencer-sin-exagerar
+enunciado:
+  es: Reescribe este párrafo con lo que de verdad dice.
+  en: Rewrite this paragraph with what it really says.
+partida: Nuestra innovadora propuesta supone un cambio radical en la gestión inteligente de espacios.
+  Gracias a nuestra dilatada experiencia, los usuarios disfrutarán de una solución integral que les avisará
+  el día antes de su reserva, lo que sin duda reducirá las salas vacías, que ahora son 120 de 400.
+extension:
+  min: 20
+  max: 50
+criterios:
+- es: Han desaparecido las palabras que no dicen nada.
+  en: The words that say nothing have gone.
+- es: El problema va antes que la solución.
+  en: The problem comes before the solution.
+- es: No se promete un resultado seguro.
+  en: No certain result is promised.
+ejemplo: De las 400 salas reservadas en febrero, 120 se quedaron vacías. Proponemos que la aplicación
+  avise el día antes a quien reservó. Creemos que así muchas personas cancelarán a tiempo y otras podrán
+  usar la sala.
+pistas:
+- es: Subraya lo que no valdría para otra empresa.
+  en: Underline what would not work for another company.
+explicacion:
+  es: 'De unas cuarenta y cinco palabras, solo contaban algo dos datos: el aviso y las 120 salas.'
+  en: 'Out of some forty-five words, only two facts said anything: the reminder and the 120 rooms.'

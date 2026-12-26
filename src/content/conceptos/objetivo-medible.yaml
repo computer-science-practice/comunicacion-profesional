@@ -1,0 +1,12 @@
+nombre: { es: "Objetivo que se puede comprobar", en: "Objective that can be checked" }
+tipo: definicion
+definicion:
+  es: "Lo que habrá cambiado al acabar, con qué, cuánto y para cuándo."
+  en: "What will have changed at the end, with what, how much and by when."
+ejemplo:
+  es: "\"Bajar las reservas vacías del 30 % al 15 % en tres meses\"."
+  en: "\"Bajar las reservas vacías del 30 % al 15 % en tres meses\"."
+relacionados: [problema-de-partida]
+errores:
+  - es: "Confundirlo con una tarea: \"instalar avisos\"."
+    en: "Confusing it with a task: \"instalar avisos\"."

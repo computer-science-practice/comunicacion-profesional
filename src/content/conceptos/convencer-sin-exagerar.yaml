@@ -1,0 +1,6 @@
+nombre: { es: "Convencer sin exagerar", en: "Persuading without exaggerating" }
+tipo: metodo
+definicion:
+  es: "Usar datos que el lector pueda comprobar en lugar de palabras grandes como \"innovador\" o \"líder\"."
+  en: "Using facts the reader can check instead of big words such as \"innovador\" or \"líder\"."
+relacionados: [palabras-que-valoran, tipos-de-argumento]

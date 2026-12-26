@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entregables-y-plan
+- riesgos-de-la-propuesta
+enunciado:
+  es: La formación depende de que el cliente ceda una sala. ¿Cómo lo escribes en el plan?
+  en: The training depends on the client providing a room. How do you write it in the plan?
+opciones:
+- texto:
+    es: 'Formación: 8 de mayo.'
+    en: 'Formación: 8 de mayo.'
+  porque:
+    es: Calla la condición.
+    en: It leaves out the condition.
+- texto:
+    es: 'Formación: 8 de mayo, si la sala se confirma antes del 24 de abril.'
+    en: 'Formación: 8 de mayo, si la sala se confirma antes del 24 de abril.'
+  correcta: true
+  porque:
+    es: Dice qué hace falta y para cuándo.
+    en: It says what is needed and by when.
+- texto:
+    es: 'Formación: 8 de mayo, salvo imprevistos.'
+    en: 'Formación: 8 de mayo, salvo imprevistos.'
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+- texto:
+    es: 'Formación: cuando sea posible.'
+    en: 'Formación: cuando sea posible.'
+  porque:
+    es: No es un plan.
+    en: It is not a plan.
+pistas:
+- es: ¿Quién tiene que hacer algo antes?
+  en: Who has to do something first?
+explicacion:
+  es: Así, si la sala no llega, se sabe por qué [[entregables-y-plan|cambia la fecha]].
+  en: That way, if the room does not arrive, it is clear why [[entregables-y-plan|the date changes]].

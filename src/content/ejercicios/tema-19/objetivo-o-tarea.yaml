@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivo-medible
+enunciado:
+  es: ¿Cuál es un objetivo y no una tarea?
+  en: Which is an objective and not a task?
+opciones:
+- texto:
+    es: Formar al personal durante dos horas
+    en: Formar al personal durante dos horas
+  porque:
+    es: Es lo que se hace.
+    en: It is what is done.
+- texto:
+    es: Que en un año se pierdan 20 libros, y no 40
+    en: Que en un año se pierdan 20 libros, y no 40
+  correcta: true
+  porque:
+    es: Dice qué habrá cambiado.
+    en: It says what will have changed.
+- texto:
+    es: Instalar un sistema de alarma en la puerta
+    en: Instalar un sistema de alarma en la puerta
+  porque:
+    es: Es lo que se hace.
+    en: It is what is done.
+- texto:
+    es: Comprar doscientas etiquetas nuevas
+    en: Comprar doscientas etiquetas nuevas
+  porque:
+    es: Es lo que se hace.
+    en: It is what is done.
+pistas:
+- es: Pregunta "¿para qué?" a cada una.
+  en: Ask "what for?" of each one.
+explicacion:
+  es: Las tres tareas sirven al mismo [[objetivo-medible|objetivo]].
+  en: The three tasks serve the same [[objetivo-medible|objective]].

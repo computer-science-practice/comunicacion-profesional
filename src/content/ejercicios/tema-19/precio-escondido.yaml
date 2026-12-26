@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- presupuesto-de-la-propuesta
+- resumen-de-la-propuesta
+enunciado:
+  es: Una propuesta de seis páginas dice el precio en la última, con la frase "aunque pueda parecer elevado".
+    ¿Qué se consigue?
+  en: A six-page proposal gives the price on the last one, with the phrase "aunque pueda parecer elevado".
+    What does that achieve?
+opciones:
+- texto:
+    es: Que el lector llegue convencido a la cifra
+    en: That the reader reaches the figure already convinced
+  porque:
+    es: Casi todos pasan páginas hasta encontrarla.
+    en: Almost everyone turns the pages until they find it.
+- texto:
+    es: Que el lector lo busque primero y ya venga prevenido
+    en: That the reader looks for it first and comes prepared for the worst
+  correcta: true
+  porque:
+    es: Esconderlo lo hace parecer peor.
+    en: Hiding it makes it look worse.
+- texto:
+    es: Que se valore la sinceridad
+    en: That honesty is appreciated
+  porque:
+    es: Disculparse no es ser claro.
+    en: Apologising is not being clear.
+- texto:
+    es: Que el precio parezca más bajo
+    en: That the price looks lower
+  porque:
+    es: La frase dice lo contrario.
+    en: The phrase says the opposite.
+pistas:
+- es: ¿Qué haces tú con un presupuesto en la mano?
+  en: What do you do with a quotation in your hand?
+explicacion:
+  es: El precio va en el [[resumen-de-la-propuesta|resumen]] y, detallado, en su [[presupuesto-de-la-propuesta|apartado]].
+  en: The price goes in the [[resumen-de-la-propuesta|summary]] and, in detail, in its [[presupuesto-de-la-propuesta|section]].

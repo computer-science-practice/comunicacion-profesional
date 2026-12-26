@@ -1,0 +1,63 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- propuesta-de-proyecto
+- alcance
+- siguiente-paso
+enunciado:
+  es: Escribe una propuesta breve para que tu centro o tu empresa ponga en marcha un sistema de préstamo
+    de portátiles, o cualquier otra mejora pequeña que conozcas.
+  en: Write a short proposal for your school or company to set up a laptop loan scheme, or any other small
+    improvement you know about.
+extension:
+  min: 130
+  max: 230
+criterios:
+- es: Empieza por el problema, con algún dato.
+  en: It starts with the problem, with some fact.
+- es: El objetivo se puede comprobar.
+  en: The objective can be checked.
+- es: Dice qué incluye y qué no.
+  en: It says what is included and what is not.
+- es: Hay precio o coste y plazo.
+  en: There is a price or cost and a deadline.
+- es: Nombra al menos un riesgo con su respuesta.
+  en: It names at least one risk with its answer.
+- es: Acaba con el siguiente paso.
+  en: It ends with the next step.
+ejemplo: 'Préstamo de portátiles para las clases de tarde
+
+
+  El problema. En el grupo de tarde somos 32 y nueve no tenemos portátil propio. El aula de ordenadores
+  cierra a las 18:00 h, así que esas nueve personas no pueden acabar las prácticas en el centro.
+
+
+  La propuesta. Prestar por la tarde los doce portátiles que ahora solo se usan por la mañana. Se recogerían
+  en secretaría con el carné y se devolverían antes de las 20:45 h.
+
+
+  El objetivo. Que en junio todas las personas del grupo entreguen las prácticas a tiempo; en el primer
+  trimestre fallaron siete.
+
+
+  Incluye el préstamo dentro del centro. No incluye llevarse los portátiles a casa ni comprar equipos
+  nuevos.
+
+
+  Coste. Ninguno en equipos. Hace falta media hora al día de una persona de secretaría.
+
+
+  Riesgo. Algún portátil puede volver sin batería para la mañana siguiente. Se cargarán por la noche en
+  el armario que ya existe.
+
+
+  Siguiente paso. Si les parece bien, podemos probarlo en abril con cuatro portátiles. ¿Pueden contestarnos
+  antes del 27 de marzo?'
+pistas:
+- es: Contesta por orden a las cinco preguntas del lector.
+  en: Answer the reader's five questions in order.
+explicacion:
+  es: 'Propone una prueba pequeña: es más fácil decir que sí a cuatro portátiles durante un mes que a
+    un sistema nuevo para siempre.'
+  en: 'It proposes a small trial: it is easier to say yes to four laptops for a month than to a new system
+    for ever.'

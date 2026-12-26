@@ -1,0 +1,5 @@
+# Tema 19. La propuesta de proyecto.
+
+# Cuántos ejercicios de cada nivel se sortean en la página de práctica: de los que se corrigen solos y de los de escribir.
+practica: { baja: 3, media: 4, alta: 3 }
+escribir: { baja: 1, media: 1, alta: 1 }

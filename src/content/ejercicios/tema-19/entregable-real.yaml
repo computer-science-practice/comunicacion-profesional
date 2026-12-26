@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entregables-y-plan
+enunciado:
+  es: ¿Cuál de estas cosas es un entregable?
+  en: Which of these is a deliverable?
+opciones:
+- texto:
+    es: El tiempo de desarrollo
+    en: Development time
+  porque:
+    es: Es un coste.
+    en: It is a cost.
+- texto:
+    es: La ilusión del equipo
+    en: The team's enthusiasm
+  porque:
+    es: No se entrega.
+    en: It is not delivered.
+- texto:
+    es: Una guía de uso de cuatro páginas
+    en: A four-page user guide
+  correcta: true
+  porque:
+    es: El cliente la recibe.
+    en: The client receives it.
+- texto:
+    es: Las reuniones de los lunes
+    en: The Monday meetings
+  porque:
+    es: Son parte del trabajo.
+    en: They are part of the work.
+pistas:
+- es: ¿Qué puedes poner en la mano del cliente?
+  en: What can you put in the client's hand?
+explicacion:
+  es: Los [[entregables-y-plan|entregables]] son cosas concretas con una fecha.
+  en: '[[entregables-y-plan|Deliverables]] are specific things with a date.'

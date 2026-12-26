@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propuesta-de-proyecto
+enunciado:
+  es: ¿Verdadero o falso? Cuanto más larga es una propuesta, más seria parece a quien tiene que decidir.
+  en: True or false? The longer a proposal is, the more serious it looks to whoever has to decide.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuántas tiene en la mesa?
+  en: How many do they have on the table?
+explicacion:
+  es: Si contesta a las [[propuesta-de-proyecto|cinco preguntas]], dos o tres páginas bastan para un proyecto
+    pequeño.
+  en: If it answers the [[propuesta-de-proyecto|five questions]], two or three pages are enough for a
+    small project.

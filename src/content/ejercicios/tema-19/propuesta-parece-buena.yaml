@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convencer-sin-exagerar
+- problema-de-partida
+enunciado:
+  es: Este comienzo suena muy profesional. ¿Qué le falta?
+  en: This opening sounds very professional. What is missing?
+figura:
+  texto: Brújula, empresa líder en soluciones digitales, propone una plataforma innovadora que transformará
+    la relación de la biblioteca con sus usuarios gracias a una experiencia integral, cercana y de máxima
+    calidad.
+opciones:
+- texto:
+    es: Un tono más formal y más largo
+    en: A longer, more formal tone
+  porque:
+    es: Le sobra.
+    en: It has too much already.
+- texto:
+    es: Citar a otros clientes que ya la usan
+    en: Mentioning other clients who already use it
+  porque:
+    es: Ayudaría, pero falta lo básico.
+    en: It would help, but the basics are missing.
+- texto:
+    es: Decir qué problema hay y qué hará la plataforma
+    en: Saying what the problem is and what the platform will do
+  correcta: true
+  porque:
+    es: Podría ser cualquier propuesta.
+    en: It could be any proposal.
+- texto:
+    es: El nombre de la tecnología que se usará
+    en: The name of the technology to be used
+  porque:
+    es: No es lo primero que hace falta.
+    en: It is not the first thing needed.
+pistas:
+- es: Cambia "biblioteca" por "restaurante". ¿Sigue valiendo?
+  en: Change "biblioteca" to "restaurante". Does it still work?
+explicacion:
+  es: Si el texto sirve para [[convencer-sin-exagerar|cualquier cliente]], no habla de este.
+  en: If the text works for [[convencer-sin-exagerar|any client]], it is not about this one.

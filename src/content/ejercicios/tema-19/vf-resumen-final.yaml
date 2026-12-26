@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resumen-de-la-propuesta
+enunciado:
+  es: ¿Verdadero o falso? El resumen se lee al principio, pero conviene escribirlo al final.
+  en: True or false? The summary is read first, but it is best written last.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Se puede resumir lo que aún no está decidido?
+  en: Can you summarise what has not been decided yet?
+explicacion:
+  es: Cuando el resto está claro, el [[resumen-de-la-propuesta|resumen]] sale solo.
+  en: When the rest is clear, the [[resumen-de-la-propuesta|summary]] writes itself.

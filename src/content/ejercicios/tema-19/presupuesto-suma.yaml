@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- presupuesto-de-la-propuesta
+enunciado:
+  es: ¿Qué error tiene este presupuesto?
+  en: What mistake does this budget have?
+figura:
+  texto: 'Diseño: 10 h, 400 €
+
+    Desarrollo: 30 h, 1200 €
+
+    Formación: 5 h, 200 €
+
+    Total: 45 h, 1900 €'
+opciones:
+- texto:
+    es: El total de euros no es la suma
+    en: The total in euros is not the sum
+  correcta: true
+  porque:
+    es: 400 + 1200 + 200 = 1800.
+    en: 400 + 1200 + 200 = 1800.
+- texto:
+    es: La formación no puede cobrarse
+    en: Training cannot be charged for
+  porque:
+    es: Sí se puede.
+    en: It can.
+- texto:
+    es: El total de horas no es la suma
+    en: The total in hours is not the sum
+  porque:
+    es: 10 + 30 + 5 = 45.
+    en: 10 + 30 + 5 = 45.
+- texto:
+    es: El diseño sale más caro por hora
+    en: Design costs more per hour
+  porque:
+    es: Todo sale a 40 € la hora.
+    en: It all comes to €40 an hour.
+pistas:
+- es: Haz las dos sumas.
+  en: Do both sums.
+explicacion:
+  es: 'Un error de cuentas quita más confianza que una falta. Tampoco dice si lleva IVA: ver [[presupuesto-de-la-propuesta|presupuesto]].'
+  en: 'A mistake in the sums destroys more trust than a spelling mistake. It does not say whether VAT
+    is included either: see [[presupuesto-de-la-propuesta|budget]].'

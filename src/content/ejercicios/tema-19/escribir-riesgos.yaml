@@ -1,0 +1,28 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- riesgos-de-la-propuesta
+enunciado:
+  es: Escribe dos riesgos del proyecto de los avisos con su respuesta.
+  en: Write two risks of the reminder project with their answer.
+extension:
+  min: 30
+  max: 75
+criterios:
+- es: Son riesgos de este proyecto, no de cualquiera.
+  en: They are risks of this project, not of any project.
+- es: Cada uno dice qué pasaría y qué se hará.
+  en: Each one says what would happen and what will be done.
+- es: El tono es tranquilo.
+  en: The tone is calm.
+ejemplo: '1. Algunos usuarios no leerán el mensaje. Si a las dos semanas contesta menos de la mitad, añadiremos
+  un segundo aviso dos horas antes.
+
+  2. Unas 50 personas no han dado su teléfono. A ellas se les avisará por correo, y se les pedirá el número
+  cuando vayan a la biblioteca.'
+pistas:
+- es: Piensa en las personas, no solo en los ordenadores.
+  en: Think about the people, not just the computers.
+explicacion:
+  es: 'Los dos dicen un número o un plazo: así se sabe cuándo actuar.'
+  en: 'Both give a number or a time: that way you know when to act.'

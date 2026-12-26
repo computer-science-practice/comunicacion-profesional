@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- problema-de-partida
+enunciado:
+  es: Presenta este problema en un párrafo dirigido a Marta, sin proponer todavía ninguna solución.
+  en: Present this problem in a paragraph for Marta, without proposing any solution yet.
+partida: '- Montes, febrero: 90 llamadas para preguntar el horario
+
+  - cada llamada, unos 2 minutos
+
+  - una sola persona en el mostrador
+
+  - mientras habla, los usuarios esperan'
+extension:
+  min: 25
+  max: 60
+criterios:
+- es: El problema se cuenta desde el lector.
+  en: The problem is told from the reader's side.
+- es: Hay datos y no valoraciones.
+  en: There are facts and not judgements.
+- es: No aparece ninguna solución.
+  en: No solution appears.
+ejemplo: En febrero, la biblioteca de Montes recibió 90 llamadas solo para preguntar el horario. Son unas
+  tres horas al mes. En el mostrador hay una sola persona, así que, mientras contesta, los usuarios que
+  están allí tienen que esperar.
+pistas:
+- es: Multiplica las llamadas por los minutos.
+  en: Multiply the calls by the minutes.
+explicacion:
+  es: 90 llamadas de 2 minutos son 180 minutos, tres horas. Dicho así se entiende mejor que con los dos
+    datos sueltos.
+  en: 90 calls of 2 minutes are 180 minutes, three hours. Put that way it is clearer than with the two
+    separate facts.

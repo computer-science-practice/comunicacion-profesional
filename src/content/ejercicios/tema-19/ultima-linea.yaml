@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- siguiente-paso
+enunciado:
+  es: ¿Qué última línea ayuda más a que contesten?
+  en: Which last line helps most to get a reply?
+opciones:
+- texto:
+    es: Si está de acuerdo, díganoslo antes del viernes 27.
+    en: Si está de acuerdo, díganoslo antes del viernes 27.
+  correcta: true
+  porque:
+    es: Qué hacer y para cuándo.
+    en: What to do and by when.
+- texto:
+    es: Esperamos que haya sido de su interés.
+    en: Esperamos que haya sido de su interés.
+  porque:
+    es: No pide nada.
+    en: It asks for nothing.
+- texto:
+    es: Gracias por leer esta propuesta.
+    en: Gracias por leer esta propuesta.
+  porque:
+    es: Es amable, pero no hace avanzar.
+    en: It is kind, but does not move things forward.
+- texto:
+    es: Quedamos a la espera de sus noticias.
+    en: Quedamos a la espera de sus noticias.
+  porque:
+    es: No pide nada concreto.
+    en: It asks for nothing specific.
+pistas:
+- es: ¿Con cuál sabe el lector qué hacer hoy?
+  en: Which one tells the reader what to do today?
+explicacion:
+  es: Es el [[siguiente-paso]].
+  en: It is the [[siguiente-paso|next step]].

@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- presupuesto-de-la-propuesta
+enunciado:
+  es: 'Escribe el apartado del presupuesto con estos datos: 6 horas de diseño, 20 de desarrollo y 4 de
+    formación, a 40 € la hora, sin IVA; la mitad se paga al empezar; el precio vale treinta días.'
+  en: 'Write the budget section with this information: 6 hours of design, 20 of development and 4 of training,
+    at €40 an hour, without VAT; half is paid at the start; the price is valid for thirty days.'
+extension:
+  min: 35
+  max: 80
+criterios:
+- es: El total está al comienzo y es correcto.
+  en: The total is at the beginning and is correct.
+- es: Se ve de dónde sale.
+  en: It is clear where it comes from.
+- es: Están el IVA, la forma de pago y la validez.
+  en: VAT, payment and validity are there.
+- es: Las cifras siguen un mismo formato.
+  en: The figures follow one format.
+ejemplo: 'Presupuesto
+
+
+  El proyecto cuesta 1200 €, sin IVA. Son 30 horas de trabajo a 40 € la hora:
+
+
+  - Diseño: 6 h, 240 €
+
+  - Desarrollo: 20 h, 800 €
+
+  - Formación: 4 h, 160 €
+
+
+  La mitad, 600 €, se paga al empezar y el resto, a la entrega. Este precio vale durante treinta días.'
+pistas:
+- es: 'Comprueba la suma por los dos caminos: horas y euros.'
+  en: 'Check the sum both ways: hours and euros.'
+explicacion:
+  es: '6 + 20 + 4 = 30 horas, por 40 son 1200 €; y 240 + 800 + 160 también. El encargo no decía cuándo
+    se paga la otra mitad: se ha supuesto que a la entrega.'
+  en: '6 + 20 + 4 = 30 hours, times 40 is €1200; and so is 240 + 800 + 160. The task did not say when
+    the other half is paid: on delivery has been assumed.'

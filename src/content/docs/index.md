@@ -59,7 +59,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 17. [El correo profesional](temario/tema-17/) · [resumen](resumen/tema-17/) · [ejercicios](ejercicios/tema-17/)
 18. [La convocatoria y el acta de reunión](temario/tema-18/) · [resumen](resumen/tema-18/) · [ejercicios](ejercicios/tema-18/)
-19. La propuesta de proyecto
+19. [La propuesta de proyecto](temario/tema-19/) · [resumen](resumen/tema-19/) · [ejercicios](ejercicios/tema-19/)
 20. La memoria final
 21. Documentación técnica
 

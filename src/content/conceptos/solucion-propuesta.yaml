@@ -1,0 +1,6 @@
+nombre: { es: "Solución propuesta", en: "Proposed solution" }
+tipo: definicion
+definicion:
+  es: "Lo que se hará, explicado primero por lo que verá quien lo use."
+  en: "What will be done, explained first by what its users will see."
+relacionados: [alcance, lector]

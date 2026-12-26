@@ -1,0 +1,6 @@
+nombre: { es: "Alcance", en: "Scope" }
+tipo: definicion
+definicion:
+  es: "Lista de lo que el proyecto incluye y de lo que no incluye."
+  en: "List of what the project includes and does not include."
+relacionados: [solucion-propuesta, entregables-y-plan]

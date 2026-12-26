@@ -37,6 +37,6 @@ A condensed version of each topic, for revision.
 
 17. [The professional email](tema-17/)
 18. [The meeting notice and the minutes](tema-18/)
-19. The project proposal
+19. [The project proposal](tema-19/)
 20. The final report
 21. Technical documentation

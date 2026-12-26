@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- alcance
+enunciado:
+  es: ¿Verdadero o falso? Decir lo que un proyecto no incluye da mala imagen y conviene callarlo.
+  en: True or false? Saying what a project does not include gives a bad impression and is best left unsaid.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuándo preferirías descubrirlo?
+  en: When would you rather find out?
+explicacion:
+  es: 'Callarlo solo retrasa la discusión: ver [[alcance]].'
+  en: 'Leaving it unsaid only delays the argument: see [[alcance|scope]].'

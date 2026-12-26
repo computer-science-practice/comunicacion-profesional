@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- alcance
+enunciado:
+  es: 'Vas a hacer una web sencilla para una panadería. Escribe el alcance: tres cosas que incluye y tres
+    que no.'
+  en: 'You are going to make a simple website for a bakery. Write the scope: three things it includes
+    and three it does not.'
+extension:
+  min: 20
+  max: 60
+criterios:
+- es: Las seis cosas son concretas.
+  en: The six things are specific.
+- es: Las que no se incluyen son las que el cliente podría dar por hechas.
+  en: Those not included are ones the client might take for granted.
+- es: Los elementos de cada lista empiezan igual.
+  en: The items in each list start in the same way.
+ejemplo: 'Incluye:
+
+  - tres páginas: inicio, productos y contacto;
+
+  - fotos de diez productos;
+
+  - una revisión al mes de la entrega.
+
+
+  No incluye:
+
+  - venta por internet;
+
+  - cambios semanales de precios;
+
+  - versión en otros idiomas.'
+pistas:
+- es: ¿Qué pedirá el cliente el segundo día?
+  en: What will the client ask for on the second day?
+explicacion:
+  es: '"No incluye la decoración de la tienda" sería verdad e inútil: nadie lo esperaba.'
+  en: '"It does not include decorating the shop" would be true and useless: nobody expected it.'

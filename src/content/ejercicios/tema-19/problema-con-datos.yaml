@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- problema-de-partida
+enunciado:
+  es: ¿Qué frase presenta mejor un problema?
+  en: Which sentence best presents a problem?
+opciones:
+- texto:
+    es: No hay ninguna máquina de devoluciones.
+    en: No hay ninguna máquina de devoluciones.
+  porque:
+    es: Es la falta de una solución, no un problema.
+    en: It is the lack of a solution, not a problem.
+- texto:
+    es: Cada mañana se tarda una hora en ordenar las devoluciones.
+    en: Cada mañana se tarda una hora en ordenar las devoluciones.
+  correcta: true
+  porque:
+    es: Se puede medir y comparar.
+    en: It can be measured and compared.
+- texto:
+    es: Es urgente modernizar las devoluciones.
+    en: Es urgente modernizar las devoluciones.
+  porque:
+    es: Es una petición sin motivo.
+    en: It is a request with no reason.
+- texto:
+    es: El sistema de devoluciones está totalmente anticuado.
+    en: El sistema de devoluciones está totalmente anticuado.
+  porque:
+    es: Es una valoración.
+    en: It is a judgement.
+pistas:
+- es: '"No tenemos X" casi nunca es el problema.'
+  en: '"We do not have X" is hardly ever the problem.'
+explicacion:
+  es: Con el dato se podrá saber después si [[problema-de-partida|ha mejorado]].
+  en: With the figure it will be possible to know later whether [[problema-de-partida|it has improved]].

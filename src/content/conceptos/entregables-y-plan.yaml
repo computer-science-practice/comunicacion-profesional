@@ -1,0 +1,7 @@
+nombre: { es: "Entregables y plan", en: "Deliverables and plan" }
+tipo: definicion
+definicion:
+  es: "Las cosas concretas que recibirá el cliente y la fecha de cada una."
+  en: "The specific things the client will receive and the date of each."
+alias: { es: ["plazos", "fases", "calendario"], en: ["deadlines", "phases", "schedule"] }
+relacionados: [alcance]

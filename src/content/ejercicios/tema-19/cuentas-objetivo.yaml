@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivo-medible
+- problema-de-partida
+enunciado:
+  es: Hay 200 reservas al mes y 50 se quedan vacías. El objetivo es bajar al 10 %. ¿Cuántas quedarían
+    vacías?
+  en: There are 200 bookings a month and 50 are left empty. The objective is to go down to 10%. How many
+    would be left empty?
+opciones:
+- texto:
+    es: '20'
+    en: '20'
+  correcta: true
+  porque:
+    es: El 10 % de 200.
+    en: 10% of 200.
+- texto:
+    es: '5'
+    en: '5'
+  porque:
+    es: Es el 10 % de 50.
+    en: That is 10% of 50.
+- texto:
+    es: '40'
+    en: '40'
+  porque:
+    es: Es restar diez a las 50.
+    en: That takes ten off the 50.
+- texto:
+    es: '45'
+    en: '45'
+  porque:
+    es: Es quitar un 10 % a las 50.
+    en: That takes 10% off the 50.
+pistas:
+- es: ¿El 10 % de qué?
+  en: 10% of what?
+explicacion:
+  es: Ahora es el 25 %. Conviene escribir los dos números, "de 50 a 20", para que nadie dude [[objetivo-medible|del
+    10 % de qué]].
+  en: Now it is 25%. It is worth writing both numbers, "de 50 a 20", so that nobody wonders [[objetivo-medible|10%
+    of what]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- solucion-propuesta
+enunciado:
+  es: Marta no sabe de informática. ¿Qué explicación de la solución le sirve?
+  en: Marta does not know about computers. Which explanation of the solution is useful to her?
+opciones:
+- texto:
+    es: Se usará la solución más avanzada del mercado.
+    en: Se usará la solución más avanzada del mercado.
+  porque:
+    es: No dice cuál ni qué hace.
+    en: It does not say which or what it does.
+- texto:
+    es: El personal técnico se ocupará de todos los detalles.
+    en: El personal técnico se ocupará de todos los detalles.
+  porque:
+    es: No explica la solución.
+    en: It does not explain the solution.
+- texto:
+    es: Se implantará tecnología NFC sobre una base de datos distribuida.
+    en: Se implantará tecnología NFC sobre una base de datos distribuida.
+  porque:
+    es: No sabe qué es.
+    en: She does not know what that is.
+- texto:
+    es: Cada libro tendrá una pegatina que se lee con el móvil.
+    en: Cada libro tendrá una pegatina que se lee con el móvil.
+  correcta: true
+  porque:
+    es: Ve qué cambiará.
+    en: She can see what will change.
+pistas:
+- es: ¿Con cuál podría contárselo a su equipo?
+  en: Which one would let her explain it to her team?
+explicacion:
+  es: La [[solucion-propuesta|solución]] se cuenta desde quien la usa.
+  en: The [[solucion-propuesta|solution]] is told from the user's side.

@@ -1,0 +1,9 @@
+nombre: { es: "Problema de partida", en: "Starting problem" }
+tipo: definicion
+definicion:
+  es: "Lo que le pasa ahora al lector, contado con datos."
+  en: "What is happening to the reader now, told with facts."
+ejemplo:
+  es: "\"De 400 reservas, 120 se quedaron vacías\"."
+  en: "\"De 400 reservas, 120 se quedaron vacías\"."
+relacionados: [objetivo-medible, hechos-y-opiniones]

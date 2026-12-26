@@ -1,0 +1,6 @@
+nombre: { es: "Resumen de la propuesta", en: "Summary of the proposal" }
+tipo: definicion
+definicion:
+  es: "Las cuatro o cinco primeras líneas: problema, solución, precio y plazo."
+  en: "The first four or five lines: problem, solution, price and deadline."
+relacionados: [resumen-ejecutivo, propuesta-de-proyecto]

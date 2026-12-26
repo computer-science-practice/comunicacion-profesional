@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- problema-de-partida
+enunciado:
+  es: ¿Verdadero o falso? Si no tienes un dato del problema, es mejor decir que falta que poner uno aproximado
+    sin avisar.
+  en: True or false? If you are missing a fact about the problem, it is better to say so than to give
+    a rough one without warning.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué pasa si Marta conoce el dato real?
+  en: What happens if Marta knows the real figure?
+explicacion:
+  es: 'Un dato falso hace dudar de todos los demás: ver [[problema-de-partida|problema de partida]].'
+  en: 'A false fact casts doubt on all the others: see [[problema-de-partida|starting problem]].'

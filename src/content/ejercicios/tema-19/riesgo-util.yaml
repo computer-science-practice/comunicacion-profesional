@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- riesgos-de-la-propuesta
+enunciado:
+  es: ¿Qué riesgo está bien contado?
+  en: Which risk is well told?
+opciones:
+- texto:
+    es: Si la wifi de Montes falla, los avisos saldrán desde la sede.
+    en: Si la wifi de Montes falla, los avisos saldrán desde la sede.
+  correcta: true
+  porque:
+    es: Dice qué puede pasar y qué se hará.
+    en: It says what may happen and what will be done.
+- texto:
+    es: No vemos ningún riesgo importante.
+    en: No vemos ningún riesgo importante.
+  porque:
+    es: No parece pensado.
+    en: It does not look thought through.
+- texto:
+    es: El proyecto podría fracasar por completo.
+    en: El proyecto podría fracasar por completo.
+  porque:
+    es: Asusta y no propone nada.
+    en: It alarms and proposes nothing.
+- texto:
+    es: Siempre puede haber problemas inesperados.
+    en: Siempre puede haber problemas inesperados.
+  porque:
+    es: Vale para todo y no dice nada.
+    en: It applies to everything and says nothing.
+pistas:
+- es: 'Dos partes: qué puede pasar y qué se hará.'
+  en: 'Two parts: what may happen and what will be done.'
+explicacion:
+  es: Un [[riesgos-de-la-propuesta|riesgo]] útil trae su respuesta.
+  en: A useful [[riesgos-de-la-propuesta|risk]] comes with its answer.

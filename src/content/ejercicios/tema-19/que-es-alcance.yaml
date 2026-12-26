@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alcance
+enunciado:
+  es: El cliente pide a mitad del proyecto algo que nadie había hablado. ¿Qué parte de la propuesta ayuda
+    a contestar?
+  en: Halfway through the project the client asks for something nobody had talked about. Which part of
+    the proposal helps to answer?
+opciones:
+- texto:
+    es: El alcance
+    en: The scope
+  correcta: true
+  porque:
+    es: Dice qué entra y qué no.
+    en: It says what is in and what is out.
+- texto:
+    es: El resumen
+    en: The summary
+  porque:
+    es: Es demasiado breve.
+    en: It is too short.
+- texto:
+    es: El problema
+    en: The problem
+  porque:
+    es: Dice por qué se hace.
+    en: It says why it is done.
+- texto:
+    es: Los riesgos
+    en: The risks
+  porque:
+    es: Dicen qué puede fallar.
+    en: They say what may fail.
+pistas:
+- es: Hay una lista de lo que "no incluye".
+  en: There is a list of what is "not included".
+explicacion:
+  es: El [[alcance]] evita la discusión antes de que empiece.
+  en: The [[alcance|scope]] avoids the argument before it starts.

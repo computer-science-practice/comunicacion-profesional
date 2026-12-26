@@ -1,0 +1,6 @@
+nombre: { es: "Presupuesto", en: "Budget" }
+tipo: definicion
+definicion:
+  es: "El precio total, de dónde sale, qué impuestos lleva, cuándo se paga y hasta cuándo vale."
+  en: "The total price, where it comes from, which taxes it includes, when it is paid and how long it is valid."
+relacionados: [entregables-y-plan, comprobar-los-datos]

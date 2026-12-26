@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- solucion-propuesta
+- contraargumento
+enunciado:
+  es: ¿Para qué sirve escribir "Pensamos en llamar por teléfono, pero ocuparía dos horas al día"?
+  en: What is the use of writing "Pensamos en llamar por teléfono, pero ocuparía dos horas al día"?
+opciones:
+- texto:
+    es: Para que la propuesta parezca más larga
+    en: To make the proposal look longer
+  porque:
+    es: No es un mérito.
+    en: That is no merit.
+- texto:
+    es: Para justificar que el precio sea alto
+    en: To justify a high price
+  porque:
+    es: No habla del precio.
+    en: It does not talk about the price.
+- texto:
+    es: Para ofrecer dos opciones al cliente
+    en: To offer the client two options
+  porque:
+    es: Esa está descartada.
+    en: That one has been ruled out.
+- texto:
+    es: Para contestar antes de que lo pregunten
+    en: To answer before they ask
+  correcta: true
+  porque:
+    es: Marta iba a preguntarlo.
+    en: Marta was going to ask it.
+pistas:
+- es: ¿Qué se le habría ocurrido a cualquiera?
+  en: What would have occurred to anyone?
+explicacion:
+  es: Nombrar una [[solucion-propuesta|alternativa]] y su pega es un [[contraargumento]] bien contestado.
+  en: Naming an [[solucion-propuesta|alternative]] and its drawback is a well-answered [[contraargumento|counterargument]].

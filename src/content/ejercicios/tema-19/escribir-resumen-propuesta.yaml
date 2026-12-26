@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- resumen-de-la-propuesta
+enunciado:
+  es: 'Escribe el resumen que abre la propuesta de los avisos: 120 de 400 reservas vacías, mensaje la
+    víspera con botón para cancelar, 2400 € sin IVA, del 13 de abril al 8 de mayo, objetivo de bajar del
+    30 % al 15 % en tres meses.'
+  en: 'Write the summary that opens the reminder proposal: 120 of 400 bookings empty, message the day
+    before with a button to cancel, €2400 without VAT, from 13 April to 8 May, aim of going from 30% to
+    15% in three months.'
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: Están el problema, la solución, el precio y el plazo.
+  en: Problem, solution, price and deadline are there.
+- es: Se entiende sin leer lo demás.
+  en: It can be understood without reading the rest.
+- es: El objetivo se puede comprobar.
+  en: The objective can be checked.
+- es: No hay adjetivos de relleno.
+  en: There are no filler adjectives.
+ejemplo: 'En febrero, 120 de las 400 salas reservadas se quedaron vacías. Proponemos que la aplicación
+  envíe un mensaje la víspera a quien reservó, con un botón para cancelar. El objetivo es bajar las reservas
+  vacías del 30 % al 15 % en tres meses.
+
+
+  El trabajo cuesta 2400 €, sin IVA, y se haría del 13 de abril al 8 de mayo.'
+pistas:
+- es: Un dato o dos por frase.
+  en: One or two facts per sentence.
+explicacion:
+  es: Con esto Marta puede decir que sí, que no o "cuénteme más".
+  en: With this Marta can say yes, no or "tell me more".

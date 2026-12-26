@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propuesta-de-proyecto
+- problema-de-partida
+enunciado:
+  es: ¿Por dónde empieza el cuerpo de una propuesta?
+  en: Where does the body of a proposal begin?
+opciones:
+- texto:
+    es: Por la historia de la empresa
+    en: With the company's history
+  porque:
+    es: No ayuda a decidir.
+    en: It does not help to decide.
+- texto:
+    es: Por el problema del lector
+    en: With the reader's problem
+  correcta: true
+  porque:
+    es: Es lo que le importa.
+    en: It is what matters to them.
+- texto:
+    es: Por la tecnología que se usará
+    en: With the technology to be used
+  porque:
+    es: Interesa después, si interesa.
+    en: It matters later, if at all.
+- texto:
+    es: Por la lista de precios
+    en: With the price list
+  porque:
+    es: Sin saber para qué, cualquier precio es caro.
+    en: Without knowing what for, any price is expensive.
+pistas:
+- es: ¿Qué se pregunta quien la abre?
+  en: What does the person opening it ask themselves?
+explicacion:
+  es: Primero el [[problema-de-partida|problema]]; la solución solo se entiende después.
+  en: First the [[problema-de-partida|problem]]; the solution only makes sense afterwards.

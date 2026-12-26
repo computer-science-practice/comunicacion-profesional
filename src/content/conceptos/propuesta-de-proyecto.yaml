@@ -1,0 +1,6 @@
+nombre: { es: "Propuesta de proyecto", en: "Project proposal" }
+tipo: definicion
+definicion:
+  es: "Texto que explica un trabajo que aún no se ha hecho para que alguien decida si se hace."
+  en: "Text that explains work not yet done so that someone can decide whether to do it."
+relacionados: [resumen-de-la-propuesta, alcance, presupuesto-de-la-propuesta]

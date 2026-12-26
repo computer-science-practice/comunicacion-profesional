@@ -1,0 +1,6 @@
+nombre: { es: "Siguiente paso", en: "Next step" }
+tipo: metodo
+definicion:
+  es: "Última línea de la propuesta: qué tiene que hacer el lector y para cuándo."
+  en: "Last line of the proposal: what the reader has to do and by when."
+relacionados: [pedir-por-correo]
