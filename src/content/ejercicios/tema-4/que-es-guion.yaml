@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- guion-del-texto
+enunciado:
+  es: ¿Qué es el guion de un texto?
+  en: What is the outline of a text?
+opciones:
+- texto:
+    es: El primer borrador, todavía con errores
+    en: The first draft, still with mistakes
+  porque:
+    es: El borrador ya tiene frases completas.
+    en: The draft already has complete sentences.
+- texto:
+    es: Los apartados en orden, con las ideas de cada uno
+    en: The sections in order, with the ideas of each
+  correcta: true
+  porque:
+    es: Es el plan por escrito.
+    en: It is the plan in writing.
+- texto:
+    es: La lista de todas las ideas que se han reunido
+    en: The list of all the ideas gathered
+  porque:
+    es: Falta elegirlas, agruparlas y ordenarlas.
+    en: They still have to be chosen, grouped and ordered.
+- texto:
+    es: El resumen que se pone al principio del texto
+    en: The summary placed at the beginning of the text
+  porque:
+    es: El resumen se escribe para el lector, y al final.
+    en: The summary is written for the reader, and at the end.
+pistas:
+- es: Se hace antes de redactar.
+  en: It is made before writing.
+explicacion:
+  es: 'También se llama esquema. Sirve para comprobar el orden antes de escribir: ver [[guion-del-texto|guion]].'
+  en: 'In Spanish it is also called "esquema". It is for checking the order before writing: see [[guion-del-texto|outline]].'

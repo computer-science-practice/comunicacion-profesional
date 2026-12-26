@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupar-ideas
+enunciado:
+  es: Irene ha repartido sus notas en estos grupos. ¿Qué problema tienen?
+  en: Irene has split her notes into these groups. What is wrong with them?
+figura:
+  texto: 'A. Problemas de la pantalla
+
+    B. Problemas de los avisos
+
+    C. Cosas que dijo Pablo'
+opciones:
+- texto:
+    es: El A y el B deberían ser un solo grupo
+    en: A and B should be a single group
+  porque:
+    es: 'Se pueden separar bien: hablan de cosas distintas.'
+    en: 'They can be separated well: they are about different things.'
+- texto:
+    es: 'Son muy pocos: un informe necesita al menos cinco'
+    en: 'There are too few: a report needs at least five'
+  porque:
+    es: No hay un número mínimo.
+    en: There is no minimum number.
+- texto:
+    es: El C es de otro tipo y se pisa con los demás
+    en: Group C is of another kind and overlaps with the others
+  correcta: true
+  porque:
+    es: Lo que dijo Pablo será sobre la pantalla o sobre los avisos.
+    en: What Pablo said will be about the screen or about the notices.
+- texto:
+    es: Falta un grupo para las notas que sobran
+    en: A group for the leftover notes is missing
+  porque:
+    es: Las que sobran se quitan.
+    en: The leftover ones are removed.
+pistas:
+- es: ¿Dónde pondrías "Pablo dice que el aviso llega tarde"?
+  en: Where would you put "Pablo dice que el aviso llega tarde"?
+explicacion:
+  es: Al [[agrupar-ideas|agrupar]], cada nota tiene un solo sitio. Quién lo dijo va dentro de la nota,
+    no es un grupo.
+  en: When [[agrupar-ideas|grouping]], each note has only one place. Who said it goes in the note; it
+    is not a group.

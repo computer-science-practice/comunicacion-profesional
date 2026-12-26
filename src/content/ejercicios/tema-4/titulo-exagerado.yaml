@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- titulos-informativos
+enunciado:
+  es: Un apartado cuenta que dos de tres personas terminaron la reserva sin ayuda. ¿Qué título es informativo
+    y fiel?
+  en: A section says that two out of three people completed the booking without help. Which heading is
+    informative and faithful?
+opciones:
+- texto:
+    es: La aplicación es fácil de usar
+    en: La aplicación es fácil de usar
+  porque:
+    es: 'Va más allá del dato: con tres personas no se puede afirmar.'
+    en: 'It goes beyond the fact: with three people it cannot be claimed.'
+- texto:
+    es: Resultados de la prueba
+    en: Resultados de la prueba
+  porque:
+    es: Es fiel, pero no informa.
+    en: It is faithful, but not informative.
+- texto:
+    es: Dos de tres personas reservaron sin ayuda
+    en: Dos de tres personas reservaron sin ayuda
+  correcta: true
+  porque:
+    es: Da el resultado tal como fue.
+    en: It gives the result as it was.
+- texto:
+    es: El éxito de una prueba muy esperada
+    en: El éxito de una prueba muy esperada
+  porque:
+    es: Valora en vez de informar.
+    en: It judges instead of informing.
+pistas:
+- es: Hay una opción fiel que no dice nada y otra que dice de más.
+  en: One option is faithful but says nothing, and another says too much.
+explicacion:
+  es: Un [[titulos-informativos|título]] puede adelantar la conclusión, pero solo la que el apartado demuestra.
+  en: A [[titulos-informativos|heading]] can anticipate the conclusion, but only the one the section proves.

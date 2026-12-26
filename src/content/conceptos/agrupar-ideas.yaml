@@ -1,0 +1,10 @@
+nombre: { es: "Agrupar ideas", en: "Grouping ideas" }
+tipo: metodo
+definicion:
+  es: "Juntar las notas que hablan de lo mismo y poner nombre a cada grupo: cada nota en uno solo, grupos del mismo tipo y nada importante suelto."
+  en: "Putting together the notes about the same thing and naming each group: each note in only one, groups of the same kind and nothing important left out."
+alias: { es: ["clasificar ideas"], en: ["sort ideas"] }
+relacionados: [idea-principal-y-secundaria, guion-del-texto]
+errores:
+  - es: "Hacer grupos de distinto tipo: \"Problemas\", \"Soluciones\" y \"Pablo\"."
+    en: "Making groups of different kinds: \"Problemas\", \"Soluciones\" and \"Pablo\"."

@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- ordenar-la-informacion
+- guion-del-texto
+enunciado:
+  es: Una amiga tiene que elegir entre estudiar en casa o en la biblioteca, y le importan el ruido, el
+    horario y el dinero. Escribe un texto breve que compare punto por punto y termine con una recomendación.
+  en: A friend has to choose between studying at home or in the library, and cares about noise, opening
+    hours and money. Write a short text that compares point by point and ends with a recommendation.
+extension:
+  min: 80
+  max: 140
+criterios:
+- es: 'Se ve un orden: un criterio detrás de otro, con las dos opciones en cada uno.'
+  en: 'There is a clear order: one criterion after another, with both options in each.'
+- es: Los criterios aparecen siempre comparando las dos opciones en el mismo orden.
+  en: The criteria always compare the two options in the same order.
+- es: No se mezclan criterios ni aparecen otros nuevos al final.
+  en: Criteria are not mixed and no new ones appear at the end.
+- es: La recomendación sale de lo que se ha comparado.
+  en: The recommendation comes from what has been compared.
+ejemplo: 'Te comparo las dos opciones en lo que te importa.
+
+
+  En cuanto al ruido, en casa depende de tus hermanos; en la biblioteca hay silencio casi siempre.
+
+
+  Del horario, en casa puedes estudiar a cualquier hora; la biblioteca cierra a las ocho y no abre los
+  domingos.
+
+
+  En dinero, en casa no gastas nada; la biblioteca es gratis, pero el autobús te costaría unos doce euros
+  al mes.
+
+
+  Como lo que más te preocupa es el ruido, yo iría a la biblioteca entre semana, cuando está abierta,
+  y dejaría la casa para las noches y los domingos.'
+pistas:
+- es: Decide antes si vas a hablar primero de casa o de la biblioteca, y no lo cambies.
+  en: Decide beforehand whether you will talk first about home or the library, and do not change it.
+explicacion:
+  es: 'Tres criterios, tres párrafos, y en todos primero la casa y después la biblioteca. La recomendación
+    no añade razones: usa el ruido y el horario, que ya se habían comparado.'
+  en: 'Three criteria, three paragraphs, and in all of them first home and then the library. The recommendation
+    adds no reasons: it uses noise and opening hours, which had already been compared.'

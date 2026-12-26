@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccionar-informacion
+enunciado:
+  es: ¿Qué conviene llevar a un anexo?
+  en: What should go in an appendix?
+opciones:
+- texto:
+    es: El número de personas que contestaron a la encuesta
+    en: The number of people who answered the survey
+  porque:
+    es: Hace falta para valorar los resultados.
+    en: It is needed to judge the results.
+- texto:
+    es: El plazo que hay para contestar a la propuesta
+    en: The deadline for answering the proposal
+  porque:
+    es: Si no se ve, nadie contestará a tiempo.
+    en: If it is not seen, nobody will answer in time.
+- texto:
+    es: La decisión que tiene que tomar la dirección
+    en: The decision the management has to make
+  porque:
+    es: Es lo principal del texto.
+    en: It is the main point of the text.
+- texto:
+    es: Las respuestas completas de las 40 personas encuestadas
+    en: The full answers of the 40 people surveyed
+  correcta: true
+  porque:
+    es: Interesan a pocos, pero alguien puede querer comprobarlas.
+    en: They interest few people, but someone may want to check them.
+pistas:
+- es: ¿Qué puede saltarse el lector sin perder nada?
+  en: What can the reader skip without losing anything?
+explicacion:
+  es: El anexo guarda lo que apoya el texto sin ser necesario para seguirlo.
+  en: The appendix keeps what supports the text without being needed to follow it.

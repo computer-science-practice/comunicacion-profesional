@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenar-la-informacion
+enunciado:
+  es: Hay que elegir entre dos servidores según su precio, su rapidez y su garantía. ¿Qué organización
+    ayuda más a decidir?
+  en: You have to choose between two servers by price, speed and guarantee. Which organisation helps most
+    to decide?
+opciones:
+- texto:
+    es: El historial de cada marca, desde la más antigua
+    en: The history of each brand, from the oldest
+  porque:
+    es: No es lo que se tiene que decidir.
+    en: It is not what has to be decided.
+- texto:
+    es: Primero las ventajas de los dos y después los inconvenientes
+    en: First the advantages of both and then the drawbacks
+  porque:
+    es: El precio de uno puede quedar lejos del precio del otro.
+    en: One's price may end up far from the other's.
+- texto:
+    es: Un apartado por criterio, con los dos servidores en cada uno
+    en: One section per criterion, with both servers in each
+  correcta: true
+  porque:
+    es: Los datos que hay que comparar quedan juntos.
+    en: The facts to be compared are together.
+- texto:
+    es: Todo sobre el primero y, después, todo sobre el segundo
+    en: Everything about the first and then everything about the second
+  porque:
+    es: Obliga a ir y volver para comparar.
+    en: It forces you to go back and forth to compare.
+pistas:
+- es: ¿Qué dos datos hay que ver a la vez?
+  en: Which two facts have to be seen at the same time?
+explicacion:
+  es: Comparar punto por punto acerca lo que se compara. Con pocos datos, una tabla lo hace todavía mejor.
+  en: Comparing point by point brings together what is being compared. With few facts, a table does it
+    even better.

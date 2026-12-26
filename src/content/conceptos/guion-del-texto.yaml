@@ -1,0 +1,10 @@
+nombre: { es: "Guion de un texto", en: "Outline of a text" }
+tipo: definicion
+definicion:
+  es: "El plan por escrito: los apartados en orden y las ideas que llevará cada uno. Se comprueba antes de escribir."
+  en: "The plan in writing: the sections in order and the ideas each one will contain. It is checked before writing."
+alias: { es: ["esquema", "índice"], en: ["outline", "table of contents"] }
+relacionados: [planificar-un-texto, titulos-informativos]
+errores:
+  - es: "Dividir un apartado en una sola parte: si hay un 2.1, tiene que haber un 2.2."
+    en: "Dividing a section into a single part: if there is a 2.1, there has to be a 2.2."

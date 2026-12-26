@@ -1,0 +1,13 @@
+nombre: { es: "Lo principal, primero", en: "The main thing first" }
+tipo: regla
+definicion:
+  es: "En el trabajo, la conclusión, la petición o el resultado abren el texto y las explicaciones van después."
+  en: "At work, the conclusion, the request or the result opens the text and the explanations come afterwards."
+ejemplo:
+  es: "\"Hay que hacer más grande el botón. En la prueba, una persona no lo vio\"."
+  en: "\"Hay que hacer más grande el botón. En la prueba, una persona no lo vio\"."
+alias: { es: ["pirámide invertida", "empezar por la conclusión"], en: ["inverted pyramid", "bottom line up front"] }
+relacionados: [ordenar-la-informacion]
+errores:
+  - es: "Contar todo lo que se ha hecho antes de decir qué se pide."
+    en: "Telling everything you have done before saying what you are asking for."

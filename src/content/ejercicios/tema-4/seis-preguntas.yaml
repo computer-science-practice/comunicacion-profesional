@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reunir-ideas
+enunciado:
+  es: Irene tiene que anunciar una formación y solo ha apuntado esto. ¿Qué pregunta falta por contestar?
+  en: Irene has to announce a training session and has only noted this. Which question remains unanswered?
+figura:
+  texto: Formación sobre la aplicación. La da Pablo. En la sala 2 de la biblioteca del Puerto. Para que
+    el personal aprenda a gestionar las reservas.
+opciones:
+- texto:
+    es: Quién
+    en: Who
+  porque:
+    es: La da Pablo.
+    en: Pablo gives it.
+- texto:
+    es: Cuándo
+    en: When
+  correcta: true
+  porque:
+    es: No hay ni día ni hora.
+    en: There is no day or time.
+- texto:
+    es: Dónde
+    en: Where
+  porque:
+    es: En la sala 2 del Puerto.
+    en: In room 2 at Puerto.
+- texto:
+    es: Para qué
+    en: What for
+  porque:
+    es: Para gestionar las reservas.
+    en: To manage the bookings.
+pistas:
+- es: Repasa qué, quién, cuándo, dónde, cómo y por qué.
+  en: Go through what, who, when, where, how and why.
+explicacion:
+  es: Las seis preguntas descubren lo que falta antes de enviar el texto.
+  en: The six questions reveal what is missing before you send the text.

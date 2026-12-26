@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccionar-informacion
+enunciado:
+  es: ¿Verdadero o falso? Si un dato ha costado mucho trabajo conseguirlo, conviene ponerlo en el texto
+    aunque no ayude al lector.
+  en: True or false? If a fact was very hard to get, it should go in the text even if it does not help
+    the reader.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Para quién se escribe?
+  en: Who are you writing for?
+explicacion:
+  es: Al lector no le importa el esfuerzo, sino si el dato le sirve. Como mucho, va a un anexo.
+  en: The reader does not care about the effort, only whether the fact is useful. At most, it goes in
+    an appendix.

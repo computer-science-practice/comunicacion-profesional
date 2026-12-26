@@ -1,0 +1,10 @@
+nombre: { es: "Idea principal e ideas secundarias", en: "Main idea and secondary ideas" }
+tipo: definicion
+definicion:
+  es: "La principal es la que el lector tiene que recordar; las secundarias la explican, la demuestran o ponen un ejemplo."
+  en: "The main one is what the reader has to remember; the secondary ones explain it, prove it or give an example."
+ejemplo:
+  es: "Principal: \"Hay que cambiar la pantalla\". Secundaria: \"El botón es pequeño\"."
+  en: "Main: \"Hay que cambiar la pantalla\". Secondary: \"El botón es pequeño\"."
+alias: { es: ["jerarquía de ideas"], en: ["hierarchy of ideas"] }
+relacionados: [agrupar-ideas, lo-principal-primero]

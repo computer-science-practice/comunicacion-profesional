@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- planificar-un-texto
+- guion-del-texto
+enunciado:
+  es: ¿Verdadero o falso? Con el guion hecho, se puede empezar a escribir por el apartado que esté más
+    claro, aunque no sea el primero.
+  en: True or false? Once the outline is done, you can start writing with the section that is clearest,
+    even if it is not the first.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: El orden de escribir no tiene que ser el de leer.
+  en: The order of writing does not have to be the order of reading.
+explicacion:
+  es: El [[guion-del-texto|guion]] ya guarda el orden. Muchas veces el comienzo se escribe al final.
+  en: The [[guion-del-texto|outline]] already keeps the order. The beginning is often written at the end.

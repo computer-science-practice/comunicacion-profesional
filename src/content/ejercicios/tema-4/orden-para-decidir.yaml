@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ordenar-la-informacion
+- lo-principal-primero
+enunciado:
+  es: La dirección tiene cinco minutos para decidir. ¿Qué guion es mejor?
+  en: The management has five minutes to decide. Which outline is best?
+opciones:
+- texto:
+    es: Qué pedimos · Por qué ahora · Cuánto cuesta · Qué pasa si no se hace
+    en: Qué pedimos · Por qué ahora · Cuánto cuesta · Qué pasa si no se hace
+  correcta: true
+  porque:
+    es: La decisión al principio y, detrás, lo que hace falta para tomarla.
+    en: The decision first and then what is needed to make it.
+- texto:
+    es: Historia del proyecto · Quiénes somos · Cómo trabajamos · Qué pedimos
+    en: Historia del proyecto · Quiénes somos · Cómo trabajamos · Qué pedimos
+  porque:
+    es: En cinco minutos quizá no lleguen al final.
+    en: In five minutes they may not reach the end.
+- texto:
+    es: Cómo funciona el servidor · Qué programas usa · Qué ha fallado · Qué pedimos
+    en: Cómo funciona el servidor · Qué programas usa · Qué ha fallado · Qué pedimos
+  porque:
+    es: Son detalles para el equipo técnico.
+    en: These are details for the technical team.
+- texto:
+    es: Qué pedimos · Quiénes somos · Historia del proyecto · Agradecimientos
+    en: Qué pedimos · Quiénes somos · Historia del proyecto · Agradecimientos
+  porque:
+    es: Empieza bien, pero faltan las razones y el coste.
+    en: It starts well, but the reasons and the cost are missing.
+pistas:
+- es: Hay dos que empiezan por lo que se pide. Mira qué viene después.
+  en: Two start with the request. Look at what comes next.
+explicacion:
+  es: '[[lo-principal-primero|Lo principal, primero]], y a continuación lo que el lector va a preguntar.'
+  en: '[[lo-principal-primero|The main thing first]], and then what the reader is going to ask.'

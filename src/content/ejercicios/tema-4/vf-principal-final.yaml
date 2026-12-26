@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lo-principal-primero
+enunciado:
+  es: ¿Verdadero o falso? En un correo de trabajo, lo mejor es dejar la petición para la última línea,
+    así se lee con más interés.
+  en: True or false? In a work email, it is best to leave the request for the last line, so that it is
+    read with more interest.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: El lector tiene prisa.
+  en: The reader is in a hurry.
+explicacion:
+  es: '[[lo-principal-primero|Lo principal, primero]]: quien no pase de la primera línea tiene que saber
+    qué se le pide.'
+  en: '[[lo-principal-primero|The main thing first]]: whoever does not get past the first line has to
+    know what is being asked.'

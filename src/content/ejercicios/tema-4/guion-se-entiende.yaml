@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- guion-del-texto
+- titulos-informativos
+enunciado:
+  es: ¿Qué guion se entiende leyendo solo los títulos?
+  en: Which outline can be understood by reading only the headings?
+opciones:
+- texto:
+    es: 1. Contexto y antecedentes · 2. Situación actual · 3. Consideraciones finales
+    en: 1. Contexto y antecedentes · 2. Situación actual · 3. Consideraciones finales
+  porque:
+    es: No se sabe ni de qué trata.
+    en: You cannot even tell what it is about.
+- texto:
+    es: 1. Hay que ampliar la prueba · 2. Tres personas son pocas · 3. Qué costaría probar con doce
+    en: 1. Hay que ampliar la prueba · 2. Tres personas son pocas · 3. Qué costaría probar con doce
+  correcta: true
+  porque:
+    es: Cuenta la propuesta, la razón y el coste.
+    en: It tells the proposal, the reason and the cost.
+- texto:
+    es: 1. La prueba · 2. Más sobre la prueba · 3. Otros aspectos de la prueba
+    en: 1. La prueba · 2. Más sobre la prueba · 3. Otros aspectos de la prueba
+  porque:
+    es: No dice qué hay en cada parte.
+    en: It does not say what is in each part.
+- texto:
+    es: 1. Introducción · 2. Desarrollo · 3. Resultados · 4. Conclusión
+    en: 1. Introducción · 2. Desarrollo · 3. Resultados · 4. Conclusión
+  porque:
+    es: Vale para cualquier texto.
+    en: It would do for any text.
+pistas:
+- es: Tápate el resto y lee solo eso.
+  en: Cover the rest and read only that.
+explicacion:
+  es: Leer solo los títulos es la prueba más rápida de un [[guion-del-texto|guion]].
+  en: Reading only the headings is the quickest test of an [[guion-del-texto|outline]].

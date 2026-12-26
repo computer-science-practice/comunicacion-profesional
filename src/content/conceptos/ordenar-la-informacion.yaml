@@ -1,0 +1,10 @@
+nombre: { es: "Ordenar la información", en: "Ordering the information" }
+tipo: metodo
+definicion:
+  es: "Elegir un orden y mantenerlo: por importancia, en el tiempo, problema y solución, de lo general a lo particular o comparando punto por punto."
+  en: "Choosing an order and sticking to it: by importance, in time, problem and solution, from general to particular or comparing point by point."
+alias: { es: ["orden cronológico", "estructura"], en: ["chronological order", "structure"] }
+relacionados: [lo-principal-primero, guion-del-texto]
+errores:
+  - es: "Empezar con un orden y seguir con otro."
+    en: "Starting with one order and going on with another."

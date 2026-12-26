@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- guion-del-texto
+- agrupar-ideas
+enunciado:
+  es: Haz el guion de un correo largo para el personal de la biblioteca del Puerto sobre la formación.
+    Usa solo las notas que sirvan.
+  en: Make the outline of a long email for the staff of the Puerto library about the training. Use only
+    the notes that are useful.
+partida: martes 17 de marzo · de 9.00 a 11.00 · sala 2 · la da Pablo · Pablo prefiere el café solo · hay
+  que llevar el carné de empleado · se aprende a hacer y a anular reservas · quien no pueda, puede ir
+  el jueves 19 a la misma hora · hay que avisar a Irene antes del viernes 13 · la sala 2 se pintó en enero
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: Hay entre tres y cuatro apartados con títulos que informan.
+  en: There are three or four sections with informative headings.
+- es: Lo principal está en el primero.
+  en: The main thing is in the first.
+- es: Cada nota está en un solo apartado.
+  en: Each note is in only one section.
+- es: Se han quitado las notas que no sirven.
+  en: The notes that are not useful have been removed.
+ejemplo: "1. Cuándo y dónde es la formación\n   - martes 17 de marzo, de 9.00 a 11.00, en la sala 2\n\
+  \   - otra opción: jueves 19, a la misma hora\n2. Qué se aprende\n   - a hacer y a anular reservas,\
+  \ con Pablo\n3. Qué hay que hacer\n   - avisar a Irene antes del viernes 13 de qué día se va\n   - llevar\
+  \ el carné de empleado"
+pistas:
+- es: Dos de las notas no ayudan a nadie a ir a la formación.
+  en: Two of the notes do not help anyone attend the training.
+explicacion:
+  es: Fuera el café y la pintura. Lo que tiene que hacer el lector queda junto, en el apartado 3, y no
+    repartido por el correo.
+  en: Out go the coffee and the painting. What the reader has to do is together, in section 3, and not
+    scattered across the email.

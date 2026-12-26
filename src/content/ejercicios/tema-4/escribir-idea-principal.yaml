@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- idea-principal-y-secundaria
+enunciado:
+  es: Escribe la idea principal que reúne estas notas y, debajo, ordena las tres como razones.
+  en: Write the main idea that brings these notes together and, below it, order the three as reasons.
+partida: 'la sala 4 no tiene ventanas
+
+  el proyector de la sala 4 está roto
+
+  la sala 4 se reservó solo dos veces en marzo'
+extension:
+  min: 25
+  max: 55
+criterios:
+- es: La primera frase es una idea, no una de las notas repetida.
+  en: The first sentence is an idea, not one of the notes repeated.
+- es: Las tres notas la apoyan.
+  en: The three notes support it.
+- es: No se añade nada que no esté en las notas.
+  en: Nothing is added that is not in the notes.
+ejemplo: 'La sala 4 casi no se usa y necesita una reforma.
+
+
+  - En marzo se reservó solo dos veces.
+
+  - El proyector está roto.
+
+  - No tiene ventanas.'
+pistas:
+- es: ¿Qué dirías si te preguntaran "¿y qué pasa con la sala 4?"?
+  en: What would you say if asked "and what about room 4?"?
+explicacion:
+  es: La [[idea-principal-y-secundaria|idea principal]] sale de juntar las tres notas. La primera razón
+    es la que mejor la demuestra; las otras dos dan la causa probable.
+  en: The [[idea-principal-y-secundaria|main idea]] comes from putting the three notes together. The first
+    reason is the one that best proves it; the other two give the likely cause.

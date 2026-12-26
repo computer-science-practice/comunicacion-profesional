@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- idea-principal-y-secundaria
+enunciado:
+  es: ¿Cuál es la idea principal y no una secundaria?
+  en: Which is the main idea and not a secondary one?
+opciones:
+- texto:
+    es: El martes hubo doce llamadas sin contestar.
+    en: El martes hubo doce llamadas sin contestar.
+  porque:
+    es: Es un ejemplo.
+    en: It is an example.
+- texto:
+    es: El horario de reservas por teléfono es demasiado corto.
+    en: El horario de reservas por teléfono es demasiado corto.
+  correcta: true
+  porque:
+    es: Las otras tres la demuestran.
+    en: The other three prove it.
+- texto:
+    es: Muchas personas llaman por la tarde.
+    en: Muchas personas llaman por la tarde.
+  porque:
+    es: Es una razón.
+    en: It is a reason.
+- texto:
+    es: Marta atiende el teléfono solo hasta las dos.
+    en: Marta atiende el teléfono solo hasta las dos.
+  porque:
+    es: Es un dato que la explica.
+    en: It is a fact that explains it.
+pistas:
+- es: ¿A cuál apoyan las demás?
+  en: Which one do the rest support?
+explicacion:
+  es: La [[idea-principal-y-secundaria|principal]] es la que el lector debe recordar; las demás dicen
+    por qué es verdad.
+  en: The [[idea-principal-y-secundaria|main idea]] is what the reader should remember; the others say
+    why it is true.

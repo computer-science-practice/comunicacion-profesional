@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- planificar-un-texto
+enunciado:
+  es: A mitad del informe, Irene descubre un dato que cambia la conclusión. ¿Qué hace primero?
+  en: Halfway through the report, Irene discovers a fact that changes the conclusion. What does she do
+    first?
+opciones:
+- texto:
+    es: Terminar como estaba previsto y contarlo en un correo
+    en: Finish as planned and tell it in an email
+  porque:
+    es: El informe diría algo que ya se sabe que no es cierto.
+    en: The report would say something already known to be untrue.
+- texto:
+    es: Añadir un párrafo con el dato donde estaba escribiendo
+    en: Add a paragraph with the fact where she was writing
+  porque:
+    es: Lo anterior seguiría defendiendo la conclusión vieja.
+    en: What came before would still defend the old conclusion.
+- texto:
+    es: Empezar de cero en un documento nuevo
+    en: Start from scratch in a new document
+  porque:
+    es: 'Quizá sirva casi todo: el guion lo dirá.'
+    en: 'Almost everything may still be useful: the outline will tell.'
+- texto:
+    es: Volver al guion y ver a qué apartados afecta
+    en: Go back to the outline and see which sections it affects
+  correcta: true
+  porque:
+    es: Así no quedan partes que digan lo contrario.
+    en: This way no parts are left saying the opposite.
+pistas:
+- es: El guion no es un contrato.
+  en: The outline is not a contract.
+explicacion:
+  es: Cambiar primero el plan enseña qué se cae y qué se mantiene, y evita [[contradiccion|contradicciones]].
+  en: Changing the plan first shows what falls and what stands, and avoids [[contradiccion|contradictions]].

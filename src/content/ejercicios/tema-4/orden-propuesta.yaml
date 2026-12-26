@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenar-la-informacion
+enunciado:
+  es: Un guion tiene estos apartados. ¿Qué orden sigue la estructura de problema, causa y solución?
+  en: An outline has these sections. Which order follows the structure of problem, cause and solution?
+figura:
+  texto: '(A) Nadie avisa cuando se cancela
+
+    (B) Una lista de espera con avisos automáticos
+
+    (C) Cada día hay salas vacías y personas sin sitio'
+opciones:
+- texto:
+    es: A, B, C
+    en: A, B, C
+  porque:
+    es: La solución llega antes de saber cuál es el problema.
+    en: The solution comes before you know what the problem is.
+- texto:
+    es: C, B, A
+    en: C, B, A
+  porque:
+    es: La causa hace falta para entender la solución.
+    en: The cause is needed to understand the solution.
+- texto:
+    es: B, A, C
+    en: B, A, C
+  porque:
+    es: 'Va al revés: solución, causa y problema.'
+    en: 'It goes the other way round: solution, cause and problem.'
+- texto:
+    es: C, A, B
+    en: C, A, B
+  correcta: true
+  porque:
+    es: Qué pasa, por qué pasa y cómo se arregla.
+    en: What happens, why it happens and how to fix it.
+pistas:
+- es: ¿Cuál es el problema que nota la gente?
+  en: Which is the problem people notice?
+explicacion:
+  es: Una propuesta también puede abrir con la solución en una línea y desarrollarla después con este
+    [[ordenar-la-informacion|orden]].
+  en: A proposal can also open with the solution in one line and then develop it in this [[ordenar-la-informacion|order]].

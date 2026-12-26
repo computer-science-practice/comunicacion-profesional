@@ -1,0 +1,10 @@
+nombre: { es: "Planificar un texto", en: "Planning a text" }
+tipo: metodo
+definicion:
+  es: "Decidir qué se va a decir y en qué orden antes de escribir las frases: reunir, elegir, agrupar y ordenar."
+  en: "Deciding what you are going to say and in what order before writing the sentences: gather, choose, group and order."
+alias: { es: ["plan", "planificación", "preparar un texto"], en: ["plan", "prepare a text"] }
+relacionados: [reunir-ideas, seleccionar-informacion, agrupar-ideas, ordenar-la-informacion, guion-del-texto, proceso-de-escritura]
+errores:
+  - es: "Escribir y ordenar a la vez."
+    en: "Writing and ordering at the same time."

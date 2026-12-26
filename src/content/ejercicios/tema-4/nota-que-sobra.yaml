@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccionar-informacion
+enunciado:
+  es: El informe es para que Nuria decida qué se cambia en la aplicación. ¿Qué nota se puede quitar?
+  en: The report is for Nuria to decide what is changed in the application. Which note can be removed?
+opciones:
+- texto:
+    es: Cambiar el botón llevaría una mañana.
+    en: Cambiar el botón llevaría una mañana.
+  porque:
+    es: El coste ayuda a decidir.
+    en: The cost helps to decide.
+- texto:
+    es: El autobús de vuelta llegó con retraso.
+    en: El autobús de vuelta llegó con retraso.
+  correcta: true
+  porque:
+    es: No ayuda a decidir nada de la aplicación.
+    en: It does not help decide anything about the application.
+- texto:
+    es: La lista de salas es demasiado larga.
+    en: La lista de salas es demasiado larga.
+  porque:
+    es: Señala algo que cambiar.
+    en: It points to something to change.
+- texto:
+    es: Una persona no vio el botón Confirmar.
+    en: Una persona no vio el botón Confirmar.
+  porque:
+    es: Señala algo que cambiar.
+    en: It points to something to change.
+pistas:
+- es: ¿Cuál no cambiaría la decisión de Nuria?
+  en: Which one would not change Nuria's decision?
+explicacion:
+  es: Se [[seleccionar-informacion|selecciona]] mirando el objetivo, no lo que ocurrió.
+  en: You [[seleccionar-informacion|select]] by looking at the goal, not at what happened.

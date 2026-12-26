@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- titulos-informativos
+enunciado:
+  es: 'Estos son los títulos de un informe. Cámbialos por otros que digan algo. Lo que cuenta cada apartado:
+    1, que se ha probado la aplicación con tres personas; 2, que el botón Confirmar no se ve; 3, que se
+    propone hacerlo más grande; 4, que hay que decidir antes del viernes.'
+  en: 'These are the headings of a report. Change them for others that say something. What each section
+    tells: 1, that the application was tried with three people; 2, that the Confirmar button cannot be
+    seen; 3, that making it larger is proposed; 4, that a decision is needed before Friday.'
+partida: '1. Introducción
+
+  2. Problemas detectados
+
+  3. Desarrollo
+
+  4. Otros'
+extension:
+  min: 15
+  max: 40
+criterios:
+- es: Cada título dice qué hay en su apartado.
+  en: Each heading says what is in its section.
+- es: Los cuatro tienen la misma forma.
+  en: All four have the same form.
+- es: 'Son breves: caben en una línea.'
+  en: 'They are short: they fit on one line.'
+ejemplo: '1. Qué hemos probado y con quién
+
+  2. Qué ha fallado: el botón Confirmar no se ve
+
+  3. Qué proponemos: hacerlo más grande
+
+  4. Qué hay que decidir antes del viernes'
+pistas:
+- es: Prueba a hacer una pregunta por cada apartado.
+  en: Try asking a question for each section.
+explicacion:
+  es: Los cuatro empiezan por "Qué", y con ellos solos ya se entiende el informe.
+  en: All four start with "Qué", and with them alone you can already understand the report.

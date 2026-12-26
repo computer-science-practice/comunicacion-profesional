@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- guion-del-texto
+enunciado:
+  es: ¿Qué hay que corregir en este guion?
+  en: What has to be corrected in this outline?
+figura:
+  texto: "1. Qué proponemos\n2. Por qué hace falta\n   2.1. Las salas vacías\n3. Cuánto cuesta y cuánto\
+    \ tarda"
+opciones:
+- texto:
+    es: El apartado 3 trata dos cosas que no van juntas
+    en: Section 3 deals with two things that do not go together
+  porque:
+    es: Coste y plazo suelen decidirse a la vez.
+    en: Cost and time are usually decided together.
+- texto:
+    es: El apartado 1 tendría que ser una introducción
+    en: Section 1 should be an introduction
+  porque:
+    es: Empezar por la propuesta es buena idea.
+    en: Starting with the proposal is a good idea.
+- texto:
+    es: Los números deberían ser letras
+    en: The numbers should be letters
+  porque:
+    es: Las dos formas valen.
+    en: Both are fine.
+- texto:
+    es: El apartado 2 tiene una sola división
+    en: Section 2 has a single division
+  correcta: true
+  porque:
+    es: O hay otra razón, el 2.2, o sobra el 2.1.
+    en: Either there is another reason, 2.2, or 2.1 is not needed.
+pistas:
+- es: Dividir es hacer al menos dos partes.
+  en: Dividing means making at least two parts.
+explicacion:
+  es: 'Si solo hay un 2.1, no se ha dividido nada: ver [[guion-del-texto|guion]].'
+  en: 'If there is only a 2.1, nothing has been divided: see [[guion-del-texto|outline]].'

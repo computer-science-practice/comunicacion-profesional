@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- planificar-un-texto
+enunciado:
+  es: ¿En qué orden se planifica un texto?
+  en: In which order is a text planned?
+opciones:
+- texto:
+    es: Agrupar, reunir, ordenar y elegir
+    en: Group, gather, order and choose
+  porque:
+    es: Se elige antes de colocar, para no colocar lo que sobra.
+    en: You choose before placing, so as not to place what is not needed.
+- texto:
+    es: Ordenar, reunir, agrupar y elegir
+    en: Order, gather, group and choose
+  porque:
+    es: No se puede ordenar lo que aún no se ha reunido.
+    en: You cannot order what has not been gathered yet.
+- texto:
+    es: Elegir, ordenar, reunir y agrupar
+    en: Choose, order, gather and group
+  porque:
+    es: No hay de dónde elegir.
+    en: There is nothing to choose from.
+- texto:
+    es: Reunir, elegir, agrupar y ordenar
+    en: Gather, choose, group and order
+  correcta: true
+  porque:
+    es: Primero todo; después, lo que sirve; luego, su sitio.
+    en: First everything; then what is useful; then its place.
+pistas:
+- es: Empieza por tener material.
+  en: Start by having material.
+explicacion:
+  es: 'Es el orden que evita trabajar dos veces: ver [[planificar-un-texto|planificar]].'
+  en: 'This is the order that avoids doing the work twice: see [[planificar-un-texto|planning]].'

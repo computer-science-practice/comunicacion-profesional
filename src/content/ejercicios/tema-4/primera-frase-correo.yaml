@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- lo-principal-primero
+enunciado:
+  es: Irene necesita que Marta elija entre dos fechas. ¿Qué comienzo es mejor?
+  en: Irene needs Marta to choose between two dates. Which beginning is best?
+opciones:
+- texto:
+    es: Como sabes, llevamos varias semanas preparando la formación del personal.
+    en: Como sabes, llevamos varias semanas preparando la formación del personal.
+  porque:
+    es: Cuenta algo que Marta ya sabe.
+    en: It tells something Marta already knows.
+- texto:
+    es: ¿Prefieres que la formación sea el martes 17 o el jueves 19 de marzo?
+    en: ¿Prefieres que la formación sea el martes 17 o el jueves 19 de marzo?
+  correcta: true
+  porque:
+    es: La petición abre el texto.
+    en: The request opens the text.
+- texto:
+    es: Pablo tiene libres varios días de marzo y la sala 2 está libre por las mañanas.
+    en: Pablo tiene libres varios días de marzo y la sala 2 está libre por las mañanas.
+  porque:
+    es: Son detalles que van después.
+    en: These are details that go afterwards.
+- texto:
+    es: Te escribo este correo para comentarte un asunto relacionado con la formación.
+    en: Te escribo este correo para comentarte un asunto relacionado con la formación.
+  porque:
+    es: Anuncia el asunto y no lo dice.
+    en: It announces the matter and does not say it.
+pistas:
+- es: Si Marta solo lee esa línea, ¿con cuál puede contestar?
+  en: If Marta reads only that line, with which one can she reply?
+explicacion:
+  es: Es [[lo-principal-primero|lo principal, primero]]. Los detalles ayudan a elegir, y van debajo.
+  en: It is [[lo-principal-primero|the main thing first]]. The details help to choose, and go below.

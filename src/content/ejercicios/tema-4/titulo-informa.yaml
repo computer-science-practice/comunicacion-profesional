@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- titulos-informativos
+enunciado:
+  es: ¿Qué título informa más?
+  en: Which heading is most informative?
+opciones:
+- texto:
+    es: Otras cuestiones de interés
+    en: Otras cuestiones de interés
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+- texto:
+    es: Lo que falta para abrir en mayo
+    en: Lo que falta para abrir en mayo
+  correcta: true
+  porque:
+    es: Dice qué se va a encontrar.
+    en: It says what you will find.
+- texto:
+    es: Información adicional
+    en: Información adicional
+  porque:
+    es: No dice sobre qué.
+    en: It does not say about what.
+- texto:
+    es: Consideraciones generales
+    en: Consideraciones generales
+  porque:
+    es: Vale para cualquier documento.
+    en: It would do for any document.
+pistas:
+- es: ¿Cuál no valdría para otro informe?
+  en: Which one would not do for another report?
+explicacion:
+  es: Un [[titulos-informativos|título informativo]] solo sirve para su apartado.
+  en: An [[titulos-informativos|informative heading]] only fits its own section.

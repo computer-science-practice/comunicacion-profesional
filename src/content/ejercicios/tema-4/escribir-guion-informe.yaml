@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- guion-del-texto
+- planificar-un-texto
+enunciado:
+  es: Haz el guion de un informe de dos páginas para la dirección de la red, que tiene que decidir si
+    la aplicación llega a las ocho bibliotecas en mayo. Elige, agrupa y ordena estas notas.
+  en: Make the outline of a two-page report for the management of the network, which has to decide whether
+    the application reaches all eight libraries in May. Choose, group and order these notes.
+partida: funciona en dos bibliotecas desde marzo · las llamadas para reservar han bajado a la mitad ·
+  el 40 % de los avisos llegaba tarde, ya está arreglado · hace falta formar a 24 personas · la formación
+  son dos horas por biblioteca · el código está escrito en tres módulos · dos bibliotecas tienen los ordenadores
+  muy antiguos · cambiar esos ordenadores cuesta 3200 euros · los carteles son azules · si se espera a
+  septiembre coincide con el cambio de horario · los usuarios piden poder reservar desde el móvil
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Se puede entender la propuesta leyendo solo los títulos.
+  en: The proposal can be understood by reading only the headings.
+- es: Lo que hay que decidir está al principio.
+  en: What has to be decided is at the beginning.
+- es: Las notas del mismo asunto están juntas.
+  en: Notes on the same matter are together.
+- es: Ningún apartado tiene una sola división.
+  en: No section has a single division.
+- es: Se han quitado las notas que no ayudan a decidir.
+  en: Notes that do not help to decide have been removed.
+ejemplo: "1. Proponemos abrir en las ocho bibliotecas en mayo\n2. Por qué: funciona en las dos primeras\n\
+  \   2.1. Las llamadas para reservar han bajado a la mitad\n   2.2. Los avisos ya llegan a tiempo: el\
+  \ fallo de marzo está arreglado\n3. Qué hace falta antes de mayo\n   3.1. Formar a 24 personas: dos\
+  \ horas por biblioteca\n   3.2. Cambiar los ordenadores de dos bibliotecas: 3200 euros\n4. Por qué no\
+  \ esperar a septiembre: coincide con el cambio de horario\n5. Qué necesitamos de la dirección: aprobar\
+  \ la fecha y los 3200 euros"
+pistas:
+- es: '¿Qué preguntará la dirección: qué, por qué, cuánto, cuándo?'
+  en: 'What will the management ask: what, why, how much, when?'
+explicacion:
+  es: Fuera los módulos, los carteles y la petición del móvil, que es para otra versión. El fallo de los
+    avisos se cuenta, porque ocultarlo quitaría confianza, pero en el sitio donde ya se ve resuelto.
+  en: Out go the modules, the posters and the request about mobiles, which is for another version. The
+    fault with the notices is told, because hiding it would undermine trust, but where it can already
+    be seen as solved.

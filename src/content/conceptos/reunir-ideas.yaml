@@ -1,0 +1,10 @@
+nombre: { es: "Reunir ideas", en: "Gathering ideas" }
+tipo: metodo
+definicion:
+  es: "Apuntar todo lo que se podría decir, en palabras sueltas, sin ordenar ni juzgar (lluvia de ideas). Ayudan las preguntas qué, quién, cuándo, dónde, cómo y por qué."
+  en: "Noting down everything that could be said, in loose words, without ordering or judging (brainstorming). The questions what, who, when, where, how and why help."
+alias: { es: ["lluvia de ideas", "tormenta de ideas"], en: ["brainstorming"] }
+relacionados: [planificar-un-texto, seleccionar-informacion]
+errores:
+  - es: "Descartar ideas mientras se reúnen: eso se hace después."
+    en: "Discarding ideas while gathering them: that comes later."

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lo-principal-primero
+enunciado:
+  es: Hay que decir a las bibliotecas que la aplicación se retrasa un mes. ¿Qué comienzo es mejor?
+  en: The libraries have to be told that the application is a month late. Which beginning is best?
+opciones:
+- texto:
+    es: La prueba de Montes ha descubierto un fallo en los avisos. Por eso, la apertura pasa del 1 de
+      abril al 4 de mayo.
+    en: La prueba de Montes ha descubierto un fallo en los avisos. Por eso, la apertura pasa del 1 de
+      abril al 4 de mayo.
+  correcta: true
+  porque:
+    es: Una línea de contexto y, enseguida, la noticia completa.
+    en: One line of context and then, straight away, the full news.
+- texto:
+    es: El desarrollo de programas es complejo y casi siempre aparecen problemas que nadie podía imaginar.
+    en: El desarrollo de programas es complejo y casi siempre aparecen problemas que nadie podía imaginar.
+  porque:
+    es: Es una excusa general.
+    en: It is a general excuse.
+- texto:
+    es: Lamentamos profundamente tener que comunicar una noticia que sabemos que no va a gustar a casi
+      nadie.
+    en: Lamentamos profundamente tener que comunicar una noticia que sabemos que no va a gustar a casi
+      nadie.
+  porque:
+    es: Preocupa y no dice qué pasa.
+    en: It worries people and does not say what is going on.
+- texto:
+    es: En los últimos meses hemos trabajado con mucha ilusión en la aplicación, y agradecemos a todas
+      las bibliotecas su ayuda.
+    en: En los últimos meses hemos trabajado con mucha ilusión en la aplicación, y agradecemos a todas
+      las bibliotecas su ayuda.
+  porque:
+    es: No dice nada del retraso; quien deje de leer no se entera.
+    en: It says nothing about the delay; whoever stops reading will not find out.
+pistas:
+- es: El contexto cabe en una línea; la noticia no puede faltar.
+  en: The context fits in one line; the news must be there.
+explicacion:
+  es: La regla de [[lo-principal-primero|lo principal, primero]] admite una línea de contexto cuando la
+    noticia es mala, no un párrafo entero de rodeos.
+  en: The rule of [[lo-principal-primero|the main thing first]] allows a line of context when the news
+    is bad, not a whole paragraph of beating about the bush.

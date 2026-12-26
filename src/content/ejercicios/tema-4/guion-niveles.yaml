@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- guion-del-texto
+- idea-principal-y-secundaria
+enunciado:
+  es: ¿Qué línea de este guion está en un nivel que no le corresponde?
+  en: Which line of this outline is at the wrong level?
+figura:
+  texto: "1. Qué proponemos\n2. Por qué: tres problemas\n   2.1. El aviso llega tarde\n   2.2. La lista\
+    \ es larga\n3. El botón Confirmar no se ve\n4. Cuánto costaría"
+opciones:
+- texto:
+    es: 'La 4: es parte de lo que se propone'
+    en: 'Line 4: it is part of what is proposed'
+  porque:
+    es: El coste es una pregunta aparte, y merece su apartado.
+    en: The cost is a separate question and deserves its own section.
+- texto:
+    es: 'La 1: tendría que estar dentro de la 2'
+    en: 'Line 1: it should be inside section 2'
+  porque:
+    es: La propuesta es la idea principal.
+    en: The proposal is the main idea.
+- texto:
+    es: 'La 3: es el tercero de los problemas'
+    en: 'Line 3: it is the third of the problems'
+  correcta: true
+  porque:
+    es: El título del 2 promete tres y dentro solo hay dos.
+    en: The title of section 2 promises three and there are only two inside.
+- texto:
+    es: 'La 2.1: es más importante que las demás'
+    en: 'Line 2.1: it is more important than the rest'
+  porque:
+    es: Los tres problemas van juntos, aunque pesen distinto.
+    en: The three problems go together, even if they weigh differently.
+pistas:
+- es: Cuenta los problemas.
+  en: Count the problems.
+explicacion:
+  es: Tendría que ser el 2.3. Una [[idea-principal-y-secundaria|idea secundaria]] que sube de nivel desequilibra
+    el [[guion-del-texto|guion]].
+  en: It should be 2.3. A [[idea-principal-y-secundaria|secondary idea]] that moves up a level unbalances
+    the [[guion-del-texto|outline]].

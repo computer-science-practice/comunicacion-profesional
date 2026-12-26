@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupar-ideas
+enunciado:
+  es: Un informe tiene los grupos "Qué falla", "Por qué falla" y "Qué proponemos". ¿Dónde va la nota "nadie
+    probó la pantalla con el móvil antes de publicarla"?
+  en: A report has the groups "Qué falla", "Por qué falla" and "Qué proponemos". Where does the note "nadie
+    probó la pantalla con el móvil antes de publicarla" go?
+opciones:
+- texto:
+    es: En "Qué proponemos"
+    en: In "Qué proponemos"
+  porque:
+    es: Una propuesta sería probarla siempre en el móvil.
+    en: A proposal would be always to test it on the phone.
+- texto:
+    es: En "Qué falla"
+    en: In "Qué falla"
+  porque:
+    es: El fallo es lo que nota el usuario; esto es su origen.
+    en: The fault is what the user notices; this is where it comes from.
+- texto:
+    es: En "Por qué falla"
+    en: In "Por qué falla"
+  correcta: true
+  porque:
+    es: Explica cómo se llegó al fallo.
+    en: It explains how the fault came about.
+- texto:
+    es: En los tres, porque tiene que ver con todo
+    en: In all three, because it has to do with everything
+  porque:
+    es: Cada nota va en un solo grupo.
+    en: Each note goes in only one group.
+pistas:
+- es: ¿Es lo que se ve, el motivo o el remedio?
+  en: Is it what you see, the reason or the remedy?
+explicacion:
+  es: Se parece a un problema porque es algo negativo, pero responde a "¿por qué?". Los nombres de los
+    grupos ayudan a decidir.
+  en: It looks like a problem because it is something negative, but it answers "why?". The names of the
+    groups help to decide.

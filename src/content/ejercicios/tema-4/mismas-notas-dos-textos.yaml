@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccionar-informacion
+- objetivo-de-un-texto
+enunciado:
+  es: Con las mismas notas de la prueba, Irene escribe a los programadores y a la dirección. ¿Qué nota
+    es imprescindible para los primeros y sobra para la segunda?
+  en: With the same notes from the trial, Irene writes to the programmers and to the management. Which
+    note is essential for the former and unnecessary for the latter?
+opciones:
+- texto:
+    es: Una de las tres personas no pudo terminar la reserva.
+    en: Una de las tres personas no pudo terminar la reserva.
+  porque:
+    es: Interesa a los dos.
+    en: It matters to both.
+- texto:
+    es: En la pantalla de 5 pulgadas, el botón queda tapado por el teclado.
+    en: En la pantalla de 5 pulgadas, el botón queda tapado por el teclado.
+  correcta: true
+  porque:
+    es: Quien arregla necesita el detalle exacto; quien decide, no.
+    en: Whoever fixes it needs the exact detail; whoever decides does not.
+- texto:
+    es: La biblioteca de Montes quiere repetir la prueba en abril.
+    en: La biblioteca de Montes quiere repetir la prueba en abril.
+  porque:
+    es: No ayuda a arreglar nada.
+    en: It does not help to fix anything.
+- texto:
+    es: El cambio retrasaría la apertura una semana.
+    en: El cambio retrasaría la apertura una semana.
+  porque:
+    es: Interesa sobre todo a la dirección.
+    en: It matters mainly to the management.
+pistas:
+- es: ¿Quién necesita saber dónde está exactamente el fallo?
+  en: Who needs to know exactly where the fault is?
+explicacion:
+  es: '[[seleccionar-informacion|Seleccionar]] depende del lector: con las mismas notas salen dos textos
+    distintos.'
+  en: '[[seleccionar-informacion|Selecting]] depends on the reader: the same notes produce two different
+    texts.'

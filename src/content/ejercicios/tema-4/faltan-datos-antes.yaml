@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reunir-ideas
+- planificar-un-texto
+enunciado:
+  es: Al hacer el guion, Irene ve que el apartado "Cuánto cuesta" está vacío. ¿Qué indica?
+  en: While making the outline, Irene sees that the section "Cuánto cuesta" is empty. What does it show?
+opciones:
+- texto:
+    es: Que ese apartado no hace falta y se puede quitar
+    en: That this section is not needed and can be removed
+  porque:
+    es: Que no lo sepa no quiere decir que no importe.
+    en: Not knowing it does not mean it does not matter.
+- texto:
+    es: Que hay que poner una cifra aproximada para no dejarlo en blanco
+    en: That an approximate figure has to be put in so as not to leave it blank
+  porque:
+    es: Un dato inventado puede costar la decisión.
+    en: A made-up fact can cost the decision.
+- texto:
+    es: Que hay que buscar ese dato antes de redactar
+    en: That this fact has to be found before writing
+  correcta: true
+  porque:
+    es: El guion ha descubierto a tiempo lo que falta.
+    en: The outline has revealed in time what is missing.
+- texto:
+    es: Que el guion está mal hecho y hay que cambiar el orden
+    en: That the outline is badly made and the order has to change
+  porque:
+    es: El orden no tiene la culpa.
+    en: The order is not to blame.
+pistas:
+- es: ¿Es mejor descubrirlo ahora o al final?
+  en: Is it better to find out now or at the end?
+explicacion:
+  es: 'Un hueco en el guion es una buena noticia: queda tiempo para preguntar.'
+  en: 'A gap in the outline is good news: there is still time to ask.'

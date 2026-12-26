@@ -1,0 +1,10 @@
+nombre: { es: "Seleccionar la información", en: "Selecting the information" }
+tipo: metodo
+definicion:
+  es: "Quedarse con lo que ayuda al lector a hacer lo que se espera de él. Pregunta: si lo quito, ¿decidirá peor o entenderá menos?"
+  en: "Keeping what helps the reader do what is expected of them. Question: if I remove it, will they decide worse or understand less?"
+alias: { es: ["elegir ideas", "anexo"], en: ["choose ideas", "appendix"] }
+relacionados: [objetivo-de-un-texto, reunir-ideas]
+errores:
+  - es: "Conservar un dato porque costó conseguirlo."
+    en: "Keeping a fact because it was hard to get."

@@ -38,7 +38,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 1. [Who you write for and why](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/)
 2. [What makes a text good](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/)
 3. [Narrating, describing, explaining and arguing](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/)
-4. Planning a text
+4. [Planning a text](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/)
 
 ### Writing it
 

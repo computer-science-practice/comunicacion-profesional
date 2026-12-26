@@ -1,0 +1,13 @@
+nombre: { es: "Títulos informativos", en: "Informative headings" }
+tipo: definicion
+definicion:
+  es: "Títulos que dicen de qué trata de verdad el apartado y, si se puede, qué se concluye. Los del mismo nivel llevan la misma forma."
+  en: "Headings that say what the section is really about and, if possible, what is concluded. Those at the same level have the same form."
+ejemplo:
+  es: "\"Tres problemas de la pantalla de reservas\", en vez de \"Aspectos varios\"."
+  en: "\"Tres problemas de la pantalla de reservas\", instead of \"Aspectos varios\"."
+alias: { es: ["títulos", "encabezados", "apartados"], en: ["headings", "section titles"] }
+relacionados: [guion-del-texto]
+errores:
+  - es: "Usar títulos que valdrían para cualquier documento."
+    en: "Using headings that would do for any document."

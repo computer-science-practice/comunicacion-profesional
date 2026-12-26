@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- idea-principal-y-secundaria
+- agrupar-ideas
+enunciado:
+  es: ¿Qué idea principal reúne estas cuatro notas?
+  en: Which main idea brings these four notes together?
+figura:
+  texto: 'Los avisos llegan por la noche.
+
+    Muchas personas no abren el correo a diario.
+
+    El aviso no dice cómo cancelar.
+
+    De cada diez reservas, tres quedan vacías.'
+opciones:
+- texto:
+    es: Hay que enviar los avisos por la mañana.
+    en: Hay que enviar los avisos por la mañana.
+  porque:
+    es: Solo responde a la primera.
+    en: It only answers the first.
+- texto:
+    es: La aplicación tiene muchas cosas que mejorar.
+    en: La aplicación tiene muchas cosas que mejorar.
+  porque:
+    es: Es tan general que no dice nada.
+    en: It is so general that it says nothing.
+- texto:
+    es: Las personas no leen el correo tanto como antes.
+    en: Las personas no leen el correo tanto como antes.
+  porque:
+    es: Solo recoge la segunda, y exagera.
+    en: It covers only the second, and exaggerates.
+- texto:
+    es: El aviso actual no evita que las salas queden vacías.
+    en: El aviso actual no evita que las salas queden vacías.
+  correcta: true
+  porque:
+    es: Las tres primeras dicen por qué falla y la cuarta, la consecuencia.
+    en: The first three say why it fails and the fourth, the consequence.
+pistas:
+- es: Tiene que cubrir las cuatro sin ir más allá.
+  en: It has to cover all four without going further.
+explicacion:
+  es: La [[idea-principal-y-secundaria|idea principal]] es la frase más concreta que cubre todas las notas.
+  en: The [[idea-principal-y-secundaria|main idea]] is the most specific sentence that covers all the
+    notes.

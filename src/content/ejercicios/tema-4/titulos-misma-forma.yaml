@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- titulos-informativos
+enunciado:
+  es: ¿Qué título hay que cambiar para que los cuatro tengan la misma forma?
+  en: Which heading has to change for the four to have the same form?
+figura:
+  texto: '1. Qué hemos probado
+
+    2. Qué ha fallado
+
+    3. Mejoras propuestas
+
+    4. Cuándo estará listo'
+opciones:
+- texto:
+    es: El 4
+    en: Heading 4
+  porque:
+    es: '"Cuándo" también es una pregunta.'
+    en: '"Cuándo" is also a question.'
+- texto:
+    es: El 3
+    en: Heading 3
+  correcta: true
+  porque:
+    es: Es un nombre y los demás son preguntas. Podría ser "Qué proponemos cambiar".
+    en: It is a noun phrase and the others are questions. It could be "Qué proponemos cambiar".
+- texto:
+    es: El 2
+    en: Heading 2
+  porque:
+    es: Empieza por "Qué", como el 1.
+    en: It starts with "Qué", like heading 1.
+- texto:
+    es: El 1
+    en: Heading 1
+  porque:
+    es: Empieza por "Qué", como el 2.
+    en: It starts with "Qué", like heading 2.
+pistas:
+- es: Dilos en voz alta con signos de interrogación.
+  en: Say them aloud as questions.
+explicacion:
+  es: 'Los [[titulos-informativos|títulos]] del mismo nivel llevan la misma forma: así se ve que son partes
+    del mismo conjunto.'
+  en: '[[titulos-informativos|Headings]] at the same level have the same form: this shows that they are
+    parts of the same whole.'

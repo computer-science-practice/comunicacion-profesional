@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenar-la-informacion
+enunciado:
+  es: ¿Qué orden conviene para contar paso a paso cómo se resolvió una avería?
+  en: Which order is best for telling step by step how a breakdown was solved?
+opciones:
+- texto:
+    es: Comparación punto por punto
+    en: Comparison point by point
+  porque:
+    es: No hay dos cosas que comparar.
+    en: There are no two things to compare.
+- texto:
+    es: En el tiempo
+    en: In time
+  correcta: true
+  porque:
+    es: Los hechos fueron uno detrás de otro.
+    en: The events happened one after another.
+- texto:
+    es: Por orden alfabético
+    en: In alphabetical order
+  porque:
+    es: Sirve para listas en las que se busca, no para contar.
+    en: It is for lists you search in, not for telling.
+- texto:
+    es: De lo general a lo particular
+    en: From the general to the particular
+  porque:
+    es: Va bien para explicar cómo funciona algo.
+    en: It is good for explaining how something works.
+pistas:
+- es: '"Paso a paso" es la pista.'
+  en: '"Step by step" is the clue.'
+explicacion:
+  es: Para hechos que ocurrieron uno tras otro, el [[ordenar-la-informacion|orden]] del tiempo es el natural.
+  en: For events that happened one after another, [[ordenar-la-informacion|order]] in time is the natural
+    one.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- idea-principal-y-secundaria
+enunciado:
+  es: '"La prueba duró una hora". ¿En qué texto sería la idea principal?'
+  en: '"La prueba duró una hora". In which text would it be the main idea?'
+opciones:
+- texto:
+    es: En la respuesta a quien pregunta cuánto tiempo hay que reservar la sala
+    en: In the reply to someone who asks how long the room has to be booked for
+  correcta: true
+  porque:
+    es: Es justo lo que quiere saber.
+    en: It is exactly what they want to know.
+- texto:
+    es: En una propuesta para hacer más grande el botón Confirmar
+    en: In a proposal to make the Confirmar button larger
+  porque:
+    es: No sostiene la propuesta.
+    en: It does not support the proposal.
+- texto:
+    es: En el aviso para los usuarios de que hay una versión nueva
+    en: In the notice telling users there is a new version
+  porque:
+    es: A los usuarios no les afecta.
+    en: It does not affect users.
+- texto:
+    es: En un informe sobre los fallos de la pantalla de reservas
+    en: In a report on the faults of the bookings screen
+  porque:
+    es: Allí es un detalle de cómo se hizo.
+    en: There it is a detail about how it was done.
+pistas:
+- es: ¿Quién necesita recordar ese dato?
+  en: Who needs to remember that fact?
+explicacion:
+  es: 'Una idea no es [[idea-principal-y-secundaria|principal]] por sí misma: lo es para un objetivo.'
+  en: 'An idea is not [[idea-principal-y-secundaria|main]] in itself: it is so for a goal.'

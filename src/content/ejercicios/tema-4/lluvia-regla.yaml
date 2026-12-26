@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reunir-ideas
+enunciado:
+  es: En una lluvia de ideas, a Irene se le ocurre algo que parece una tontería. ¿Qué hace?
+  en: While brainstorming, something that looks silly occurs to Irene. What does she do?
+opciones:
+- texto:
+    es: Busca primero en qué apartado iría
+    en: She first looks for the section it would go in
+  porque:
+    es: Aún no hay apartados.
+    en: There are no sections yet.
+- texto:
+    es: Lo descarta para no perder tiempo
+    en: She discards it to save time
+  porque:
+    es: Descartar es el paso siguiente.
+    en: Discarding is the next step.
+- texto:
+    es: Lo apunta y decide después
+    en: She notes it down and decides later
+  correcta: true
+  porque:
+    es: Al reunir no se juzga.
+    en: When gathering, you do not judge.
+- texto:
+    es: Lo escribe ya como una frase cuidada
+    en: She writes it straight away as a polished sentence
+  porque:
+    es: Bastan palabras sueltas.
+    en: Loose words are enough.
+pistas:
+- es: ¿En qué paso se elige?
+  en: In which step do you choose?
+explicacion:
+  es: Una idea que parece tonta puede llevar a otra buena. Primero se [[reunir-ideas|reúne]] y luego se
+    elige.
+  en: An idea that looks silly can lead to a good one. First you [[reunir-ideas|gather]] and then you
+    choose.

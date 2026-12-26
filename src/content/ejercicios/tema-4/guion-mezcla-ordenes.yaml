@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ordenar-la-informacion
+- guion-del-texto
+enunciado:
+  es: ¿Qué falla en el orden de este guion?
+  en: What is wrong with the order of this outline?
+figura:
+  texto: '1. Lunes: preparación de la sala
+
+    2. Martes: prueba con tres personas
+
+    3. El problema más grave: el botón Confirmar
+
+    4. Miércoles: reunión con Marta'
+opciones:
+- texto:
+    es: El problema más grave tendría que ir siempre al final
+    en: The most serious problem should always go at the end
+  porque:
+    es: En el trabajo suele ir al principio.
+    en: At work it usually goes at the beginning.
+- texto:
+    es: Empieza en el tiempo y el apartado 3 sigue otro criterio
+    en: It starts in time and section 3 follows another criterion
+  correcta: true
+  porque:
+    es: Los demás son días; ese es un problema.
+    en: The others are days; that one is a problem.
+- texto:
+    es: Los días tendrían que ir del último al primero
+    en: The days should go from last to first
+  porque:
+    es: El orden inverso es posible, pero no es el fallo.
+    en: Reverse order is possible, but it is not the fault.
+- texto:
+    es: Faltan el jueves y el viernes para completar la semana
+    en: Thursday and Friday are missing to complete the week
+  porque:
+    es: No hay por qué contar los días sin nada que decir.
+    en: There is no need to tell the days with nothing to say.
+pistas:
+- es: Di qué clase de cosa es cada título.
+  en: Say what kind of thing each heading is.
+explicacion:
+  es: 'Hay que elegir un [[ordenar-la-informacion|orden]]: si importa lo que se vio, los problemas mandan
+    y los días pasan a un detalle.'
+  en: 'You have to choose an [[ordenar-la-informacion|order]]: if what matters is what was seen, the problems
+    lead and the days become a detail.'

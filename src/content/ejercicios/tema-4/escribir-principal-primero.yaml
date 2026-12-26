@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- lo-principal-primero
+enunciado:
+  es: Este mensaje a Marta deja lo importante para el final. Reescríbelo con lo principal primero.
+  en: This message to Marta leaves the important part for the end. Rewrite it with the main thing first.
+partida: 'Hola, Marta:
+
+
+  El otro día estuvimos hablando en la oficina sobre los carteles. Álvaro propuso unos colores y Pablo
+  otros. Al final hicimos dos modelos, uno azul y otro verde, que te adjunto. La imprenta nos ha dicho
+  que tarda tres días. Como la apertura es el lunes 23, habría que mandarlos el martes 17. Por eso necesitaríamos
+  que nos dijeras cuál prefieres antes de ese día.
+
+
+  Un saludo,
+
+  Irene'
+extension:
+  min: 35
+  max: 70
+criterios:
+- es: La petición está en la primera o la segunda frase.
+  en: The request is in the first or second sentence.
+- es: La fecha límite se ve enseguida.
+  en: The deadline is easy to see.
+- es: Se explica el motivo de la fecha en pocas palabras.
+  en: The reason for the date is explained in a few words.
+- es: Se ha quitado lo que Marta no necesita.
+  en: What Marta does not need has been removed.
+ejemplo: 'Hola, Marta:
+
+
+  ¿Qué cartel prefieres, el azul o el verde? Te adjunto los dos. Necesitamos saberlo antes del martes
+  17: la imprenta tarda tres días y la apertura es el lunes 23.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Busca la pregunta que Marta tiene que contestar.
+  en: Look for the question Marta has to answer.
+explicacion:
+  es: La pregunta pasa a ser la primera línea. La reunión y quién propuso cada color desaparecen, porque
+    no ayudan a elegir.
+  en: The question becomes the first line. The meeting and who suggested each colour disappear, because
+    they do not help to choose.
