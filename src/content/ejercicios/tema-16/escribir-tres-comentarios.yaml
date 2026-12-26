@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- revisar-el-texto-de-otro
+enunciado:
+  es: Un compañero te pide que revises este texto. Escríbele una respuesta con dos comentarios útiles.
+  en: A colleague asks you to review this text. Write a reply with two useful comments.
+partida: La formación será la semana que viene en la sala de siempre. Habrá que traer lo necesario. Avisad
+  cuanto antes si no podéis.
+extension:
+  min: 30
+  max: 70
+criterios:
+- es: Los dos comentarios dicen qué falta y dónde.
+  en: Both comments say what is missing and where.
+- es: Hablan de lo que le pasa al lector, no de quien escribió.
+  en: They talk about what happens to the reader, not about the writer.
+- es: Empiezas por lo más importante.
+  en: You start with the most important thing.
+ejemplo: 'Dos cosas que me he preguntado al leerlo:
+
+
+  - ¿Qué día y a qué hora es? Quien no estuvo en la reunión no lo sabe.
+
+  - En "lo necesario", ¿qué hay que traer? Yo no sabría si necesito el portátil.
+
+
+  Lo demás está claro.'
+pistas:
+- es: Léelo como alguien que llegó ayer.
+  en: Read it as someone who arrived yesterday.
+explicacion:
+  es: Son preguntas de lector, y las dos señalan huecos de contenido. No dice nada de estilo porque aún
+    no toca.
+  en: They are a reader's questions, and both point out gaps in the content. It says nothing about style
+    because it is not time yet.

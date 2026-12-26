@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dejar-reposar
+enunciado:
+  es: ¿Por qué conviene esperar antes de revisar un texto propio?
+  en: Why is it a good idea to wait before reviewing your own text?
+opciones:
+- texto:
+    es: Porque así el destinatario lo espera más
+    en: Because that way the recipient looks forward to it
+  porque:
+    es: No es el motivo.
+    en: That is not the reason.
+- texto:
+    es: Porque el corrector necesita un tiempo
+    en: Because the spellchecker needs some time
+  porque:
+    es: Funciona al momento.
+    en: It works at once.
+- texto:
+    es: Porque recién escrito se lee lo que se quería decir
+    en: Because just after writing it you read what you meant
+  correcta: true
+  porque:
+    es: El ojo rellena lo que falta.
+    en: The eye fills in what is missing.
+- texto:
+    es: Porque los errores desaparecen solos
+    en: Because the mistakes disappear on their own
+  porque:
+    es: Ojalá.
+    en: If only.
+pistas:
+- es: Piensa en una palabra que falta y no ves.
+  en: Think of a missing word that you do not see.
+explicacion:
+  es: Al [[dejar-reposar|reposar]], lo lees casi como si fuera de otro.
+  en: After it [[dejar-reposar|rests]], you read it almost as if it were someone else's.

@@ -56,7 +56,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 13. [The other punctuation marks](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/)
 14. [Spelling and grammar doubts](temario/tema-14/) · [summary](resumen/tema-14/) · [exercises](ejercicios/tema-14/)
 15. [Capitals, italics, numbers and lists](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/)
-16. Revising a text
+16. [Revising a text](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/)
 
 ### Texts at work
 

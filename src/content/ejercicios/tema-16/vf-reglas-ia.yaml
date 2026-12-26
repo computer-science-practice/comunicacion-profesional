@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- declarar-la-ia
+enunciado:
+  es: ¿Verdadero o falso? Todas las universidades tienen la misma regla sobre el uso de la IA.
+  en: True or false? All universities have the same rule on using AI.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dónde lo mirarías?
+  en: Where would you look it up?
+explicacion:
+  es: 'Cambian de un centro a otro y a veces de una asignatura a otra: [[declarar-la-ia|míralas antes]].'
+  en: 'They change from one school to another and sometimes from one subject to another: [[declarar-la-ia|check
+    them first]].'

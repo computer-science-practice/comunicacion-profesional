@@ -1,0 +1,10 @@
+nombre: { es: "IA para revisar", en: "AI for reviewing" }
+tipo: metodo
+definicion:
+  es: "Pedir a una herramienta de IA que señale problemas concretos y los explique, y decidir después uno mismo."
+  en: "Asking an AI tool to point out specific problems and explain them, and then deciding for yourself."
+ejemplo:
+  es: "\"Señala las frases que se entienden mal y explica por qué\"."
+  en: "\"Señala las frases que se entienden mal y explica por qué\"."
+alias: { es: ["inteligencia artificial", "ChatGPT", "asistente"], en: ["artificial intelligence", "ChatGPT", "assistant"] }
+relacionados: [ia-errores, ia-y-privacidad, declarar-la-ia]

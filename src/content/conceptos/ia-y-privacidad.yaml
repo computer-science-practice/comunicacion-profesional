@@ -1,0 +1,6 @@
+nombre: { es: "IA y datos privados", en: "AI and private data" }
+tipo: regla
+definicion:
+  es: "No se pegan datos personales, contraseñas ni documentos internos en una herramienta sin autorización."
+  en: "Personal data, passwords and internal documents are not pasted into a tool without authorisation."
+relacionados: [ia-para-revisar]

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- declarar-la-ia
+enunciado:
+  es: ¿Verdadero o falso? Si cambias unas palabras de un texto escrito por una IA, ya es tuyo y no hace
+    falta decirlo.
+  en: True or false? If you change a few words of a text written by an AI, it is yours and you do not
+    need to say so.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Pasaría lo mismo con el texto de un compañero?
+  en: Would the same apply to a colleague's text?
+explicacion:
+  es: Retocar no te hace autor. Si las reglas lo piden, hay que [[declarar-la-ia|declararlo]]; si lo prohíben,
+    no usarlo.
+  en: Touching it up does not make you the author. If the rules ask for it, you have to [[declarar-la-ia|declare
+    it]]; if they forbid it, do not use it.

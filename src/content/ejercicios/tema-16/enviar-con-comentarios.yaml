@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- control-de-cambios
+enunciado:
+  es: 'Nuria recibe la propuesta final y al margen lee: "¿Le decimos que vamos tarde?". ¿Qué se olvidó?'
+  en: 'Nuria receives the final proposal and in the margin she reads: "¿Le decimos que vamos tarde?".
+    What was forgotten?'
+opciones:
+- texto:
+    es: Poner la fecha de entrega
+    en: Putting the delivery date
+  porque:
+    es: No se sabe si está.
+    en: We do not know whether it is there.
+- texto:
+    es: Quitar los comentarios
+    en: Removing the comments
+  correcta: true
+  porque:
+    es: Los ve quien la abre.
+    en: Whoever opens it sees them.
+- texto:
+    es: Dejar reposar el texto
+    en: Letting the text rest
+  porque:
+    es: No es lo principal aquí.
+    en: It is not the main issue here.
+- texto:
+    es: Pasar el corrector
+    en: Running the spellchecker
+  porque:
+    es: La frase no tiene faltas.
+    en: The sentence has no mistakes.
+pistas:
+- es: Era una pregunta entre compañeros.
+  en: It was a question between colleagues.
+explicacion:
+  es: El último paso es comprobar que no quedan [[control-de-cambios|cambios ni comentarios]].
+  en: The last step is to check that no [[control-de-cambios|changes or comments]] are left.

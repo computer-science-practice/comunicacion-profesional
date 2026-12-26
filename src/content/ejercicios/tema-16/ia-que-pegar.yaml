@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-y-privacidad
+enunciado:
+  es: ¿Qué se puede pegar sin problema en una herramienta pública de IA?
+  en: What can safely be pasted into a public AI tool?
+opciones:
+- texto:
+    es: Una contraseña, si es antigua
+    en: A password, if it is old
+  porque:
+    es: Nunca.
+    en: Never.
+- texto:
+    es: Un párrafo tuyo sin datos de nadie
+    en: A paragraph of yours with nobody's data
+  correcta: true
+  porque:
+    es: No revela nada privado.
+    en: It reveals nothing private.
+- texto:
+    es: El contrato, si lo borras después
+    en: The contract, if you delete it afterwards
+  porque:
+    es: Ya ha salido de tu ordenador.
+    en: It has already left your computer.
+- texto:
+    es: La lista de clientes, para ordenarla
+    en: The list of clients, to sort it
+  porque:
+    es: Son datos personales.
+    en: That is personal data.
+pistas:
+- es: Pregúntate qué pasaría si se publicara.
+  en: Ask yourself what would happen if it were published.
+explicacion:
+  es: Lo que se pega [[ia-y-privacidad|sale de tu ordenador]].
+  en: What you paste [[ia-y-privacidad|leaves your computer]].

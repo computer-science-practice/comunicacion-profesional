@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- revisar-por-pasadas
+enunciado:
+  es: ¿Qué orden de revisión ahorra más trabajo?
+  en: Which order of review saves most work?
+opciones:
+- texto:
+    es: ¿Se entiende? → ¿hay faltas? → ¿falta algo? → ¿está en orden?
+    en: ¿Se entiende? → ¿hay faltas? → ¿falta algo? → ¿está en orden?
+  porque:
+    es: Añade partes nuevas ya sin revisar.
+    en: It adds new parts that go unreviewed.
+- texto:
+    es: ¿Está en orden? → ¿falta algo? → ¿hay faltas? → ¿se entiende?
+    en: ¿Está en orden? → ¿falta algo? → ¿hay faltas? → ¿se entiende?
+  porque:
+    es: Al rehacer frases entran faltas nuevas.
+    en: Rewriting sentences brings in new mistakes.
+- texto:
+    es: ¿Hay faltas? → ¿se entiende? → ¿está en orden? → ¿falta algo?
+    en: ¿Hay faltas? → ¿se entiende? → ¿está en orden? → ¿falta algo?
+  porque:
+    es: Corrige lo que luego se borra.
+    en: It corrects what is later deleted.
+- texto:
+    es: ¿Falta algo? → ¿está en orden? → ¿se entiende? → ¿hay faltas?
+    en: ¿Falta algo? → ¿está en orden? → ¿se entiende? → ¿hay faltas?
+  correcta: true
+  porque:
+    es: Cada paso puede quitar trabajo al siguiente.
+    en: Each step can remove work from the next.
+pistas:
+- es: ¿Qué paso puede borrar un párrafo entero?
+  en: Which step can delete a whole paragraph?
+explicacion:
+  es: Es la revisión [[revisar-por-pasadas|por pasadas]] de lo grande a lo pequeño.
+  en: It is reviewing [[revisar-por-pasadas|in passes]] from the large to the small.

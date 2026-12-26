@@ -1,0 +1,7 @@
+nombre: { es: "Control de cambios", en: "Track changes" }
+tipo: definicion
+definicion:
+  es: "Función del procesador que muestra lo que otra persona ha tocado para aceptarlo o rechazarlo. En Google Docs se llama Sugerencias."
+  en: "A word processor function that shows what someone else has touched so that it can be accepted or rejected. In Google Docs it is called Suggesting."
+alias: { es: ["sugerencias", "comentarios"], en: ["suggestions", "comments"] }
+relacionados: [revisar-el-texto-de-otro]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- revisar-el-texto-de-otro
+enunciado:
+  es: Pablo te pasa una propuesta sin plazos y con tres tildes mal. ¿Cómo empiezas?
+  en: Pablo gives you a proposal with no deadlines and three wrong accents. How do you start?
+opciones:
+- texto:
+    es: Se nota que la has hecho con prisa.
+    en: Se nota que la has hecho con prisa.
+  porque:
+    es: Habla de Pablo, no del texto.
+    en: It is about Pablo, not the text.
+- texto:
+    es: Te la he reescrito entera, con fechas.
+    en: Te la he reescrito entera, con fechas.
+  porque:
+    es: Ya no es suya, y te has inventado los plazos.
+    en: It is no longer his, and you have invented the deadlines.
+- texto:
+    es: No encuentro las fechas. ¿Dónde están?
+    en: No encuentro las fechas. ¿Dónde están?
+  correcta: true
+  porque:
+    es: Lo grande, y como pregunta.
+    en: The large thing, and as a question.
+- texto:
+    es: Tienes tres tildes mal.
+    en: Tienes tres tildes mal.
+  porque:
+    es: Es lo menos urgente.
+    en: It is the least urgent.
+pistas:
+- es: ¿Qué impediría firmarla?
+  en: What would prevent it from being signed?
+explicacion:
+  es: Primero lo que falta; las tildes, al final o con el [[control-de-cambios]]. Ver [[revisar-el-texto-de-otro|revisar
+    a otro]].
+  en: First what is missing; the accents, at the end or with [[control-de-cambios|track changes]]. See
+    [[revisar-el-texto-de-otro|reviewing someone else]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leer-en-voz-alta
+enunciado:
+  es: ¿Qué se nota mejor al leer en voz alta?
+  en: What is easier to notice when reading aloud?
+opciones:
+- texto:
+    es: Un "haber" por "a ver"
+    en: A "haber" instead of "a ver"
+  porque:
+    es: Suenan igual.
+    en: They sound the same.
+- texto:
+    es: Una cifra equivocada
+    en: A wrong figure
+  porque:
+    es: Suena igual de bien que la correcta.
+    en: It sounds as good as the right one.
+- texto:
+    es: Una frase demasiado larga
+    en: A sentence that is too long
+  correcta: true
+  porque:
+    es: Te quedas sin aire.
+    en: You run out of breath.
+- texto:
+    es: Una hache que falta
+    en: A missing h
+  porque:
+    es: No suena.
+    en: It is not heard.
+pistas:
+- es: Tres de estos errores no se oyen.
+  en: Three of these mistakes cannot be heard.
+explicacion:
+  es: La [[leer-en-voz-alta|voz]] detecta el ritmo y las repeticiones; no la ortografía ni los datos.
+  en: The [[leer-en-voz-alta|voice]] detects rhythm and repetitions, not spelling or facts.

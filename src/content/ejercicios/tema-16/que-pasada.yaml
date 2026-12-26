@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- revisar-por-pasadas
+enunciado:
+  es: '"El tercer párrafo repite lo que ya dijo el primero". ¿En qué pasada se ve?'
+  en: '"The third paragraph repeats what the first already said". In which pass is it seen?'
+opciones:
+- texto:
+    es: En la de la corrección
+    en: In the one about correctness
+  porque:
+    es: No es una falta.
+    en: It is not a spelling mistake.
+- texto:
+    es: 'En ninguna: se nota al enviarlo'
+    en: 'In none: it is noticed on sending it'
+  porque:
+    es: Entonces es tarde.
+    en: That is too late.
+- texto:
+    es: En la del orden
+    en: In the one about order
+  correcta: true
+  porque:
+    es: Se mira qué hace cada párrafo.
+    en: You look at what each paragraph does.
+- texto:
+    es: En la de las frases
+    en: In the one about sentences
+  porque:
+    es: Cada frase puede estar bien.
+    en: Each sentence may be fine.
+pistas:
+- es: Escribe al margen de qué trata cada párrafo.
+  en: Write in the margin what each paragraph is about.
+explicacion:
+  es: Si dos párrafos tienen la misma nota al margen, [[revisar-por-pasadas|sobra uno]].
+  en: If two paragraphs have the same note in the margin, [[revisar-por-pasadas|one is unnecessary]].

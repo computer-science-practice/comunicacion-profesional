@@ -1,0 +1,6 @@
+nombre: { es: "Declarar el uso de la IA", en: "Declaring the use of AI" }
+tipo: regla
+definicion:
+  es: "Decir qué herramienta se ha usado y para qué, según las reglas del centro o de la empresa."
+  en: "Saying which tool was used and what for, according to the rules of the school or company."
+relacionados: [ia-para-revisar]

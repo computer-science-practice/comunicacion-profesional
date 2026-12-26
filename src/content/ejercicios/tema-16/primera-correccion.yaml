@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- revisar-por-pasadas
+- lo-principal-primero
+enunciado:
+  es: Tienes cinco minutos para mejorar este correo a una clienta. ¿Qué cambias primero?
+  en: You have five minutes to improve this email to a client. What do you change first?
+figura:
+  texto: 'Estimada Marta:
+
+
+    Como sabe, hemos trabajado mucho estas semanas. El equipo a hecho varias pruebas. Hubieron algunos
+    problemas menores. Finalmente, la entrega se retrasa al 30 de marzo.
+
+
+    Un saludo,
+
+    Álvaro'
+opciones:
+- texto:
+    es: Adelantar el retraso
+    en: Move the delay up
+  correcta: true
+  porque:
+    es: Es lo que Marta necesita saber.
+    en: It is what Marta needs to know.
+- texto:
+    es: Corregir "hubieron"
+    en: Correct "hubieron"
+  porque:
+    es: Va después.
+    en: That comes later.
+- texto:
+    es: Quitar "finalmente"
+    en: Remove "finalmente"
+  porque:
+    es: Es lo menos importante.
+    en: It is the least important.
+- texto:
+    es: Corregir "a hecho"
+    en: Correct "a hecho"
+  porque:
+    es: Es un error, pero no cambia lo que entiende.
+    en: It is a mistake, but it does not change what she understands.
+pistas:
+- es: ¿Qué pasa si Marta deja de leer en la segunda frase?
+  en: What happens if Marta stops reading at the second sentence?
+explicacion:
+  es: Después, "ha hecho" y "hubo". Con poco tiempo, [[revisar-por-pasadas|de lo grande a lo pequeño]].
+  en: Then, "ha hecho" and "hubo". With little time, [[revisar-por-pasadas|from the large to the small]].

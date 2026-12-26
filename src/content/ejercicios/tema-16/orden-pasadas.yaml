@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- revisar-por-pasadas
+enunciado:
+  es: ¿Qué se revisa primero en un informe?
+  en: What is reviewed first in a report?
+opciones:
+- texto:
+    es: Si las cifras llevan su espacio
+    en: Whether the figures have their space
+  porque:
+    es: Es lo último.
+    en: That comes last.
+- texto:
+    es: Si las comas están bien puestas
+    en: Whether the commas are right
+  porque:
+    es: Quizá borres ese párrafo.
+    en: You may delete that paragraph.
+- texto:
+    es: Si dice todo lo que tenía que decir
+    en: Whether it says everything it had to say
+  correcta: true
+  porque:
+    es: El contenido va antes que lo demás.
+    en: Content comes before the rest.
+- texto:
+    es: Si hay palabras repetidas
+    en: Whether there are repeated words
+  porque:
+    es: Es de la tercera pasada.
+    en: That belongs to the third pass.
+pistas:
+- es: De lo grande a lo pequeño.
+  en: From the large to the small.
+explicacion:
+  es: Revisar [[revisar-por-pasadas|por pasadas]] evita pulir lo que luego se quita.
+  en: Reviewing [[revisar-por-pasadas|in passes]] avoids polishing what is later removed.

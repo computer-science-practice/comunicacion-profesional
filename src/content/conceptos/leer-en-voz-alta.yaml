@@ -1,0 +1,6 @@
+nombre: { es: "Leer en voz alta", en: "Reading aloud" }
+tipo: teorema
+definicion:
+  es: "Leer el texto en voz alta, o hacer que lo lea una máquina, para notar frases largas, repeticiones y palabras que faltan."
+  en: "Reading the text aloud, or having a machine read it, to notice long sentences, repetitions and missing words."
+relacionados: [longitud-de-la-frase, dejar-reposar]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-para-revisar
+- ia-errores
+enunciado:
+  es: 'Irene escribió: "Creemos que el fallo está en la red". La IA propone: "El fallo se encuentra en
+    la red". ¿La acepta?'
+  en: 'Irene wrote: "Creemos que el fallo está en la red". The AI suggests: "El fallo se encuentra en
+    la red". Does she accept?'
+opciones:
+- texto:
+    es: 'No: convierte una sospecha en un hecho'
+    en: 'No: it turns a suspicion into a fact'
+  correcta: true
+  porque:
+    es: Eso no se ha comprobado.
+    en: That has not been checked.
+- texto:
+    es: 'Sí: es más corta y dice lo mismo'
+    en: 'Yes: it is shorter and says the same'
+  porque:
+    es: No dice lo mismo.
+    en: It does not say the same.
+- texto:
+    es: 'Sí: suena más formal y más seguro'
+    en: 'Yes: it sounds more formal and more certain'
+  porque:
+    es: Más seguro de lo que se sabe.
+    en: More certain than what is known.
+- texto:
+    es: 'No: "se encuentra" es incorrecto'
+    en: 'No: "se encuentra" is incorrect'
+  porque:
+    es: Es correcto.
+    en: It is correct.
+pistas:
+- es: Compara cuánto se compromete cada frase.
+  en: Compare how far each sentence commits itself.
+explicacion:
+  es: Una frase más elegante puede ser menos cierta. Por eso [[ia-para-revisar|decides tú]].
+  en: A more elegant sentence can be less true. That is why [[ia-para-revisar|you decide]].

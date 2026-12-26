@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-errores
+enunciado:
+  es: ¿Verdadero o falso? Quien firma un texto responde de sus errores, aunque los haya escrito una IA.
+  en: True or false? Whoever signs a text answers for its mistakes, even if an AI wrote them.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿A quién llamará el cliente?
+  en: Who will the client call?
+explicacion:
+  es: Por eso no conviene entregar nada que no puedas [[ia-errores|explicar o comprobar]].
+  en: That is why you should not hand in anything you cannot [[ia-errores|explain or check]].

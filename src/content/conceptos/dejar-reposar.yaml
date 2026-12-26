@@ -1,0 +1,6 @@
+nombre: { es: "Dejar reposar un texto", en: "Letting a text rest" }
+tipo: teorema
+definicion:
+  es: "Esperar un tiempo, o cambiar el aspecto del texto, para leer lo que está escrito y no lo que se quería decir."
+  en: "Waiting a while, or changing how the text looks, so as to read what is written and not what was meant."
+relacionados: [revisar-por-pasadas, leer-en-voz-alta, proceso-de-escritura]

@@ -1,0 +1,6 @@
+nombre: { es: "Lista de errores propios", en: "List of your own mistakes" }
+tipo: teorema
+definicion:
+  es: "Los cinco o seis fallos que una persona repite, para buscarlos siempre al revisar."
+  en: "The five or six mistakes a person repeats, to look for them every time they review."
+relacionados: [limites-del-corrector]

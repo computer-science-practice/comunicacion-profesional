@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- control-de-cambios
+enunciado:
+  es: ¿Para qué sirve el control de cambios?
+  en: What is track changes for?
+opciones:
+- texto:
+    es: Para corregir las faltas de forma automática
+    en: To correct mistakes automatically
+  porque:
+    es: Eso es el corrector.
+    en: That is the spellchecker.
+- texto:
+    es: Para que nadie más pueda abrir el documento
+    en: To stop anyone else from opening the document
+  porque:
+    es: Eso son los permisos.
+    en: That is done with permissions.
+- texto:
+    es: Para guardar una copia del documento cada noche
+    en: To save a copy of the document every night
+  porque:
+    es: Eso es otra función.
+    en: That is another function.
+- texto:
+    es: Para ver qué ha tocado otra persona y aceptarlo o no
+    en: To see what someone else has touched and accept it or not
+  correcta: true
+  porque:
+    es: Nada se pierde.
+    en: Nothing is lost.
+pistas:
+- es: En Google Docs se llama "Sugerencias".
+  en: In Google Docs it is called "Suggesting".
+explicacion:
+  es: El [[control-de-cambios]] deja la última palabra a quien escribió.
+  en: '[[control-de-cambios|Track changes]] leaves the last word to the writer.'

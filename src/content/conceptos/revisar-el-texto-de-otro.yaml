@@ -1,0 +1,9 @@
+nombre: { es: "Revisar el texto de otra persona", en: "Reviewing someone else's text" }
+tipo: metodo
+definicion:
+  es: "Decir qué le pasa al lector y dónde, empezar por lo grande y separar los errores de las preferencias."
+  en: "Saying what happens to the reader and where, starting with the large things and separating mistakes from preferences."
+ejemplo:
+  es: "\"Aquí no he sabido quién lo decide\"."
+  en: "\"Aquí no he sabido quién lo decide\"."
+relacionados: [control-de-cambios]

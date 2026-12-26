@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- revisar-por-pasadas
+enunciado:
+  es: Revisa este correo por pasadas y escribe la versión final.
+  en: Review this email in passes and write the final version.
+partida: 'Hola Marta:
+
+
+  Te escribo por que hemos estado realizando pruebas con el tema de las salas durante toda la semana.
+  Hubieron dos fallos que ya están arreglados. Necesitaríamos que nos digas antes del jueves si abrimos
+  el lunes 23 de Marzo o el 30. Por lo demás, todo va según lo previsto.'
+extension:
+  min: 35
+  max: 65
+criterios:
+- es: La pregunta para Marta está al comienzo.
+  en: The question for Marta is at the beginning.
+- es: Se han quitado los rodeos.
+  en: The padding has been removed.
+- es: Están corregidas las cuatro faltas.
+  en: The four mistakes are corrected.
+- es: No se ha perdido ningún dato útil.
+  en: No useful information has been lost.
+ejemplo: 'Hola, Marta:
+
+
+  ¿Abrimos el lunes 23 o el lunes 30 de marzo? Necesitamos saberlo antes del jueves.
+
+
+  Hemos probado las salas toda la semana. Hubo dos fallos, que ya están arreglados, y lo demás va según
+  lo previsto.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Primero, lo que necesitas de Marta; al final, las faltas.
+  en: First, what you need from Marta; last, the mistakes.
+explicacion:
+  es: Las faltas eran la coma del saludo, "por que", "hubieron" y "Marzo". Corregirlas sin mover la pregunta
+    habría dejado un correo limpio y poco útil.
+  en: The mistakes were the comma in the greeting, "por que", "hubieron" and "Marzo". Correcting them
+    without moving the question would have left a clean and not very useful email.

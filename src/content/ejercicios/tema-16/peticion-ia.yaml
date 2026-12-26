@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ia-para-revisar
+enunciado:
+  es: ¿Qué petición a una IA respeta más tu texto?
+  en: Which request to an AI respects your text most?
+opciones:
+- texto:
+    es: Reescríbelo todo con otras palabras y otro orden.
+    en: Reescríbelo todo con otras palabras y otro orden.
+  porque:
+    es: Deja de ser tuyo.
+    en: It stops being yours.
+- texto:
+    es: Mejora este texto y hazlo más profesional.
+    en: Mejora este texto y hazlo más profesional.
+  porque:
+    es: Lo cambiará a su manera.
+    en: It will change it its own way.
+- texto:
+    es: Señala las frases ambiguas y explica por qué, sin reescribirlas.
+    en: Señala las frases ambiguas y explica por qué, sin reescribirlas.
+  correcta: true
+  porque:
+    es: Tú decides después.
+    en: You decide afterwards.
+- texto:
+    es: Escribe un informe completo sobre este tema.
+    en: Escribe un informe completo sobre este tema.
+  porque:
+    es: No revisa nada.
+    en: It reviews nothing.
+pistas:
+- es: ¿En cuál sigues siendo el autor?
+  en: In which one are you still the author?
+explicacion:
+  es: Una petición concreta, y [[ia-para-revisar|que señale, no que sustituya]].
+  en: A specific request, and [[ia-para-revisar|let it point out, not replace]].

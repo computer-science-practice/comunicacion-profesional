@@ -1,0 +1,7 @@
+nombre: { es: "Errores de una IA", en: "Mistakes made by an AI" }
+tipo: definicion
+definicion:
+  es: "Una IA escribe texto que suena bien, no texto comprobado: puede inventar datos, citas y libros."
+  en: "An AI writes text that sounds good, not text that has been checked: it can invent facts, quotations and books."
+alias: { es: ["alucinación"], en: ["hallucination"] }
+relacionados: [comprobar-los-datos]

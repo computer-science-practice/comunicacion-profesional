@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- revisar-por-pasadas
+enunciado:
+  es: ¿Verdadero o falso? Si el corrector no marca nada, el texto está revisado.
+  en: True or false? If the spellchecker marks nothing, the text has been reviewed.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Avisa de que falta el precio?
+  en: Does it warn you that the price is missing?
+explicacion:
+  es: Solo cubre una parte de la [[revisar-por-pasadas|última pasada]].
+  en: It only covers part of the [[revisar-por-pasadas|last pass]].

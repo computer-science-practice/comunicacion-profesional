@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- revisar-el-texto-de-otro
+enunciado:
+  es: ¿Qué comentario ayuda más a quien escribió el texto?
+  en: Which comment helps the writer most?
+opciones:
+- texto:
+    es: En el punto 2 no he sabido quién paga.
+    en: En el punto 2 no he sabido quién paga.
+  correcta: true
+  porque:
+    es: Dice dónde y qué pasa.
+    en: It says where and what happens.
+- texto:
+    es: Está muy bien, no cambies nada.
+    en: Está muy bien, no cambies nada.
+  porque:
+    es: Agrada, pero no ayuda a mejorarlo.
+    en: It is pleasant, but does not help improve it.
+- texto:
+    es: No me convence del todo.
+    en: No me convence del todo.
+  porque:
+    es: No dice qué.
+    en: It does not say what.
+- texto:
+    es: Yo lo haría de otra manera.
+    en: Yo lo haría de otra manera.
+  porque:
+    es: Es una preferencia sin explicar.
+    en: It is an unexplained preference.
+pistas:
+- es: ¿Con cuál sabría qué tocar?
+  en: Which one would tell them what to change?
+explicacion:
+  es: Un buen comentario cuenta [[revisar-el-texto-de-otro|qué le ha pasado al lector]] y en qué sitio.
+  en: A good comment tells [[revisar-el-texto-de-otro|what happened to the reader]] and where.

@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- lista-de-errores-propios
+enunciado:
+  es: Escribe tu lista de cuatro o cinco errores propios. Para cada uno, di cómo lo vas a buscar.
+  en: Write your list of four or five mistakes of your own. For each one, say how you will look for it.
+extension:
+  min: 45
+  max: 110
+criterios:
+- es: Son fallos concretos, no buenos propósitos.
+  en: They are specific mistakes, not good intentions.
+- es: Cada uno dice cómo encontrarlo.
+  en: Each one says how to find it.
+- es: Los elementos de la lista empiezan igual.
+  en: The items in the list start in the same way.
+- es: Al menos uno es de contenido o de orden, no de ortografía.
+  en: At least one is about content or order, not spelling.
+ejemplo: 'Antes de enviar algo importante:
+
+
+  1. Busco "realizar" y "tema" con el buscador y los cambio.
+
+  2. Cuento las palabras de la frase más larga; si pasa de treinta, la parto.
+
+  3. Miro si el saludo lleva coma delante del nombre.
+
+  4. Compruebo que lo que pido está en el primer párrafo.
+
+  5. Abro los enlaces y los archivos adjuntos.'
+pistas:
+- es: Mira las correcciones que te han hecho en tus últimos trabajos.
+  en: Look at the corrections made to your last pieces of work.
+explicacion:
+  es: Cada punto es una acción que se puede marcar como hecha. "Escribir más claro" no se podría marcar
+    nunca.
+  en: Each point is an action that can be ticked off. "Write more clearly" could never be ticked.

@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- ia-errores
+- ia-y-privacidad
+- declarar-la-ia
+enunciado:
+  es: Escribe para tu equipo unas normas breves sobre el uso de la IA al escribir documentos de trabajo.
+  en: Write brief rules for your team on using AI when writing work documents.
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: Dicen para qué se puede usar y para qué no.
+  en: They say what it can and cannot be used for.
+- es: Hablan de los datos privados.
+  en: They deal with private data.
+- es: Dicen quién comprueba y quién responde.
+  en: They say who checks and who is responsible.
+- es: 'Las normas se pueden cumplir: no hay frases vagas.'
+  en: 'The rules can be followed: there are no vague sentences.'
+- es: La lista y la puntuación siguen el tema 15.
+  en: The list and the punctuation follow topic 15.
+ejemplo: 'Uso de la IA en nuestros documentos
+
+
+  Podemos usarla para encontrar frases confusas, probar títulos o preparar preguntas. No la usamos para
+  escribir un documento entero ni para buscar datos.
+
+
+  En todos los casos:
+
+
+  1. Quitamos antes nombres, precios y contraseñas.
+
+  2. Comprobamos en su fuente cada dato que proponga.
+
+  3. Leemos el resultado completo: responde de él quien lo firma.
+
+  4. Lo decimos en una línea al final si ha cambiado algo más que alguna frase.
+
+
+  Si un cliente pide que no se use, no se usa. Las dudas se preguntan a Nuria antes de pegar nada.'
+pistas:
+- es: Piensa en qué podría salir mal y escribe la norma que lo evita.
+  en: Think about what could go wrong and write the rule that prevents it.
+explicacion:
+  es: 'Cada norma evita un problema: [[ia-y-privacidad|datos que salen]], [[ia-errores|errores que nadie
+    mira]] y [[declarar-la-ia|un uso escondido]].'
+  en: 'Each rule prevents a problem: [[ia-y-privacidad|data that leaks]], [[ia-errores|mistakes nobody
+    looks at]] and [[declarar-la-ia|hidden use]].'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- revisar-el-texto-de-otro
+enunciado:
+  es: ¿Cuál de estas notas señala un error y no una preferencia?
+  en: Which of these notes points out a mistake rather than a preference?
+opciones:
+- texto:
+    es: A mí "comenzar" me gusta más que "empezar".
+    en: A mí "comenzar" me gusta más que "empezar".
+  porque:
+    es: Es un gusto.
+    en: It is a matter of taste.
+- texto:
+    es: Yo pondría "además" en vez de "también".
+    en: Yo pondría "además" en vez de "también".
+  porque:
+    es: Los dos valen.
+    en: Both are fine.
+- texto:
+    es: '"Habían" va aquí en singular.'
+    en: '"Habían" va aquí en singular.'
+  correcta: true
+  porque:
+    es: Lo dice la norma.
+    en: The norm says so.
+- texto:
+    es: Prefiero las frases más cortas todavía.
+    en: Prefiero las frases más cortas todavía.
+  porque:
+    es: Es un gusto.
+    en: It is a matter of taste.
+pistas:
+- es: ¿Cuál podrías demostrar con un diccionario?
+  en: Which one could you prove with a dictionary?
+explicacion:
+  es: Al [[revisar-el-texto-de-otro|revisar a otro]], las preferencias se dicen como tales, o se callan.
+  en: When [[revisar-el-texto-de-otro|reviewing someone else]], preferences are presented as such, or
+    left unsaid.

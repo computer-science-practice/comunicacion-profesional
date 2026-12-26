@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-parar
+enunciado:
+  es: ¿Cuál es una buena señal para dejar de revisar?
+  en: What is a good sign to stop reviewing?
+opciones:
+- texto:
+    es: Has encontrado el primer error
+    en: You have found the first mistake
+  porque:
+    es: Puede haber más.
+    en: There may be more.
+- texto:
+    es: Te has aburrido del tema
+    en: You are bored with the subject
+  porque:
+    es: Déjalo reposar y vuelve.
+    en: Let it rest and come back.
+- texto:
+    es: Los cambios ya solo lo hacen distinto
+    en: The changes now only make it different
+  correcta: true
+  porque:
+    es: No mejor.
+    en: Not better.
+- texto:
+    es: El corrector no subraya nada
+    en: The spellchecker underlines nothing
+  porque:
+    es: No ve casi nada de lo importante.
+    en: It sees almost nothing that matters.
+pistas:
+- es: ¿Mejora el texto con la última vuelta?
+  en: Did the last round improve the text?
+explicacion:
+  es: '[[cuando-parar|Parar]] a tiempo también es parte del trabajo.'
+  en: '[[cuando-parar|Stopping]] in time is also part of the job.'

@@ -1,0 +1,9 @@
+nombre: { es: "Revisar por pasadas", en: "Reviewing in passes" }
+tipo: metodo
+definicion:
+  es: "Leer el texto varias veces y mirar una sola cosa en cada una: contenido, orden, frases y corrección."
+  en: "Reading the text several times and looking at one thing only in each: content, order, sentences and correctness."
+ejemplo:
+  es: "Primero, ¿falta algo?; al final, las comas."
+  en: "First, is anything missing?; last, the commas."
+relacionados: [propiedades-del-texto, diagnostico-de-un-texto, comprobar-los-datos]

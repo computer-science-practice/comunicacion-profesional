@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-y-privacidad
+enunciado:
+  es: Irene quiere que una IA revise un correo sobre la baja médica de un compañero. ¿Qué hace?
+  en: Irene wants an AI to review an email about a colleague's sick leave. What does she do?
+opciones:
+- texto:
+    es: Pegarlo solo desde el móvil personal
+    en: Paste it only from her personal phone
+  porque:
+    es: Cambia el aparato, no el problema.
+    en: It changes the device, not the problem.
+- texto:
+    es: Revisarlo sin usar la IA
+    en: Review it without using the AI
+  correcta: true
+  porque:
+    es: Es un dato de salud de otra persona.
+    en: It is someone else's health data.
+- texto:
+    es: Pegarlo y pedir a la IA que lo olvide
+    en: Paste it and ask the AI to forget it
+  porque:
+    es: Eso no lo garantiza.
+    en: That guarantees nothing.
+- texto:
+    es: Pegarlo, porque el correo lo ha escrito ella
+    en: Paste it, because she wrote the email
+  porque:
+    es: Los datos no son suyos.
+    en: The data is not hers.
+pistas:
+- es: ¿De quién son esos datos?
+  en: Whose data is it?
+explicacion:
+  es: Quien escribió el texto no es siempre [[ia-y-privacidad|dueño de los datos]].
+  en: Whoever wrote the text does not always [[ia-y-privacidad|own the data]].

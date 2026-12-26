@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dejar-reposar
+enunciado:
+  es: Hay que enviar un informe dentro de quince minutos. ¿Qué ayuda más a verlo con otros ojos?
+  en: A report has to be sent in fifteen minutes. What helps most to see it with fresh eyes?
+opciones:
+- texto:
+    es: Enviarlo ya y pedir perdón después
+    en: Sending it now and apologising later
+  porque:
+    es: Hay quince minutos.
+    en: There are fifteen minutes.
+- texto:
+    es: Leerlo con otra letra, del final al principio
+    en: Reading it in another font, from end to start
+  correcta: true
+  porque:
+    es: Rompe la costumbre del ojo.
+    en: It breaks the eye's habit.
+- texto:
+    es: Escribir otra versión desde cero
+    en: Writing another version from scratch
+  porque:
+    es: No hay tiempo.
+    en: There is no time.
+- texto:
+    es: Releerlo igual tres veces seguidas
+    en: Rereading it the same way three times in a row
+  porque:
+    es: Verás lo mismo.
+    en: You will see the same.
+pistas:
+- es: Se busca que el texto parezca de otra persona.
+  en: The aim is for the text to look like someone else's.
+explicacion:
+  es: Cambiar el aspecto o el orden es un sustituto del [[dejar-reposar|reposo]].
+  en: Changing the look or the order is a substitute for [[dejar-reposar|letting it rest]].

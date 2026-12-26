@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ia-errores
+enunciado:
+  es: Una IA te dice que "solo" lleva siempre tilde cuando significa "solamente". ¿Qué haces?
+  en: An AI tells you that "solo" always has an accent when it means "solamente". What do you do?
+opciones:
+- texto:
+    es: Quitar la palabra de todo el texto
+    en: Remove the word from the whole text
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: Hacerle caso, porque da una regla clara
+    en: Do as it says, because it gives a clear rule
+  porque:
+    es: Clara y falsa.
+    en: Clear and false.
+- texto:
+    es: Mirarlo en la web de la Academia
+    en: Look it up on the Academy's website
+  correcta: true
+  porque:
+    es: La norma cambió en 2010.
+    en: The norm changed in 2010.
+- texto:
+    es: Poner tilde en la mitad de los casos
+    en: Put the accent in half the cases
+  porque:
+    es: Eso no sigue ningún criterio.
+    en: That follows no criterion.
+pistas:
+- es: Lo viste en el tema 14.
+  en: You saw it in topic 14.
+explicacion:
+  es: Estas herramientas aprendieron de textos antiguos y nuevos, y [[ia-errores|se equivocan con seguridad]].
+  en: These tools learned from old and new texts, and [[ia-errores|are confidently wrong]].

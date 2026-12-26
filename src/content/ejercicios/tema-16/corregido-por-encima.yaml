@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comprobar-los-datos
+enunciado:
+  es: Este aviso está bien escrito. ¿Qué comprobación hace falta sí o sí?
+  en: This notice is well written. Which check is absolutely necessary?
+figura:
+  texto: La sala abrirá el sábado 21 de marzo de 10:00 a 14:00 h. Reserve en salas.example o en el 555
+    01 02.
+opciones:
+- texto:
+    es: Leerlo en voz alta dos veces
+    en: Read it aloud twice
+  porque:
+    es: Un teléfono equivocado suena igual.
+    en: A wrong phone number sounds the same.
+- texto:
+    es: Pasar otra vez el corrector
+    en: Run the spellchecker again
+  porque:
+    es: No conoce los datos.
+    en: It does not know the facts.
+- texto:
+    es: Preguntar a una IA si el aviso está bien
+    en: Ask an AI whether the notice is right
+  porque:
+    es: No sabe el horario de la sala.
+    en: It does not know the room's opening times.
+- texto:
+    es: Mirar los datos en su fuente
+    en: Look up the facts in their source
+  correcta: true
+  porque:
+    es: Ningún repaso del texto lo detecta.
+    en: No review of the text detects it.
+pistas:
+- es: ¿Qué error haría que alguien fuera en balde?
+  en: Which mistake would make someone go for nothing?
+explicacion:
+  es: Los [[comprobar-los-datos|datos]] se comprueban fuera del texto.
+  en: '[[comprobar-los-datos|Facts]] are checked outside the text.'

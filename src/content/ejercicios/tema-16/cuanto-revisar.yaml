@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-parar
+enunciado:
+  es: ¿Qué revisión le conviene a un "Vale, llego a las diez" para un compañero?
+  en: What review does a "Vale, llego a las diez" to a colleague need?
+opciones:
+- texto:
+    es: La opinión de otra persona
+    en: Another person's opinion
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: Un día de reposo
+    en: A day's rest
+  porque:
+    es: Llegaría tarde.
+    en: It would arrive too late.
+- texto:
+    es: Una lectura rápida antes de enviarlo
+    en: A quick reading before sending it
+  correcta: true
+  porque:
+    es: Basta para ver la hora.
+    en: It is enough to check the time.
+- texto:
+    es: Las cuatro pasadas completas
+    en: The four complete passes
+  porque:
+    es: Es demasiado.
+    en: It is too much.
+pistas:
+- es: ¿Qué pasa si hay un error?
+  en: What happens if there is a mistake?
+explicacion:
+  es: El esfuerzo depende de [[cuando-parar|lo que haya en juego]].
+  en: The effort depends on [[cuando-parar|what is at stake]].

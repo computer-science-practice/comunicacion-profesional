@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- leer-en-voz-alta
+enunciado:
+  es: ¿Verdadero o falso? Que el móvil lea el texto ayuda a encontrar palabras que faltan.
+  en: True or false? Having the phone read the text helps to find missing words.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Adivina la máquina lo que querías decir?
+  en: Does the machine guess what you meant?
+explicacion:
+  es: Lee [[leer-en-voz-alta|lo que hay]], sin rellenar los huecos.
+  en: It reads [[leer-en-voz-alta|what is there]], without filling the gaps.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ia-errores
+enunciado:
+  es: Una IA cita un libro que apoya justo lo que dices. ¿Qué haces?
+  en: An AI cites a book that supports exactly what you say. What do you do?
+opciones:
+- texto:
+    es: Citarlo, porque da el autor y el año
+    en: Cite it, because it gives the author and year
+  porque:
+    es: También se inventan.
+    en: Those are invented too.
+- texto:
+    es: Citarlo sin poner la página
+    en: Cite it without giving the page
+  porque:
+    es: Sigue sin comprobarse.
+    en: It is still unchecked.
+- texto:
+    es: Preguntarle a la IA si está segura
+    en: Ask the AI whether it is sure
+  porque:
+    es: Puede decir que sí y equivocarse.
+    en: It may say yes and be wrong.
+- texto:
+    es: Buscar el libro y comprobar que lo dice
+    en: Look for the book and check that it says so
+  correcta: true
+  porque:
+    es: Puede no existir.
+    en: It may not exist.
+pistas:
+- es: ¿Dónde está la prueba?
+  en: Where is the proof?
+explicacion:
+  es: '[[ia-errores|Suena bien]] no quiere decir que sea cierto.'
+  en: '[[ia-errores|Sounding good]] does not mean being true.'

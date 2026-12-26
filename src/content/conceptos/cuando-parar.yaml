@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo dejar de revisar", en: "When to stop reviewing" }
+tipo: teorema
+definicion:
+  es: "Cuando los cambios solo hacen el texto distinto, no mejor, o cuando ya cumple su objetivo."
+  en: "When the changes only make the text different, not better, or when it already does its job."
+relacionados: [objetivo-de-un-texto]

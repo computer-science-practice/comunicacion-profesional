@@ -31,7 +31,7 @@ A full explanation of each topic in the subject.
 13. [The other punctuation marks](tema-13/)
 14. [Spelling and grammar doubts](tema-14/)
 15. [Capitals, italics, numbers and lists](tema-15/)
-16. Revising a text
+16. [Revising a text](tema-16/)
 
 ## Texts at work
 

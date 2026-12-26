@@ -1,0 +1,9 @@
+nombre: { es: "Comprobar los datos", en: "Checking the facts" }
+tipo: metodo
+definicion:
+  es: "Mirar uno a uno, en la fuente, los nombres, fechas, cantidades, enlaces y adjuntos."
+  en: "Looking one by one, in the source, at names, dates, amounts, links and attachments."
+ejemplo:
+  es: "¿El 24 de marzo de 2026 es martes?"
+  en: "Is 24 March 2026 a Tuesday?"
+relacionados: [contradiccion]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- lista-de-errores-propios
+enunciado:
+  es: ¿Qué anotación sirve en una lista de errores propios?
+  en: Which note is useful in a list of your own mistakes?
+opciones:
+- texto:
+    es: Escribir mejor.
+    en: Escribir mejor.
+  porque:
+    es: No dice qué hacer.
+    en: It does not say what to do.
+- texto:
+    es: Buscar "realizar" y cambiarlo por el verbo exacto.
+    en: Buscar "realizar" y cambiarlo por el verbo exacto.
+  correcta: true
+  porque:
+    es: Se puede hacer en un minuto.
+    en: It can be done in a minute.
+- texto:
+    es: No cometer faltas de ortografía.
+    en: No cometer faltas de ortografía.
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+- texto:
+    es: Mejorar el estilo y la claridad del texto en general.
+    en: Mejorar el estilo y la claridad del texto en general.
+  porque:
+    es: Es demasiado amplio.
+    en: It is too broad.
+pistas:
+- es: ¿Cuál te dice qué hacer dentro de un minuto?
+  en: Which one tells you what to do in the next minute?
+explicacion:
+  es: La [[lista-de-errores-propios|lista]] funciona si cada fallo se puede buscar.
+  en: The [[lista-de-errores-propios|list]] works if each mistake can be searched for.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- comprobar-los-datos
+enunciado:
+  es: ¿Qué dato no puede ser cierto?
+  en: Which fact cannot be true?
+figura:
+  texto: 'Vinieron 42 personas a la formación: 18 por la mañana y 26 por la tarde. La próxima será el
+    martes 24 de marzo.'
+opciones:
+- texto:
+    es: La fecha de la próxima
+    en: The date of the next one
+  porque:
+    es: No hay nada en el texto que la contradiga.
+    en: Nothing in the text contradicts it.
+- texto:
+    es: 'Ninguno: todo cuadra'
+    en: 'None: everything adds up'
+  porque:
+    es: Haz la suma.
+    en: Do the sum.
+- texto:
+    es: El turno de la tarde
+    en: The afternoon session
+  porque:
+    es: Tener más gente no es un error.
+    en: Having more people is not a mistake.
+- texto:
+    es: El número de asistentes
+    en: The number of people attending
+  correcta: true
+  porque:
+    es: 18 y 26 suman 44.
+    en: 18 and 26 add up to 44.
+pistas:
+- es: Haz una cuenta.
+  en: Do a sum.
+explicacion:
+  es: 'No se sabe cuál de los tres números está mal: hay que [[comprobar-los-datos|mirar la fuente]],
+    no cambiar el que parezca.'
+  en: 'You cannot tell which of the three numbers is wrong: you have to [[comprobar-los-datos|look at
+    the source]], not change whichever seems right.'

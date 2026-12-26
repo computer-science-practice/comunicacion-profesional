@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- revisar-por-pasadas
+- comprobar-los-datos
+enunciado:
+  es: Este informe tiene fallos de todos los tipos y un dato que no cuadra. Escribe la versión revisada
+    y, debajo, una línea con el dato que hay que comprobar.
+  en: This report has every kind of fault and a fact that does not add up. Write the revised version and,
+    below it, one line with the fact that has to be checked.
+partida: 'Informe Sobre La Encuesta
+
+
+  En la semana del 9 al 13 de marzo se ha llevado a cabo la realización de una encuesta en la que han
+  participado 80 usuarios, los cuales han respondido a varias preguntas. 50 prefieren el móvil y 40 el
+  ordenador. La mayoría han dicho de que quieren abrir los sábados. En base a esto proponemos abrir los
+  sábados.'
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: La propuesta está al comienzo.
+  en: The proposal is at the beginning.
+- es: El dato que no cuadra está señalado, no arreglado por tu cuenta.
+  en: The fact that does not add up is pointed out, not fixed on your own.
+- es: Han desaparecido los rodeos y las expresiones desaconsejadas.
+  en: The padding and the expressions to avoid have gone.
+- es: El título sigue la norma e informa.
+  en: The title follows the norm and is informative.
+- es: No se ha añadido ningún dato.
+  en: No fact has been added.
+ejemplo: 'La mayoría de los usuarios quiere que abramos los sábados
+
+
+  Proponemos abrir los sábados. Es lo que pide la mayoría de los 80 usuarios que contestaron la encuesta
+  del 9 al 13 de marzo. También preguntamos con qué aparato reservan: hay más personas que prefieren el
+  móvil que el ordenador.
+
+
+  Por comprobar: 50 y 40 suman 90, y contestaron 80. ¿Se podían marcar las dos opciones?'
+pistas:
+- es: Suma las respuestas.
+  en: Add up the answers.
+explicacion:
+  es: Los números que no cuadran se dejan fuera hasta saber cuál es el bueno. Quizá no haya error, si
+    se podían marcar dos opciones; solo la [[comprobar-los-datos|fuente]] lo dice.
+  en: The numbers that do not add up are left out until it is known which is right. Perhaps there is no
+    mistake, if two options could be ticked; only the [[comprobar-los-datos|source]] can tell.

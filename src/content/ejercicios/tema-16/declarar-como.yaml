@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- declarar-la-ia
+enunciado:
+  es: ¿Qué nota declara mejor el uso de una IA?
+  en: Which note best declares the use of an AI?
+opciones:
+- texto:
+    es: Usé un asistente de IA para buscar frases confusas; las corregí yo.
+    en: Usé un asistente de IA para buscar frases confusas; las corregí yo.
+  correcta: true
+  porque:
+    es: Dice para qué y qué hiciste.
+    en: It says what for and what you did.
+- texto:
+    es: La IA garantiza que los datos son correctos.
+    en: La IA garantiza que los datos son correctos.
+  porque:
+    es: No garantiza nada.
+    en: It guarantees nothing.
+- texto:
+    es: Este texto puede contener errores ajenos al autor.
+    en: Este texto puede contener errores ajenos al autor.
+  porque:
+    es: Echa la culpa fuera.
+    en: It shifts the blame.
+- texto:
+    es: Se han empleado herramientas digitales de apoyo.
+    en: Se han empleado herramientas digitales de apoyo.
+  porque:
+    es: No dice cuáles ni para qué.
+    en: It does not say which or what for.
+pistas:
+- es: ¿Con cuál sabría un profesor qué parte es tuya?
+  en: Which one would tell a teacher which part is yours?
+explicacion:
+  es: '[[declarar-la-ia|Declararlo]] es decir qué, para qué y qué se hizo después.'
+  en: '[[declarar-la-ia|Declaring it]] means saying what, what for and what was done afterwards.'
