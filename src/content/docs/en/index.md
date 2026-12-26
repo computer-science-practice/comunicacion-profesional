@@ -19,7 +19,7 @@ application for booking rooms in the libraries of a city. The texts are the ones
 
 You need a good reading level of Spanish. You do not need to know how to program.
 
-Depending on the university, this subject has other names in Spanish, such as "Comunicación Profesional", "Expresión Oral y Escrita" or
+Depending on the university, this subject has other names in Spanish, such as "Expresión Oral y Escrita" or
 "Habilidades de Comunicación". The content may also vary: compare it with the syllabus of your own course.
 
 ## What you will find
@@ -28,6 +28,15 @@ Depending on the university, this subject has other names in Spanish, such as "C
 - **Concepts**: one card per rule, piece of advice or idea. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: in each topic, some that are checked instantly, with hints, and others for writing. The site cannot mark a
+  text: it prepares it, with the task and the criteria, so that the AI you use can mark it.
+- **[Quick practice](practica-rapida/)**: random self-checked exercises, one at a time, for when you have a moment.
+- **[Templates](plantillas/)**: documents ready to fill in, in Spanish: email, meeting notice, minutes, proposal, report, README and bug report.
+- **[Resources](recursos/)**: free dictionaries, services that answer language questions and guides.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
+There are no exams: writing cannot be examined with multiple-choice questions.
+
 
 Each topic builds on the previous ones, so it is best to follow the order.
 

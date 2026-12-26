@@ -16,7 +16,7 @@ aplicación para reservar salas en las bibliotecas de una ciudad. Los textos son
 
 Solo se da por sabido el español del bachillerato. No hace falta saber programar.
 
-Según la universidad, esta materia tiene otros nombres, como "Comunicación Profesional", "Expresión Oral y Escrita" o "Habilidades de
+Según la universidad, esta materia tiene otros nombres, como "Expresión Oral y Escrita" o "Habilidades de
 Comunicación". El contenido también puede variar: compáralo con la guía docente de tu asignatura.
 
 ## Qué vas a encontrar
@@ -25,6 +25,15 @@ Comunicación". El contenido también puede variar: compáralo con la guía doce
 - **Conceptos**: una ficha por norma, consejo o idea. Los términos enlazados del texto abren
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **[Ejercicios](ejercicios/)**: en cada tema, unos que se corrigen al momento, con pistas, y otros para escribir. La web no puede
+  corregir un texto: te lo prepara, con el encargo y los criterios, para que lo corrija la IA que uses.
+- **[Práctica rápida](practica-rapida/)**: ejercicios de los que se corrigen solos, al azar y de uno en uno, para un rato suelto.
+- **[Plantillas](plantillas/)**: documentos listos para rellenar: correo, convocatoria, acta, propuesta, memoria, README e informe de error.
+- **[Recursos](recursos/)**: diccionarios, buscadores de dudas y guías gratuitas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
+No hay exámenes: escribir no se examina con preguntas de test.
+
 
 Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
