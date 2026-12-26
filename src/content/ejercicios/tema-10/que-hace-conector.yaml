@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conector
+enunciado:
+  es: ¿Para qué sirve un conector?
+  en: What is a connector for?
+opciones:
+- texto:
+    es: Para no repetir la misma palabra
+    en: To avoid repeating the same word
+  porque:
+    es: Eso lo hacen los sinónimos y los pronombres.
+    en: Synonyms and pronouns do that.
+- texto:
+    es: Para que las frases sean más largas
+    en: To make sentences longer
+  porque:
+    es: Si solo alarga, sobra.
+    en: If it only lengthens, it is not needed.
+- texto:
+    es: Para decir qué relación hay entre dos ideas
+    en: To say how two ideas are related
+  correcta: true
+  porque:
+    es: Avisa de una suma, un giro, una causa…
+    en: It signals an addition, a turn, a cause…
+- texto:
+    es: Para que el texto parezca más formal
+    en: To make the text look more formal
+  porque:
+    es: No es su función.
+    en: That is not its job.
+pistas:
+- es: Piensa en una señal de tráfico.
+  en: Think of a road sign.
+explicacion:
+  es: Un [[conector|conector]] orienta al lector antes de que llegue la idea.
+  en: A [[conector|connector]] guides the reader before the idea arrives.

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- abuso-de-conectores
+enunciado:
+  es: ¿Qué versión tiene los conectores justos?
+  en: Which version has just the right connectors?
+opciones:
+- texto:
+    es: Llamamos a las ocho bibliotecas. Contestaron siete. Montes. El teléfono está averiado.
+    en: Llamamos a las ocho bibliotecas. Contestaron siete. Montes. El teléfono está averiado.
+  porque:
+    es: No se ve la relación.
+    en: The relationship cannot be seen.
+- texto:
+    es: En primer lugar, llamamos a las ocho bibliotecas. A continuación, contestaron siete. Por otro
+      lado, Montes tiene el teléfono averiado.
+    en: En primer lugar, llamamos a las ocho bibliotecas. A continuación, contestaron siete. Por otro
+      lado, Montes tiene el teléfono averiado.
+  porque:
+    es: Marca un orden que no hacía falta.
+    en: It marks an order that was not needed.
+- texto:
+    es: Llamamos a las ocho bibliotecas. Contestaron siete; Montes, en cambio, tiene el teléfono averiado.
+    en: Llamamos a las ocho bibliotecas. Contestaron siete; Montes, en cambio, tiene el teléfono averiado.
+  correcta: true
+  porque:
+    es: Uno solo, donde hay contraste.
+    en: Only one, where there is a contrast.
+- texto:
+    es: Llamamos a las ocho bibliotecas. Por tanto, contestaron siete. Además, Montes tiene el teléfono
+      averiado.
+    en: Llamamos a las ocho bibliotecas. Por tanto, contestaron siete. Además, Montes tiene el teléfono
+      averiado.
+  porque:
+    es: Los dos están equivocados.
+    en: Both are wrong.
+pistas:
+- es: ¿Dónde está el único giro?
+  en: Where is the only turn?
+explicacion:
+  es: 'Se pone uno donde la relación no se ve sola: ver [[abuso-de-conectores|abuso de conectores]].'
+  en: 'Use one where the relationship cannot be seen on its own: see [[abuso-de-conectores|overuse of
+    connectors]].'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conector
+- una-idea-por-frase
+enunciado:
+  es: ¿Qué versión une mejor los tres datos?
+  en: Which version best joins the three facts?
+figura:
+  texto: Queríamos abrir en abril. La formación no ha terminado. Abriremos en mayo.
+opciones:
+- texto:
+    es: Queríamos abrir en abril y la formación no ha terminado y abriremos en mayo.
+    en: Queríamos abrir en abril y la formación no ha terminado y abriremos en mayo.
+  porque:
+    es: '"Y" no dice cómo se relacionan.'
+    en: '"Y" does not say how they are related.'
+- texto:
+    es: Queríamos abrir en abril porque la formación no ha terminado, pero abriremos en mayo.
+    en: Queríamos abrir en abril porque la formación no ha terminado, pero abriremos en mayo.
+  porque:
+    es: Cambia la causa.
+    en: It changes the cause.
+- texto:
+    es: Queríamos abrir en abril, pero la formación no ha terminado, así que abriremos en mayo.
+    en: Queríamos abrir en abril, pero la formación no ha terminado, así que abriremos en mayo.
+  correcta: true
+  porque:
+    es: Un giro y una consecuencia.
+    en: A turn and a consequence.
+- texto:
+    es: Queríamos abrir en abril. No obstante, abriremos en mayo. Es decir, la formación no ha terminado.
+    en: Queríamos abrir en abril. No obstante, abriremos en mayo. Es decir, la formación no ha terminado.
+  porque:
+    es: '"Es decir" no presenta una causa.'
+    en: '"Es decir" does not present a cause.'
+pistas:
+- es: Plan, obstáculo, decisión.
+  en: Plan, obstacle, decision.
+explicacion:
+  es: 'Los dos [[conector|conectores]] cuentan la historia: lo que se quería, lo que lo impidió y lo que
+    se decide.'
+  en: 'The two [[conector|connectors]] tell the story: what was wanted, what prevented it and what is
+    decided.'

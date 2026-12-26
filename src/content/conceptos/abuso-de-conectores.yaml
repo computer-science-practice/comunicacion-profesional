@@ -1,0 +1,9 @@
+nombre: { es: "Abuso de conectores", en: "Overuse of connectors" }
+tipo: regla
+definicion:
+  es: "Un conector sobra cuando la relación ya se ve. Basta uno para cada giro importante."
+  en: "A connector is not needed when the relationship can already be seen. One for each important turn is enough."
+relacionados: [conector, cohesion]
+errores:
+  - es: "Empezar cada frase con uno."
+    en: "Starting every sentence with one."

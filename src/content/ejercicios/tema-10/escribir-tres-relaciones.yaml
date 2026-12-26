@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- conectores-de-causa-y-consecuencia
+- conectores-de-oposicion
+enunciado:
+  es: Explica en un párrafo por qué la biblioteca de Montes seguirá atendiendo reservas por teléfono,
+    con estos datos. Usa al menos un conector de causa, uno de consecuencia y uno de oposición.
+  en: Explain in a paragraph why the Montes library will keep taking bookings by phone, with these facts.
+    Use at least one connector of cause, one of consequence and one of opposition.
+partida: la aplicación funciona bien · el 40 % de los usuarios de Montes tiene más de 70 años · muchos
+  no tienen móvil con internet · atender el teléfono cuesta una hora al día · se mantendrá de 10.00 a
+  11.00
+extension:
+  min: 40
+  max: 85
+criterios:
+- es: La relación que marca cada conector es verdadera.
+  en: The relationship each connector marks is true.
+- es: Aparecen la causa, la consecuencia y la oposición.
+  en: Cause, consequence and opposition all appear.
+- es: La decisión se ve con claridad.
+  en: The decision is clear.
+- es: No hay un conector en cada frase.
+  en: There is not a connector in every sentence.
+ejemplo: La aplicación funciona bien, pero la biblioteca de Montes seguirá atendiendo reservas por teléfono
+  de 10.00 a 11.00. Como el 40 % de sus usuarios tiene más de 70 años y muchos no usan internet en el
+  móvil, quitar el teléfono los dejaría sin sala. Atenderlo cuesta una hora al día; por eso, el horario
+  se limita a esa hora.
+pistas:
+- es: 'Ordena: lo que se esperaría, la decisión y el motivo.'
+  en: 'Order: what you would expect, the decision and the reason.'
+explicacion:
+  es: '"Pero" introduce la decisión, que es lo que pesa. "Como" da la causa principal y "por eso" explica
+    el horario.'
+  en: '"Pero" introduces the decision, which is what matters most. "Como" gives the main cause and "por
+    eso" explains the hours.'

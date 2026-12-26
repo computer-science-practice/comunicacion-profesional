@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: 'Con los mismos cuatro datos, escribe dos párrafos: uno que anime a comprar el programa y otro que
+    lo desaconseje. No puedes añadir ni quitar ningún dato.'
+  en: 'With the same four facts, write two paragraphs: one that encourages buying the program and another
+    that advises against it. You cannot add or remove any fact.'
+partida: cuesta 600 euros · ahorra una hora al día · está solo en inglés · la empresa que lo hace contesta
+  en un día
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: Los cuatro datos están en los dos párrafos.
+  en: All four facts are in both paragraphs.
+- es: No se añade ningún dato ni se exagera.
+  en: No fact is added or exaggerated.
+- es: La diferencia está en el orden y en los conectores.
+  en: The difference lies in the order and the connectors.
+- es: Cada párrafo termina en lo que quiere que pese.
+  en: Each paragraph ends with what it wants to weigh most.
+ejemplo: 'A FAVOR
+
+  El programa cuesta 600 euros y está solo en inglés. Sin embargo, la empresa contesta las dudas en un
+  día y, sobre todo, el programa ahorra una hora de trabajo diaria.
+
+
+  EN CONTRA
+
+  El programa ahorra una hora al día y la empresa contesta las dudas en un día. Sin embargo, está solo
+  en inglés y, además, cuesta 600 euros.'
+pistas:
+- es: Coloca antes del giro lo que quieres que se olvide.
+  en: Put before the turn what you want to be forgotten.
+explicacion:
+  es: 'Los dos textos son verdaderos. Por eso conviene leer las propuestas ajenas fijándose en lo que
+    va antes de cada "sin embargo". "Sobre todo" es una valoración: se nota a favor de qué está el texto.'
+  en: 'Both texts are true. That is why it is worth reading other people''s proposals noticing what comes
+    before each "sin embargo". "Sobre todo" is a judgement: it shows which side the text is on.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conectores-de-oposicion
+- fidelidad-del-resumen
+enunciado:
+  es: 'El original dice: "El programa es caro, pero ahorra mucho tiempo". ¿Qué resumen cambia la intención?'
+  en: 'The original says: "El programa es caro, pero ahorra mucho tiempo". Which summary changes the intention?'
+opciones:
+- texto:
+    es: El programa compensa su precio con el tiempo que ahorra.
+    en: El programa compensa su precio con el tiempo que ahorra.
+  porque:
+    es: Mantiene la intención.
+    en: It keeps the intention.
+- texto:
+    es: El programa ahorra mucho tiempo, aunque es caro.
+    en: El programa ahorra mucho tiempo, aunque es caro.
+  porque:
+    es: El precio queda como una pega menor.
+    en: The price is left as a minor drawback.
+- texto:
+    es: El programa ahorra mucho tiempo, pero es caro.
+    en: El programa ahorra mucho tiempo, pero es caro.
+  correcta: true
+  porque:
+    es: Ahora lo que pesa es el precio.
+    en: Now what weighs most is the price.
+- texto:
+    es: Aunque es caro, el programa ahorra mucho tiempo.
+    en: Aunque es caro, el programa ahorra mucho tiempo.
+  porque:
+    es: Lo principal sigue siendo el ahorro.
+    en: The main point is still the saving.
+pistas:
+- es: ¿Qué parte deja caer el texto al final como argumento?
+  en: Which part does the text present as its real argument?
+explicacion:
+  es: Están los mismos datos. Darles la vuelta alrededor de "pero" cambia lo que el lector decidirá.
+  en: The facts are the same. Turning them round "pero" changes what the reader will decide.

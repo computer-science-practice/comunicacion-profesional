@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: La reunión no es el martes, (…) el miércoles.
+opciones:
+- texto:
+    es: aunque
+    en: aunque
+  porque:
+    es: No reconoce ninguna dificultad.
+    en: It does not acknowledge any difficulty.
+- texto:
+    es: sino
+    en: sino
+  correcta: true
+  porque:
+    es: Corrige lo que se acaba de negar.
+    en: It corrects what has just been denied.
+- texto:
+    es: pero
+    en: pero
+  porque:
+    es: Tras una negación que se corrige se usa "sino".
+    en: After a denial that is corrected, "sino" is used.
+- texto:
+    es: porque
+    en: porque
+  porque:
+    es: No da un motivo.
+    en: It does not give a reason.
+pistas:
+- es: No es A, … B.
+  en: It is not A, … B.
+explicacion:
+  es: '"Sino" sustituye lo negado: no A, sino B. Ver [[conectores-de-oposicion|oposición]].'
+  en: '"Sino" replaces what was denied: not A, but B. See [[conectores-de-oposicion|opposition]].'

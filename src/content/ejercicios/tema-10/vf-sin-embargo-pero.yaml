@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿Verdadero o falso? "Pero" y "sin embargo" expresan los dos un giro, aunque "sin embargo" suele
+    abrir una frase nueva.
+  en: True or false? "Pero" and "sin embargo" both express a turn, although "sin embargo" usually opens
+    a new sentence.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es antiguo, pero funciona. / Es antiguo. Sin embargo, funciona.
+  en: Es antiguo, pero funciona. / Es antiguo. Sin embargo, funciona.
+explicacion:
+  es: 'La relación es la misma: cambian el sitio y el [[registro|registro]].'
+  en: 'The relationship is the same: the place and the [[registro|register]] change.'

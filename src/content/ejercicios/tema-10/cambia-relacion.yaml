@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conector
+- conectores-de-oposicion
+enunciado:
+  es: 'Compara: "Es nuevo y no lo conozco" y "Es nuevo, por eso no lo conozco". ¿Qué añade la segunda?'
+  en: 'Compare: "Es nuevo y no lo conozco" and "Es nuevo, por eso no lo conozco". What does the second
+    add?'
+opciones:
+- texto:
+    es: Que ser nuevo es la causa de no conocerlo
+    en: That being new is the reason for not knowing them
+  correcta: true
+  porque:
+    es: La primera solo junta dos datos.
+    en: The first only puts two facts together.
+- texto:
+    es: Que es más nuevo que en la primera
+    en: That they are newer than in the first
+  porque:
+    es: El dato es el mismo.
+    en: The fact is the same.
+- texto:
+    es: Que no quiere conocerlo
+    en: That they do not want to know them
+  porque:
+    es: Ninguna lo dice.
+    en: Neither says so.
+- texto:
+    es: 'Nada: solo es más larga'
+    en: 'Nothing: it is just longer'
+  porque:
+    es: Añade una relación.
+    en: It adds a relationship.
+pistas:
+- es: ¿Cuál contesta a "¿por qué no lo conoces?"?
+  en: Which one answers "why do you not know them?"
+explicacion:
+  es: '"Y" junta; "por eso" explica. El [[conector|conector]] también da información.'
+  en: '"Y" joins; "por eso" explains. The [[conector|connector]] also gives information.'

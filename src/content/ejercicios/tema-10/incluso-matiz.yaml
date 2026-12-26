@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conectores-de-suma
+enunciado:
+  es: ¿Qué da a entender "incluso" en esta frase?
+  en: What does "incluso" imply in this sentence?
+figura:
+  texto: Vinieron todas las directoras, incluso la de Montes.
+opciones:
+- texto:
+    es: Que la de Montes llegó la última
+    en: That the one from Montes arrived last
+  porque:
+    es: No dice nada del orden.
+    en: It says nothing about the order.
+- texto:
+    es: Que la de Montes no es directora
+    en: That the one from Montes is not a director
+  porque:
+    es: Está entre ellas.
+    en: She is one of them.
+- texto:
+    es: Que la de Montes es la más importante
+    en: That the one from Montes is the most important
+  porque:
+    es: No habla de importancia.
+    en: It is not about importance.
+- texto:
+    es: Que no se esperaba que viniera la de Montes
+    en: That the one from Montes was not expected to come
+  correcta: true
+  porque:
+    es: '"Incluso" suma lo que sorprende.'
+    en: '"Incluso" adds what is surprising.'
+pistas:
+- es: Cámbialo por "también" y compara.
+  en: Change it to "también" and compare.
+explicacion:
+  es: Con "también" sería un dato neutro. Escrito en un acta, ese "incluso" podría molestar.
+  en: With "también" it would be a neutral fact. Written in the minutes of a meeting, that "incluso" could
+    cause offence.

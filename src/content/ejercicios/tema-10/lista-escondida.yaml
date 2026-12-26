@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- abuso-de-conectores
+enunciado:
+  es: ¿Qué señala que este párrafo pide una lista?
+  en: What shows that this paragraph is asking to be a list?
+figura:
+  texto: La sala tiene pantalla. Además, tiene pizarra. Además, tiene diez sillas. Además, tiene dos enchufes
+    por mesa.
+opciones:
+- texto:
+    es: Las frases no tienen relación entre sí
+    en: The sentences are unrelated
+  porque:
+    es: Todas hablan de la sala.
+    en: They are all about the room.
+- texto:
+    es: Repite el mismo conector para cosas del mismo tipo
+    en: It repeats the same connector for things of the same kind
+  correcta: true
+  porque:
+    es: Son cuatro elementos de un inventario.
+    en: They are four items in an inventory.
+- texto:
+    es: Usa un conector equivocado para lo que quiere decir
+    en: It uses the wrong connector for what it means
+  porque:
+    es: '"Además" es correcto; lo malo es repetirlo.'
+    en: '"Además" is correct; repeating it is the problem.'
+- texto:
+    es: Falta un conector de cierre como "en resumen"
+    en: A closing connector such as "en resumen" is missing
+  porque:
+    es: No hay nada que resumir.
+    en: There is nothing to sum up.
+pistas:
+- es: Cambiar "además" por "asimismo" y "también" no lo arreglaría.
+  en: Changing "además" to "asimismo" and "también" would not fix it.
+explicacion:
+  es: '"La sala tiene pantalla, pizarra, diez sillas y dos enchufes por mesa". Una frase y ningún [[abuso-de-conectores|conector]].'
+  en: '"La sala tiene pantalla, pizarra, diez sillas y dos enchufes por mesa". One sentence and no [[abuso-de-conectores|connectors]].'

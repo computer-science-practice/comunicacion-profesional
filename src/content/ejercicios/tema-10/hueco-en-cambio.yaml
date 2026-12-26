@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: Las personas jóvenes reservan con el móvil. Las mayores, (…), prefieren llamar.
+opciones:
+- texto:
+    es: en cambio
+    en: en cambio
+  correcta: true
+  porque:
+    es: Compara dos grupos distintos.
+    en: It compares two different groups.
+- texto:
+    es: además
+    en: además
+  porque:
+    es: No hacen lo mismo.
+    en: They do not do the same.
+- texto:
+    es: por tanto
+    en: por tanto
+  porque:
+    es: Una cosa no es consecuencia de la otra.
+    en: One is not a consequence of the other.
+- texto:
+    es: es decir
+    en: es decir
+  porque:
+    es: No es la misma idea repetida.
+    en: It is not the same idea repeated.
+pistas:
+- es: ¿Se habla de la misma cosa o de dos?
+  en: Is it about the same thing or about two?
+explicacion:
+  es: '"En cambio" pone una cosa frente a otra: ver [[conectores-de-oposicion|oposición]].'
+  en: '"En cambio" sets one thing against another: see [[conectores-de-oposicion|opposition]].'

@@ -28,3 +28,4 @@ IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarl
 7. [Resumir](tema-7/)
 8. [Tono formal y objetivo](tema-8/)
 9. [Frases claras](tema-9/)
+10. [Conectores](tema-10/)

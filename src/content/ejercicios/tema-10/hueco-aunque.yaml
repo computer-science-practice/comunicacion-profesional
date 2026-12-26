@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: (…) la prueba fue corta, sirvió para encontrar dos fallos.
+opciones:
+- texto:
+    es: Porque
+    en: Porque
+  porque:
+    es: No es la causa.
+    en: It is not the cause.
+- texto:
+    es: Como
+    en: Como
+  porque:
+    es: Diría que sirvió por ser corta.
+    en: It would say it was useful because it was short.
+- texto:
+    es: Sin embargo
+    en: Sin embargo
+  porque:
+    es: No puede unir así las dos partes de una frase.
+    en: It cannot join the two parts of a sentence like this.
+- texto:
+    es: Aunque
+    en: Aunque
+  correcta: true
+  porque:
+    es: Reconoce una pega que no impide lo principal.
+    en: It acknowledges a drawback that does not prevent the main point.
+pistas:
+- es: ¿Ser corta ayudó o fue un inconveniente?
+  en: Did being short help, or was it a drawback?
+explicacion:
+  es: '"Aunque" concede algo y sigue adelante.'
+  en: '"Aunque" concedes something and moves on.'

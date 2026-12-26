@@ -1,0 +1,13 @@
+nombre: { es: "Conectores de causa y consecuencia", en: "Connectors of cause and consequence" }
+tipo: definicion
+definicion:
+  es: "Los de causa presentan el motivo (porque, ya que, como); los de consecuencia, el resultado (por eso, por tanto, así que)."
+  en: "Those of cause present the reason (porque, ya que, como); those of consequence, the result (por eso, por tanto, así que)."
+ejemplo:
+  es: "\"La sala está cerrada porque se ha roto el ascensor\"."
+  en: "\"La sala está cerrada porque se ha roto el ascensor\"."
+alias: { es: ["porque", "por tanto", "por eso", "ya que", "así que"], en: ["because", "therefore", "so"] }
+relacionados: [conector, salto-logico]
+errores:
+  - es: "Poner \"por tanto\" donde no hay consecuencia: \"Es bonita. Por tanto, es segura\"."
+    en: "Putting \"por tanto\" where there is no consequence: \"Es bonita. Por tanto, es segura\"."

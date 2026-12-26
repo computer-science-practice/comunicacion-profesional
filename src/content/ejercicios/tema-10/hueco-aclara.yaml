@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-aclaracion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: La biblioteca cierra en periodo no lectivo, (…), cuando no hay clases.
+opciones:
+- texto:
+    es: es decir
+    en: es decir
+  correcta: true
+  porque:
+    es: Explica lo mismo con palabras más sencillas.
+    en: It explains the same in simpler words.
+- texto:
+    es: por ejemplo
+    en: por ejemplo
+  porque:
+    es: 'No es un caso: es lo mismo.'
+    en: 'It is not one case: it is the same.'
+- texto:
+    es: además
+    en: además
+  porque:
+    es: No añade nada nuevo.
+    en: It adds nothing new.
+- texto:
+    es: sin embargo
+    en: sin embargo
+  porque:
+    es: No hay oposición.
+    en: There is no opposition.
+pistas:
+- es: ¿Dice algo nuevo o lo mismo?
+  en: Does it say something new or the same?
+explicacion:
+  es: 'Con "es decir" se repite la idea de otra manera: ver [[conectores-de-aclaracion|aclaración]].'
+  en: 'With "es decir" the idea is repeated in another way: see [[conectores-de-aclaracion|clarification]].'

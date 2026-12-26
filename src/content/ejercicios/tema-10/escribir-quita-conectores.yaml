@@ -1,0 +1,28 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- abuso-de-conectores
+enunciado:
+  es: Reescribe este párrafo y deja solo los conectores que hagan falta.
+  en: Rewrite this paragraph and leave only the connectors that are needed.
+partida: En primer lugar, Marta abrió la biblioteca a las ocho. Asimismo, encendió los ordenadores. A
+  continuación, comprobó la conexión. No obstante, la conexión no funcionaba. En consecuencia, llamó a
+  Pablo. Por otro lado, Pablo llegó a las nueve.
+extension:
+  min: 20
+  max: 45
+criterios:
+- es: Quedan uno o dos conectores.
+  en: One or two connectors are left.
+- es: Se entiende el orden de los hechos.
+  en: The order of the events is clear.
+- es: 'Se nota el giro: la conexión no funcionaba.'
+  en: 'The turn is noticeable: the connection did not work.'
+ejemplo: Marta abrió la biblioteca a las ocho y encendió los ordenadores, pero la conexión no funcionaba.
+  Llamó a Pablo, que llegó a las nueve.
+pistas:
+- es: ¿Dónde está la única sorpresa?
+  en: Where is the only surprise?
+explicacion:
+  es: El orden cuenta solo el paso del tiempo. El único conector marca el problema.
+  en: The order alone tells the passing of time. The only connector marks the problem.

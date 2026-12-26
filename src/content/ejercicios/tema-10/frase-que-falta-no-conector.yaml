@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conector-equivocado
+enunciado:
+  es: ¿Cómo se arregla este salto?
+  en: How can this gap be fixed?
+figura:
+  texto: Hemos comprado dos pantallas. Por tanto, la reunión empezará media hora antes.
+opciones:
+- texto:
+    es: Quitando "por tanto" y dejando las dos frases
+    en: Removing "por tanto" and leaving the two sentences
+  porque:
+    es: Seguiría sin entenderse la relación.
+    en: The relationship would still not be clear.
+- texto:
+    es: Cambiando "por tanto" por "en consecuencia"
+    en: Changing "por tanto" to "en consecuencia"
+  porque:
+    es: Significa lo mismo.
+    en: It means the same.
+- texto:
+    es: Explicando que hay que montarlas antes de empezar
+    en: Explaining that they have to be set up before starting
+  correcta: true
+  porque:
+    es: Falta el paso que une las dos ideas.
+    en: The step linking the two ideas is missing.
+- texto:
+    es: Cambiando "por tanto" por "además"
+    en: Changing "por tanto" to "además"
+  porque:
+    es: Oculta que una cosa causa la otra.
+    en: It hides that one causes the other.
+pistas:
+- es: ¿Qué tienen que ver las pantallas con la hora?
+  en: What do the screens have to do with the time?
+explicacion:
+  es: El conector era correcto; lo que faltaba era una frase. Los conectores no tapan [[salto-logico|saltos]].
+  en: The connector was right; what was missing was a sentence. Connectors do not cover [[salto-logico|gaps]].

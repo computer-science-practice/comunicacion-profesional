@@ -22,7 +22,7 @@ A condensed version of each topic, for revision.
 7. [Summarising](tema-7/)
 8. [A formal, objective tone](tema-8/)
 9. [Clear sentences](tema-9/)
-10. Connectors
+10. [Connectors](tema-10/)
 11. Precise words, terms and foreign words
 
 ## Correcting it

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿En cuál de estas frases no se puede cambiar "sin embargo" por "en cambio"?
+  en: In which of these sentences can "sin embargo" not be replaced with "en cambio"?
+opciones:
+- texto:
+    es: Ensayamos tres veces. Sin embargo, la presentación salió mal.
+    en: Ensayamos tres veces. Sin embargo, la presentación salió mal.
+  correcta: true
+  porque:
+    es: 'No se comparan dos cosas: falla lo esperado.'
+    en: 'Two things are not being compared: what was expected fails.'
+- texto:
+    es: Álvaro llegó a las nueve. Pablo, sin embargo, llegó a las diez.
+    en: Álvaro llegó a las nueve. Pablo, sin embargo, llegó a las diez.
+  porque:
+    es: 'Se comparan dos personas: valen los dos.'
+    en: 'Two people are compared: both work.'
+- texto:
+    es: La sala 2 tiene pantalla. La 4, sin embargo, no.
+    en: La sala 2 tiene pantalla. La 4, sin embargo, no.
+  porque:
+    es: 'Se comparan dos salas: valen los dos.'
+    en: 'Two rooms are compared: both work.'
+- texto:
+    es: En marzo hubo doce quejas. En abril, sin embargo, hubo tres.
+    en: En marzo hubo doce quejas. En abril, sin embargo, hubo tres.
+  porque:
+    es: 'Se comparan dos meses: valen los dos.'
+    en: 'Two months are compared: both work.'
+pistas:
+- es: '"En cambio" necesita dos cosas frente a frente.'
+  en: '"En cambio" needs two things face to face.'
+explicacion:
+  es: '"Sin embargo" sirve en los dos casos; "en cambio", solo para comparar.'
+  en: '"Sin embargo" works in both cases; "en cambio", only for comparing.'

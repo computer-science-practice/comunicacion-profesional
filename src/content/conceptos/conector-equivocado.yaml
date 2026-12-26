@@ -1,0 +1,6 @@
+nombre: { es: "Conector equivocado", en: "Wrong connector" }
+tipo: regla
+definicion:
+  es: "El que expresa una relación que no existe. Es peor que no poner ninguno, porque el lector lo cree."
+  en: "One that expresses a relationship that does not exist. It is worse than using none, because the reader believes it."
+relacionados: [conector, salto-logico]

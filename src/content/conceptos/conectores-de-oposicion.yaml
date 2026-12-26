@@ -1,0 +1,13 @@
+nombre: { es: "Conectores de oposición", en: "Connectors of opposition" }
+tipo: definicion
+definicion:
+  es: "Avisan de un giro: pero, sin embargo y no obstante contradicen lo esperado; en cambio compara; aunque reconoce una dificultad; sino corrige lo negado."
+  en: "They warn of a turn: pero, sin embargo and no obstante contradict what was expected; en cambio compares; aunque acknowledges a difficulty; sino corrects what was denied."
+ejemplo:
+  es: "\"No es un fallo, sino un cambio de versión\"."
+  en: "\"No es un fallo, sino un cambio de versión\"."
+alias: { es: ["pero", "sin embargo", "no obstante", "en cambio", "aunque", "sino"], en: ["contrast", "however", "although"] }
+relacionados: [conector, contraargumento]
+errores:
+  - es: "Olvidar que pesa más lo que va después de \"pero\"."
+    en: "Forgetting that what comes after \"pero\" weighs more."

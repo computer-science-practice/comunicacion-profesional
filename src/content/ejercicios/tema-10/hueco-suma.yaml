@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-suma
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: La aplicación permite reservar desde casa. (…), envía un aviso el día anterior.
+opciones:
+- texto:
+    es: Por tanto
+    en: Por tanto
+  porque:
+    es: El aviso no es consecuencia de reservar desde casa.
+    en: The notice is not a consequence of booking from home.
+- texto:
+    es: Sin embargo
+    en: Sin embargo
+  porque:
+    es: 'No hay ningún giro: las dos son ventajas.'
+    en: 'There is no turn: both are advantages.'
+- texto:
+    es: Además
+    en: Además
+  correcta: true
+  porque:
+    es: La segunda ventaja se suma a la primera.
+    en: The second advantage is added to the first.
+- texto:
+    es: Es decir
+    en: Es decir
+  porque:
+    es: La segunda no repite la primera.
+    en: The second does not repeat the first.
+pistas:
+- es: ¿Van en la misma dirección?
+  en: Do they go in the same direction?
+explicacion:
+  es: 'Son dos ventajas, una detrás de otra: [[conectores-de-suma|suma]].'
+  en: 'They are two advantages, one after another: [[conectores-de-suma|addition]].'

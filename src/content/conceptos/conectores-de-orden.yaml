@@ -1,0 +1,10 @@
+nombre: { es: "Conectores de orden", en: "Connectors of order" }
+tipo: definicion
+definicion:
+  es: "Numeran las partes: en primer lugar, en segundo lugar, por último. Van en serie y hay que cumplir lo que anuncian."
+  en: "They number the parts: en primer lugar, en segundo lugar, por último. They come in a series and you have to keep to what they announce."
+alias: { es: ["en primer lugar", "por un lado", "por último"], en: ["firstly", "on the one hand", "lastly"] }
+relacionados: [conector, enlazar-parrafos]
+errores:
+  - es: "Un \"por un lado\" sin su \"por otro lado\"."
+    en: "A \"por un lado\" without its \"por otro lado\"."

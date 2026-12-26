@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- conector-equivocado
+- conectores-de-causa-y-consecuencia
+enunciado:
+  es: ¿En qué frase el conector expresa una relación que no existe?
+  en: In which sentence does the connector express a relationship that does not exist?
+opciones:
+- texto:
+    es: La biblioteca es muy grande. Sin embargo, solo tiene dos salas.
+    en: La biblioteca es muy grande. Sin embargo, solo tiene dos salas.
+  porque:
+    es: Se esperarían más.
+    en: You would expect more.
+- texto:
+    es: La biblioteca es muy grande. Por tanto, abre los sábados.
+    en: La biblioteca es muy grande. Por tanto, abre los sábados.
+  correcta: true
+  porque:
+    es: Abrir los sábados no depende del tamaño.
+    en: Opening on Saturdays does not depend on the size.
+- texto:
+    es: La biblioteca es muy grande. Además, está bien comunicada.
+    en: La biblioteca es muy grande. Además, está bien comunicada.
+  porque:
+    es: Suma una ventaja.
+    en: It adds an advantage.
+- texto:
+    es: La biblioteca es muy grande. Por eso hay planos en la entrada.
+    en: La biblioteca es muy grande. Por eso hay planos en la entrada.
+  porque:
+    es: El tamaño explica los planos.
+    en: The size explains the maps.
+pistas:
+- es: Pregunta "¿es por lo anterior?".
+  en: Ask "is it because of that?".
+explicacion:
+  es: Un [[conector-equivocado|conector equivocado]] hace creer algo falso.
+  en: A [[conector-equivocado|wrong connector]] makes people believe something false.

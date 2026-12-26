@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- conector-equivocado
+- abuso-de-conectores
+enunciado:
+  es: Este párrafo tiene los conectores mal elegidos. Corrígelo. Puedes quitar los que sobren.
+  en: This paragraph has the wrong connectors. Correct it. You can remove the ones that are not needed.
+partida: La formación del Puerto fue bien. Sin embargo, todas las personas aprendieron a reservar. Por
+  ejemplo, solo dos necesitaron ayuda. Es decir, la de Montes salió peor. Además, el proyector no funcionaba
+  y la mitad se fue antes de acabar. En cambio, proponemos repetirla.
+extension:
+  min: 35
+  max: 70
+criterios:
+- es: Ningún conector expresa una relación falsa.
+  en: No connector expresses a false relationship.
+- es: Se nota el contraste entre las dos bibliotecas.
+  en: The contrast between the two libraries is noticeable.
+- es: Se entiende por qué la de Montes salió peor.
+  en: It is clear why the Montes one went worse.
+- es: La propuesta aparece como consecuencia.
+  en: The proposal appears as a consequence.
+ejemplo: 'La formación del Puerto fue bien: todas las personas aprendieron a reservar y solo dos necesitaron
+  ayuda. La de Montes, en cambio, salió peor, porque el proyector no funcionaba y la mitad de la gente
+  se fue antes de acabar. Por eso, proponemos repetirla.'
+pistas:
+- es: Tapa los conectores y pregúntate qué relación hay en cada unión.
+  en: Cover the connectors and ask yourself what relationship there is at each join.
+explicacion:
+  es: 'Tres conectores en lugar de cinco: contraste, causa y consecuencia. El primero se ha cambiado por
+    un orden que ya habla solo.'
+  en: 'Three connectors instead of five: contrast, cause and consequence. The first has been replaced
+    by an order that already speaks for itself.'

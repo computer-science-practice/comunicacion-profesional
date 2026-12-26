@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conector
+- conector-equivocado
+enunciado:
+  es: ¿Qué versión da a entender que Pablo tuvo la culpa?
+  en: Which version implies that Pablo was to blame?
+opciones:
+- texto:
+    es: Pablo cambió el disco. En consecuencia, la aplicación dejó de funcionar.
+    en: Pablo cambió el disco. En consecuencia, la aplicación dejó de funcionar.
+  correcta: true
+  porque:
+    es: Presenta la avería como resultado de lo que hizo.
+    en: It presents the breakdown as the result of what he did.
+- texto:
+    es: La aplicación dejó de funcionar, así que Pablo cambió el disco.
+    en: La aplicación dejó de funcionar, así que Pablo cambió el disco.
+  porque:
+    es: El cambio es la respuesta a la avería.
+    en: The replacement is the response to the breakdown.
+- texto:
+    es: Pablo cambió el disco. Aun así, la aplicación dejó de funcionar.
+    en: Pablo cambió el disco. Aun así, la aplicación dejó de funcionar.
+  porque:
+    es: Lo intentó, y falló a pesar de ello.
+    en: He tried, and it failed in spite of that.
+- texto:
+    es: La aplicación dejó de funcionar. Después, Pablo cambió el disco.
+    en: La aplicación dejó de funcionar. Después, Pablo cambió el disco.
+  porque:
+    es: El cambio es la reparación.
+    en: The replacement is the repair.
+pistas:
+- es: Los dos hechos son los mismos en las cuatro.
+  en: The two facts are the same in all four.
+explicacion:
+  es: Un solo conector reparte culpas. Si no se sabe la causa, se dice el orden y nada más.
+  en: A single connector hands out blame. If the cause is not known, state the order and nothing else.

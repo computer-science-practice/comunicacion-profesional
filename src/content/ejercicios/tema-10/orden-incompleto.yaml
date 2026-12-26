@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-orden
+enunciado:
+  es: ¿Qué falla en este texto?
+  en: What is wrong with this text?
+figura:
+  texto: 'Hay dos motivos para cambiar de proveedor. En primer lugar, los retrasos: tres en un año. Los
+    precios han subido un 20 %.'
+opciones:
+- texto:
+    es: Sobra la primera frase
+    en: The first sentence is unnecessary
+  porque:
+    es: Anuncia lo que viene.
+    en: It announces what is coming.
+- texto:
+    es: El segundo motivo no está señalado
+    en: The second reason is not signalled
+  correcta: true
+  porque:
+    es: A "en primer lugar" le falta "en segundo lugar".
+    en: '"En primer lugar" is missing its "en segundo lugar".'
+- texto:
+    es: Los motivos no tienen relación entre sí
+    en: The reasons are unrelated to each other
+  porque:
+    es: Los dos apoyan el cambio.
+    en: Both support the change.
+- texto:
+    es: Solo da un motivo de los dos
+    en: It gives only one reason of the two
+  porque:
+    es: Los precios son el segundo.
+    en: The prices are the second.
+pistas:
+- es: ¿Se ve dónde empieza el segundo?
+  en: Can you see where the second begins?
+explicacion:
+  es: 'Los [[conectores-de-orden|conectores de orden]] van en serie: o están todos o ninguno.'
+  en: '[[conectores-de-orden|Connectors of order]] come in a series: either they are all there or none
+    is.'

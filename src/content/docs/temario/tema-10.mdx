@@ -1,0 +1,139 @@
+---
+title: 'Tema 10. Conectores'
+description: 'Las palabras que dicen cómo se relacionan dos ideas: cuál elegir, dónde ponerla y cuándo sobra.'
+sidebar:
+  label: '10. Conectores'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Nuria tacha tres palabras del informe de Irene y escribe encima otras tres. Donde ponía "además", pone "en cambio". Donde ponía "sin embargo", "por eso". Donde ponía "por otro lado", nada. Las frases son las mismas, y
+ahora el informe dice otra cosa: lo que Irene quería decir desde el principio.
+
+## Qué es un conector
+
+<Explica concepto="conector">
+
+Un **conector** es una palabra o un grupo de palabras que dice **qué relación hay entre dos ideas**: *además, sin embargo, por eso, es decir*. Es una señal de tráfico para el lector: le avisa de que viene una suma, un
+giro o una consecuencia antes de que llegue.
+
+Las mismas dos frases cambian según la señal:
+
+<Texto texto={"La aplicación es nueva. Por eso, falla a veces.\nLa aplicación es nueva. Sin embargo, falla a veces."} />
+
+Con la primera, los fallos son normales. Con la segunda, son una sorpresa. Los hechos no han cambiado; lo que se da a entender, sí.
+
+</Explica>
+
+La tabla reúne los más útiles. No hace falta saberlos todos: con dos o tres de cada clase se escribe cualquier texto de trabajo.
+
+| Relación | Conectores |
+|---|---|
+| Sumar | además, también, asimismo, incluso |
+| Oponer | pero, sin embargo, no obstante, en cambio, aunque |
+| Causa | porque, ya que, puesto que, como |
+| Consecuencia | por eso, por tanto, así que, en consecuencia |
+| Ordenar | en primer lugar, después, por último |
+| Aclarar | es decir, o sea, en otras palabras |
+| Ejemplo | por ejemplo, en concreto |
+| Cerrar | en resumen, en definitiva |
+
+## Sumar y oponer
+
+<Explica concepto="conectores-de-suma">
+
+Los **conectores de suma** añaden una idea que va en la misma dirección que la anterior: *además*, *también*, *asimismo*. *Incluso* suma algo que sorprende o que va más lejos:
+
+<Texto texto={"La aplicación avisa por correo. Además, permite cancelar desde el móvil. Incluso propone otra sala."} />
+
+El fallo habitual es usar *además* para pegar cosas que no tienen que ver, solo porque van una detrás de otra.
+
+</Explica>
+
+<Explica concepto="conectores-de-oposicion">
+
+Los **conectores de oposición** avisan de un giro. No son iguales entre sí:
+
+- **Pero, sin embargo, no obstante**: lo que sigue va contra lo que se esperaba. *Es antiguo, pero funciona.* *Pero* une dentro de la frase; *sin embargo* y *no obstante* suelen abrir una nueva y son más formales.
+- **En cambio**: compara dos cosas distintas. *En el Puerto hay tres salas; en Montes, en cambio, hay una.*
+- **Aunque**: reconoce una dificultad que no impide lo principal. *Aunque es antiguo, funciona.*
+- **Sino**: corrige lo que se acaba de negar. *No es un fallo, sino un cambio de versión.*
+
+*Pero* y *aunque* reparten el peso de manera distinta. "Es caro, pero funciona" recomienda comprarlo; "Funciona, pero es caro", no. Lo que va **después de pero** es lo que cuenta.
+
+</Explica>
+
+## Causa y consecuencia
+
+<Explica concepto="conectores-de-causa-y-consecuencia">
+
+Son las dos caras de la misma relación. Los de **causa** (*porque, ya que, como*) presentan el motivo; los de **consecuencia** (*por eso, por tanto, así que*), el resultado:
+
+<Texto texto={"La sala está cerrada porque se ha roto el ascensor.\nSe ha roto el ascensor. Por eso, la sala está cerrada."} />
+
+Para saber si está bien elegido se pregunta "¿por qué?". Si la idea que sigue a *por tanto* no contesta "a consecuencia de lo anterior", el conector miente:
+
+<Texto titulo={"Antes"} texto={"La aplicación es bonita. Por tanto, es segura."} />
+
+*Como* con valor de causa va siempre delante: *Como se ha roto el ascensor, la sala está cerrada*.
+
+</Explica>
+
+## Ordenar y aclarar
+
+<Explica concepto="conectores-de-orden">
+
+Los **conectores de orden** numeran las partes: *en primer lugar… en segundo lugar… por último*. Funcionan por parejas o en serie, y obligan a cumplir lo que anuncian:
+
+- *Por un lado* pide un *por otro lado*.
+- *En primer lugar* pide al menos un *en segundo lugar*.
+
+Con dos partes breves no hacen falta. Y no se mezclan series: a *en primer lugar* no le sigue *b)*.
+
+</Explica>
+
+<Explica concepto="conectores-de-aclaracion">
+
+Dos conectores se confunden mucho:
+
+- **Es decir** dice **lo mismo de otra manera**. *Cierra a las 14.00, es decir, antes de comer.*
+- **Por ejemplo** pone **un caso** de lo anterior. *Hay tareas que se pueden hacer en casa; por ejemplo, revisar los avisos.*
+
+*En concreto* precisa lo que era general: *Fallaron dos salas; en concreto, la 2 y la 5*. Aquí no son ejemplos, porque están todas.
+
+*O sea* significa lo mismo que *es decir* y es correcto, pero suena a conversación.
+
+</Explica>
+
+## Elegir y no abusar
+
+<Explica concepto="conector-equivocado">
+
+Un **conector equivocado** es peor que ninguno, porque hace que el lector entienda una relación que no existe. Antes de ponerlo se dice en voz alta qué relación hay: ¿suma, giro, causa, consecuencia, ejemplo? Si no hay ninguna, el problema no es el conector:
+sobra una frase o falta otra en medio.
+
+</Explica>
+
+<Explica concepto="abuso-de-conectores">
+
+Tampoco hay que poner uno en cada frase. Cuando la relación **ya se ve**, sobra:
+
+<Texto titulo={"Antes"} texto={"En primer lugar, abrimos la sala. A continuación, repartimos los códigos. Asimismo, explicamos la prueba. Por otro lado, empezamos a las diez. Finalmente, recogimos."} />
+
+<Texto titulo={"Después"} texto={"Abrimos la sala, repartimos los códigos y explicamos la prueba. Empezamos a las diez."} />
+
+Una medida que funciona: uno para cada giro importante y ninguno para lo que el orden ya cuenta. Repetir tres veces *además* en un párrafo es señal de que hay una lista escondida.
+
+</Explica>
+
+Los conectores suelen llevar coma: *Sin embargo, la sala…* Cuándo se pone y cuándo no se ve en el tema 12.
+
+## Para practicar
+
+1. Elige una noticia y subraya sus conectores. ¿Qué relación marca cada uno?
+2. Escribe dos frases sobre tu ciudad y únelas con *pero*. Dales la vuelta: ¿qué cambia?
+3. Quita todos los conectores de un texto tuyo y devuelve solo los que eches de menos.
+4. Busca un *por tanto* en un texto de opinión y comprueba si de verdad es una consecuencia.
+5. Explica a alguien la diferencia entre *es decir* y *por ejemplo* con dos frases sobre comida.

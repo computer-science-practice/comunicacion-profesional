@@ -22,7 +22,7 @@ Explicación completa de cada tema de la asignatura.
 7. [Resumir](tema-7/)
 8. [Tono formal y objetivo](tema-8/)
 9. [Frases claras](tema-9/)
-10. Conectores
+10. [Conectores](tema-10/)
 11. Palabras precisas, términos y extranjerismos
 
 ## Corregirlo

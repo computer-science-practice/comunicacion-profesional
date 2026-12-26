@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- conector
+enunciado:
+  es: Une cada pareja de frases con un conector que diga su relación. No repitas ninguno.
+  en: Join each pair of sentences with a connector that states their relationship. Do not repeat any.
+partida: '1. El aviso llegó tarde. Nadie fue a la reunión.
+
+  2. La sala es pequeña. Tiene mucha luz.
+
+  3. Hay que traer un documento. Sirve el carné.
+
+  4. Los lunes abrimos por la mañana. Los martes abrimos por la tarde.'
+extension:
+  min: 35
+  max: 65
+criterios:
+- es: Cada pareja queda unida por un conector distinto.
+  en: Each pair is joined by a different connector.
+- es: 'La relación es la verdadera: consecuencia, oposición, ejemplo, comparación.'
+  en: 'The relationship is the true one: consequence, opposition, example, comparison.'
+- es: Las frases no pierden información.
+  en: The sentences lose no information.
+ejemplo: '1. El aviso llegó tarde. Por eso, nadie fue a la reunión.
+
+  2. La sala es pequeña, pero tiene mucha luz.
+
+  3. Hay que traer un documento; por ejemplo, el carné.
+
+  4. Los lunes abrimos por la mañana. Los martes, en cambio, abrimos por la tarde.'
+pistas:
+- es: 'Di primero la relación con una palabra: causa, giro, caso…'
+  en: 'First say the relationship in one word: cause, turn, case…'
+explicacion:
+  es: En la 2 también valdría "Aunque es pequeña, la sala tiene mucha luz". En la 1, "así que nadie fue".
+  en: In number 2, "Aunque es pequeña, la sala tiene mucha luz" would also do. In number 1, "así que nadie
+    fue".

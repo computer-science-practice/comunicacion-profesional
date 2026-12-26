@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-causa-y-consecuencia
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: La sala 2 se ha inundado. (…), la reunión será en la sala 5.
+opciones:
+- texto:
+    es: Por eso
+    en: Por eso
+  correcta: true
+  porque:
+    es: El cambio de sala es el resultado.
+    en: The change of room is the result.
+- texto:
+    es: En cambio
+    en: En cambio
+  porque:
+    es: No se comparan dos salas.
+    en: Two rooms are not being compared.
+- texto:
+    es: Incluso
+    en: Incluso
+  porque:
+    es: No se suma nada sorprendente.
+    en: Nothing surprising is being added.
+- texto:
+    es: Porque
+    en: Porque
+  porque:
+    es: Diría que se ha inundado a causa de la reunión.
+    en: It would say it flooded because of the meeting.
+pistas:
+- es: ¿Cuál es la causa y cuál el resultado?
+  en: Which is the cause and which the result?
+explicacion:
+  es: Primero va la causa y después, la [[conectores-de-causa-y-consecuencia|consecuencia]].
+  en: First comes the cause and then the [[conectores-de-causa-y-consecuencia|consequence]].

@@ -1,0 +1,10 @@
+nombre: { es: "Conectores de suma", en: "Connectors of addition" }
+tipo: definicion
+definicion:
+  es: "Añaden una idea que va en la misma dirección: además, también, asimismo. \"Incluso\" suma algo que sorprende."
+  en: "They add an idea going in the same direction: además, también, asimismo. \"Incluso\" adds something surprising."
+alias: { es: ["además", "también", "incluso", "asimismo"], en: ["addition"] }
+relacionados: [conector]
+errores:
+  - es: "Usar \"además\" para pegar cosas que no tienen que ver."
+    en: "Using \"además\" to stick together unrelated things."

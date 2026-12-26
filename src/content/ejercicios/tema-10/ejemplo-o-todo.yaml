@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conectores-de-aclaracion
+enunciado:
+  es: ¿Qué frase puede llevar a un error de interpretación?
+  en: Which sentence may lead to a misunderstanding?
+opciones:
+- texto:
+    es: Dos bibliotecas, la del Puerto y la de Montes, no abrirán el lunes.
+    en: Dos bibliotecas, la del Puerto y la de Montes, no abrirán el lunes.
+  porque:
+    es: No hay duda de cuáles son.
+    en: There is no doubt about which ones.
+- texto:
+    es: Dos bibliotecas, por ejemplo, la del Puerto y la de Montes, no abrirán el lunes.
+    en: Dos bibliotecas, por ejemplo, la del Puerto y la de Montes, no abrirán el lunes.
+  correcta: true
+  porque:
+    es: Si son justo esas dos, "por ejemplo" hace dudar.
+    en: If it is exactly those two, "por ejemplo" raises doubts.
+- texto:
+    es: Dos bibliotecas, en concreto la del Puerto y la de Montes, no abrirán el lunes.
+    en: Dos bibliotecas, en concreto la del Puerto y la de Montes, no abrirán el lunes.
+  porque:
+    es: No hay duda de cuáles son.
+    en: There is no doubt about which ones.
+- texto:
+    es: El lunes no abrirán ni la biblioteca del Puerto ni la de Montes.
+    en: El lunes no abrirán ni la biblioteca del Puerto ni la de Montes.
+  porque:
+    es: No hay duda de cuáles son.
+    en: There is no doubt about which ones.
+pistas:
+- es: ¿Puede quedar alguna otra cerrada?
+  en: Could any other be closed?
+explicacion:
+  es: Quien trabaja en otra biblioteca no sabría si tiene que ir. Ver [[conectores-de-aclaracion|aclaración
+    y ejemplo]].
+  en: Someone working at another library would not know whether to go in. See [[conectores-de-aclaracion|clarification
+    and example]].

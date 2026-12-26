@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- conectores-de-oposicion
+- conectores-de-suma
+enunciado:
+  es: Compara en un párrafo el correo y el teléfono para avisar a los usuarios. Usa "en cambio", "además"
+    y "aunque".
+  en: Compare email and phone for notifying users in a paragraph. Use "en cambio", "además" and "aunque".
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: '"En cambio" enfrenta las dos opciones.'
+  en: '"En cambio" sets the two options against each other.'
+- es: '"Además" suma algo que va en la misma dirección.'
+  en: '"Además" adds something going in the same direction.'
+- es: '"Aunque" reconoce una pega que no cambia la conclusión.'
+  en: '"Aunque" acknowledges a drawback that does not change the conclusion.'
+- es: El párrafo tiene una idea clara al principio o al final.
+  en: The paragraph has a clear idea at the beginning or the end.
+ejemplo: Para avisar a los usuarios, el correo es más práctico que el teléfono. Se envía a todos a la
+  vez y queda escrito. Además, cada persona lo lee cuando puede. El teléfono, en cambio, obliga a llamar
+  uno por uno y a insistir si nadie contesta. Aunque algunas personas no miran el correo a diario, basta
+  con avisar dos días antes.
+pistas:
+- es: Decide cuál recomiendas antes de empezar.
+  en: Decide which one you recommend before starting.
+explicacion:
+  es: Los tres conectores hacen un trabajo distinto. "Aunque" se adelanta a la [[contraargumento|objeción]]
+    y la resuelve.
+  en: The three connectors do different jobs. "Aunque" gets ahead of the [[contraargumento|objection]]
+    and settles it.

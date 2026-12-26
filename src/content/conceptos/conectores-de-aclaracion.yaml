@@ -1,0 +1,13 @@
+nombre: { es: "Conectores de aclaración y ejemplo", en: "Connectors of clarification and example" }
+tipo: definicion
+definicion:
+  es: "\"Es decir\" dice lo mismo de otra manera; \"por ejemplo\" pone un caso; \"en concreto\" precisa todos los que son."
+  en: "\"Es decir\" says the same in another way; \"por ejemplo\" gives one case; \"en concreto\" specifies all of them."
+ejemplo:
+  es: "\"Cierra a las 14.00, es decir, antes de comer\"."
+  en: "\"Cierra a las 14.00, es decir, antes de comer\"."
+alias: { es: ["es decir", "por ejemplo", "o sea", "en concreto"], en: ["that is", "for example", "namely"] }
+relacionados: [conector, definicion]
+errores:
+  - es: "Decir \"por ejemplo\" y dar la lista completa."
+    en: "Saying \"por ejemplo\" and giving the full list."

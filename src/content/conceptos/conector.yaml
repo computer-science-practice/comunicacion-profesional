@@ -1,0 +1,10 @@
+nombre: { es: "Conector", en: "Connector" }
+tipo: definicion
+definicion:
+  es: "Palabra o grupo de palabras que dice qué relación hay entre dos ideas."
+  en: "Word or group of words that says how two ideas are related."
+ejemplo:
+  es: "\"La aplicación es nueva. Por eso, falla a veces\" / \"Sin embargo, falla a veces\"."
+  en: "\"La aplicación es nueva. Por eso, falla a veces\" / \"Sin embargo, falla a veces\"."
+alias: { es: ["conectores", "marcadores del discurso", "nexos"], en: ["connectors", "linking words", "discourse markers"] }
+relacionados: [cohesion, conector-equivocado, abuso-de-conectores]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿Qué frase anima más a contratar a la empresa?
+  en: Which sentence most encourages hiring the company?
+opciones:
+- texto:
+    es: Aunque cumplen los plazos, son caros.
+    en: Aunque cumplen los plazos, son caros.
+  porque:
+    es: Lo principal es que son caros.
+    en: The main point is that they are expensive.
+- texto:
+    es: Son caros, pero cumplen los plazos.
+    en: Son caros, pero cumplen los plazos.
+  correcta: true
+  porque:
+    es: Termina en lo bueno.
+    en: It ends with the good part.
+- texto:
+    es: Son caros y cumplen los plazos.
+    en: Son caros y cumplen los plazos.
+  porque:
+    es: No da más peso a ninguna de las dos.
+    en: It gives neither more weight.
+- texto:
+    es: Cumplen los plazos, pero son caros.
+    en: Cumplen los plazos, pero son caros.
+  porque:
+    es: Termina en la pega.
+    en: It ends with the drawback.
+pistas:
+- es: Fíjate en lo último que oyes.
+  en: Notice the last thing you hear.
+explicacion:
+  es: Después de [[conectores-de-oposicion|"pero"]] va lo que pesa.
+  en: What weighs most comes after [[conectores-de-oposicion|"pero"]].

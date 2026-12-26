@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-oposicion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: El ordenador es de 2012. (…), funciona perfectamente.
+opciones:
+- texto:
+    es: Por eso
+    en: Por eso
+  porque:
+    es: No funciona bien por ser viejo.
+    en: It does not work well because it is old.
+- texto:
+    es: Además
+    en: Además
+  porque:
+    es: No van en la misma dirección.
+    en: They do not go in the same direction.
+- texto:
+    es: Sin embargo
+    en: Sin embargo
+  correcta: true
+  porque:
+    es: De un ordenador tan viejo se esperaría lo contrario.
+    en: From such an old computer you would expect the opposite.
+- texto:
+    es: Por ejemplo
+    en: Por ejemplo
+  porque:
+    es: Lo segundo no es un caso de lo primero.
+    en: The second is not a case of the first.
+pistas:
+- es: ¿Te sorprende la segunda frase después de la primera?
+  en: Does the second sentence surprise you after the first?
+explicacion:
+  es: 'Lo que sigue va contra lo esperado: es un conector de [[conectores-de-oposicion|oposición]].'
+  en: 'What follows goes against what is expected: it is a connector of [[conectores-de-oposicion|opposition]].'

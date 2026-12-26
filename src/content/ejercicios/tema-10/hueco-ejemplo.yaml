@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-aclaracion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: Algunas tareas no necesitan ordenador; (…), colocar los carteles.
+opciones:
+- texto:
+    es: en resumen
+    en: en resumen
+  porque:
+    es: No resume nada.
+    en: It does not sum anything up.
+- texto:
+    es: es decir
+    en: es decir
+  porque:
+    es: Colocar carteles no es lo mismo que "algunas tareas".
+    en: Putting up posters is not the same as "some tasks".
+- texto:
+    es: por ejemplo
+    en: por ejemplo
+  correcta: true
+  porque:
+    es: Colocar carteles es una de esas tareas.
+    en: Putting up posters is one of those tasks.
+- texto:
+    es: por tanto
+    en: por tanto
+  porque:
+    es: No es una consecuencia.
+    en: It is not a consequence.
+pistas:
+- es: Es una de varias.
+  en: It is one of several.
+explicacion:
+  es: '"Por ejemplo" anuncia un caso, no la lista entera.'
+  en: '"Por ejemplo" announces one case, not the whole list.'

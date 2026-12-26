@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-causa-y-consecuencia
+enunciado:
+  es: ¿Qué frase es equivalente a "Se aplazó la prueba porque faltaban dos personas"?
+  en: Which sentence is equivalent to "Se aplazó la prueba porque faltaban dos personas"?
+opciones:
+- texto:
+    es: Como faltaban dos personas, se aplazó la prueba.
+    en: Como faltaban dos personas, se aplazó la prueba.
+  correcta: true
+  porque:
+    es: La causa, delante.
+    en: The cause, first.
+- texto:
+    es: Se aplazó la prueba, por eso faltaban dos personas.
+    en: Se aplazó la prueba, por eso faltaban dos personas.
+  porque:
+    es: Cambia la causa por el efecto.
+    en: It swaps cause and effect.
+- texto:
+    es: Aunque faltaban dos personas, se aplazó la prueba.
+    en: Aunque faltaban dos personas, se aplazó la prueba.
+  porque:
+    es: Ya no es la causa.
+    en: It is no longer the cause.
+- texto:
+    es: Como se aplazó la prueba, faltaban dos personas.
+    en: Como se aplazó la prueba, faltaban dos personas.
+  porque:
+    es: Cambia la causa por el efecto.
+    en: It swaps cause and effect.
+pistas:
+- es: ¿Qué ocurrió primero?
+  en: What happened first?
+explicacion:
+  es: '"Como", con valor de [[conectores-de-causa-y-consecuencia|causa]], va siempre delante.'
+  en: '"Como", meaning [[conectores-de-causa-y-consecuencia|cause]], always goes first.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conectores-de-aclaracion
+enunciado:
+  es: ¿Qué conector encaja en el hueco?
+  en: Which connector fits the gap?
+figura:
+  texto: 'Solo dos bibliotecas abren los sábados: (…), la del Puerto y la de Montes.'
+opciones:
+- texto:
+    es: en concreto
+    en: en concreto
+  correcta: true
+  porque:
+    es: Dice exactamente cuáles son las dos.
+    en: It says exactly which two they are.
+- texto:
+    es: por eso
+    en: por eso
+  porque:
+    es: No es una consecuencia.
+    en: It is not a consequence.
+- texto:
+    es: sin embargo
+    en: sin embargo
+  porque:
+    es: No hay ningún giro.
+    en: There is no turn.
+- texto:
+    es: por ejemplo
+    en: por ejemplo
+  porque:
+    es: 'No son ejemplos: están las dos.'
+    en: 'They are not examples: both are there.'
+pistas:
+- es: ¿Falta alguna?
+  en: Is any missing?
+explicacion:
+  es: Si la lista está completa, no se dice "por ejemplo".
+  en: If the list is complete, you do not say "por ejemplo".

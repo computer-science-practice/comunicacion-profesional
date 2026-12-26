@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conector-equivocado
+enunciado:
+  es: Este párrafo tiene un conector en cada frase y parece muy ordenado. ¿Cuál está mal elegido?
+  en: This paragraph has a connector in every sentence and looks very orderly. Which one is wrongly chosen?
+figura:
+  texto: (1) En primer lugar, la sala es pequeña. (2) Además, no tiene ventanas. (3) No obstante, casi
+    nadie la reserva. (4) Por eso proponemos usarla de almacén.
+opciones:
+- texto:
+    es: 'El de la 4: la propuesta no sale de lo anterior'
+    en: 'The one in 4: the proposal does not follow from the above'
+  porque:
+    es: Sale de que nadie la use.
+    en: It follows from nobody using it.
+- texto:
+    es: 'El de la 1: solo hay un motivo'
+    en: 'The one in 1: there is only one reason'
+  porque:
+    es: Hay más de uno.
+    en: There is more than one.
+- texto:
+    es: 'El de la 3: que nadie la reserve es lo que cabía esperar'
+    en: 'The one in 3: nobody booking it is what you would expect'
+  correcta: true
+  porque:
+    es: Tendría que ser "por eso" o "en consecuencia".
+    en: It should be "por eso" or "en consecuencia".
+- texto:
+    es: 'El de la 2: no tener ventanas no se suma a ser pequeña'
+    en: 'The one in 2: having no windows does not add to being small'
+  porque:
+    es: Son dos defectos que se suman.
+    en: They are two faults that add up.
+pistas:
+- es: Tras "no obstante" esperas una sorpresa. ¿La hay?
+  en: After "no obstante" you expect a surprise. Is there one?
+explicacion:
+  es: Un conector formal no es una garantía. "No obstante" pide un giro, y aquí todo va en la misma dirección.
+  en: A formal connector is no guarantee. "No obstante" calls for a turn, and here everything goes in
+    the same direction.

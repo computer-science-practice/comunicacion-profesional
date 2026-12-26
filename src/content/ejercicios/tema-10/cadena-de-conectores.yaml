@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conectores-de-causa-y-consecuencia
+- conectores-de-oposicion
+enunciado:
+  es: ¿Qué serie de conectores completa el párrafo?
+  en: Which series of connectors completes the paragraph?
+figura:
+  texto: (1) la conexión de Montes es lenta, la aplicación tarda en abrirse. (2), los usuarios no se quejan.
+    (3) no vamos a cambiarla por ahora.
+opciones:
+- texto:
+    es: (1) Porque · (2) Sin embargo · (3) Es decir
+    en: (1) Porque · (2) Sin embargo · (3) Es decir
+  porque:
+    es: No cambiarla no es lo mismo que no quejarse.
+    en: Not replacing it is not the same as not complaining.
+- texto:
+    es: (1) Aunque · (2) Además · (3) Por eso
+    en: (1) Aunque · (2) Además · (3) Por eso
+  porque:
+    es: 'La lentitud no es una pega que se supera: es la causa.'
+    en: 'Being slow is not a drawback that is overcome: it is the cause.'
+- texto:
+    es: (1) Como · (2) Sin embargo · (3) Por eso
+    en: (1) Como · (2) Sin embargo · (3) Por eso
+  correcta: true
+  porque:
+    es: Causa, giro y consecuencia.
+    en: Cause, turn and consequence.
+- texto:
+    es: (1) Como · (2) Por tanto · (3) Sin embargo
+    en: (1) Como · (2) Por tanto · (3) Sin embargo
+  porque:
+    es: No quejarse no es consecuencia de que tarde.
+    en: Not complaining is not a consequence of its being slow.
+pistas:
+- es: Resuelve los huecos de uno en uno.
+  en: Solve the gaps one at a time.
+explicacion:
+  es: 'Tres relaciones distintas en tres frases: por eso aquí sí hacen falta los tres.'
+  en: 'Three different relationships in three sentences: that is why all three are needed here.'

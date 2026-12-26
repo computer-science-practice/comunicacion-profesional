@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-orden
+enunciado:
+  es: Un párrafo empieza por "Por un lado, la aplicación ahorra llamadas". ¿Qué espera el lector?
+  en: A paragraph starts with "Por un lado, la aplicación ahorra llamadas". What does the reader expect?
+opciones:
+- texto:
+    es: La misma idea con otras palabras
+    en: The same idea in other words
+  porque:
+    es: Eso lo anunciaría "es decir".
+    en: '"Es decir" would announce that.'
+- texto:
+    es: Un "por otro lado" con otro aspecto
+    en: A "por otro lado" with another aspect
+  correcta: true
+  porque:
+    es: Los dos van en pareja.
+    en: They go in pairs.
+- texto:
+    es: Una conclusión del párrafo
+    en: A conclusion to the paragraph
+  porque:
+    es: Eso lo anunciaría "en resumen".
+    en: '"En resumen" would announce that.'
+- texto:
+    es: Un ejemplo de llamada que se ahorra
+    en: An example of a call that is saved
+  porque:
+    es: Eso lo anunciaría "por ejemplo".
+    en: '"Por ejemplo" would announce that.'
+pistas:
+- es: ¿Cuántos lados hay?
+  en: How many sides are there?
+explicacion:
+  es: Los [[conectores-de-orden|conectores de orden]] hacen una promesa.
+  en: '[[conectores-de-orden|Connectors of order]] make a promise.'

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- abuso-de-conectores
+enunciado:
+  es: ¿Verdadero o falso? Un texto está mejor unido cuantos más conectores tiene.
+  en: True or false? The more connectors a text has, the better linked it is.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Y si la relación ya se ve?
+  en: What if the relationship can already be seen?
+explicacion:
+  es: El orden y las palabras que se retoman también unen. El [[abuso-de-conectores|abuso]] de conectores
+    cansa.
+  en: Order and repeated words also link. [[abuso-de-conectores|Overusing]] connectors is tiring.

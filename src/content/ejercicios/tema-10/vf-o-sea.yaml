@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conectores-de-aclaracion
+enunciado:
+  es: ¿Verdadero o falso? "O sea" es correcto, pero en un texto formal suele ir mejor "es decir".
+  en: True or false? "O sea" is correct, but in a formal text "es decir" is usually better.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es una cuestión de registro.
+  en: It is a matter of register.
+explicacion:
+  es: Las dos significan lo mismo. "O sea" suena a conversación.
+  en: Both mean the same. "O sea" sounds like conversation.
