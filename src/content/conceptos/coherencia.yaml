@@ -1,0 +1,7 @@
+nombre: { es: "Coherencia", en: "Coherence" }
+tipo: definicion
+definicion:
+  es: "Propiedad de un texto cuyas ideas forman un todo: hablan del mismo tema, están las que hacen falta, no se contradicen y siguen un orden que se entiende."
+  en: "Property of a text whose ideas form a whole: they are about the same subject, all the necessary ones are there, they do not contradict each other and they follow an order that makes sense."
+alias: { es: ["texto coherente", "orden de las ideas"], en: ["coherent text", "order of ideas"] }
+relacionados: [propiedades-del-texto, salto-logico, contradiccion]

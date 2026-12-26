@@ -1,0 +1,158 @@
+---
+title: 'Tema 2. Qué hace bueno un texto'
+description: 'Las tres cosas que distinguen un buen texto: que encaje en la situación, que diga algo ordenado y que sus frases estén unidas.'
+sidebar:
+  label: '2. Qué hace bueno un texto'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Irene pide a un compañero, Álvaro, que lea su primer informe. Álvaro le contesta: "No sé, no está mal, pero no me convence". No ayuda mucho. Para mejorar un
+texto hace falta saber **qué** falla, y para eso sirven tres preguntas:
+
+- ¿Encaja con quien lo va a leer y con la situación? Es la **adecuación**.
+- ¿Dice algo claro, completo y en orden? Es la **coherencia**.
+- ¿Se nota cómo se une cada frase con la anterior? Es la **cohesión**.
+
+Son las tres propiedades de un texto. Este tema enseña a reconocerlas, y el resto de la asignatura, a conseguirlas.
+
+## Un texto no es una lista de frases
+
+<Explica concepto="propiedades-del-texto">
+
+Lee esto:
+
+<Texto texto={"La biblioteca del Puerto abre a las nueve. Las salas tienen pizarra. Marta estudió Historia. El martes llovió."} />
+
+Cada frase es correcta, pero juntas no son un texto: no hablan de lo mismo ni van a ningún sitio. Un texto es una unidad que dice algo a alguien, y cumple
+tres condiciones, las **propiedades del texto**: adecuación, coherencia y cohesión.
+
+Conviene mirarlas en ese orden al revisar. No tiene sentido pulir cómo se unen dos frases si una de las dos sobra.
+
+</Explica>
+
+## Adecuación: que encaje
+
+<Explica concepto="adecuacion">
+
+Un texto tiene **adecuación** cuando encaja en la situación en la que se escribe: usa palabras que el lector entiende, el trato que corresponde, el canal y el
+género que tocan, y la extensión que el lector espera.
+
+Este mensaje se envió a la dirección de la red de bibliotecas, que no conocía a Irene:
+
+<Texto titulo={"Antes"} texto={"¡Buenas! Os paso el informe, que ya era hora, jeje. Está todo clarísimo. Cualquier cosa, me decís."} />
+
+No es incoherente ni le falta nada para entenderse. Falla el trato: es el de un mensaje entre amigos.
+
+<Texto titulo={"Después"} texto={"Buenos días:\n\nLes envío el informe de la prueba de marzo, que esperaban para el lunes. En la primera página están los resultados y, en el anexo, las respuestas de las personas que participaron.\n\nQuedo a su disposición para cualquier duda.\n\nUn saludo,\nIrene Lagos\nBrújula"} />
+
+</Explica>
+
+Un exceso de formalidad es el mismo error al revés. Escribir "Estimado señor Ruiz: Me dirijo a usted…" al compañero de la mesa de al lado tampoco es adecuado.
+
+## Coherencia: que diga algo, y en orden
+
+<Explica concepto="coherencia">
+
+Un texto tiene **coherencia** cuando sus ideas forman un todo: hablan del mismo tema, están las que hacen falta, no se contradicen y siguen un orden que se
+entiende. Se puede comprobar con cuatro preguntas:
+
+| Pregunta | Fallo si la respuesta es "no" |
+|---|---|
+| ¿Todo tiene que ver con el tema? | Ideas que sobran |
+| ¿Está todo lo que hace falta para entenderlo? | Saltos: falta un paso |
+| ¿Encajan unas ideas con otras? | Contradicciones |
+| ¿Se entiende por qué van en ese orden? | Desorden |
+
+</Explica>
+
+<Explica concepto="salto-logico">
+
+Un **salto lógico** es una conclusión a la que le falta un paso. Es el fallo de coherencia más difícil de ver en un texto propio, porque quien escribe tiene el
+paso en la cabeza:
+
+<Texto titulo={"Antes"} texto={"Las salas pequeñas se reservan mucho más que las grandes. Por tanto, hay que cambiar la pantalla de inicio."} />
+
+¿Qué tiene que ver una cosa con la otra? Falta decirlo:
+
+<Texto titulo={"Después"} texto={"Las salas pequeñas se reservan mucho más que las grandes, pero en la pantalla de inicio salen al final de la lista. Por tanto, conviene cambiar la pantalla de inicio para que aparezcan primero."} />
+
+</Explica>
+
+<Explica concepto="contradiccion">
+
+Una **contradicción** son dos ideas del mismo texto que no pueden ser verdad a la vez. Rara vez están juntas: suele haber una en la página 1 y otra en la página 4,
+porque el texto se escribió en días distintos o entre varias personas. En los textos de trabajo, casi siempre son cifras, fechas y nombres: "participaron doce personas" en la
+introducción y "las once personas" en los resultados. Al revisar, se comprueban los datos que salen más de una vez.
+
+</Explica>
+
+## Cohesión: que las frases se unan
+
+<Explica concepto="cohesion">
+
+Un texto tiene **cohesión** cuando se nota cómo se une cada frase con las demás. Este párrafo es coherente, pero no tiene cohesión:
+
+<Texto titulo={"Antes"} texto={"Hicimos la prueba el martes. Participaron tres personas. Las tres personas reservaron una sala. Una persona no encontró el botón de cancelar. El botón de cancelar está abajo. Cambiaremos el botón de cancelar de sitio."} />
+
+Aquí las ideas son las mismas, pero van unidas:
+
+<Texto titulo={"Después"} texto={"El martes hicimos la prueba con tres personas. Las tres consiguieron reservar una sala, pero una no encontró el botón de cancelar, porque está abajo del todo. Por eso vamos a cambiarlo de sitio."} />
+
+La cohesión se consigue de tres maneras: **retomando** lo ya nombrado sin repetirlo, usando **conectores** y con la **puntuación**. La primera se explica aquí; los conectores tienen su
+propio tema, el 10, y la puntuación, otros dos, el 12 y el 13.
+
+</Explica>
+
+### Retomar sin repetir
+
+<Explica concepto="referencia-en-el-texto">
+
+Cuando algo ya se ha nombrado, no hace falta repetirlo entero. Se retoma de varias formas:
+
+- **Con un pronombre:** Irene buscó *el botón* y no *lo* encontró.
+- **Con un posesivo o un demostrativo:** Marta y *su* equipo; *esta* decisión.
+- **Sin nada**, cuando el verbo ya lo dice: *Irene* llegó pronto y *preparó* la sala.
+- **Con otra palabra**: *la biblioteca del Puerto…*, *el centro…*
+- **Con una palabra que resume**: *Se cambió la fecha y se redujo el grupo.* ***Estos cambios*** *permitieron…*
+
+</Explica>
+
+<Explica concepto="ambiguedad-de-referencia">
+
+Retomar tiene un riesgo: que no se sepa **a qué se refiere** la palabra.
+
+<Texto titulo={"Antes"} texto={"Nuria habló con Marta de su propuesta y le pareció bien."} />
+
+¿La propuesta es de Nuria o de Marta? ¿A quién le pareció bien? Cuando hay dos candidatos, se repite el nombre: "Nuria explicó su propuesta a Marta, y a Marta le pareció
+bien". Repetir una palabra es un defecto pequeño; que no se sepa de quién se habla, uno grande.
+
+Por eso, en un texto técnico, los **términos no se cambian por sinónimos**. Si en una guía unas veces dice "reserva", otras "petición" y otras "solicitud", quien lee pensará que son tres cosas distintas.
+
+</Explica>
+
+## Cómo usar las tres preguntas
+
+<Explica concepto="diagnostico-de-un-texto">
+
+Ante un texto que "no convence", se busca el fallo de fuera adentro:
+
+1. **Adecuación.** ¿Es para este lector? ¿El trato, el canal y la longitud son los que tocan?
+2. **Coherencia.** ¿Sobra algo? ¿Falta un paso? ¿Se contradice? ¿El orden tiene un motivo?
+3. **Cohesión.** ¿Se entiende cómo se une cada frase con la anterior? ¿Se sabe a qué se refiere cada "este", "lo" y "su"?
+
+Con el nombre del fallo se sabe qué hacer. "No fluye" no dice nada; "falta un paso entre el segundo párrafo y el tercero" se arregla en un minuto.
+
+</Explica>
+
+El informe de Irene, por cierto, era coherente y estaba bien unido. Lo que no convencía a Álvaro era la adecuación: tenía doce páginas, y Nuria había pedido una.
+
+## Para practicar
+
+1. Busca un cartel o un aviso de tu barrio. ¿Encaja con quien lo va a leer?
+2. Escribe el paso que falta: "Casi nadie usa el buscador. Por eso hemos ampliado el horario de atención telefónica".
+3. Une estas frases en dos: "La sala se reservó. La sala estaba cerrada. Marta tenía la llave. Marta abrió la sala".
+4. En la frase "Álvaro avisó a Pablo de que su ordenador no funcionaba", ¿de quién es el ordenador? Escríbela de dos formas que no dejen duda.
+5. Coge un texto tuyo de hace meses y hazle las preguntas de la tabla de coherencia.

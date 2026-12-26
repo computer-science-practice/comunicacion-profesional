@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- adecuacion
+enunciado:
+  es: ¿Verdadero o falso? Cuanto más formal es un texto de trabajo, más adecuado es.
+  en: True or false? The more formal a text at work is, the more adequate it is.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en un mensaje al compañero de la mesa de al lado.
+  en: Think of a message to the colleague at the next desk.
+explicacion:
+  es: Adecuado es lo que encaja con el lector. Con alguien de confianza, un exceso de formalidad también
+    falla.
+  en: Adequate is what fits the reader. With someone you know well, too much formality also fails.

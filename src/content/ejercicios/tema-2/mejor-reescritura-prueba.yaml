@@ -1,0 +1,53 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cohesion
+- referencia-en-el-texto
+enunciado:
+  es: ¿Qué versión une mejor las ideas y conserva todos los datos?
+  en: Which version joins the ideas best and keeps all the facts?
+figura:
+  texto: Hicimos una encuesta. La encuesta la contestaron 40 personas. 30 personas quieren reservar desde
+    el móvil. El móvil todavía no funciona con la aplicación.
+opciones:
+- texto:
+    es: 40 personas contestaron la encuesta porque 30 quieren reservar desde el móvil, que todavía no
+      funciona.
+    en: 40 personas contestaron la encuesta porque 30 quieren reservar desde el móvil, que todavía no
+      funciona.
+  porque:
+    es: 'Inventa una causa: no contestaron por eso.'
+    en: 'It invents a cause: that is not why they answered.'
+- texto:
+    es: De las 40 personas que contestaron la encuesta, 30 quieren reservar desde el móvil, donde la aplicación
+      todavía no funciona.
+    en: De las 40 personas que contestaron la encuesta, 30 quieren reservar desde el móvil, donde la aplicación
+      todavía no funciona.
+  correcta: true
+  porque:
+    es: Están los cuatro datos y se ve cómo se relacionan.
+    en: All four facts are there and you can see how they are related.
+- texto:
+    es: La encuesta la contestaron 40 personas. Estas quieren reservar desde el móvil. Este todavía no
+      funciona.
+    en: La encuesta la contestaron 40 personas. Estas quieren reservar desde el móvil. Este todavía no
+      funciona.
+  porque:
+    es: Dice que lo quieren las 40, y parece que lo que no funciona es el móvil.
+    en: It says all 40 want it, and it looks as if it is the phone that does not work.
+- texto:
+    es: Hicimos una encuesta y 30 personas quieren reservar desde el móvil, pero la aplicación todavía
+      no funciona.
+    en: Hicimos una encuesta y 30 personas quieren reservar desde el móvil, pero la aplicación todavía
+      no funciona.
+  porque:
+    es: Falta cuántas contestaron, y parece que no funciona en ningún sitio.
+    en: How many answered is missing, and it looks as if it does not work anywhere.
+pistas:
+- es: Busca un dato que falte o que haya cambiado en cada versión.
+  en: Look for a fact that is missing or has changed in each version.
+explicacion:
+  es: 'Al unir frases hay que comprobar dos cosas: que no se pierda ningún dato y que la relación sea
+    la verdadera.'
+  en: 'When joining sentences two things must be checked: that no fact is lost and that the relationship
+    is the true one.'

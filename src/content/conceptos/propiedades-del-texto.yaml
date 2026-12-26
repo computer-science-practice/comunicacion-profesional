@@ -1,0 +1,9 @@
+nombre: { es: "Propiedades del texto", en: "Properties of a text" }
+tipo: definicion
+definicion:
+  es: "Las tres condiciones que hacen de unas frases un texto: adecuación, coherencia y cohesión."
+  en: "The three conditions that turn some sentences into a text: adequacy, coherence and cohesion."
+relacionados: [adecuacion, coherencia, cohesion, diagnostico-de-un-texto]
+errores:
+  - es: "Pulir cómo se unen dos frases cuando una de las dos sobra."
+    en: "Polishing how two sentences are joined when one of them is not needed."

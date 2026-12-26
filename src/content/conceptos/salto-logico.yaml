@@ -1,0 +1,13 @@
+nombre: { es: "Salto lógico", en: "Logical gap" }
+tipo: definicion
+definicion:
+  es: "Conclusión a la que le falta un paso: el lector no ve cómo se llega de una idea a la siguiente."
+  en: "A conclusion with a missing step: the reader does not see how one idea leads to the next."
+ejemplo:
+  es: "\"Las salas pequeñas se reservan más. Por tanto, hay que cambiar la pantalla de inicio\": falta decir que ahora salen al final."
+  en: "\"Las salas pequeñas se reservan más. Por tanto, hay que cambiar la pantalla de inicio\": it fails to say that they now come last."
+alias: { es: ["falta un paso", "laguna"], en: ["missing step", "non sequitur"] }
+relacionados: [coherencia, contexto-compartido]
+errores:
+  - es: "No verlo en un texto propio, porque el paso que falta está en la cabeza de quien escribe."
+    en: "Not seeing it in your own text, because the missing step is in the writer's head."

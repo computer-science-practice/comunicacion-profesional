@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagnostico-de-un-texto
+enunciado:
+  es: ¿Qué comentario ayuda más a mejorar un texto?
+  en: Which comment helps most to improve a text?
+opciones:
+- texto:
+    es: Le falta fluidez; yo intentaría que fuera más natural y que se leyera mejor.
+    en: Le falta fluidez; yo intentaría que fuera más natural y que se leyera mejor.
+  porque:
+    es: Es una impresión, no un fallo que se pueda buscar.
+    en: It is an impression, not a fault you can look for.
+- texto:
+    es: Yo lo habría escrito de otra manera, con más ejemplos y con otro orden.
+    en: Yo lo habría escrito de otra manera, con más ejemplos y con otro orden.
+  porque:
+    es: Habla de gustos, no de por qué falla.
+    en: It is about taste, not about why it fails.
+- texto:
+    es: El texto está bastante bien, pero hay algo que no me acaba de convencer del todo.
+    en: El texto está bastante bien, pero hay algo que no me acaba de convencer del todo.
+  porque:
+    es: No dice qué hay que cambiar.
+    en: It does not say what to change.
+- texto:
+    es: 'No se entiende cómo pasas de la encuesta a la decisión: falta decir qué contestaron.'
+    en: 'No se entiende cómo pasas de la encuesta a la decisión: falta decir qué contestaron.'
+  correcta: true
+  porque:
+    es: Dice dónde está el fallo y qué falta.
+    en: It says where the fault is and what is missing.
+pistas:
+- es: ¿Con cuál sabrías qué hacer en el minuto siguiente?
+  en: With which one would you know what to do in the next minute?
+explicacion:
+  es: Un buen comentario nombra el fallo y el sitio. Aquí, un [[salto-logico|salto lógico]] entre dos
+    partes.
+  en: A good comment names the fault and the place. Here, a [[salto-logico|logical gap]] between two parts.

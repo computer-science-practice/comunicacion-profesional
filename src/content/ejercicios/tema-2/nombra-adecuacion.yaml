@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- adecuacion
+enunciado:
+  es: ¿Qué propiedad falla en un mensaje que trata de "colega" a una clienta a la que no se conoce?
+  en: Which property fails in a message that calls a client you do not know "colega" (mate)?
+opciones:
+- texto:
+    es: La cohesión
+    en: Cohesion
+  porque:
+    es: Las frases pueden estar bien unidas.
+    en: The sentences may be well joined.
+- texto:
+    es: La adecuación
+    en: Adequacy
+  correcta: true
+  porque:
+    es: El trato no encaja con la persona que lee.
+    en: The way of addressing her does not fit the person reading.
+- texto:
+    es: La coherencia
+    en: Coherence
+  porque:
+    es: Las ideas pueden estar completas y en orden.
+    en: The ideas may be complete and in order.
+- texto:
+    es: 'Ninguna: es cuestión de gustos'
+    en: 'None: it is a matter of taste'
+  porque:
+    es: El trato afecta a cómo se recibe el texto.
+    en: The way of addressing people affects how the text is received.
+pistas:
+- es: ¿Falla lo que dice, cómo se une o a quién se dirige?
+  en: Is it what it says, how it is joined or who it is addressed to?
+explicacion:
+  es: 'El trato forma parte de la [[adecuacion|adecuación]]: tiene que ser el que corresponde a ese lector.'
+  en: 'The way of addressing people is part of [[adecuacion|adequacy]]: it has to be right for that reader.'

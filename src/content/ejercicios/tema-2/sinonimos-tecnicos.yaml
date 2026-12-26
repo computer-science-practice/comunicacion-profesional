@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ambiguedad-de-referencia
+enunciado:
+  es: Una guía llama "reserva", "solicitud" y "petición" a la misma cosa para no repetir. ¿Qué efecto
+    tiene?
+  en: A guide calls the same thing "reserva", "solicitud" and "petición" to avoid repetition. What effect
+    does it have?
+opciones:
+- texto:
+    es: El lector puede creer que son tres cosas distintas
+    en: The reader may believe they are three different things
+  correcta: true
+  porque:
+    es: En un texto técnico, otra palabra suele querer decir otra cosa.
+    en: In a technical text, another word usually means another thing.
+- texto:
+    es: El texto resulta más agradable y se entiende mejor
+    en: The text is more pleasant and easier to understand
+  porque:
+    es: En una guía importa que quede claro, no la variedad.
+    en: In a guide what matters is that it is clear, not variety.
+- texto:
+    es: El texto se vuelve más formal y más profesional
+    en: The text becomes more formal and more professional
+  porque:
+    es: Las tres palabras son igual de formales.
+    en: The three words are equally formal.
+- texto:
+    es: Ninguno, porque son palabras sinónimas en español
+    en: None, because they are synonyms in Spanish
+  porque:
+    es: Fuera de contexto se parecen; dentro de una guía confunden.
+    en: Out of context they are similar; in a guide they confuse.
+pistas:
+- es: Imagina que buscas en la guía cómo cancelar una "petición".
+  en: Imagine you are looking up how to cancel a "petición" in the guide.
+explicacion:
+  es: Los términos se repiten siempre igual. Repetir una palabra es mejor que [[ambiguedad-de-referencia|dejar
+    una duda]].
+  en: Terms are always repeated in the same form. Repeating a word is better than [[ambiguedad-de-referencia|leaving
+    a doubt]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- adecuacion
+enunciado:
+  es: La misma idea, para cuatro lectores. ¿Cuál es adecuada para un cartel en la puerta de la sala?
+  en: The same idea, for four readers. Which one is adequate for a sign on the door of the room?
+opciones:
+- texto:
+    es: Sala reservada hasta las 12.00.
+    en: Sala reservada hasta las 12.00.
+  correcta: true
+  porque:
+    es: Quien llega a la puerta necesita saber solo eso, y de un vistazo.
+    en: Someone arriving at the door needs to know only that, and at a glance.
+- texto:
+    es: Se informa a las personas usuarias de que la presente sala se encuentra ocupada hasta las 12.00.
+    en: Se informa a las personas usuarias de que la presente sala se encuentra ocupada hasta las 12.00.
+  porque:
+    es: Es un tono de documento oficial, demasiado largo para una puerta.
+    en: It is the tone of an official document, too long for a door.
+- texto:
+    es: Estamos dentro, colega, hasta las 12.00 no salimos.
+    en: Estamos dentro, colega, hasta las 12.00 no salimos.
+  porque:
+    es: Es un mensaje para un amigo.
+    en: It is a message for a friend.
+- texto:
+    es: La reserva 3421 finaliza a las 12.00 y libera el recurso.
+    en: La reserva 3421 finaliza a las 12.00 y libera el recurso.
+  porque:
+    es: Lo entiende quien trabaja en la aplicación.
+    en: It is understood by those who work on the application.
+pistas:
+- es: Piensa cuánto tiempo mira alguien un cartel.
+  en: Think about how long someone looks at a sign.
+explicacion:
+  es: La [[adecuacion|adecuación]] incluye el trato, las palabras y también la extensión.
+  en: '[[adecuacion|Adequacy]] includes the way of addressing people, the words and also the length.'

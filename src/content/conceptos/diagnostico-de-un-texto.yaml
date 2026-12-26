@@ -1,0 +1,9 @@
+nombre: { es: "Encontrar qué falla en un texto", en: "Finding what is wrong with a text" }
+tipo: metodo
+definicion:
+  es: "Se mira de fuera adentro: primero si es para ese lector (adecuación), después si las ideas están completas y en orden (coherencia) y al final si las frases se unen (cohesión)."
+  en: "Look from the outside in: first whether it is for that reader (adequacy), then whether the ideas are complete and in order (coherence) and finally whether the sentences are joined (cohesion)."
+relacionados: [propiedades-del-texto, adecuacion, coherencia, cohesion]
+errores:
+  - es: "Decir \"no fluye\" sin buscar qué falla: así no se puede arreglar."
+    en: "Saying \"it doesn't flow\" without looking for what is wrong: that way it cannot be fixed."

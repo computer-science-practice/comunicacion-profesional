@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- adecuacion
+- coherencia
+- cohesion
+enunciado:
+  es: 'Nuria te pide un párrafo para la dirección de la red de bibliotecas, que no conoce los detalles
+    técnicos: qué se probó, qué resultado dio y qué se propone. Los datos: 12 de marzo; biblioteca del
+    Puerto; tres personas; tarea: reservar una sala; dos lo hicieron en menos de un minuto; la tercera
+    tardó cinco, porque buscaba la sala por su nombre y la lista está por números; propuesta: mostrar
+    el nombre de cada sala.'
+  en: 'Nuria asks you for a paragraph for the management of the library network, who do not know the technical
+    details: what was tested, what the result was and what is proposed. The facts: 12 March; the Puerto
+    library; three people; task: booking a room; two did it in under a minute; the third took five, because
+    they were looking for the room by name and the list is by number; proposal: showing the name of each
+    room.'
+extension:
+  min: 60
+  max: 110
+criterios:
+- es: Se entiende sin conocer el proyecto.
+  en: It can be understood without knowing the project.
+- es: 'La propuesta sale de los resultados: se ve por qué se hace.'
+  en: 'The proposal follows from the results: you can see why it is made.'
+- es: Los números cuadran entre sí.
+  en: The numbers match each other.
+- es: Las frases se unen y no hay referencias dudosas.
+  en: The sentences are joined and there are no doubtful references.
+- es: El trato y las palabras son los de un informe para la dirección.
+  en: The way of addressing them and the words are those of a report for the management.
+ejemplo: El 12 de marzo probamos la aplicación de reservas en la biblioteca del Puerto. Pedimos a tres
+  personas que reservaran una sala. Dos de ellas lo hicieron en menos de un minuto. La tercera tardó cinco,
+  porque buscaba la sala por su nombre y la aplicación solo muestra los números. Como es probable que
+  a otras personas les ocurra lo mismo, proponemos que la lista muestre también el nombre de cada sala.
+pistas:
+- es: La propuesta tiene que parecer la consecuencia natural de lo que pasó.
+  en: The proposal has to look like the natural consequence of what happened.
+explicacion:
+  es: 'El párrafo va de lo que se hizo a lo que se encontró y a lo que se propone. El motivo de los cinco
+    minutos es el paso que une el resultado con la propuesta: sin él habría un [[salto-logico|salto lógico]].'
+  en: 'The paragraph goes from what was done to what was found and to what is proposed. The reason for
+    the five minutes is the step that joins the result to the proposal: without it there would be a [[salto-logico|logical
+    gap]].'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- salto-logico
+- coherencia
+enunciado:
+  es: ¿Qué conclusión se puede sacar de estos datos sin dar un salto?
+  en: Which conclusion can be drawn from these facts without a gap?
+figura:
+  texto: En marzo se hicieron 400 reservas con la aplicación y 100 por teléfono. En abril, 450 con la
+    aplicación y 50 por teléfono.
+opciones:
+- texto:
+    es: En abril se reservó menos por teléfono que en marzo.
+    en: En abril se reservó menos por teléfono que en marzo.
+  correcta: true
+  porque:
+    es: 'Lo dicen los datos: 50 frente a 100.'
+    en: 'The facts say so: 50 against 100.'
+- texto:
+    es: En abril los usuarios están más contentos con la aplicación.
+    en: En abril los usuarios están más contentos con la aplicación.
+  porque:
+    es: Usarla más no dice si están contentos.
+    en: Using it more does not say whether they are happy.
+- texto:
+    es: En mayo ya nadie reservará por teléfono.
+    en: En mayo ya nadie reservará por teléfono.
+  porque:
+    es: Es una predicción que los datos no aseguran.
+    en: It is a prediction the facts do not guarantee.
+- texto:
+    es: En abril vino más gente a la biblioteca que en marzo.
+    en: En abril vino más gente a la biblioteca que en marzo.
+  porque:
+    es: El total es el mismo, 500, y son reservas, no personas.
+    en: The total is the same, 500, and they are bookings, not people.
+pistas:
+- es: Quédate con lo que se puede comprobar en los números.
+  en: Stick to what can be checked in the numbers.
+explicacion:
+  es: Las otras pueden ser verdad, pero necesitan un paso que no está en el texto.
+  en: The others may be true, but they need a step that is not in the text.

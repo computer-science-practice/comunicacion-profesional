@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- coherencia
+enunciado:
+  es: ¿Qué frase rompe la coherencia de este párrafo?
+  en: Which sentence breaks the coherence of this paragraph?
+figura:
+  texto: (1) La aplicación guarda las reservas durante un año. (2) Pasado ese tiempo, las borra. (3) La
+    biblioteca abrió en 1987. (4) Quien necesite conservar las suyas puede descargarlas antes.
+opciones:
+- texto:
+    es: La 4
+    en: Sentence 4
+  porque:
+    es: Dice qué hacer con lo que se va a borrar.
+    en: It says what to do about what will be deleted.
+- texto:
+    es: La 2
+    en: Sentence 2
+  porque:
+    es: 'Continúa la 1: qué pasa después del año.'
+    en: 'It continues sentence 1: what happens after the year.'
+- texto:
+    es: La 1
+    en: Sentence 1
+  porque:
+    es: Presenta el tema del párrafo.
+    en: It introduces the subject of the paragraph.
+- texto:
+    es: La 3
+    en: Sentence 3
+  correcta: true
+  porque:
+    es: No tiene que ver con cuánto se guardan las reservas.
+    en: It has nothing to do with how long bookings are kept.
+pistas:
+- es: ¿De qué trata el párrafo? Busca la que no responde a eso.
+  en: What is the paragraph about? Look for the one that does not answer that.
+explicacion:
+  es: Todo lo demás habla de cuánto duran las reservas guardadas. La fecha de apertura es verdad, pero
+    aquí no pinta nada.
+  en: Everything else is about how long the stored bookings last. The opening date is true, but it does
+    not belong here.

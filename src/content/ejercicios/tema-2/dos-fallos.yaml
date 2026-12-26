@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagnostico-de-un-texto
+- coherencia
+enunciado:
+  es: Este aviso para los usuarios tiene un fallo que impide seguirlo. ¿Cuál?
+  en: This notice for the users has a fault that makes it impossible to follow. Which one?
+figura:
+  texto: Para reservar una sala, entra en la aplicación y elige el día. Después, confirma la reserva con
+    el código que recibirás por correo. El código caduca a los diez minutos. Si no lo has recibido, revisa
+    que el correo que diste al registrarte sea correcto.
+opciones:
+- texto:
+    es: 'Se contradice: el código caduca y no caduca'
+    en: 'It contradicts itself: the code expires and does not expire'
+  porque:
+    es: Solo dice que caduca a los diez minutos.
+    en: It only says it expires after ten minutes.
+- texto:
+    es: Falta decir para qué sirven las salas
+    en: It fails to say what the rooms are for
+  porque:
+    es: Quien quiere reservar ya lo sabe.
+    en: Whoever wants to book already knows.
+- texto:
+    es: 'Falta un paso: en ningún momento se elige la sala'
+    en: 'A step is missing: the room is never chosen'
+  correcta: true
+  porque:
+    es: Se pasa del día a la confirmación.
+    en: It goes from the day to the confirmation.
+- texto:
+    es: El trato de tú no es adecuado para un aviso
+    en: Using "tú" is not adequate for a notice
+  porque:
+    es: Es habitual en una aplicación, y no impide seguirlo.
+    en: It is common in an application, and does not prevent anyone from following it.
+pistas:
+- es: Sigue los pasos uno a uno, sin añadir nada de tu parte.
+  en: Follow the steps one by one, without adding anything yourself.
+explicacion:
+  es: Quien lo escribió conoce tan bien la aplicación que no notó el [[salto-logico|salto]]. Por eso conviene
+    que las instrucciones las pruebe otra persona.
+  en: Whoever wrote it knows the application so well that they did not notice the [[salto-logico|gap]].
+    That is why instructions should be tried out by someone else.

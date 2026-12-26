@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- salto-logico
+enunciado:
+  es: ¿Qué frase completa el paso que falta?
+  en: Which sentence fills in the missing step?
+figura:
+  texto: Muchas personas reservan una sala y no van. (…) Por eso proponemos enviar un aviso el día anterior.
+opciones:
+- texto:
+    es: El mes pasado hubo más reservas que el anterior.
+    en: El mes pasado hubo más reservas que el anterior.
+  porque:
+    es: No explica por qué no van.
+    en: It does not explain why they do not turn up.
+- texto:
+    es: Las salas se pueden reservar con un mes de antelación.
+    en: Las salas se pueden reservar con un mes de antelación.
+  porque:
+    es: Es un dato que no lleva al aviso.
+    en: It is a fact that does not lead to the notice.
+- texto:
+    es: Casi todas dicen que se les había olvidado.
+    en: Casi todas dicen que se les había olvidado.
+  correcta: true
+  porque:
+    es: Explica por qué un aviso arreglaría el problema.
+    en: It explains why a notice would solve the problem.
+- texto:
+    es: La aplicación ya envía otros mensajes a los usuarios.
+    en: La aplicación ya envía otros mensajes a los usuarios.
+  porque:
+    es: Dice que se puede hacer, no por qué serviría.
+    en: It says it can be done, not why it would help.
+pistas:
+- es: ¿Qué tiene que ser verdad para que un aviso sirva de algo?
+  en: What has to be true for a notice to be of any use?
+explicacion:
+  es: 'Sin ese paso hay un [[salto-logico|salto lógico]]: un aviso solo ayuda si la gente no va porque
+    se le olvida.'
+  en: 'Without that step there is a [[salto-logico|logical gap]]: a notice only helps if people do not
+    turn up because they forget.'

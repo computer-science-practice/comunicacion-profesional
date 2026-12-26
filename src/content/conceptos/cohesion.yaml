@@ -1,0 +1,10 @@
+nombre: { es: "Cohesión", en: "Cohesion" }
+tipo: definicion
+definicion:
+  es: "Propiedad de un texto en el que se nota cómo se une cada frase con las demás: retomando lo nombrado, con conectores y con la puntuación."
+  en: "Property of a text in which you can see how each sentence is joined to the others: by referring back to what was named, with connectors and with punctuation."
+alias: { es: ["unir frases", "fluidez"], en: ["joining sentences", "flow"] }
+relacionados: [propiedades-del-texto, referencia-en-el-texto]
+errores:
+  - es: "Confundirla con la coherencia: un texto puede estar bien unido y decir cosas que se contradicen."
+    en: "Confusing it with coherence: a text can be well joined and say things that contradict each other."

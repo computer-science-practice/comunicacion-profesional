@@ -1,0 +1,45 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- coherencia
+- cohesion
+enunciado:
+  es: Con estas notas sueltas, escribe un párrafo que cuente qué pasó, por qué y qué se ha hecho. Quita
+    la nota que no tenga que ver.
+  en: With these loose notes, write a paragraph telling what happened, why and what has been done. Leave
+    out the note that is not relevant.
+partida: '- ahora la aplicación guarda la hora de cada biblioteca
+
+  - el lunes 9 dos grupos se encontraron en la misma sala
+
+  - Pablo ha empezado esta semana en Brújula
+
+  - los dos tenían la reserva confirmada
+
+  - el reloj de una de las bibliotecas iba una hora atrasado
+
+  - lo hemos probado y ya no se repite'
+extension:
+  min: 40
+  max: 80
+criterios:
+- es: 'El orden es: qué pasó, por qué y qué se ha hecho.'
+  en: 'The order is: what happened, why and what has been done.'
+- es: No está la nota que no tiene que ver.
+  en: The irrelevant note is not there.
+- es: Las frases se unen entre sí; no es una lista.
+  en: The sentences are joined to each other; it is not a list.
+- es: Se entiende sin haber visto las notas.
+  en: It can be understood without having seen the notes.
+ejemplo: El lunes 9, dos grupos se encontraron en la misma sala, los dos con la reserva confirmada. El
+  motivo fue que el reloj de una de las bibliotecas iba una hora atrasado. Para que no vuelva a ocurrir,
+  la aplicación guarda ahora la hora de cada biblioteca. Lo hemos probado y el problema ya no se repite.
+pistas:
+- es: Numera las notas antes de escribir.
+  en: Number the notes before writing.
+explicacion:
+  es: 'Pablo no pinta nada en esta historia. Las demás notas se han ordenado en problema, causa y solución,
+    y cada frase se apoya en la anterior: "el motivo", "para que no vuelva a ocurrir", "lo hemos probado".'
+  en: 'Pablo has nothing to do with this story. The other notes have been arranged as problem, cause and
+    solution, and each sentence leans on the one before: "el motivo", "para que no vuelva a ocurrir",
+    "lo hemos probado".'

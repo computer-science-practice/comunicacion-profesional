@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coherencia
+- contradiccion
+enunciado:
+  es: Un informe dice en la primera página que participaron doce personas y en la tercera habla de "las
+    once personas". ¿Qué propiedad falla?
+  en: A report says on the first page that twelve people took part and on the third it talks about "the
+    eleven people". Which property fails?
+opciones:
+- texto:
+    es: La ortografía
+    en: Spelling
+  porque:
+    es: No hay ninguna palabra mal escrita.
+    en: No word is misspelt.
+- texto:
+    es: La coherencia
+    en: Coherence
+  correcta: true
+  porque:
+    es: Dos datos que no pueden ser verdad a la vez son una contradicción.
+    en: Two facts that cannot both be true are a contradiction.
+- texto:
+    es: La cohesión
+    en: Cohesion
+  porque:
+    es: Las frases pueden unirse bien y contradecirse.
+    en: Sentences can be well joined and contradict each other.
+- texto:
+    es: La adecuación
+    en: Adequacy
+  porque:
+    es: Es un error para cualquier lector, no solo para uno.
+    en: It is a mistake for any reader, not just for one.
+pistas:
+- es: Piensa en las ideas, no en las palabras.
+  en: Think about the ideas, not the words.
+explicacion:
+  es: Es una [[contradiccion|contradicción]]. Se evita comprobando los datos que salen más de una vez.
+  en: It is a [[contradiccion|contradiction]]. It is avoided by checking the facts that appear more than
+    once.

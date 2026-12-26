@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagnostico-de-un-texto
+enunciado:
+  es: Un texto "no convence". ¿Qué se mira primero?
+  en: A text "is not convincing". What do you look at first?
+opciones:
+- texto:
+    es: Si es adecuado para quien lo va a leer
+    en: Whether it is adequate for whoever will read it
+  correcta: true
+  porque:
+    es: Si no es para ese lector, lo demás habrá que rehacerlo.
+    en: If it is not for that reader, the rest will have to be redone.
+- texto:
+    es: Si se repite alguna palabra en un párrafo
+    en: Whether any word is repeated in a paragraph
+  porque:
+    es: Es un detalle de cohesión, para el final.
+    en: It is a detail of cohesion, for the end.
+- texto:
+    es: Si hay alguna coma mal puesta
+    en: Whether any comma is wrong
+  porque:
+    es: Corregir comas en un texto que va a cambiar es perder el tiempo.
+    en: Correcting commas in a text that is going to change is a waste of time.
+- texto:
+    es: Si las frases están bien unidas entre sí
+    en: Whether the sentences are well joined to each other
+  porque:
+    es: 'Es lo último: puede que alguna frase sobre.'
+    en: 'That is the last thing: some sentences may not be needed.'
+pistas:
+- es: De fuera adentro.
+  en: From the outside in.
+explicacion:
+  es: 'El orden es adecuación, coherencia y cohesión: de lo que obliga a rehacer más a lo que obliga a
+    rehacer menos.'
+  en: 'The order is adequacy, coherence and cohesion: from what forces you to redo most to what forces
+    you to redo least.'

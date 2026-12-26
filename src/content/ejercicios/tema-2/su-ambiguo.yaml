@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ambiguedad-de-referencia
+enunciado:
+  es: ¿Qué versión deja claro que el ordenador es de Marta?
+  en: Which version makes clear that the computer is Marta's?
+figura:
+  texto: Irene avisó a Marta de que su ordenador no arrancaba.
+opciones:
+- texto:
+    es: Irene avisó a Marta de que este ordenador no arrancaba.
+    en: Irene avisó a Marta de que este ordenador no arrancaba.
+  porque:
+    es: Ahora no se sabe de quién es.
+    en: Now we do not know whose it is.
+- texto:
+    es: Irene avisó a Marta de que el ordenador de Marta no arrancaba.
+    en: Irene avisó a Marta de que el ordenador de Marta no arrancaba.
+  correcta: true
+  porque:
+    es: Repite el nombre y no deja dudas.
+    en: It repeats the name and leaves no doubt.
+- texto:
+    es: Marta fue avisada por Irene de que su ordenador no arrancaba.
+    en: Marta fue avisada por Irene de que su ordenador no arrancaba.
+  porque:
+    es: Cambia el orden, pero la duda sigue.
+    en: It changes the order, but the doubt remains.
+- texto:
+    es: Irene le avisó a Marta de que su ordenador no arrancaba.
+    en: Irene le avisó a Marta de que su ordenador no arrancaba.
+  porque:
+    es: '"Su" sigue pudiendo ser de cualquiera de las dos.'
+    en: '"Su" can still be either of them.'
+pistas:
+- es: '"Su" vale para las dos: busca la que no lo usa y dice de quién es.'
+  en: '"Su" works for both: look for the one that avoids it and says whose it is.'
+explicacion:
+  es: Cuando hay dos candidatos, se repite el nombre. Suena algo pesado, pero se entiende.
+  en: When there are two candidates, the name is repeated. It sounds a little heavy, but it is clear.

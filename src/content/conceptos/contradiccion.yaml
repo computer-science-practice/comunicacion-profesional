@@ -1,0 +1,10 @@
+nombre: { es: "Contradicción", en: "Contradiction" }
+tipo: definicion
+definicion:
+  es: "Dos ideas de un mismo texto que no pueden ser verdad a la vez. En los textos de trabajo suelen ser cifras, fechas o nombres."
+  en: "Two ideas in the same text that cannot both be true. In texts at work they are usually figures, dates or names."
+ejemplo:
+  es: "\"Participaron doce personas\" en la introducción y \"las once personas\" en los resultados."
+  en: "\"Participaron doce personas\" in the introduction and \"las once personas\" in the results."
+alias: { es: ["incoherencia", "datos que no cuadran"], en: ["inconsistency", "figures that do not match"] }
+relacionados: [coherencia]

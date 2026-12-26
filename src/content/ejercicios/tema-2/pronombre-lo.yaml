@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- referencia-en-el-texto
+enunciado:
+  es: ¿A qué se refiere "lo" en esta frase?
+  en: What does "lo" refer to in this sentence?
+figura:
+  texto: Álvaro terminó el informe por la tarde y lo envió a Nuria.
+opciones:
+- texto:
+    es: Nuria
+    en: Nuria
+  porque:
+    es: Nuria es quien lo recibe.
+    en: Nuria is the one who receives it.
+- texto:
+    es: Álvaro
+    en: Álvaro
+  porque:
+    es: Álvaro es quien envía.
+    en: Álvaro is the one who sends.
+- texto:
+    es: la tarde
+    en: la tarde
+  porque:
+    es: Es cuándo pasó, y además sería "la".
+    en: That is when it happened, and it would be "la" anyway.
+- texto:
+    es: el informe
+    en: el informe
+  correcta: true
+  porque:
+    es: Es lo que se terminó y lo que se envió.
+    en: It is what was finished and what was sent.
+pistas:
+- es: Cambia "lo" por cada opción y mira cuál tiene sentido.
+  en: Replace "lo" with each option and see which one makes sense.
+explicacion:
+  es: El pronombre [[referencia-en-el-texto|retoma]] "el informe" sin repetirlo.
+  en: The pronoun [[referencia-en-el-texto|refers back]] to "el informe" without repeating it.

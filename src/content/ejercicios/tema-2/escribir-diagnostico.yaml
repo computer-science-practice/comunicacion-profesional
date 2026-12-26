@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- diagnostico-de-un-texto
+enunciado:
+  es: 'Un compañero te pasa este texto, que va a ir en el cartel de la entrada de la biblioteca. Escribe
+    un comentario para ayudarle a mejorarlo: di qué falla, con el nombre de la propiedad, y dónde. No
+    lo reescribas.'
+  en: 'A colleague sends you this text, which will go on the sign at the entrance to the library. Write
+    a comment to help them improve it: say what is wrong, naming the property, and where. Do not rewrite
+    it.'
+partida: Se comunica a los usuarios que el módulo de reservas ha sido desplegado. Las salas se pueden
+  reservar hasta dos horas. Estas se hacen desde la aplicación. Si necesitas tres horas, elígelas al reservar.
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: Señala que las palabras o el tono no encajan con quien lee un cartel.
+  en: It points out that the words or the tone do not fit someone reading a sign.
+- es: Señala la contradicción entre las dos y las tres horas.
+  en: It points out the contradiction between two and three hours.
+- es: Señala que no se sabe a qué se refiere "estas".
+  en: It points out that it is not clear what "estas" refers to.
+- es: Cada fallo lleva la frase o la palabra donde está.
+  en: Each fault comes with the sentence or word where it is.
+- es: El tono es respetuoso y útil.
+  en: The tone is respectful and helpful.
+ejemplo: 'La información importante está, pero yo cambiaría tres cosas.
+
+
+  Adecuación: "el módulo de reservas ha sido desplegado" no lo entiende quien entra en la biblioteca.
+  Bastaría con decir que ya se puede reservar con la aplicación. Además, el cartel empieza hablando de
+  "los usuarios" y termina tratando de tú.
+
+
+  Coherencia: la segunda frase dice que el máximo son dos horas y la última ofrece tres. Hay que aclarar
+  cuál es la norma.
+
+
+  Cohesión: en "Estas se hacen desde la aplicación", "estas" parece referirse a las salas, y supongo que
+  son las reservas.'
+pistas:
+- es: Haz las tres preguntas, en orden, y apunta la frase en la que te paras.
+  en: Ask the three questions, in order, and note the sentence where you stop.
+explicacion:
+  es: El comentario va de fuera adentro, y cada fallo tiene su nombre y su sitio. Quien lo recibe puede
+    arreglar el texto sin volver a preguntar.
+  en: The comment goes from the outside in, and each fault has its name and its place. Whoever receives
+    it can fix the text without asking again.

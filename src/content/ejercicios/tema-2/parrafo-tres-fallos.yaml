@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagnostico-de-un-texto
+- cohesion
+enunciado:
+  es: 'Nuria devuelve este párrafo con una nota: "Falla la cohesión". ¿A qué se refiere?'
+  en: 'Nuria returns this paragraph with a note: "Cohesion fails". What does she mean?'
+figura:
+  texto: Marta enseñó la sala a Irene y le gustó. Ella la usará el martes. La mesa y la pizarra son nuevas.
+    Esta se rompió el año pasado.
+opciones:
+- texto:
+    es: El tono es demasiado informal para un informe
+    en: The tone is too informal for a report
+  porque:
+    es: Eso sería adecuación, y el tono es neutro.
+    en: That would be adequacy, and the tone is neutral.
+- texto:
+    es: Las frases hablan de temas que no tienen relación
+    en: The sentences are about unrelated subjects
+  porque:
+    es: Todas hablan de la sala y de lo que hay en ella.
+    en: They are all about the room and what is in it.
+- texto:
+    es: No se sabe a quién o a qué se refieren "le", "ella" y "esta"
+    en: It is not clear who or what "le", "ella" and "esta" refer to
+  correcta: true
+  porque:
+    es: Cada una tiene varios candidatos.
+    en: Each has several candidates.
+- texto:
+    es: Hay demasiadas frases cortas en tan poco espacio
+    en: There are too many short sentences in so little space
+  porque:
+    es: Las frases cortas no son un fallo de cohesión.
+    en: Short sentences are not a fault of cohesion.
+pistas:
+- es: Pregunta "¿quién?" o "¿qué?" a cada palabra que retoma algo.
+  en: Ask "who?" or "what?" of each word that refers back.
+explicacion:
+  es: Hay tres [[ambiguedad-de-referencia|referencias ambiguas]] en cuatro frases. Se arregla nombrando
+    a Marta, a Irene y la pizarra.
+  en: There are three [[ambiguedad-de-referencia|ambiguous references]] in four sentences. It is fixed
+    by naming Marta, Irene and the whiteboard.

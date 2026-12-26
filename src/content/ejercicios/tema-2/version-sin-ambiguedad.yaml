@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ambiguedad-de-referencia
+- referencia-en-el-texto
+enunciado:
+  es: ¿Qué versión dice sin dudas que fue Pablo quien se equivocó?
+  en: Which version says without any doubt that it was Pablo who made the mistake?
+opciones:
+- texto:
+    es: Álvaro comentó a Pablo su error.
+    en: Álvaro comentó a Pablo su error.
+  porque:
+    es: '"Su" vale para los dos.'
+    en: '"Su" works for both.'
+- texto:
+    es: Álvaro comentó a Pablo un error que Pablo había cometido.
+    en: Álvaro comentó a Pablo un error que Pablo había cometido.
+  correcta: true
+  porque:
+    es: Repite el nombre donde había dos candidatos.
+    en: It repeats the name where there were two candidates.
+- texto:
+    es: Álvaro comentó a Pablo un error que él mismo había cometido.
+    en: Álvaro comentó a Pablo un error que él mismo había cometido.
+  porque:
+    es: '"Él mismo" puede ser cualquiera de los dos.'
+    en: '"Él mismo" can be either of them.'
+- texto:
+    es: Álvaro le comentó un error a Pablo, que había cometido esa mañana.
+    en: Álvaro le comentó un error a Pablo, que había cometido esa mañana.
+  porque:
+    es: No se sabe quién lo cometió.
+    en: It is not clear who made it.
+pistas:
+- es: En cada una, prueba a creer que el error es de Álvaro.
+  en: In each one, try to believe that the mistake is Álvaro's.
+explicacion:
+  es: Las otras tres admiten las dos lecturas. En estos casos, repetir es lo más claro.
+  en: The other three allow both readings. In these cases, repeating is clearest.

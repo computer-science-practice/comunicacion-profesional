@@ -1,0 +1,10 @@
+nombre: { es: "Retomar lo ya nombrado", en: "Referring back" }
+tipo: metodo
+definicion:
+  es: "Volver a hablar de algo sin repetirlo entero: con un pronombre, un posesivo, el verbo solo, otra palabra o una palabra que resume lo anterior."
+  en: "Talking about something again without repeating it in full: with a pronoun, a possessive, the verb alone, another word or a word that sums up what came before."
+ejemplo:
+  es: "\"Irene buscó el botón y no lo encontró\"."
+  en: "\"Irene buscó el botón y no lo encontró\"."
+alias: { es: ["evitar repeticiones", "anáfora", "pronombres"], en: ["avoiding repetition", "anaphora", "pronouns"] }
+relacionados: [cohesion, ambiguedad-de-referencia]

@@ -1,0 +1,13 @@
+nombre: { es: "Referencia ambigua", en: "Ambiguous reference" }
+tipo: regla
+definicion:
+  es: "Palabra como \"su\", \"lo\" o \"este\" que puede referirse a dos cosas. Se arregla repitiendo el nombre, aunque se repita una palabra."
+  en: "A word such as \"su\", \"lo\" or \"este\" that may refer to two things. It is fixed by repeating the name, even if a word is repeated."
+ejemplo:
+  es: "\"Nuria habló con Marta de su propuesta\": no se sabe de quién es la propuesta."
+  en: "\"Nuria habló con Marta de su propuesta\": it is not clear whose proposal it is."
+alias: { es: ["de quién es", "ambigüedad", "sinónimos en textos técnicos"], en: ["whose is it", "ambiguity", "synonyms in technical texts"] }
+relacionados: [referencia-en-el-texto, cohesion]
+errores:
+  - es: "Cambiar un término técnico por sinónimos para no repetirlo: parece que se habla de cosas distintas."
+    en: "Replacing a technical term with synonyms to avoid repeating it: it looks as if you are talking about different things."

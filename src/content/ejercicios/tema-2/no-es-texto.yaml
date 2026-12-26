@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-del-texto
+enunciado:
+  es: ¿Por qué esto no es un texto?
+  en: Why is this not a text?
+figura:
+  texto: Las reservas duran dos horas. Pablo juega al ajedrez. El tren sale a las ocho.
+opciones:
+- texto:
+    es: Las frases no tratan de lo mismo ni forman un todo
+    en: The sentences are not about the same thing and do not form a whole
+  correcta: true
+  porque:
+    es: Falta la unidad que da la coherencia.
+    en: The unity that coherence gives is missing.
+- texto:
+    es: Porque las frases son demasiado cortas
+    en: Because the sentences are too short
+  porque:
+    es: Hay buenos textos de frases cortas.
+    en: There are good texts with short sentences.
+- texto:
+    es: Porque alguna de las frases es incorrecta
+    en: Because one of the sentences is incorrect
+  porque:
+    es: Las tres son correctas.
+    en: All three are correct.
+- texto:
+    es: Porque faltan conectores entre las frases
+    en: Because there are no connectors between the sentences
+  porque:
+    es: Ni con conectores tendría sentido.
+    en: Not even connectors would make it make sense.
+pistas:
+- es: Prueba a ponerle un título.
+  en: Try giving it a title.
+explicacion:
+  es: Un texto es una unidad que dice algo. Aquí no hay un tema común al que poner título.
+  en: A text is a unit that says something. Here there is no common subject to give a title to.

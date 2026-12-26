@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- cohesion
+- referencia-en-el-texto
+enunciado:
+  es: Une estas frases en una o dos, sin perder ningún dato y sin repetir "la sala".
+  en: Join these sentences into one or two, without losing any fact and without repeating "la sala".
+partida: La sala 4 está en la segunda planta. La sala 4 tiene doce sillas. La sala 4 no tiene ventanas.
+  La sala 4 se usa para las reuniones largas.
+extension:
+  min: 15
+  max: 35
+criterios:
+- es: 'Están los cuatro datos: la planta, las sillas, las ventanas y el uso.'
+  en: 'The four facts are there: the floor, the chairs, the windows and the use.'
+- es: '"La sala 4" aparece una sola vez.'
+  en: '"La sala 4" appears only once.'
+- es: Se sabe a qué se refiere cada palabra.
+  en: It is clear what each word refers to.
+ejemplo: La sala 4, en la segunda planta, tiene doce sillas y se usa para las reuniones largas, aunque
+  no tiene ventanas.
+pistas:
+- es: Un solo sujeto puede llevar varios verbos.
+  en: A single subject can take several verbs.
+explicacion:
+  es: 'El sujeto se nombra una vez y los demás datos se apoyan en él. "Aunque" añade además una relación:
+    una reunión larga sin ventanas es un inconveniente.'
+  en: 'The subject is named once and the other facts lean on it. "Aunque" also adds a relationship: a
+    long meeting without windows is a drawback.'

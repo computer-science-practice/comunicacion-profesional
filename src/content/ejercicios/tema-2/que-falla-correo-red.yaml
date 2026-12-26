@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagnostico-de-un-texto
+- adecuacion
+enunciado:
+  es: Irene escribe a la dirección de la red de bibliotecas, a la que no conoce. ¿Qué falla?
+  en: Irene writes to the management of the library network, whom she does not know. What is wrong?
+figura:
+  texto: 'Hola, guapos: os mando los resultados de la prueba. De las tres personas, dos reservaron sin
+    ayuda. La tercera no vio el botón de confirmar, así que lo haremos más grande. ¡Besos!'
+opciones:
+- texto:
+    es: 'La cohesión: las frases no están unidas'
+    en: 'Cohesion: the sentences are not joined'
+  porque:
+    es: '"La tercera", "así que" y "lo" las unen bien.'
+    en: '"La tercera", "así que" and "lo" join them well.'
+- texto:
+    es: 'La adecuación: el saludo y la despedida son de amigos'
+    en: 'Adequacy: the greeting and the closing are for friends'
+  correcta: true
+  porque:
+    es: El contenido es claro; el trato no es el de esa situación.
+    en: The content is clear; the way of addressing them does not fit the situation.
+- texto:
+    es: 'La coherencia: no se entiende qué pasó en la prueba'
+    en: 'Coherence: it is not clear what happened in the trial'
+  porque:
+    es: 'Se entiende: quién reservó, quién no y qué se hará.'
+    en: 'It is clear: who booked, who did not and what will be done.'
+- texto:
+    es: 'La coherencia: falta saber cuántas personas participaron'
+    en: 'Coherence: it does not say how many people took part'
+  porque:
+    es: 'Lo dice: tres.'
+    en: 'It does: three.'
+pistas:
+- es: Quita la primera y la última expresión y vuelve a leerlo.
+  en: Remove the first and last expressions and read it again.
+explicacion:
+  es: 'El cuerpo del mensaje funciona. Solo hay que cambiar el trato: es un fallo de [[adecuacion|adecuación]].'
+  en: 'The body of the message works. Only the way of addressing them has to change: it is a fault of
+    [[adecuacion|adequacy]].'

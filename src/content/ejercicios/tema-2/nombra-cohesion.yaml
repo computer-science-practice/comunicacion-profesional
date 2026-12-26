@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cohesion
+enunciado:
+  es: ¿Qué propiedad falla sobre todo en este texto?
+  en: Which property fails above all in this text?
+figura:
+  texto: La sala 2 es pequeña. La sala 2 tiene pizarra. La sala 2 se reserva mucho. La sala 2 no tiene
+    ventanas. La sala 2 está en la primera planta.
+opciones:
+- texto:
+    es: La cohesión
+    en: Cohesion
+  correcta: true
+  porque:
+    es: Todo habla de la sala 2, pero cada frase va suelta y repite lo mismo.
+    en: Everything is about room 2, but each sentence is loose and repeats the same thing.
+- texto:
+    es: La coherencia
+    en: Coherence
+  porque:
+    es: Las ideas tratan del mismo tema y no se contradicen.
+    en: The ideas are about the same subject and do not contradict each other.
+- texto:
+    es: Todas por igual
+    en: All of them equally
+  porque:
+    es: El contenido se entiende; lo que falta es unirlo.
+    en: The content is clear; what is missing is joining it.
+- texto:
+    es: La adecuación
+    en: Adequacy
+  porque:
+    es: Las palabras las entiende cualquiera.
+    en: Anyone can understand the words.
+pistas:
+- es: ¿Sobra alguna idea o es que no están unidas?
+  en: Is any idea unnecessary, or are they just not joined?
+explicacion:
+  es: 'Se arregla retomando el nombre: "La sala 2, en la primera planta, es pequeña y no tiene ventanas,
+    pero se reserva mucho porque tiene pizarra".'
+  en: 'It is fixed by referring back: "La sala 2, en la primera planta, es pequeña y no tiene ventanas,
+    pero se reserva mucho porque tiene pizarra".'

@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- adecuacion
+enunciado:
+  es: Irene ha escrito este mensaje a la dirección de la red de bibliotecas, a la que no conoce. Reescríbelo
+    con el trato adecuado, sin perder información.
+  en: Irene has written this message to the management of the library network, whom she does not know.
+    Rewrite it with an adequate way of addressing them, without losing information.
+partida: ¡Buenas! Que nada, que el informe os lo paso el viernes 13 y no el lunes 9, que me falta hablar
+  con dos de las bibliotecas y no me cogen el teléfono, jeje. Si os corre prisa me decís y os mando lo
+  que tengo. ¡Chao!
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: El saludo y la despedida son los de un correo a personas que no se conocen.
+  en: The greeting and the closing are those of an email to people you do not know.
+- es: 'Se conservan los datos: el cambio de fecha, el motivo y la oferta de enviar lo que hay.'
+  en: 'The facts are kept: the change of date, the reason and the offer to send what there is.'
+- es: No quedan expresiones de conversación ("que nada", "jeje").
+  en: No conversational expressions remain ("que nada", "jeje").
+- es: No es más largo de lo necesario.
+  en: It is no longer than necessary.
+ejemplo: 'Buenos días:
+
+
+  El informe de la prueba, que estaba previsto para el lunes 9, llegará el viernes 13. Falta la información
+  de dos bibliotecas con las que todavía no he podido hablar.
+
+
+  Si lo necesitan antes, puedo enviarles esta semana la parte que ya está terminada.
+
+
+  Disculpen el retraso. Un saludo,
+
+  Irene Lagos
+
+  Brújula'
+pistas:
+- es: Cambia el trato, no los datos.
+  en: Change the way of addressing them, not the facts.
+explicacion:
+  es: Dice lo mismo que el original, pero el retraso va primero, el motivo se cuenta sin quejarse de nadie
+    y la oferta está clara. La [[adecuacion|adecuación]] no ha hecho el texto rebuscado, solo cortés.
+  en: It says the same as the original, but the delay comes first, the reason is given without complaining
+    about anyone and the offer is clear. [[adecuacion|Adequacy]] has not made the text pompous, only polite.

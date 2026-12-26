@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ambiguedad-de-referencia
+enunciado:
+  es: ¿Por qué conviene cambiar "esto" en la última frase?
+  en: Why should "esto" be changed in the last sentence?
+figura:
+  texto: Hemos añadido un buscador y hemos quitado la lista de salas. Los usuarios encuentran antes la
+    suya, aunque algunos echan de menos la lista. Esto lo revisaremos en abril.
+opciones:
+- texto:
+    es: Debería ir al final de la frase y no al principio
+    en: It should go at the end of the sentence, not at the beginning
+  porque:
+    es: Cambiarla de sitio no aclara a qué se refiere.
+    en: Moving it does not make clear what it refers to.
+- texto:
+    es: Puede referirse al buscador, a la lista o a la queja
+    en: It may refer to the search box, the list or the complaint
+  correcta: true
+  porque:
+    es: No se sabe qué se va a revisar en abril.
+    en: It is not clear what will be reviewed in April.
+- texto:
+    es: Es una palabra informal que no se usa por escrito
+    en: It is an informal word that is not used in writing
+  porque:
+    es: No es informal; el problema es a qué señala.
+    en: It is not informal; the problem is what it points to.
+- texto:
+    es: Repite una idea que ya se ha dicho antes
+    en: It repeats an idea already mentioned
+  porque:
+    es: La revisión es información nueva.
+    en: The review is new information.
+pistas:
+- es: Pregunta "¿el qué?".
+  en: Ask "what exactly?".
+explicacion:
+  es: 'Basta con nombrarlo: "En abril decidiremos si recuperamos la lista".'
+  en: 'It is enough to name it: "En abril decidiremos si recuperamos la lista".'

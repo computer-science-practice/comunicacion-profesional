@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cohesion
+enunciado:
+  es: ¿Qué versión expresa la relación entre las dos ideas?
+  en: Which version expresses the relationship between the two ideas?
+figura:
+  texto: El servidor es antiguo. Tarda mucho en contestar.
+opciones:
+- texto:
+    es: El servidor es antiguo si tarda mucho en contestar.
+    en: El servidor es antiguo si tarda mucho en contestar.
+  porque:
+    es: Convierte un hecho en una condición.
+    en: It turns a fact into a condition.
+- texto:
+    es: El servidor es antiguo y también tarda mucho en contestar.
+    en: El servidor es antiguo y también tarda mucho en contestar.
+  porque:
+    es: Las presenta como dos datos sin relación.
+    en: It presents them as two unrelated facts.
+- texto:
+    es: El servidor es antiguo, pero tarda mucho en contestar.
+    en: El servidor es antiguo, pero tarda mucho en contestar.
+  porque:
+    es: '"Pero" las opone, y aquí no se oponen.'
+    en: '"Pero" sets them against each other, and here they are not opposed.'
+- texto:
+    es: El servidor tarda mucho en contestar porque es antiguo.
+    en: El servidor tarda mucho en contestar porque es antiguo.
+  correcta: true
+  porque:
+    es: Dice cuál es la causa.
+    en: It says what the cause is.
+pistas:
+- es: ¿Una de las dos explica la otra?
+  en: Does one of them explain the other?
+explicacion:
+  es: Unir bien dos frases es decir qué relación tienen. Aquí, causa y consecuencia.
+  en: Joining two sentences well means saying how they are related. Here, cause and consequence.

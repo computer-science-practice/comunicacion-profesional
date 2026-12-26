@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cohesion
+- coherencia
+enunciado:
+  es: ¿Qué se puede decir de este párrafo?
+  en: What can be said about this paragraph?
+figura:
+  texto: La sala grande tiene un proyector. Este se compró en una tienda del centro. En ella trabaja un
+    primo de Álvaro. Él estudió en Montes, donde también hay una biblioteca.
+opciones:
+- texto:
+    es: No está unido, porque faltan conectores entre las frases
+    en: It is not joined, because there are no connectors between the sentences
+  porque:
+    es: '"Este", "ella", "él" y "donde" las unen.'
+    en: '"Este", "ella", "él" and "donde" join them.'
+- texto:
+    es: Es coherente, porque cada frase retoma algo de la anterior
+    en: It is coherent, because each sentence refers back to the one before
+  porque:
+    es: Eso es cohesión. Un tema común no lo hay.
+    en: That is cohesion. There is no common subject.
+- texto:
+    es: Sus frases están unidas, pero no habla de nada concreto
+    en: Its sentences are joined, but it is not about anything in particular
+  correcta: true
+  porque:
+    es: Cada frase retoma la anterior y el tema cambia cada vez.
+    en: Each sentence refers back to the one before and the subject changes each time.
+- texto:
+    es: Es correcto, aunque resulta demasiado breve para un informe
+    en: It is correct, although it is too short for a report
+  porque:
+    es: Alargarlo no le daría un tema.
+    en: Making it longer would not give it a subject.
+pistas:
+- es: ¿Qué título le pondrías?
+  en: What title would you give it?
+explicacion:
+  es: 'Es un caso de [[cohesion|cohesión]] sin [[coherencia|coherencia]]: los enlaces funcionan, pero
+    el conjunto no lleva a ningún sitio.'
+  en: 'It is a case of [[cohesion|cohesion]] without [[coherencia|coherence]]: the links work, but the
+    whole leads nowhere.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- referencia-en-el-texto
+enunciado:
+  es: ¿Qué expresión retoma mejor lo anterior?
+  en: Which expression best refers back to what came before?
+figura:
+  texto: Se ha cambiado la fecha de la prueba y se ha reducido el grupo a tres personas. (…) se deben
+    a las obras de la biblioteca.
+opciones:
+- texto:
+    es: Ellos
+    en: Ellos
+  porque:
+    es: No se sabe a quién se refiere.
+    en: It is not clear who it refers to.
+- texto:
+    es: Esta fecha
+    en: Esta fecha
+  porque:
+    es: Solo recoge una de las dos, y no va con "se deben".
+    en: It only covers one of the two, and does not agree with "se deben".
+- texto:
+    es: Estas personas
+    en: Estas personas
+  porque:
+    es: No son las personas lo que se debe a las obras.
+    en: It is not the people that are due to the works.
+- texto:
+    es: Estos cambios
+    en: Estos cambios
+  correcta: true
+  porque:
+    es: Resume las dos cosas en una palabra.
+    en: It sums up both things in one word.
+pistas:
+- es: Hay que nombrar las dos cosas a la vez.
+  en: Both things have to be named at once.
+explicacion:
+  es: Una palabra que resume ("cambios", "problema", "decisión") une dos frases y ayuda a entenderlas.
+  en: A word that sums up ("cambios", "problema", "decisión") joins two sentences and helps to understand
+    them.

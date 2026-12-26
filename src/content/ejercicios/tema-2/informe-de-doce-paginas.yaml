@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- adecuacion
+- diagnostico-de-un-texto
+enunciado:
+  es: Nuria pidió "una página con lo esencial". Irene entrega doce páginas ordenadas, claras y sin errores.
+    ¿Qué falla?
+  en: Nuria asked for "a page with the essentials". Irene hands in twelve pages that are well arranged,
+    clear and free of mistakes. What is wrong?
+opciones:
+- texto:
+    es: 'La adecuación: la extensión no es la que se esperaba'
+    en: 'Adequacy: the length is not what was expected'
+  correcta: true
+  porque:
+    es: El texto es bueno, pero no es el que se pidió.
+    en: The text is good, but it is not what was asked for.
+- texto:
+    es: 'Nada: es mejor dar información de más que de menos'
+    en: 'Nothing: too much information is better than too little'
+  porque:
+    es: Obliga a Nuria a buscar lo esencial, que era el encargo.
+    en: It forces Nuria to look for the essentials, which was the task.
+- texto:
+    es: 'La coherencia: hay demasiadas ideas para un informe'
+    en: 'Coherence: there are too many ideas for a report'
+  porque:
+    es: Se dice que están ordenadas y claras.
+    en: We are told they are well arranged and clear.
+- texto:
+    es: 'La cohesión: en doce páginas las frases se separan'
+    en: 'Cohesion: over twelve pages the sentences come apart'
+  porque:
+    es: La longitud no impide unirlas.
+    en: Length does not prevent them from being joined.
+pistas:
+- es: ¿Qué necesitaba Nuria y para qué?
+  en: What did Nuria need, and what for?
+explicacion:
+  es: La extensión también es parte de la [[adecuacion|adecuación]].
+  en: Length is also part of [[adecuacion|adequacy]].

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- contradiccion
+enunciado:
+  es: ¿Qué dato hay que revisar en este párrafo?
+  en: Which fact has to be checked in this paragraph?
+figura:
+  texto: La red tiene ocho bibliotecas. La aplicación se probará primero en dos, la del Puerto y la de
+    Montes. Si va bien, en mayo se añadirán las siete restantes.
+opciones:
+- texto:
+    es: El número de bibliotecas que quedan
+    en: The number of libraries left
+  correcta: true
+  porque:
+    es: Ocho menos dos son seis, no siete.
+    en: Eight minus two is six, not seven.
+- texto:
+    es: El nombre de las dos bibliotecas
+    en: The names of the two libraries
+  porque:
+    es: Nada indica que estén mal.
+    en: Nothing suggests they are wrong.
+- texto:
+    es: El mes en que se ampliará
+    en: The month in which it will be extended
+  porque:
+    es: Nada del párrafo lo contradice.
+    en: Nothing in the paragraph contradicts it.
+- texto:
+    es: El número de bibliotecas de la prueba
+    en: The number of libraries in the trial
+  porque:
+    es: Son dos y se nombran las dos.
+    en: There are two and both are named.
+pistas:
+- es: Haz la cuenta.
+  en: Do the sum.
+explicacion:
+  es: Las [[contradiccion|contradicciones]] más habituales son de números. O son nueve bibliotecas o quedan
+    seis.
+  en: The most common [[contradiccion|contradictions]] are in numbers. Either there are nine libraries
+    or six are left.

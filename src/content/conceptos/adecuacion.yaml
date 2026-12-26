@@ -1,0 +1,13 @@
+nombre: { es: "Adecuación", en: "Adequacy" }
+tipo: definicion
+definicion:
+  es: "Propiedad de un texto que encaja en su situación: las palabras, el trato, el canal, el género y la extensión son los que tocan para ese lector."
+  en: "Property of a text that fits its situation: the words, the way of addressing the reader, the channel, the genre and the length are right for that reader."
+ejemplo:
+  es: "Un \"¡Buenas! Os paso el informe, jeje\" no es adecuado para la dirección de una red de bibliotecas."
+  en: "\"¡Buenas! Os paso el informe, jeje\" is not adequate for the management of a library network."
+alias: { es: ["adecuado", "tono apropiado"], en: ["appropriateness", "suitable tone"] }
+relacionados: [propiedades-del-texto, situacion-comunicativa]
+errores:
+  - es: "Pensar que adecuado es lo mismo que formal: con un compañero, lo muy formal tampoco encaja."
+    en: "Thinking that adequate means formal: with a colleague, being very formal does not fit either."

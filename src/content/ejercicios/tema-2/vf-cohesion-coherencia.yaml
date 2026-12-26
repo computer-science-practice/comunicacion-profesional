@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cohesion
+- coherencia
+enunciado:
+  es: ¿Verdadero o falso? Un texto puede tener sus frases bien unidas y, aun así, contradecirse.
+  en: True or false? A text can have its sentences well joined and still contradict itself.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Son dos propiedades distintas.
+  en: They are two different properties.
+explicacion:
+  es: La [[cohesion|cohesión]] une frases y la [[coherencia|coherencia]] une ideas. Puede fallar una sin
+    que falle la otra.
+  en: '[[cohesion|Cohesion]] joins sentences and [[coherencia|coherence]] joins ideas. One can fail without
+    the other failing.'

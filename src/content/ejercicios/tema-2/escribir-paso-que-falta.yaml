@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- salto-logico
+enunciado:
+  es: Completa este párrafo con una o dos frases que expliquen el paso que falta. Copia el párrafo entero
+    con lo que añadas.
+  en: Complete this paragraph with one or two sentences explaining the missing step. Copy the whole paragraph
+    with what you add.
+partida: Los sábados por la mañana todas las salas están reservadas. Por eso proponemos que las reservas
+  del sábado duren una hora en lugar de dos.
+extension:
+  min: 30
+  max: 60
+criterios:
+- es: Lo que se añade explica por qué una hora ayudaría.
+  en: What is added explains why one hour would help.
+- es: No contradice el resto del párrafo.
+  en: It does not contradict the rest of the paragraph.
+- es: El párrafo entero se lee seguido, sin saltos.
+  en: The whole paragraph reads smoothly, without gaps.
+ejemplo: Los sábados por la mañana todas las salas están reservadas y muchas personas se quedan sin sitio.
+  Sin embargo, la mayoría de los grupos se va antes de que pase una hora. Por eso proponemos que las reservas
+  del sábado duren una hora en lugar de dos.
+pistas:
+- es: ¿Qué tiene que pasar en las salas para que acortar las reservas no moleste a nadie?
+  en: What has to be happening in the rooms for shorter bookings not to bother anyone?
+explicacion:
+  es: 'El [[salto-logico|paso que faltaba]] tiene dos partes: hay un problema (gente sin sitio) y hay
+    margen para resolverlo (los grupos se van antes). Con eso, la propuesta deja de parecer un capricho.'
+  en: 'The [[salto-logico|missing step]] has two parts: there is a problem (people without a room) and
+    there is room to solve it (groups leave earlier). With that, the proposal no longer looks arbitrary.'

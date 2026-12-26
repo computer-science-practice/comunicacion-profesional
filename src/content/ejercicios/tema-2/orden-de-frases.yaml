@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- coherencia
+enunciado:
+  es: ¿En qué orden forman un párrafo coherente?
+  en: In which order do they form a coherent paragraph?
+figura:
+  texto: '(A) Para evitarlo, hemos añadido una pregunta de confirmación.
+
+    (B) En la prueba, dos personas borraron su reserva sin querer.
+
+    (C) El botón de borrar estaba demasiado cerca del de cambiar.'
+opciones:
+- texto:
+    es: B, A, C
+    en: B, A, C
+  porque:
+    es: La causa queda suelta al final, cuando ya se ha arreglado.
+    en: The cause is left hanging at the end, once it has been fixed.
+- texto:
+    es: C, A, B
+    en: C, A, B
+  porque:
+    es: La solución llega antes de saber qué pasó.
+    en: The solution comes before we know what happened.
+- texto:
+    es: A, B, C
+    en: A, B, C
+  porque:
+    es: Empieza por "para evitarlo" sin haber dicho qué.
+    en: It starts with "para evitarlo" without having said what.
+- texto:
+    es: B, C, A
+    en: B, C, A
+  correcta: true
+  porque:
+    es: El problema, su causa y la solución.
+    en: The problem, its cause and the solution.
+pistas:
+- es: '"Evitarlo" tiene que referirse a algo ya dicho.'
+  en: '"Evitarlo" has to refer to something already said.'
+explicacion:
+  es: 'Un orden muy útil en el trabajo: qué pasó, por qué y qué se ha hecho.'
+  en: 'A very useful order at work: what happened, why and what has been done.'

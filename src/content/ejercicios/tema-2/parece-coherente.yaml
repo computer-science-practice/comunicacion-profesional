@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- salto-logico
+- coherencia
+enunciado:
+  es: Este párrafo se lee bien. ¿Qué le falla?
+  en: This paragraph reads well. What is wrong with it?
+figura:
+  texto: En la encuesta, el 80 % de las personas dijo que la aplicación les parecía bonita. Por tanto,
+    podemos afirmar que reservar una sala es ahora más rápido que antes.
+opciones:
+- texto:
+    es: '"Por tanto" no se puede usar después de un punto'
+    en: '"Por tanto" cannot be used after a full stop'
+  porque:
+    es: Sí se puede; el problema es lo que une.
+    en: It can; the problem is what it joins.
+- texto:
+    es: El porcentaje es demasiado alto para ser verdad
+    en: The percentage is too high to be true
+  porque:
+    es: Nada indica que sea falso.
+    en: Nothing suggests it is false.
+- texto:
+    es: Le falta decir cuántas personas contestaron
+    en: It fails to say how many people answered
+  porque:
+    es: Sería útil, pero ni con ese dato se sostiene la conclusión.
+    en: It would be useful, but even with that the conclusion does not hold.
+- texto:
+    es: 'La conclusión no sale del dato: gustar no es ir más rápido'
+    en: 'The conclusion does not follow from the fact: liking it is not being faster'
+  correcta: true
+  porque:
+    es: Falta un dato sobre el tiempo; el que hay es sobre el aspecto.
+    en: A fact about time is missing; the one given is about looks.
+pistas:
+- es: Tapa el "por tanto". ¿Siguen teniendo relación las dos frases?
+  en: Cover up "por tanto". Are the two sentences still related?
+explicacion:
+  es: 'Un conector no crea la relación: solo la anuncia. Aquí anuncia una que no existe, y es un [[salto-logico|salto
+    lógico]].'
+  en: 'A connector does not create the relationship: it only announces it. Here it announces one that
+    does not exist, and it is a [[salto-logico|logical gap]].'

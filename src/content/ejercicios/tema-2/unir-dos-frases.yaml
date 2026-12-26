@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- cohesion
+- referencia-en-el-texto
+enunciado:
+  es: ¿Qué versión une mejor estas ideas sin cambiar lo que dicen?
+  en: Which version joins these ideas best without changing what they say?
+figura:
+  texto: El manual está en la carpeta del proyecto. El manual explica la instalación. El manual tiene
+    seis páginas.
+opciones:
+- texto:
+    es: El manual está en la carpeta, la guía explica la instalación y el documento tiene seis páginas.
+    en: El manual está en la carpeta, la guía explica la instalación y el documento tiene seis páginas.
+  porque:
+    es: Parecen tres documentos distintos.
+    en: They look like three different documents.
+- texto:
+    es: El manual explica la instalación del proyecto, que tiene seis páginas.
+    en: El manual explica la instalación del proyecto, que tiene seis páginas.
+  porque:
+    es: Ahora las seis páginas son del proyecto, y falta dónde está.
+    en: Now the six pages belong to the project, and where it is is missing.
+- texto:
+    es: El manual, de seis páginas, explica la instalación y está en la carpeta del proyecto.
+    en: El manual, de seis páginas, explica la instalación y está en la carpeta del proyecto.
+  correcta: true
+  porque:
+    es: Nombra el manual una vez y conserva los tres datos.
+    en: It names the manual once and keeps the three facts.
+- texto:
+    es: El manual está en la carpeta del proyecto. Este explica la instalación. Este tiene seis páginas.
+    en: El manual está en la carpeta del proyecto. Este explica la instalación. Este tiene seis páginas.
+  porque:
+    es: Cambia la repetición de "manual" por la de "este".
+    en: It replaces the repetition of "manual" with that of "este".
+pistas:
+- es: Comprueba que siguen estando los tres datos y que son del manual.
+  en: Check that the three facts are still there and belong to the manual.
+explicacion:
+  es: 'Retomar no es cambiar una repetición por otra: aquí basta con unir los verbos a un solo sujeto.'
+  en: 'Referring back is not swapping one repetition for another: here it is enough to join the verbs
+    to a single subject.'

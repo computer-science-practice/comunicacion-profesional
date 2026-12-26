@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contradiccion
+enunciado:
+  es: En un documento de instrucciones aparecen estas cuatro frases, en páginas distintas. ¿Cuáles se
+    contradicen?
+  en: These four sentences appear in a document of instructions, on different pages. Which ones contradict
+    each other?
+figura:
+  texto: '(1) Las reservas duran un máximo de dos horas.
+
+    (2) Se puede reservar hasta con siete días de antelación.
+
+    (3) Quien necesite tres horas puede pedirlas al hacer la reserva.
+
+    (4) Una persona no puede tener más de dos reservas a la vez.'
+opciones:
+- texto:
+    es: La 2 y la 4
+    en: 2 and 4
+  porque:
+    es: La antelación y el número de reservas no chocan.
+    en: How far ahead and how many bookings do not clash.
+- texto:
+    es: La 2 y la 3
+    en: 2 and 3
+  porque:
+    es: Se puede reservar con antelación y pedir más horas.
+    en: You can book ahead and ask for more hours.
+- texto:
+    es: La 1 y la 3
+    en: 1 and 3
+  correcta: true
+  porque:
+    es: Si el máximo son dos horas, no se pueden pedir tres.
+    en: If the maximum is two hours, three cannot be requested.
+- texto:
+    es: La 1 y la 4
+    en: 1 and 4
+  porque:
+    es: Una habla de duración y la otra, de cuántas reservas.
+    en: One is about length and the other about how many bookings.
+pistas:
+- es: 'Compara de dos en dos: ¿pueden cumplirse a la vez?'
+  en: 'Compare them in pairs: can both hold at the same time?'
+explicacion:
+  es: 'Si hay una excepción, la norma tiene que anunciarla: "duran un máximo de dos horas, salvo que se
+    pidan tres".'
+  en: 'If there is an exception, the rule has to announce it: "duran un máximo de dos horas, salvo que
+    se pidan tres".'
