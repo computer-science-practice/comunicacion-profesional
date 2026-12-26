@@ -1,0 +1,13 @@
+nombre: { es: "Narrar", en: "Narrating" }
+tipo: metodo
+definicion:
+  es: "Contar hechos que ocurrieron en el tiempo: en orden, con los verbos en pasado y solo con lo que importa para entender el resultado."
+  en: "Telling events that happened over time: in order, with the verbs in the past and only with what matters to understand the outcome."
+ejemplo:
+  es: "\"A las 9.40, la aplicación dejó de aceptar reservas. Reiniciamos el servidor a las 10.10\"."
+  en: "\"A las 9.40, la aplicación dejó de aceptar reservas. Reiniciamos el servidor a las 10.10\"."
+alias: { es: ["narración", "contar qué pasó"], en: ["narrative", "tell what happened"] }
+relacionados: [secuencias-textuales]
+errores:
+  - es: "Guardar el desenlace para el final, como en un cuento: en el trabajo puede ir lo primero."
+    en: "Keeping the outcome for the end, as in a story: at work it can come first."

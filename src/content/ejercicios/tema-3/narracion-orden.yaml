@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- narrar
+enunciado:
+  es: ¿Qué frase habría que cambiar para que la narración siga un orden y un tiempo verbal?
+  en: Which sentence would have to change for the narrative to follow one order and one tense?
+figura:
+  texto: (1) A las 9.00 empezó la prueba. (2) A las 9.20, una persona no pudo entrar. (3) A las 9.15 repartimos
+    los códigos. (4) A las 10.00 terminamos.
+opciones:
+- texto:
+    es: La 3, porque ocurrió antes que la 2
+    en: Sentence 3, because it happened before sentence 2
+  correcta: true
+  porque:
+    es: 'Está fuera de su sitio: 9.15 va antes que 9.20.'
+    en: 'It is out of place: 9.15 comes before 9.20.'
+- texto:
+    es: La 1, porque ya se sabe cuándo empezó
+    en: Sentence 1, because we already know when it started
+  porque:
+    es: Hace falta para situar lo demás.
+    en: It is needed to place the rest.
+- texto:
+    es: La 4, porque no dice cómo terminó
+    en: Sentence 4, because it does not say how it ended
+  porque:
+    es: Podría decirlo, pero su sitio es correcto.
+    en: It could, but its place is right.
+- texto:
+    es: La 2, porque cuenta un problema
+    en: Sentence 2, because it tells a problem
+  porque:
+    es: Los problemas son lo que más interesa.
+    en: Problems are what matters most.
+pistas:
+- es: Ordena las horas.
+  en: Put the times in order.
+explicacion:
+  es: 'Contar algo fuera de orden obliga al lector a recolocarlo. Si hace falta volver atrás, se avisa:
+    "Cinco minutos antes…".'
+  en: 'Telling something out of order forces the reader to rearrange it. If you need to go back, say so:
+    "Cinco minutos antes…".'

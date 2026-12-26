@@ -1,0 +1,159 @@
+---
+title: 'Tema 3. Narrar, describir, exponer y argumentar'
+description: 'Las cinco maneras de contar algo por escrito (narrar, describir, exponer, argumentar y dar instrucciones), y cómo se construye un buen argumento.'
+sidebar:
+  label: '3. Narrar, describir, exponer y argumentar'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Nuria pide a Irene tres cosas en la misma mañana: que cuente qué pasó en la prueba del martes, que explique cómo funciona la lista de espera de las salas y que
+convenza a la dirección de que hace falta. Son tres textos sobre lo mismo, pero no se escriben igual. En el primero hay una historia; en el segundo, una
+explicación; en el tercero, razones.
+
+## Cinco maneras de contar
+
+<Explica concepto="secuencias-textuales">
+
+Las maneras básicas de construir un texto se llaman **secuencias textuales**. En el trabajo se usan cinco, y cada una responde a una pregunta:
+
+| Secuencia | Pregunta | Ejemplo |
+|---|---|---|
+| Narrar | ¿Qué pasó? | El resumen de una avería |
+| Describir | ¿Cómo es? | Las características de un programa |
+| Exponer | ¿Cómo funciona? ¿Por qué? | La explicación de una norma |
+| Argumentar | ¿Por qué hay que aceptarlo? | Una propuesta |
+| Dar instrucciones | ¿Cómo se hace? | Una guía de instalación |
+
+No hay que confundirlas con los géneros. "Informe" es un género; dentro de un informe se narra lo que ocurrió, se describe la situación y se
+argumenta una recomendación.
+
+</Explica>
+
+## Narrar: qué pasó
+
+<Explica concepto="narrar">
+
+**Narrar** es contar hechos que ocurrieron en el tiempo. En el trabajo se hace al informar de una avería, de una visita o de una prueba. Pide tres cosas:
+
+- **Orden temporal**, y horas o fechas cuando importan.
+- **Verbos en pasado** (*se cerró*, *avisamos*), siempre en el mismo tiempo.
+- **Solo los hechos que cuentan para entender el resultado.**
+
+<Texto texto={"A las 9.40, la aplicación dejó de aceptar reservas. A las 9.55 avisó la biblioteca de Montes. Reiniciamos el servidor a las 10.10 y el servicio volvió a funcionar cinco minutos después."} />
+
+Una narración de trabajo no guarda la sorpresa para el final: se puede empezar por el desenlace ("La aplicación estuvo parada 35 minutos") y contar después cómo se llegó a él.
+
+</Explica>
+
+## Describir: cómo es
+
+<Explica concepto="describir">
+
+**Describir** es decir cómo es algo: sus partes, sus medidas, su aspecto o su estado. Sus verbos van en presente (*tiene*, *mide*, *incluye*), y necesita un
+**orden** que el lector pueda seguir: de fuera adentro, de lo general al detalle, de la parte más usada a la menos.
+
+<Texto texto={"La pantalla de inicio tiene tres partes. Arriba está el buscador; en el centro, la lista de salas libres, y abajo, las reservas de la persona que ha entrado."} />
+
+Una descripción técnica usa datos que se pueden comprobar. "Una sala amplia" es una opinión; "una sala de 40 metros cuadrados, con doce sillas", una descripción.
+
+</Explica>
+
+## Exponer: cómo funciona y por qué
+
+<Explica concepto="exponer">
+
+**Exponer** es explicar algo para que el lector lo entienda, sin intentar convencerlo de nada. Suele ir de lo que ya sabe a lo que no, y se apoya en definiciones, ejemplos y
+relaciones de causa y consecuencia.
+
+<Texto texto={"Cuando todas las salas están ocupadas, la persona puede apuntarse a la lista de espera. Si alguien cancela, la aplicación avisa a quien se apuntó primero y le guarda la sala durante quince minutos. Pasado ese tiempo, avisa a la siguiente persona."} />
+
+La diferencia con argumentar está en lo que se busca. Quien expone quiere que se entienda; quien argumenta quiere que se acepte.
+
+</Explica>
+
+## Dar instrucciones: cómo se hace
+
+<Explica concepto="dar-instrucciones">
+
+**Dar instrucciones** es decir qué hay que hacer y en qué orden. Se escribe una acción por paso, con el verbo delante, y los pasos van numerados:
+
+<Texto texto={"1. Entra en la aplicación con el número de tu carné.\n2. Elige la biblioteca y el día.\n3. Pulsa la sala que quieras.\n4. Confirma con el código que te llega por correo."} />
+
+El verbo va siempre en la misma forma: *entra, elige, pulsa*, o *entrar, elegir, pulsar*, pero sin mezclarlas. Lo que hay que saber **antes** de un paso va antes del paso, no
+después: "Guarda tu trabajo y reinicia", no "Reinicia. Antes, guarda tu trabajo".
+
+</Explica>
+
+## Argumentar: por qué hay que aceptarlo
+
+<Explica concepto="argumentar">
+
+**Argumentar** es dar razones para que el lector acepte una idea. Todo texto argumentativo tiene dos partes:
+
+- La **tesis**: la idea que se defiende. *La aplicación necesita una lista de espera.*
+- Los **argumentos**: las razones que la sostienen. *En marzo, 60 personas quisieron reservar y no encontraron sala, y 25 reservas se cancelaron cuando ya era tarde para avisar a nadie.*
+
+En el trabajo, la tesis va al principio. Quien lee una propuesta quiere saber qué se le propone, y después, por qué.
+
+</Explica>
+
+<Explica concepto="tipos-de-argumento">
+
+No todos los argumentos valen lo mismo ni para lo mismo:
+
+- **Datos**: *el 30 % de las reservas se cancela*. Es el más sólido, si se dice de dónde sale.
+- **Ejemplos**: *el lunes, Marta tuvo que llamar a ocho personas*. Hace visible el problema, pero uno solo no demuestra que sea habitual.
+- **Causa y consecuencia**: *si se avisa de las cancelaciones, se aprovechan más horas*.
+- **Autoridad**: *la guía de accesibilidad del W3C lo recomienda*. Vale si la fuente es experta en ese asunto.
+- **Comparación**: *otra red de bibliotecas lo añadió el año pasado*. Vale si los casos se parecen de verdad.
+
+Dos argumentos buenos convencen más que seis mezclados: quien no está de acuerdo contestará al más débil.
+
+</Explica>
+
+<Explica concepto="contraargumento">
+
+Un **contraargumento** es la objeción que haría quien no está de acuerdo. Adelantarse a ella da confianza, porque demuestra que se ha pensado:
+
+<Texto texto={"Es cierto que la lista de espera retrasará dos semanas la entrega. Sin embargo, añadirla más adelante obligaría a rehacer la pantalla de reservas, que llevaría un mes."} />
+
+Se reconoce lo que la objeción tiene de verdad y se explica por qué, aun así, la propuesta sigue en pie. Si no se encuentra respuesta, es buena señal para revisar la propuesta.
+
+</Explica>
+
+<Explica concepto="argumentos-que-fallan">
+
+Hay argumentos que suenan bien y no demuestran nada. Los más frecuentes en el trabajo:
+
+- **Generalizar con pocos casos.** "A Marta le ha gustado; a todas las bibliotecas les gustará".
+- **Confundir "después de" con "a causa de".** "Cambiamos el color y subieron las reservas". Quizá era época de exámenes.
+- **Dos únicas salidas.** "O lo hacemos ahora o perdemos al cliente". Suele haber más.
+- **Descalificar a quien opina** en vez de responder a lo que dice.
+- **Repetir la tesis con otras palabras.** "Es necesario porque hace falta".
+
+</Explica>
+
+## Un texto las mezcla
+
+<Explica concepto="combinar-secuencias">
+
+Casi ningún texto usa una sola secuencia. Una propuesta **narra** cómo se detectó el problema, **describe** la situación, **expone** la solución y
+**argumenta** por qué conviene. Lo importante es que haya una **dominante**, la que corresponde a la finalidad, y que las otras trabajen para ella.
+
+Un aviso de que el texto se ha perdido: la propuesta que dedica tres páginas a contar la historia del proyecto y dos líneas a decir por qué hay que aprobarla. La narración
+se ha comido a la argumentación.
+
+</Explica>
+
+La pregunta que decide es la del tema 1: cuando termine de leer, ¿el lector tiene que *saber qué pasó*, *entender*, *hacer* o *aceptar*?
+
+## Para practicar
+
+1. Cuenta en tres frases la última vez que falló algo en tu ordenador. Empieza por el desenlace.
+2. Describe la habitación en la que estás de modo que alguien pudiera dibujarla.
+3. Escribe los pasos para compartir la conexión de tu móvil. Dáselos a otra persona y mira dónde se para.
+4. Defiende con dos argumentos que las clases deberían empezar una hora más tarde. Después, escribe la mejor objeción que se te ocurra.
+5. Busca un anuncio y di qué clase de argumento usa.

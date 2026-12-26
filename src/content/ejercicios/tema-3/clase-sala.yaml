@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencias-textuales
+- describir
+enunciado:
+  es: ¿Qué hace sobre todo este texto?
+  en: What does this text mainly do?
+figura:
+  texto: La sala 3 está en la planta baja. Tiene una mesa para ocho personas, una pizarra y dos enchufes
+    junto a la puerta.
+opciones:
+- texto:
+    es: Dar instrucciones
+    en: Giving instructions
+  porque:
+    es: No dice qué pasos hay que seguir.
+    en: It does not say which steps to follow.
+- texto:
+    es: Exponer
+    en: Explaining
+  porque:
+    es: No explica cómo funciona algo ni por qué.
+    en: It does not explain how something works or why.
+- texto:
+    es: Argumentar
+    en: Arguing
+  porque:
+    es: No defiende una idea con razones.
+    en: It does not defend an idea with reasons.
+- texto:
+    es: Describir
+    en: Describing
+  correcta: true
+  porque:
+    es: Dice dónde está y qué tiene.
+    en: It says where it is and what it has.
+pistas:
+- es: ¿Podrías dibujarla?
+  en: Could you draw it?
+explicacion:
+  es: 'Responde a "¿cómo es?", con datos que se pueden comprobar: es una [[describir|descripción]].'
+  en: 'It answers "what is it like?", with facts that can be checked: it is a [[describir|description]].'

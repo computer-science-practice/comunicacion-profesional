@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- argumentos-que-fallan
+enunciado:
+  es: '"O compramos un servidor nuevo este mes, o la aplicación dejará de funcionar". ¿Qué conviene preguntarse?'
+  en: '"Either we buy a new server this month, or the application will stop working". What should you
+    ask yourself?'
+opciones:
+- texto:
+    es: Si este mes es mejor que el siguiente
+    en: Whether this month is better than the next
+  porque:
+    es: Acepta que solo se puede comprar.
+    en: It accepts that buying is the only way.
+- texto:
+    es: Si el servidor nuevo es de buena calidad
+    en: Whether the new server is of good quality
+  porque:
+    es: Da por hecho que hay que comprarlo.
+    en: It takes for granted that it has to be bought.
+- texto:
+    es: Si quien lo dice tiene experiencia suficiente
+    en: Whether whoever says it has enough experience
+  porque:
+    es: Hay que mirar el argumento, no a la persona.
+    en: Look at the argument, not at the person.
+- texto:
+    es: Si no hay otras opciones entre esas dos
+    en: Whether there are other options between those two
+  correcta: true
+  porque:
+    es: Ampliar el actual, alquilar uno, esperar…
+    en: Upgrading the current one, renting one, waiting…
+pistas:
+- es: Cuenta cuántas salidas ofrece la frase.
+  en: Count how many ways out the sentence offers.
+explicacion:
+  es: Presentar solo dos salidas cuando hay más es un [[argumentos-que-fallan|argumento que falla]], aunque
+    a veces convenza por las prisas.
+  en: Presenting only two ways out when there are more is an [[argumentos-que-fallan|argument that fails]],
+    even if it sometimes persuades because of the rush.

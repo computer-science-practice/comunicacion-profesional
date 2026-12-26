@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- describir
+enunciado:
+  es: ¿Qué frase sirve para la ficha técnica de una sala?
+  en: Which sentence is right for the technical sheet of a room?
+opciones:
+- texto:
+    es: Mide 24 metros cuadrados y tiene ocho sillas, una mesa y una pantalla de 50 pulgadas.
+    en: Mide 24 metros cuadrados y tiene ocho sillas, una mesa y una pantalla de 50 pulgadas.
+  correcta: true
+  porque:
+    es: Todo se puede comprobar.
+    en: Everything can be checked.
+- texto:
+    es: Es una sala amplia y muy luminosa, con todo lo necesario para trabajar a gusto.
+    en: Es una sala amplia y muy luminosa, con todo lo necesario para trabajar a gusto.
+  porque:
+    es: 'Son valoraciones: no dicen cuánto mide ni qué tiene.'
+    en: 'They are opinions: they do not say how big it is or what it has.'
+- texto:
+    es: Es la mejor sala de la biblioteca y la que más nos recomiendan los usuarios.
+    en: Es la mejor sala de la biblioteca y la que más nos recomiendan los usuarios.
+  porque:
+    es: Es una opinión, no una descripción.
+    en: It is an opinion, not a description.
+- texto:
+    es: Se pintó el año pasado, después de que se rompiera una tubería de la planta de arriba.
+    en: Se pintó el año pasado, después de que se rompiera una tubería de la planta de arriba.
+  porque:
+    es: Cuenta su historia, no cómo es.
+    en: It tells its history, not what it is like.
+pistas:
+- es: ¿Cuál entenderían igual dos personas que no la han visto?
+  en: Which one would two people who have not seen it understand in the same way?
+explicacion:
+  es: Una [[describir|descripción]] técnica cambia los adjetivos de opinión por datos.
+  en: A technical [[describir|description]] replaces opinion adjectives with facts.

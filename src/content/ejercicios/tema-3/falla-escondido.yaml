@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- argumentos-que-fallan
+enunciado:
+  es: Este texto suena convincente. ¿Qué tiene de malo?
+  en: This text sounds convincing. What is wrong with it?
+figura:
+  texto: Hemos enseñado la aplicación a las tres directoras que asistieron a la presentación y a las tres
+    les ha encantado. Podemos asegurar que las ocho bibliotecas de la red la recibirán con el mismo entusiasmo.
+opciones:
+- texto:
+    es: Saca una conclusión sobre todas a partir de unas pocas
+    en: It draws a conclusion about all of them from just a few
+  correcta: true
+  porque:
+    es: Además, quienes fueron a la presentación quizá ya tenían interés.
+    en: Besides, those who went to the presentation may already have been interested.
+- texto:
+    es: Se apoya en personas que no saben de bibliotecas
+    en: It relies on people who know nothing about libraries
+  porque:
+    es: Las directoras sí saben de bibliotecas.
+    en: The directors do know about libraries.
+- texto:
+    es: Confunde lo que va después con lo que es la causa
+    en: It confuses what comes after with what is the cause
+  porque:
+    es: No habla de causas.
+    en: It does not talk about causes.
+- texto:
+    es: Solo plantea dos posibilidades y olvida las demás
+    en: It considers only two possibilities and forgets the rest
+  porque:
+    es: No plantea ninguna elección.
+    en: It presents no choice.
+pistas:
+- es: ¿Cuántas han opinado y de cuántas se habla?
+  en: How many gave an opinion, and how many is it about?
+explicacion:
+  es: Es [[argumentos-que-fallan|generalizar con pocos casos]]. Se puede decir "a las tres directoras
+    que la han visto les ha gustado", que es verdad y ya ayuda.
+  en: It is [[argumentos-que-fallan|generalising from a few cases]]. You can say "a las tres directoras
+    que la han visto les ha gustado", which is true and already helps.

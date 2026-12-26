@@ -1,0 +1,7 @@
+nombre: { es: "Exponer", en: "Explaining" }
+tipo: metodo
+definicion:
+  es: "Explicar algo para que se entienda, sin intentar convencer: de lo conocido a lo nuevo, con definiciones, ejemplos, causas y consecuencias."
+  en: "Making something understood, without trying to persuade: from the known to the new, with definitions, examples, causes and consequences."
+alias: { es: ["exposición", "explicar", "texto expositivo"], en: ["exposition", "explanation", "expository text"] }
+relacionados: [secuencias-textuales, argumentar]

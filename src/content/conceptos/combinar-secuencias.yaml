@@ -1,0 +1,12 @@
+nombre: { es: "Combinar secuencias", en: "Combining sequences" }
+tipo: regla
+definicion:
+  es: "Un texto suele usar varias secuencias, pero domina una: la que corresponde a su finalidad. Las demás trabajan para ella."
+  en: "A text usually uses several sequences, but one dominates: the one that matches its purpose. The others work for it."
+ejemplo:
+  es: "Una propuesta narra, describe y expone, pero sobre todo argumenta."
+  en: "A proposal narrates, describes and explains, but above all it argues."
+relacionados: [secuencias-textuales, finalidad]
+errores:
+  - es: "Contar la historia del proyecto durante tres páginas en una propuesta que tenía que convencer."
+    en: "Telling the history of the project for three pages in a proposal that was meant to persuade."

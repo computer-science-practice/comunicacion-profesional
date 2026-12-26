@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- combinar-secuencias
+- secuencias-textuales
+enunciado:
+  es: La dirección debe decidir si amplía el proyecto. ¿Qué combinación conviene?
+  en: The management has to decide whether to extend the project. Which combination is best?
+opciones:
+- texto:
+    es: Narrar con detalle todo lo ocurrido desde el principio, para que lo conozcan bien
+    en: Narrating in detail everything that has happened from the start, so that they know it well
+  porque:
+    es: No responde a si hay que ampliar.
+    en: It does not answer whether to extend it.
+- texto:
+    es: Exponer cómo funciona la aplicación por dentro, sin dar ninguna opinión
+    en: Explaining how the application works inside, without giving any opinion
+  porque:
+    es: Entenderán la aplicación, no la decisión.
+    en: They will understand the application, not the decision.
+- texto:
+    es: Argumentar la ampliación, con una descripción breve de la situación como apoyo
+    en: Arguing for the extension, with a short description of the situation as support
+  correcta: true
+  porque:
+    es: 'La finalidad es que decidan: domina la argumentación.'
+    en: 'The purpose is for them to decide: arguing dominates.'
+- texto:
+    es: Describir cada pantalla en orden, con sus partes y sus medidas exactas
+    en: Describing each screen in order, with its parts and exact measurements
+  porque:
+    es: Es un detalle que no ayuda a decidir.
+    en: It is detail that does not help to decide.
+pistas:
+- es: 'Vuelve a la pregunta: cuando terminen de leer, ¿qué tienen que hacer?'
+  en: 'Go back to the question: when they finish reading, what do they have to do?'
+explicacion:
+  es: La finalidad elige la secuencia dominante; las demás solo entran si le sirven.
+  en: The purpose chooses the dominant sequence; the others only come in if they are useful to it.

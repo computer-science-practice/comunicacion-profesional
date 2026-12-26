@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- argumentar
+- tipos-de-argumento
+enunciado:
+  es: 'Defiende en un párrafo que las salas pequeñas deberían aparecer primero en la lista de la aplicación.
+    Datos que puedes usar: el 70 % de las reservas son de salas pequeñas; ahora están al final de la lista;
+    en la prueba, dos de tres personas tardaron en encontrarlas.'
+  en: 'Argue in a paragraph that the small rooms should appear first in the application''s list. Facts
+    you can use: 70% of bookings are for small rooms; they are now at the end of the list; in the trial,
+    two out of three people took a while to find them.'
+extension:
+  min: 40
+  max: 80
+criterios:
+- es: La primera frase dice qué se propone.
+  en: The first sentence says what is proposed.
+- es: Hay al menos dos razones, y se ve cómo llevan a la propuesta.
+  en: There are at least two reasons, and you can see how they lead to the proposal.
+- es: Los datos no se exageran ni se convierten en otra cosa.
+  en: The facts are not exaggerated or turned into something else.
+- es: No se repite la propuesta como si fuera una razón.
+  en: The proposal is not repeated as if it were a reason.
+ejemplo: 'Proponemos que las salas pequeñas aparezcan al principio de la lista. Son las que más se usan:
+  el 70 % de las reservas. Sin embargo, ahora están al final, y eso se nota: en la prueba de marzo, dos
+  de las tres personas tardaron en encontrarlas. Con el cambio, la mayoría vería su sala sin tener que
+  bajar por la pantalla.'
+pistas:
+- es: Con tres personas en la prueba no se puede hablar de "los usuarios".
+  en: With three people in the trial you cannot talk about "los usuarios".
+explicacion:
+  es: Hay un [[tipos-de-argumento|dato]] fuerte, el 70 %, y otro que lo ilustra, la prueba, que se cuenta
+    tal como fue, sin decir "a los usuarios les cuesta". La última frase une las razones con la propuesta.
+  en: There is a strong [[tipos-de-argumento|figure]], 70%, and another that illustrates it, the trial,
+    told as it was, without saying "a los usuarios les cuesta". The last sentence links the reasons to
+    the proposal.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-argumento
+enunciado:
+  es: ¿Qué clase de argumento es "el 30 % de las reservas de abril se canceló, según el registro de la
+    aplicación"?
+  en: What kind of argument is "el 30 % de las reservas de abril se canceló, según el registro de la aplicación"?
+opciones:
+- texto:
+    es: De ejemplo
+    en: Example
+  porque:
+    es: No cuenta un caso concreto.
+    en: It does not tell a specific case.
+- texto:
+    es: De datos
+    en: Data
+  correcta: true
+  porque:
+    es: Da una cifra y dice de dónde sale.
+    en: It gives a figure and says where it comes from.
+- texto:
+    es: De autoridad
+    en: Authority
+  porque:
+    es: No se apoya en la opinión de una persona experta.
+    en: It does not rely on the opinion of an expert.
+- texto:
+    es: De comparación
+    en: Comparison
+  porque:
+    es: No compara con otro sitio.
+    en: It does not compare with another place.
+pistas:
+- es: '¿En qué se apoya: en un caso, en una persona o en una cifra?'
+  en: 'What does it rely on: a case, a person or a figure?'
+explicacion:
+  es: Un dato con su fuente es el [[tipos-de-argumento|argumento]] más sólido.
+  en: A figure with its source is the most solid [[tipos-de-argumento|argument]].

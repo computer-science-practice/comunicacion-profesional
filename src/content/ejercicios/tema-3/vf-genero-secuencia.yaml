@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencias-textuales
+- combinar-secuencias
+enunciado:
+  es: ¿Verdadero o falso? Un informe puede tener partes narrativas y partes argumentativas.
+  en: True or false? A report can have narrative parts and argumentative parts.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Un género y una secuencia no son lo mismo.
+  en: A genre and a sequence are not the same.
+explicacion:
+  es: 'El informe es un género: puede [[combinar-secuencias|combinar]] varias secuencias.'
+  en: 'A report is a genre: it can [[combinar-secuencias|combine]] several sequences.'

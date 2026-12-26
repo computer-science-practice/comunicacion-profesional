@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencias-textuales
+- narrar
+enunciado:
+  es: ¿Qué hace sobre todo este texto?
+  en: What does this text mainly do?
+figura:
+  texto: El lunes, a las 12.30, se fue la luz en la biblioteca de Montes. Los ordenadores se apagaron
+    y volvieron a funcionar a la una.
+opciones:
+- texto:
+    es: Narrar
+    en: Narrating
+  correcta: true
+  porque:
+    es: Cuenta unos hechos en orden, con los verbos en pasado.
+    en: It tells some events in order, with the verbs in the past.
+- texto:
+    es: Describir
+    en: Describing
+  porque:
+    es: No dice cómo es algo ni qué partes tiene.
+    en: It does not say what something is like or what parts it has.
+- texto:
+    es: Exponer
+    en: Explaining
+  porque:
+    es: No explica cómo funciona algo ni por qué.
+    en: It does not explain how something works or why.
+- texto:
+    es: Argumentar
+    en: Arguing
+  porque:
+    es: No defiende una idea con razones.
+    en: It does not defend an idea with reasons.
+pistas:
+- es: 'Fíjate en los verbos: "se fue", "se apagaron", "volvieron".'
+  en: 'Look at the verbs: "se fue", "se apagaron", "volvieron".'
+explicacion:
+  es: 'Responde a "¿qué pasó?": es una [[narrar|narración]].'
+  en: 'It answers "what happened?": it is a [[narrar|narrative]].'

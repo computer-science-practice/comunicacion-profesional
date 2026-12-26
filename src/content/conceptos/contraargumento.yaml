@@ -1,0 +1,10 @@
+nombre: { es: "Contraargumento", en: "Counterargument" }
+tipo: definicion
+definicion:
+  es: "La objeción que haría quien no está de acuerdo. Se reconoce lo que tiene de verdad y se explica por qué la propuesta sigue en pie."
+  en: "The objection that someone who disagrees would raise. You acknowledge what is true in it and explain why the proposal still stands."
+ejemplo:
+  es: "\"Es cierto que retrasará dos semanas la entrega. Sin embargo, añadirla más adelante llevaría un mes\"."
+  en: "\"Es cierto que retrasará dos semanas la entrega. Sin embargo, añadirla más adelante llevaría un mes\"."
+alias: { es: ["objeción", "refutar"], en: ["objection", "rebuttal"] }
+relacionados: [argumentar]

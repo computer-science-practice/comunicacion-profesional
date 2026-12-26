@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dar-instrucciones
+- exponer
+enunciado:
+  es: ¿Qué se puede mejorar en este paso de una guía?
+  en: What can be improved in this step of a guide?
+figura:
+  texto: 3. La aplicación usa un código para comprobar que la persona es quien dice ser, algo que hacen
+    también los bancos desde hace años, así que tendrás que escribirlo en la casilla.
+opciones:
+- texto:
+    es: Quitar el número, porque los pasos no se numeran
+    en: Removing the number, because steps are not numbered
+  porque:
+    es: Numerarlos ayuda a no perderse.
+    en: Numbering them helps people not to get lost.
+- texto:
+    es: Cambiar "tendrás que escribirlo" por "deberá ser escrito"
+    en: Changing "tendrás que escribirlo" to "deberá ser escrito"
+  porque:
+    es: Es más difícil de leer y la acción sigue al final.
+    en: It is harder to read and the action is still at the end.
+- texto:
+    es: 'Poner la acción al principio: "Escribe el código en la casilla"'
+    en: 'Putting the action first: "Escribe el código en la casilla"'
+  correcta: true
+  porque:
+    es: La explicación tapa lo que hay que hacer.
+    en: The explanation hides what has to be done.
+- texto:
+    es: Explicar con más detalle cómo lo hacen los bancos
+    en: Explaining in more detail how banks do it
+  porque:
+    es: Aleja todavía más la acción.
+    en: It pushes the action even further away.
+pistas:
+- es: ¿En qué palabra te enteras de lo que tienes que hacer?
+  en: At which word do you find out what you have to do?
+explicacion:
+  es: Es una explicación donde tocaba una [[dar-instrucciones|instrucción]]. El motivo, si interesa, va
+    después y en pocas palabras.
+  en: It is an explanation where an [[dar-instrucciones|instruction]] was needed. The reason, if it matters,
+    goes afterwards and in a few words.

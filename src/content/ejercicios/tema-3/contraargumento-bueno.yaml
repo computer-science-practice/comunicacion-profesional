@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- contraargumento
+enunciado:
+  es: Alguien puede objetar que la lista de espera retrasa la entrega. ¿Qué respuesta trata mejor la objeción?
+  en: Someone may object that the waiting list delays delivery. Which answer deals best with the objection?
+opciones:
+- texto:
+    es: Es cierto que la retrasa dos semanas, pero añadirla más tarde obligaría a rehacer la pantalla
+      y costaría un mes.
+    en: Es cierto que la retrasa dos semanas, pero añadirla más tarde obligaría a rehacer la pantalla
+      y costaría un mes.
+  correcta: true
+  porque:
+    es: Reconoce lo que es verdad y responde con una razón.
+    en: It acknowledges what is true and answers with a reason.
+- texto:
+    es: Hay quien piensa que la retrasa, aunque nosotros no estamos de acuerdo con esa opinión.
+    en: Hay quien piensa que la retrasa, aunque nosotros no estamos de acuerdo con esa opinión.
+  porque:
+    es: Dice que no está de acuerdo, pero no por qué.
+    en: It says it disagrees, but not why.
+- texto:
+    es: Quien dice eso no ha entendido el proyecto y seguramente no ha probado la aplicación.
+    en: Quien dice eso no ha entendido el proyecto y seguramente no ha probado la aplicación.
+  porque:
+    es: Ataca a la persona, no responde.
+    en: It attacks the person and does not answer.
+- texto:
+    es: La lista de espera es imprescindible, así que el retraso no se puede tener en cuenta.
+    en: La lista de espera es imprescindible, así que el retraso no se puede tener en cuenta.
+  porque:
+    es: Repite la tesis.
+    en: It repeats the thesis.
+pistas:
+- es: Busca la que da una razón nueva.
+  en: Look for the one that gives a new reason.
+explicacion:
+  es: Un [[contraargumento|contraargumento]] bien tratado se reconoce y se contesta. Negarlo sin más hace
+    desconfiar.
+  en: A well-handled [[contraargumento|counterargument]] is acknowledged and answered. Simply denying
+    it breeds distrust.

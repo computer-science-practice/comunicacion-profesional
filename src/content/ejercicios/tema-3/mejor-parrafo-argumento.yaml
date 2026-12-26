@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- argumentar
+- tipos-de-argumento
+enunciado:
+  es: ¿Qué párrafo defiende mejor la compra de un segundo ordenador para la recepción?
+  en: Which paragraph best defends buying a second computer for the front desk?
+opciones:
+- texto:
+    es: Hace falta un segundo ordenador en recepción. En marzo hubo 14 días con cola de más de diez minutos,
+      según el registro de Marta, y en todos ellos el único ordenador estaba ocupado.
+    en: Hace falta un segundo ordenador en recepción. En marzo hubo 14 días con cola de más de diez minutos,
+      según el registro de Marta, y en todos ellos el único ordenador estaba ocupado.
+  correcta: true
+  porque:
+    es: Tesis, dato con fuente y relación entre los dos.
+    en: Thesis, a figure with its source and the link between them.
+- texto:
+    es: En marzo hubo 14 días con cola de más de diez minutos. También se estropeó la impresora. Las sillas
+      de la entrada son incómodas. Hace falta un segundo ordenador.
+    en: En marzo hubo 14 días con cola de más de diez minutos. También se estropeó la impresora. Las sillas
+      de la entrada son incómodas. Hace falta un segundo ordenador.
+  porque:
+    es: Mezcla datos que no llevan a la tesis.
+    en: It mixes facts that do not lead to the thesis.
+- texto:
+    es: Hace falta un segundo ordenador en recepción, porque con uno solo no es suficiente y se necesita
+      otro más para poder atender bien a todo el mundo.
+    en: Hace falta un segundo ordenador en recepción, porque con uno solo no es suficiente y se necesita
+      otro más para poder atender bien a todo el mundo.
+  porque:
+    es: Repite la tesis tres veces.
+    en: It repeats the thesis three times.
+- texto:
+    es: Un segundo ordenador en recepción sería maravilloso. Todas las bibliotecas modernas lo tienen
+      y nadie que lo haya probado querría volver atrás.
+    en: Un segundo ordenador en recepción sería maravilloso. Todas las bibliotecas modernas lo tienen
+      y nadie que lo haya probado querría volver atrás.
+  porque:
+    es: Exagera y generaliza sin datos.
+    en: It exaggerates and generalises without facts.
+pistas:
+- es: Comprueba que la razón lleve de verdad a la compra.
+  en: Check that the reason really leads to the purchase.
+explicacion:
+  es: 'No basta con que haya un dato: tiene que explicar la tesis. "El único ordenador estaba ocupado"
+    es lo que une la cola con la compra.'
+  en: 'It is not enough to have a figure: it has to explain the thesis. "El único ordenador estaba ocupado"
+    is what links the queue to the purchase.'

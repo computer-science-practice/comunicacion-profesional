@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- contraargumento
+- argumentar
+enunciado:
+  es: 'Brújula quiere pedir a las personas que cancelen su reserva si no van a ir, y que quien falte tres
+    veces no pueda reservar durante un mes. Escribe un texto para la dirección de la red que defienda
+    la medida y se adelante a esta objeción: "Es demasiado duro con quien tiene un imprevisto".'
+  en: 'Brújula wants to ask people to cancel their booking if they are not going, and to stop anyone who
+    misses three times from booking for a month. Write a text for the management of the network that defends
+    the measure and gets ahead of this objection: "It is too hard on people who have an unexpected problem".'
+extension:
+  min: 80
+  max: 140
+criterios:
+- es: La medida se explica al principio, con sus condiciones.
+  en: The measure is explained at the beginning, with its conditions.
+- es: Hay al menos una razón que explica qué problema resuelve.
+  en: There is at least one reason explaining which problem it solves.
+- es: La objeción se cuenta con respeto y se reconoce lo que tiene de verdad.
+  en: The objection is told with respect and what is true in it is acknowledged.
+- es: La respuesta a la objeción es una razón nueva, no la tesis repetida.
+  en: The answer to the objection is a new reason, not the thesis repeated.
+- es: Si se inventan datos, son creíbles y no se contradicen.
+  en: If facts are made up, they are believable and do not contradict each other.
+ejemplo: 'Proponemos que quien falte tres veces a su reserva sin cancelarla no pueda reservar durante
+  un mes.
+
+
+  Cada semana quedan vacías unas veinte salas que alguien había reservado, mientras otras personas se
+  van sin sitio. Un recordatorio no basta: ya se envía, y las faltas no han bajado.
+
+
+  Es comprensible que la medida parezca dura con quien tiene un imprevisto. Por eso solo cuentan las faltas
+  sin cancelar, y se puede cancelar desde el móvil hasta cinco minutos antes. Además, hacen falta tres:
+  un mal día no tiene ninguna consecuencia. A quien le ocurra algo grave le bastará con avisar en la biblioteca.'
+pistas:
+- es: Pregúntate qué parte de la objeción es justa y cómo la tiene en cuenta la medida.
+  en: Ask yourself which part of the objection is fair and how the measure takes it into account.
+explicacion:
+  es: 'La [[contraargumento|objeción]] no se niega: "es comprensible". Se contesta con las condiciones
+    de la propia medida, que son razones nuevas. Quien pensaba en el imprevisto ve que ya estaba previsto.'
+  en: 'The [[contraargumento|objection]] is not denied: "es comprensible". It is answered with the conditions
+    of the measure itself, which are new reasons. Whoever was thinking of the unexpected problem sees
+    that it had been foreseen.'

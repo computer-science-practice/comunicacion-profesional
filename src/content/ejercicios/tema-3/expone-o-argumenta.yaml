@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- exponer
+- argumentar
+enunciado:
+  es: ¿Cuál de estos textos argumenta, aunque parezca que solo explica?
+  en: Which of these texts argues, even though it seems only to explain?
+opciones:
+- texto:
+    es: 'Hay dos clases de aviso: el de confirmación, que llega al reservar, y el de recordatorio, que
+      llega el día anterior.'
+    en: 'Hay dos clases de aviso: el de confirmación, que llega al reservar, y el de recordatorio, que
+      llega el día anterior.'
+  porque:
+    es: Clasifica y aclara.
+    en: It classifies and clarifies.
+- texto:
+    es: El aviso se envía por la noche porque a esa hora el servidor tiene menos trabajo y termina antes.
+    en: El aviso se envía por la noche porque a esa hora el servidor tiene menos trabajo y termina antes.
+  porque:
+    es: Da una causa, pero no propone nada.
+    en: It gives a cause, but proposes nothing.
+- texto:
+    es: 'El aviso por correo llega tarde: muchas personas lo leen por la noche. Un mensaje al móvil se
+      lee en pocos minutos y evitaría buena parte de las salas vacías.'
+    en: 'El aviso por correo llega tarde: muchas personas lo leen por la noche. Un mensaje al móvil se
+      lee en pocos minutos y evitaría buena parte de las salas vacías.'
+  correcta: true
+  porque:
+    es: 'Conduce a aceptar una idea: cambiar el correo por el mensaje.'
+    en: 'It leads to accepting an idea: replacing email with a text message.'
+- texto:
+    es: El aviso por correo se envía el día anterior. Lleva la hora, la sala y un enlace para cancelar.
+      Si se cancela, la sala queda libre al momento.
+    en: El aviso por correo se envía el día anterior. Lleva la hora, la sala y un enlace para cancelar.
+      Si se cancela, la sala queda libre al momento.
+  porque:
+    es: Explica cómo funciona.
+    en: It explains how it works.
+pistas:
+- es: En las cuatro hay información. ¿Cuál quiere que cambies algo?
+  en: There is information in all four. Which one wants you to change something?
+explicacion:
+  es: 'La tesis no está escrita con un "hay que", pero se entiende: conviene avisar al móvil. Dar una
+    causa no basta para que haya [[argumentar|argumentación]].'
+  en: 'The thesis is not written with a "hay que", but it is clear: notices should go to the phone. Giving
+    a cause is not enough to make it an [[argumentar|argument]].'

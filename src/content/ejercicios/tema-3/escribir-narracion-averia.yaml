@@ -1,0 +1,40 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- narrar
+enunciado:
+  es: 'Escribe para Nuria el relato de una avería con estos datos, que están desordenados: 11.20, Pablo
+    encuentra que el disco está lleno; 10.45, la biblioteca del Puerto avisa de que no se puede reservar;
+    11.35, se borran archivos antiguos y todo vuelve a funcionar; lunes 16 de marzo; 10.50, se prueba
+    desde la oficina y tampoco funciona.'
+  en: 'Write for Nuria the account of a breakdown with these facts, which are out of order: 11.20, Pablo
+    finds that the disk is full; 10.45, the Puerto library reports that bookings cannot be made; 11.35,
+    old files are deleted and everything works again; Monday 16 March; 10.50, it is tried from the office
+    and it does not work either.'
+extension:
+  min: 45
+  max: 90
+criterios:
+- es: La primera frase resume qué pasó y cómo está ahora.
+  en: The first sentence sums up what happened and how things are now.
+- es: Después, los hechos van en orden, con su hora.
+  en: Then the events are in order, with their time.
+- es: Los verbos van en pasado.
+  en: The verbs are in the past.
+- es: Se entiende cuál fue la causa.
+  en: It is clear what the cause was.
+ejemplo: 'El lunes 16 de marzo no se pudieron hacer reservas durante 50 minutos, porque se llenó el disco
+  del servidor. Ya funciona todo.
+
+
+  A las 10.45 avisó la biblioteca del Puerto. A las 10.50 lo probamos desde la oficina y tampoco funcionaba.
+  Pablo encontró la causa a las 11.20 y, a las 11.35, después de borrar archivos antiguos, se pudo reservar
+  de nuevo.'
+pistas:
+- es: 'De 10.45 a 11.35 van 50 minutos: ese es tu resumen.'
+  en: 'From 10.45 to 11.35 is 50 minutes: that is your summary.'
+explicacion:
+  es: Nuria sabe en dos frases lo que necesita. El segundo párrafo es para quien quiera los detalles,
+    y cada hecho lleva su hora. Se conserva quién hizo qué solo donde importa.
+  en: Nuria knows in two sentences what she needs. The second paragraph is for those who want the details,
+    and each event has its time. Who did what is kept only where it matters.

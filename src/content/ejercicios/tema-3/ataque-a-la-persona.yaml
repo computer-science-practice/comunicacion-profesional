@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- argumentos-que-fallan
+- contraargumento
+enunciado:
+  es: En una reunión, Pablo dice que la prueba fue demasiado corta. ¿Qué respuesta contesta a su argumento?
+  en: In a meeting, Pablo says the trial was too short. Which reply answers his argument?
+opciones:
+- texto:
+    es: Pablo acaba de llegar y todavía no sabe cómo hacemos aquí las pruebas.
+    en: Pablo acaba de llegar y todavía no sabe cómo hacemos aquí las pruebas.
+  porque:
+    es: Habla de Pablo, no de la prueba.
+    en: It is about Pablo, not the trial.
+- texto:
+    es: Todos los demás estamos de acuerdo en que la duración fue la correcta.
+    en: Todos los demás estamos de acuerdo en que la duración fue la correcta.
+  porque:
+    es: Que haya más personas de acuerdo no prueba nada.
+    en: More people agreeing proves nothing.
+- texto:
+    es: Duró una hora y dio tiempo a las cinco tareas; ¿qué más probarías?
+    en: Duró una hora y dio tiempo a las cinco tareas; ¿qué más probarías?
+  correcta: true
+  porque:
+    es: Responde con datos a lo que ha dicho.
+    en: It answers what he said with facts.
+- texto:
+    es: Siempre hay alguien que pone pegas cuando el trabajo ya está terminado.
+    en: Siempre hay alguien que pone pegas cuando el trabajo ya está terminado.
+  porque:
+    es: Le resta importancia sin contestar.
+    en: It plays it down without answering.
+pistas:
+- es: ¿Cuál habla de la prueba?
+  en: Which one is about the trial?
+explicacion:
+  es: 'Descalificar a quien opina es un [[argumentos-que-fallan|argumento que falla]]: Pablo podría tener
+    razón aunque acabara de llegar.'
+  en: 'Discrediting the person is an [[argumentos-que-fallan|argument that fails]]: Pablo could be right
+    even if he had just arrived.'

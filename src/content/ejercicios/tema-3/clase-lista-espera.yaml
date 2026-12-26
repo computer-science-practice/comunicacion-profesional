@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- secuencias-textuales
+- exponer
+- argumentar
+enunciado:
+  es: ¿Qué hace sobre todo este texto?
+  en: What does this text mainly do?
+figura:
+  texto: Quien no encuentra sala puede apuntarse a la lista de espera. Cuando alguien cancela, la aplicación
+    avisa a la primera persona de la lista, que tiene quince minutos para aceptar.
+opciones:
+- texto:
+    es: Exponer
+    en: Explaining
+  correcta: true
+  porque:
+    es: Explica un funcionamiento sin defender que sea bueno ni malo.
+    en: It explains how something works without defending that it is good or bad.
+- texto:
+    es: Narrar
+    en: Narrating
+  porque:
+    es: No cuenta hechos ocurridos en el tiempo.
+    en: It does not tell events that happened over time.
+- texto:
+    es: Argumentar
+    en: Arguing
+  porque:
+    es: No defiende una idea con razones.
+    en: It does not defend an idea with reasons.
+- texto:
+    es: Describir
+    en: Describing
+  porque:
+    es: No dice cómo es algo ni qué partes tiene.
+    en: It does not say what something is like or what parts it has.
+pistas:
+- es: ¿Hay alguna idea que se intente hacer aceptar?
+  en: Is there any idea it tries to have accepted?
+explicacion:
+  es: Para que fuera una argumentación, tendría que decir por qué conviene la lista. Aquí solo se [[exponer|explica]].
+  en: To be an argument, it would have to say why the list is a good idea. Here it is only [[exponer|explained]].

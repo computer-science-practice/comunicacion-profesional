@@ -1,0 +1,159 @@
+---
+title: 'Topic 3. Narrating, describing, explaining and arguing'
+description: 'The five ways of putting something in writing (narrating, describing, explaining, arguing and giving instructions), and how to build a good argument.'
+sidebar:
+  label: '3. Narrating, describing, explaining and arguing'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Nuria asks Irene for three things on the same morning: to tell what happened in Tuesday's trial, to explain how the waiting list for the rooms works and to
+persuade the management that it is needed. They are three texts about the same thing, but they are not written in the same way. The first has a story; the second, an
+explanation; the third, reasons.
+
+## Five ways of telling
+
+<Explica concepto="secuencias-textuales">
+
+The basic ways of building a text are called **text sequences** (in Spanish, *secuencias textuales*). At work five of them are used, and each one answers a question:
+
+| Sequence | Question | Example |
+|---|---|---|
+| Narrating | What happened? | The summary of a breakdown |
+| Describing | What is it like? | The features of a program |
+| Explaining | How does it work? Why? | The explanation of a rule |
+| Arguing | Why should it be accepted? | A proposal |
+| Giving instructions | How is it done? | An installation guide |
+
+Do not confuse them with genres. "Report" is a genre; within a report you narrate what happened, describe the situation and
+argue for a recommendation.
+
+</Explica>
+
+## Narrating: what happened
+
+<Explica concepto="narrar">
+
+**Narrating** is telling events that happened over time. At work you do it when you report a breakdown, a visit or a trial. It calls for three things:
+
+- **Order in time**, with hours or dates when they matter.
+- **Verbs in the past** (*se cerró*, *avisamos*), always in the same tense.
+- **Only the events that matter to understand the outcome.**
+
+<Texto texto={"A las 9.40, la aplicación dejó de aceptar reservas. A las 9.55 avisó la biblioteca de Montes. Reiniciamos el servidor a las 10.10 y el servicio volvió a funcionar cinco minutos después."} />
+
+A narrative at work does not keep the surprise for the end: you can start with the outcome ("La aplicación estuvo parada 35 minutos") and then tell how it came about.
+
+</Explica>
+
+## Describing: what it is like
+
+<Explica concepto="describir">
+
+**Describing** is saying what something is like: its parts, its measurements, its appearance or its condition. Its verbs are in the present (*tiene*, *mide*, *incluye*), and it needs an
+**order** the reader can follow: from outside to inside, from the general to the detail, from the most used part to the least.
+
+<Texto texto={"La pantalla de inicio tiene tres partes. Arriba está el buscador; en el centro, la lista de salas libres, y abajo, las reservas de la persona que ha entrado."} />
+
+A technical description uses facts that can be checked. "Una sala amplia" is an opinion; "una sala de 40 metros cuadrados, con doce sillas", a description.
+
+</Explica>
+
+## Explaining: how it works and why
+
+<Explica concepto="exponer">
+
+**Explaining** (in Spanish, *exponer*) is making the reader understand something, without trying to persuade them of anything. It usually goes from what they already know to what they do not, and relies on definitions, examples and
+relationships of cause and consequence.
+
+<Texto texto={"Cuando todas las salas están ocupadas, la persona puede apuntarse a la lista de espera. Si alguien cancela, la aplicación avisa a quien se apuntó primero y le guarda la sala durante quince minutos. Pasado ese tiempo, avisa a la siguiente persona."} />
+
+The difference from arguing lies in the aim. Whoever explains wants to be understood; whoever argues wants to be accepted.
+
+</Explica>
+
+## Giving instructions: how it is done
+
+<Explica concepto="dar-instrucciones">
+
+**Giving instructions** is saying what has to be done and in what order. You write one action per step, with the verb first, and the steps are numbered:
+
+<Texto texto={"1. Entra en la aplicación con el número de tu carné.\n2. Elige la biblioteca y el día.\n3. Pulsa la sala que quieras.\n4. Confirma con el código que te llega por correo."} />
+
+The verb is always in the same form: *entra, elige, pulsa*, or *entrar, elegir, pulsar*, but without mixing them. What you need to know **before** a step goes before the step, not
+after it: "Guarda tu trabajo y reinicia", not "Reinicia. Antes, guarda tu trabajo".
+
+</Explica>
+
+## Arguing: why it should be accepted
+
+<Explica concepto="argumentar">
+
+**Arguing** is giving reasons for the reader to accept an idea. Every argumentative text has two parts:
+
+- The **thesis**: the idea being defended. *La aplicación necesita una lista de espera.*
+- The **arguments**: the reasons that support it. *En marzo, 60 personas quisieron reservar y no encontraron sala, y 25 reservas se cancelaron cuando ya era tarde para avisar a nadie.*
+
+At work, the thesis goes at the beginning. Whoever reads a proposal wants to know what is being proposed and, after that, why.
+
+</Explica>
+
+<Explica concepto="tipos-de-argumento">
+
+Not all arguments are worth the same or are good for the same thing:
+
+- **Data**: *el 30 % de las reservas se cancela*. It is the most solid, if you say where it comes from.
+- **Examples**: *el lunes, Marta tuvo que llamar a ocho personas*. They make the problem visible, but one alone does not show that it is common.
+- **Cause and consequence**: *si se avisa de las cancelaciones, se aprovechan más horas*.
+- **Authority**: *la guía de accesibilidad del W3C lo recomienda*. It is valid if the source is an expert on that matter.
+- **Comparison**: *otra red de bibliotecas lo añadió el año pasado*. It is valid if the cases are really alike.
+
+Two good arguments persuade more than six mixed ones: whoever disagrees will answer the weakest.
+
+</Explica>
+
+<Explica concepto="contraargumento">
+
+A **counterargument** is the objection that someone who disagrees would raise. Getting ahead of it builds trust, because it shows that you have thought about it:
+
+<Texto texto={"Es cierto que la lista de espera retrasará dos semanas la entrega. Sin embargo, añadirla más adelante obligaría a rehacer la pantalla de reservas, que llevaría un mes."} />
+
+You acknowledge what is true in the objection and explain why, even so, the proposal still stands. If you cannot find an answer, it is a good sign that the proposal needs another look.
+
+</Explica>
+
+<Explica concepto="argumentos-que-fallan">
+
+Some arguments sound good and prove nothing. The most frequent ones at work:
+
+- **Generalising from a few cases.** "A Marta le ha gustado; a todas las bibliotecas les gustará".
+- **Confusing "after" with "because of".** "Cambiamos el color y subieron las reservas". Perhaps it was exam season.
+- **Only two ways out.** "O lo hacemos ahora o perdemos al cliente". There are usually more.
+- **Discrediting the person** instead of answering what they say.
+- **Repeating the thesis in other words.** "Es necesario porque hace falta".
+
+</Explica>
+
+## A text mixes them
+
+<Explica concepto="combinar-secuencias">
+
+Hardly any text uses a single sequence. A proposal **narrates** how the problem was found, **describes** the situation, **explains** the solution and
+**argues** why it is a good idea. What matters is that there is a **dominant** one, the one that matches the purpose, and that the others work for it.
+
+A sign that the text has lost its way: the proposal that spends three pages telling the history of the project and two lines saying why it should be approved. The narrative
+has swallowed the argument.
+
+</Explica>
+
+The question that decides is the one from topic 1: when they finish reading, does the reader have to *know what happened*, *understand*, *do* or *accept*?
+
+## To practise
+
+1. Tell in three sentences the last time something failed on your computer. Start with the outcome.
+2. Describe the room you are in so that someone could draw it.
+3. Write the steps for sharing your phone's connection. Give them to someone else and see where they stop.
+4. Defend with two arguments that classes should start an hour later. Then write the best objection you can think of.
+5. Find an advertisement and say what kind of argument it uses.

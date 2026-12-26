@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencias-textuales
+- exponer
+enunciado:
+  es: ¿A qué pregunta responde un texto expositivo?
+  en: Which question does an explanatory text answer?
+opciones:
+- texto:
+    es: ¿Por qué hay que aceptarlo?
+    en: Why should it be accepted?
+  porque:
+    es: Es la pregunta de una argumentación.
+    en: That is the question of an argument.
+- texto:
+    es: ¿Qué pasos hay que seguir?
+    en: Which steps have to be followed?
+  porque:
+    es: Es la pregunta de unas instrucciones.
+    en: That is the question of instructions.
+- texto:
+    es: ¿Qué ocurrió y cuándo?
+    en: What happened and when?
+  porque:
+    es: Es la pregunta de una narración.
+    en: That is the question of a narrative.
+- texto:
+    es: ¿Cómo funciona o por qué ocurre?
+    en: How does it work or why does it happen?
+  correcta: true
+  porque:
+    es: Busca que el lector entienda.
+    en: It wants the reader to understand.
+pistas:
+- es: Exponer es explicar.
+  en: '"Exponer" means explaining.'
+explicacion:
+  es: Quien [[exponer|expone]] quiere que se entienda; quien argumenta, que se acepte.
+  en: Whoever [[exponer|explains]] wants to be understood; whoever argues, to be accepted.

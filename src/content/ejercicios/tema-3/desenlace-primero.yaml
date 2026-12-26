@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- narrar
+enunciado:
+  es: Nuria leerá este informe con prisa. ¿Qué primera frase es la mejor?
+  en: Nuria will read this report in a hurry. Which first sentence is best?
+opciones:
+- texto:
+    es: En este informe se va a contar lo que ocurrió el lunes 9 con la aplicación.
+    en: En este informe se va a contar lo que ocurrió el lunes 9 con la aplicación.
+  porque:
+    es: Anuncia que lo va a contar, y no lo cuenta.
+    en: It announces that it will tell it, and does not tell it.
+- texto:
+    es: La aplicación estuvo parada 35 minutos el lunes 9 por un fallo del servidor, y ya funciona.
+    en: La aplicación estuvo parada 35 minutos el lunes 9 por un fallo del servidor, y ya funciona.
+  correcta: true
+  porque:
+    es: Da el desenlace, el cuándo, la causa y el estado actual.
+    en: It gives the outcome, when, the cause and the current state.
+- texto:
+    es: El lunes 9, a las 9.40, mientras revisábamos el correo, recibimos una llamada inesperada.
+    en: El lunes 9, a las 9.40, mientras revisábamos el correo, recibimos una llamada inesperada.
+  porque:
+    es: Empieza como un cuento.
+    en: It starts like a story.
+- texto:
+    es: El servidor se compró hace seis años y desde entonces ha dado muy pocos problemas.
+    en: El servidor se compró hace seis años y desde entonces ha dado muy pocos problemas.
+  porque:
+    es: Es un antecedente; quizá haga falta más abajo.
+    en: It is background; it may be needed further down.
+pistas:
+- es: Si solo leyera esa frase, ¿con cuál se quedaría tranquila?
+  en: If she read only that sentence, which one would put her mind at rest?
+explicacion:
+  es: En una [[narrar|narración]] de trabajo, el final puede ir al principio. Lo demás explica cómo se
+    llegó.
+  en: In a [[narrar|narrative]] at work, the ending can go at the beginning. The rest explains how it
+    came about.

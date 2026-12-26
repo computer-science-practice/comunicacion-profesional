@@ -11,8 +11,8 @@ Versión condensada de cada tema, pensada para repasar.
 ## Pensar el texto
 
 1. [Para quién y para qué se escribe](tema-1/)
-2. Qué hace bueno un texto
-3. Narrar, describir, exponer y argumentar
+2. [Qué hace bueno un texto](tema-2/)
+3. [Narrar, describir, exponer y argumentar](tema-3/)
 4. Planificar un texto
 
 ## Escribirlo

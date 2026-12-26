@@ -1,0 +1,40 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- dar-instrucciones
+enunciado:
+  es: 'Escribe los pasos para reservar una sala por teléfono, para el cartel de la biblioteca. Los datos:
+    el número es el 555 01 02, atienden de 9.00 a 14.00, hay que tener a mano el número de carné, se dice
+    el día y la hora, y dan un código que hay que enseñar al llegar.'
+  en: 'Write the steps for booking a room by phone, for the library''s notice. The facts: the number is
+    555 01 02, they answer from 9.00 to 14.00, you need your card number at hand, you say the day and
+    the time, and they give you a code you have to show when you arrive.'
+extension:
+  min: 25
+  max: 60
+criterios:
+- es: Cada paso tiene una sola acción y empieza por el verbo.
+  en: Each step has a single action and starts with the verb.
+- es: Todos los verbos van en la misma forma.
+  en: All the verbs are in the same form.
+- es: Lo que hace falta tener preparado va antes de llamar.
+  en: What has to be ready comes before calling.
+- es: No falta ningún dato.
+  en: No fact is missing.
+ejemplo: '1. Ten a mano el número de tu carné.
+
+  2. Llama al 555 01 02, de 9.00 a 14.00.
+
+  3. Di el día y la hora que quieres reservar.
+
+  4. Apunta el código que te den.
+
+  5. Enseña el código al llegar a la biblioteca.'
+pistas:
+- es: ¿Qué pasaría si alguien llamara sin haber leído el último paso?
+  en: What would happen if someone called without having read the last step?
+explicacion:
+  es: El carné va en el paso 1, porque buscarlo con el teléfono en la mano es incómodo. El horario acompaña
+    a la llamada, que es donde se necesita.
+  en: The card goes in step 1, because looking for it with the phone in your hand is awkward. The hours
+    go with the call, which is where they are needed.

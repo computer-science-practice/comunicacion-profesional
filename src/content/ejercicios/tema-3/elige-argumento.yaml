@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-argumento
+enunciado:
+  es: Irene defiende que hay que probar la aplicación con personas mayores. ¿Qué argumento es más sólido?
+  en: Irene argues that the application has to be tested with older people. Which argument is most solid?
+opciones:
+- texto:
+    es: Es muy importante probar con personas mayores porque es algo fundamental.
+    en: Es muy importante probar con personas mayores porque es algo fundamental.
+  porque:
+    es: Repite la idea con otras palabras.
+    en: It repeats the idea in other words.
+- texto:
+    es: Mi abuela se hace un lío con el móvil y seguro que no es la única a la que le pasa.
+    en: Mi abuela se hace un lío con el móvil y seguro que no es la única a la que le pasa.
+  porque:
+    es: Un solo caso, y además es una suposición.
+    en: A single case, and a guess on top.
+- texto:
+    es: El 35 % de los carnés de la red son de personas de más de 65 años, según el último recuento.
+    en: El 35 % de los carnés de la red son de personas de más de 65 años, según el último recuento.
+  correcta: true
+  porque:
+    es: Dato, con fuente y relacionado con la idea.
+    en: A figure, with a source and related to the idea.
+- texto:
+    es: Todo el mundo sabe que a las personas mayores les cuesta la tecnología.
+    en: Todo el mundo sabe que a las personas mayores les cuesta la tecnología.
+  porque:
+    es: '"Todo el mundo sabe" no demuestra nada.'
+    en: '"Everyone knows" proves nothing.'
+pistas:
+- es: ¿Cuál resistiría la pregunta "¿y cómo lo sabes?"?
+  en: Which one would withstand the question "and how do you know?"
+explicacion:
+  es: El [[tipos-de-argumento|dato]] dice cuántas personas son y de dónde sale. Los demás dependen de
+    que el lector ya esté de acuerdo.
+  en: The [[tipos-de-argumento|figure]] says how many people there are and where it comes from. The others
+    rely on the reader already agreeing.

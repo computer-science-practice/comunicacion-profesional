@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- argumentos-que-fallan
+enunciado:
+  es: ¿Qué falla en este argumento?
+  en: What is wrong with this argument?
+figura:
+  texto: En abril cambiamos el color de los botones y las reservas subieron un 20 %. Está claro que el
+    color nuevo funciona mejor.
+opciones:
+- texto:
+    es: Que generaliza a partir de un solo usuario
+    en: It generalises from a single user
+  porque:
+    es: Habla de todas las reservas, no de una persona.
+    en: It is about all bookings, not one person.
+- texto:
+    es: Que solo ofrece dos salidas, y hay más
+    en: It offers only two ways out, and there are more
+  porque:
+    es: No plantea ninguna elección.
+    en: It does not present any choice.
+- texto:
+    es: Que una cosa vaya después no prueba que sea la causa
+    en: One thing coming after another does not prove it is the cause
+  correcta: true
+  porque:
+    es: 'En abril pudieron pasar otras cosas: exámenes, obras, un anuncio.'
+    en: 'Other things may have happened in April: exams, works, an advert.'
+- texto:
+    es: Que un 20 % es una subida demasiado pequeña
+    en: That 20% is too small an increase
+  porque:
+    es: El tamaño no es el problema.
+    en: The size is not the problem.
+pistas:
+- es: ¿Qué más pudo cambiar en abril?
+  en: What else could have changed in April?
+explicacion:
+  es: Es confundir "después de" con "a causa de". Para saberlo habría que comparar, por ejemplo, con las
+    bibliotecas que no cambiaron.
+  en: It confuses "after" with "because of". To find out you would have to compare, for instance, with
+    the libraries that did not change.

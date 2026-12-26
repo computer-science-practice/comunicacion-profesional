@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dar-instrucciones
+enunciado:
+  es: ¿Qué instrucción es la mejor para alguien que no conoce la aplicación?
+  en: Which instruction is best for someone who does not know the application?
+opciones:
+- texto:
+    es: Pulsa "Mis reservas", arriba a la derecha, y elige la que quieras cancelar.
+    en: Pulsa "Mis reservas", arriba a la derecha, y elige la que quieras cancelar.
+  correcta: true
+  porque:
+    es: Dice qué se pulsa, dónde está y qué se hace después.
+    en: It says what to press, where it is and what to do next.
+- texto:
+    es: Una vez elegida la reserva, y siempre que se haya entrado antes en "Mis reservas", se cancela.
+    en: Una vez elegida la reserva, y siempre que se haya entrado antes en "Mis reservas", se cancela.
+  porque:
+    es: Da los pasos al revés.
+    en: It gives the steps in reverse.
+- texto:
+    es: Ve a tus reservas y cancela la que corresponda siguiendo el proceso habitual.
+    en: Ve a tus reservas y cancela la que corresponda siguiendo el proceso habitual.
+  porque:
+    es: '"El proceso habitual" es justo lo que no conoce.'
+    en: '"El proceso habitual" is precisely what they do not know.'
+- texto:
+    es: Las reservas se cancelan de forma muy sencilla e intuitiva desde la aplicación.
+    en: Las reservas se cancelan de forma muy sencilla e intuitiva desde la aplicación.
+  porque:
+    es: No dice qué hay que hacer.
+    en: It does not say what to do.
+pistas:
+- es: ¿Con cuál podrías hacerlo sin preguntar?
+  en: With which one could you do it without asking?
+explicacion:
+  es: Una buena [[dar-instrucciones|instrucción]] se puede seguir con el dedo. "Sencillo" e "intuitivo"
+    no ayudan a quien se ha perdido.
+  en: A good [[dar-instrucciones|instruction]] can be followed with your finger. "Sencillo" and "intuitivo"
+    do not help someone who is lost.

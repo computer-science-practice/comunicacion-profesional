@@ -1,0 +1,10 @@
+nombre: { es: "Argumentos que fallan", en: "Arguments that fail" }
+tipo: definicion
+definicion:
+  es: "Razones que suenan bien y no demuestran nada: generalizar con pocos casos, confundir \"después de\" con \"a causa de\", dar solo dos salidas, atacar a la persona o repetir la tesis."
+  en: "Reasons that sound good and prove nothing: generalising from a few cases, confusing \"after\" with \"because of\", giving only two ways out, attacking the person or repeating the thesis."
+ejemplo:
+  es: "\"Cambiamos el color y subieron las reservas\": quizá era época de exámenes."
+  en: "\"Cambiamos el color y subieron las reservas\": perhaps it was exam season."
+alias: { es: ["falacias", "falacia"], en: ["fallacies", "fallacy"] }
+relacionados: [tipos-de-argumento, argumentar]

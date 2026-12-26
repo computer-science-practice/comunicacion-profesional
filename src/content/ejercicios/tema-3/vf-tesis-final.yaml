@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- argumentar
+enunciado:
+  es: ¿Verdadero o falso? En una propuesta de trabajo, la idea que se defiende se guarda para el final.
+  en: True or false? In a proposal at work, the idea being defended is kept for the end.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué quiere saber primero quien recibe una propuesta?
+  en: What does whoever receives a proposal want to know first?
+explicacion:
+  es: 'Va al principio: quien lee quiere saber qué se le propone y después por qué.'
+  en: 'It goes at the beginning: the reader wants to know what is being proposed and then why.'

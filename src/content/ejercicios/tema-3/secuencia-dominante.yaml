@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- combinar-secuencias
+enunciado:
+  es: Una propuesta de cuatro páginas dedica tres a contar cómo surgió el proyecto. ¿Qué problema tiene?
+  en: A four-page proposal spends three of them telling how the project came about. What is wrong with
+    it?
+opciones:
+- texto:
+    es: La historia tendría que ir al final y no al principio
+    en: The history should go at the end and not at the beginning
+  porque:
+    es: Seguiría faltando sitio para las razones.
+    en: There would still be no room for the reasons.
+- texto:
+    es: Una propuesta no puede llevar partes narrativas
+    en: A proposal cannot have narrative parts
+  porque:
+    es: Puede llevarlas, si ayudan a convencer.
+    en: It can, if they help to persuade.
+- texto:
+    es: Cuatro páginas son pocas para una propuesta
+    en: Four pages are too few for a proposal
+  porque:
+    es: El problema es el reparto, no el total.
+    en: The problem is how they are shared out, not the total.
+- texto:
+    es: La narración ocupa el sitio de los argumentos
+    en: The narrative takes the place of the arguments
+  correcta: true
+  porque:
+    es: El lector tiene que decidir y no encuentra las razones.
+    en: The reader has to decide and cannot find the reasons.
+pistas:
+- es: ¿Cuál es la finalidad de una propuesta?
+  en: What is the purpose of a proposal?
+explicacion:
+  es: 'Las secuencias se [[combinar-secuencias|combinan]], pero domina la que corresponde a la finalidad:
+    aquí, argumentar.'
+  en: 'Sequences are [[combinar-secuencias|combined]], but the one that matches the purpose dominates:
+    here, arguing.'

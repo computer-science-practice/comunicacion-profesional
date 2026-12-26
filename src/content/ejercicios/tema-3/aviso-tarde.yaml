@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- dar-instrucciones
+enunciado:
+  es: ¿Qué fallo tienen estas instrucciones?
+  en: What is wrong with these instructions?
+figura:
+  texto: '1. Pulsa "Borrar cuenta".
+
+    2. Confirma con tu contraseña.
+
+    3. Importante: antes de borrar la cuenta, descarga tus reservas, porque se pierden.'
+opciones:
+- texto:
+    es: Falta explicar para qué sirve la contraseña
+    en: It fails to explain what the password is for
+  porque:
+    es: No hace falta para seguirlos.
+    en: That is not needed to follow them.
+- texto:
+    es: Los pasos no llevan el verbo delante
+    en: The steps do not have the verb first
+  porque:
+    es: '"Pulsa" y "Confirma" van delante.'
+    en: '"Pulsa" and "Confirma" come first.'
+- texto:
+    es: Hay demasiados pasos para algo tan sencillo
+    en: There are too many steps for something so simple
+  porque:
+    es: Son los necesarios.
+    en: They are the ones needed.
+- texto:
+    es: El aviso llega cuando ya es tarde
+    en: The warning comes when it is too late
+  correcta: true
+  porque:
+    es: Quien sigue los pasos en orden ya ha perdido las reservas.
+    en: Whoever follows the steps in order has already lost the bookings.
+pistas:
+- es: Síguelas al pie de la letra.
+  en: Follow them to the letter.
+explicacion:
+  es: 'Lo que hay que saber antes de un paso va antes: descargar las reservas tiene que ser el paso 1.'
+  en: 'What you need to know before a step goes before it: downloading the bookings has to be step 1.'

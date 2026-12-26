@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- combinar-secuencias
+enunciado:
+  es: 'Escribe una propuesta breve para Nuria que combine tres partes: contar qué pasó en una prueba (narrar),
+    explicar cómo funcionaría un cambio (exponer) y convencerla de hacerlo (argumentar). El caso: en la
+    prueba, una persona canceló su reserva sin querer porque pulsó "Cancelar" pensando que cerraba la
+    ventana.'
+  en: 'Write a short proposal for Nuria that combines three parts: telling what happened in a trial (narrating),
+    explaining how a change would work (explaining) and persuading her to make it (arguing). The case:
+    in the trial, one person cancelled their booking by mistake because they pressed "Cancelar" thinking
+    it closed the window.'
+extension:
+  min: 80
+  max: 140
+criterios:
+- es: Se distingue la parte que cuenta, la que explica y la que convence.
+  en: The part that tells, the part that explains and the part that persuades can be told apart.
+- es: 'Domina la argumentación: queda claro qué se pide a Nuria.'
+  en: 'Arguing dominates: it is clear what is asked of Nuria.'
+- es: La narración es breve y solo lleva lo que hace falta.
+  en: The narrative is short and only has what is needed.
+- es: La explicación del cambio se entiende sin ver la pantalla.
+  en: The explanation of the change can be understood without seeing the screen.
+- es: No se generaliza a partir de un solo caso.
+  en: It does not generalise from a single case.
+ejemplo: 'Nuria, propongo cambiar el nombre del botón "Cancelar" de la pantalla de reservas.
+
+
+  En la prueba del martes, una persona quiso cerrar la ventana, pulsó "Cancelar" y perdió su reserva sin
+  darse cuenta.
+
+
+  El botón pasaría a llamarse "Anular la reserva". Al pulsarlo aparecería una pregunta, "¿Seguro que quieres
+  anularla?", con dos respuestas: "Sí, anular" y "No, volver".
+
+
+  Es solo un caso entre tres, pero el error es fácil de repetir: en muchos programas, "Cancelar" cierra
+  la ventana sin cambiar nada. Pablo calcula que el cambio lleva una mañana. ¿Lo incluimos en la próxima
+  versión?'
+pistas:
+- es: Empieza y termina por lo que pides; en medio, lo que lo explica.
+  en: Start and finish with what you are asking for; in between, what explains it.
+explicacion:
+  es: 'La tesis abre el texto y la petición lo cierra. La narración ocupa una frase; la explicación, dos.
+    Y el argumento es honesto: reconoce que es un solo caso y da una razón mejor, lo que la gente espera
+    de la palabra "Cancelar".'
+  en: 'The thesis opens the text and the request closes it. The narrative takes one sentence; the explanation,
+    two. And the argument is honest: it admits that it is a single case and gives a better reason, what
+    people expect from the word "Cancelar".'

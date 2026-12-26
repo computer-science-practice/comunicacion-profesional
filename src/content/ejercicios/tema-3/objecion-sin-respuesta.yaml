@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contraargumento
+enunciado:
+  es: Al preparar una propuesta, Irene encuentra una objeción seria y no sabe contestarla. ¿Qué es lo
+    más sensato?
+  en: While preparing a proposal, Irene finds a serious objection and does not know how to answer it.
+    What is the most sensible thing to do?
+opciones:
+- texto:
+    es: Añadir más argumentos a favor para que la tapen
+    en: Add more arguments in favour to cover it up
+  porque:
+    es: Más argumentos no la contestan.
+    en: More arguments do not answer it.
+- texto:
+    es: Mencionarla y decir que no tiene ninguna importancia
+    en: Mention it and say it does not matter at all
+  porque:
+    es: Quitarle importancia sin razones hace desconfiar.
+    en: Playing it down without reasons breeds distrust.
+- texto:
+    es: Revisar la propuesta, porque quizá la objeción tenga razón
+    en: Review the proposal, because the objection may be right
+  correcta: true
+  porque:
+    es: Si no hay respuesta, puede que haya que cambiar la idea.
+    en: If there is no answer, the idea may have to change.
+- texto:
+    es: No mencionarla y esperar a que nadie se dé cuenta
+    en: Not mention it and hope nobody notices
+  porque:
+    es: Alguien la hará, y será peor.
+    en: Someone will raise it, and it will be worse.
+pistas:
+- es: Argumentar también sirve para saber si uno tiene razón.
+  en: Arguing is also a way to find out whether you are right.
+explicacion:
+  es: Buscar [[contraargumento|contraargumentos]] mejora la propuesta antes de que la lea nadie.
+  en: Looking for [[contraargumento|counterarguments]] improves the proposal before anyone reads it.

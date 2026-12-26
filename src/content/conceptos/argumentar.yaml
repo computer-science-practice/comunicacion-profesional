@@ -1,0 +1,10 @@
+nombre: { es: "Argumentar", en: "Arguing" }
+tipo: metodo
+definicion:
+  es: "Dar razones (los argumentos) para que el lector acepte una idea (la tesis). En el trabajo, la tesis va al principio."
+  en: "Giving reasons (the arguments) for the reader to accept an idea (the thesis). At work, the thesis goes at the beginning."
+ejemplo:
+  es: "Tesis: \"La aplicación necesita una lista de espera\". Argumento: \"En marzo, 60 personas no encontraron sala\"."
+  en: "Thesis: \"La aplicación necesita una lista de espera\". Argument: \"En marzo, 60 personas no encontraron sala\"."
+alias: { es: ["argumentación", "tesis", "convencer"], en: ["argument", "thesis", "persuade"] }
+relacionados: [tipos-de-argumento, contraargumento, argumentos-que-fallan]

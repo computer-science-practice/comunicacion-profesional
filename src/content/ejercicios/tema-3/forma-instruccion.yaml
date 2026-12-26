@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dar-instrucciones
+enunciado:
+  es: ¿Qué paso rompe la forma de los demás?
+  en: Which step breaks the form of the others?
+figura:
+  texto: '1. Abre la aplicación.
+
+    2. Elige la sala.
+
+    3. Confirmar la hora.
+
+    4. Guarda el código.'
+opciones:
+- texto:
+    es: El 2
+    en: Step 2
+  porque:
+    es: '"Elige" va como "abre" y "guarda".'
+    en: '"Elige" matches "abre" and "guarda".'
+- texto:
+    es: El 1
+    en: Step 1
+  porque:
+    es: '"Abre" va en la misma forma que "elige" y "guarda".'
+    en: '"Abre" is in the same form as "elige" and "guarda".'
+- texto:
+    es: El 3
+    en: Step 3
+  correcta: true
+  porque:
+    es: Va en infinitivo y los demás, en imperativo.
+    en: It is in the infinitive and the others are in the imperative.
+- texto:
+    es: El 4
+    en: Step 4
+  porque:
+    es: '"Guarda" va como "abre" y "elige".'
+    en: '"Guarda" matches "abre" and "elige".'
+pistas:
+- es: Mira cómo acaba cada verbo.
+  en: Look at how each verb ends.
+explicacion:
+  es: 'Las dos formas valen, pero sin mezclarlas: o "Confirma la hora" o todos en infinitivo.'
+  en: 'Both forms are fine, but not mixed: either "Confirma la hora" or all of them in the infinitive.'

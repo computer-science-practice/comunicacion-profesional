@@ -1,0 +1,13 @@
+nombre: { es: "Describir", en: "Describing" }
+tipo: metodo
+definicion:
+  es: "Decir cómo es algo: sus partes, medidas o estado, en presente, en un orden que se pueda seguir y con datos comprobables."
+  en: "Saying what something is like: its parts, measurements or condition, in the present, in an order that can be followed and with facts that can be checked."
+ejemplo:
+  es: "\"Una sala de 40 metros cuadrados, con doce sillas\"."
+  en: "\"Una sala de 40 metros cuadrados, con doce sillas\"."
+alias: { es: ["descripción"], en: ["description"] }
+relacionados: [secuencias-textuales]
+errores:
+  - es: "Usar opiniones (\"amplia\", \"cómoda\") donde el lector espera datos."
+    en: "Using opinions (\"amplia\", \"cómoda\") where the reader expects facts."

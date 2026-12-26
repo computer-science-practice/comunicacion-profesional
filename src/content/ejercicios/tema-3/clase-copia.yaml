@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencias-textuales
+- exponer
+enunciado:
+  es: ¿Qué hace sobre todo este texto?
+  en: What does this text mainly do?
+figura:
+  texto: La aplicación guarda una copia de las reservas cada noche. Así, si el servidor se estropea, solo
+    se pierde lo que se haya hecho ese día.
+opciones:
+- texto:
+    es: Describir
+    en: Describing
+  porque:
+    es: No dice cómo es algo ni qué partes tiene.
+    en: It does not say what something is like or what parts it has.
+- texto:
+    es: Dar instrucciones
+    en: Giving instructions
+  porque:
+    es: No dice qué pasos hay que seguir.
+    en: It does not say which steps to follow.
+- texto:
+    es: Exponer
+    en: Explaining
+  correcta: true
+  porque:
+    es: Explica cómo funciona algo y para qué sirve.
+    en: It explains how something works and what it is for.
+- texto:
+    es: Narrar
+    en: Narrating
+  porque:
+    es: No cuenta hechos ocurridos en el tiempo.
+    en: It does not tell events that happened over time.
+pistas:
+- es: 'No cuenta un hecho concreto ni pide nada: aclara.'
+  en: 'It does not tell a specific event or ask for anything: it clarifies.'
+explicacion:
+  es: 'Quiere que el lector entienda, no que acepte ni que haga nada: es una [[exponer|exposición]].'
+  en: 'It wants the reader to understand, not to accept or do anything: it is an [[exponer|explanation]].'

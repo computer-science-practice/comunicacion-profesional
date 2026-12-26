@@ -1,0 +1,10 @@
+nombre: { es: "Secuencias textuales", en: "Text sequences" }
+tipo: definicion
+definicion:
+  es: "Las maneras básicas de construir un texto: narrar, describir, exponer, argumentar y dar instrucciones. Un mismo género puede combinar varias."
+  en: "The basic ways of building a text: narrating, describing, explaining, arguing and giving instructions. The same genre can combine several."
+alias: { es: ["tipos de texto", "tipología textual"], en: ["text types", "modes of writing"] }
+relacionados: [narrar, describir, exponer, argumentar, dar-instrucciones, genero-textual]
+errores:
+  - es: "Confundirlas con los géneros: un informe es un género, y dentro se narra, se describe y se argumenta."
+    en: "Confusing them with genres: a report is a genre, and within it you narrate, describe and argue."

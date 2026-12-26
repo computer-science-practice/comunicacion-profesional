@@ -1,0 +1,13 @@
+nombre: { es: "Dar instrucciones", en: "Giving instructions" }
+tipo: metodo
+definicion:
+  es: "Decir qué hay que hacer y en qué orden: una acción por paso, el verbo delante y siempre en la misma forma."
+  en: "Saying what has to be done and in what order: one action per step, the verb first and always in the same form."
+ejemplo:
+  es: "\"1. Entra en la aplicación. 2. Elige el día. 3. Pulsa la sala\"."
+  en: "\"1. Entra en la aplicación. 2. Elige el día. 3. Pulsa la sala\"."
+alias: { es: ["pasos", "tutorial", "texto instructivo"], en: ["steps", "how-to", "procedure"] }
+relacionados: [secuencias-textuales]
+errores:
+  - es: "Avisar de algo después del paso en el que hacía falta saberlo."
+    en: "Warning about something after the step in which it was needed."

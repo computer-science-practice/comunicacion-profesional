@@ -1,0 +1,10 @@
+nombre: { es: "Tipos de argumento", en: "Kinds of argument" }
+tipo: definicion
+definicion:
+  es: "Los más usados en el trabajo: datos, ejemplos, causa y consecuencia, autoridad y comparación."
+  en: "The most used at work: data, examples, cause and consequence, authority and comparison."
+alias: { es: ["argumento de autoridad", "datos", "ejemplo"], en: ["argument from authority", "evidence", "example"] }
+relacionados: [argumentar, argumentos-que-fallan]
+errores:
+  - es: "Dar muchos argumentos flojos: quien no está de acuerdo contestará al más débil."
+    en: "Giving many weak arguments: whoever disagrees will answer the weakest."

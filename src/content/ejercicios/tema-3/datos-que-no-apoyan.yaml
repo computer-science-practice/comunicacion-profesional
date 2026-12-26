@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-argumento
+- argumentos-que-fallan
+enunciado:
+  es: Se propone abrir la biblioteca los domingos. ¿Qué dato apoya de verdad la propuesta?
+  en: It is proposed to open the library on Sundays. Which figure really supports the proposal?
+opciones:
+- texto:
+    es: De 200 personas encuestadas, 120 dicen que irían en domingo
+    en: Of 200 people surveyed, 120 say they would go on a Sunday
+  correcta: true
+  porque:
+    es: 'Habla de lo que se propone: ir en domingo.'
+    en: 'It is about what is proposed: going on a Sunday.'
+- texto:
+    es: El 90 % de los usuarios está contento con el servicio
+    en: 90% of users are happy with the service
+  porque:
+    es: Más bien indica que el horario actual funciona.
+    en: If anything, it suggests the current hours work.
+- texto:
+    es: El sábado pasado vinieron 300 personas a la biblioteca
+    en: Last Saturday 300 people came to the library
+  porque:
+    es: No dice si vendrían el domingo o si solo pueden el sábado.
+    en: It does not say whether they would come on Sunday or can only come on Saturday.
+- texto:
+    es: La red tiene 8000 personas con carné en vigor
+    en: The network has 8000 people with a valid card
+  porque:
+    es: No dice cuándo quieren ir.
+    en: It does not say when they want to go.
+pistas:
+- es: Un dato puede ser verdad y no tener que ver con la tesis.
+  en: A figure can be true and have nothing to do with the thesis.
+explicacion:
+  es: 'Antes de usar un dato, conviene preguntar: si fuera al revés, ¿cambiaría la conclusión?'
+  en: 'Before using a figure, ask: if it were the other way round, would the conclusion change?'

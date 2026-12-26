@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- describir
+enunciado:
+  es: Describe la pantalla principal de una aplicación que uses a menudo, para alguien que no la ha visto
+    nunca.
+  en: Describe the main screen of an application you use often, for someone who has never seen it.
+extension:
+  min: 40
+  max: 80
+criterios:
+- es: Sigue un orden que se puede imaginar (de arriba abajo, del centro a los lados).
+  en: It follows an order you can picture (top to bottom, from the centre outwards).
+- es: Los verbos van en presente.
+  en: The verbs are in the present.
+- es: Da datos, no opiniones como "bonita" o "cómoda".
+  en: It gives facts, not opinions such as "bonita" or "cómoda".
+- es: Dice para qué sirve cada parte importante.
+  en: It says what each important part is for.
+ejemplo: La pantalla de la aplicación del tiempo tiene tres partes. Arriba aparece el nombre de la ciudad
+  y, debajo, en números grandes, la temperatura actual. En el centro hay una fila con las próximas doce
+  horas, cada una con un dibujo y su temperatura. Abajo está la lista de los siete días siguientes, con
+  la máxima y la mínima.
+pistas:
+- es: Decide el recorrido antes de empezar.
+  en: Decide the route before you start.
+explicacion:
+  es: 'El orden es de arriba abajo, y la primera frase avisa de que hay tres partes: quien lee ya sabe
+    qué esperar. No hay ni un adjetivo de opinión.'
+  en: 'The order is top to bottom, and the first sentence announces three parts: the reader already knows
+    what to expect. There is not a single opinion adjective.'

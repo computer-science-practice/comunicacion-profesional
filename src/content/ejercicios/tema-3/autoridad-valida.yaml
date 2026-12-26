@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-argumento
+enunciado:
+  es: ¿Cuál es un buen argumento de autoridad para elegir el tamaño de la letra de la aplicación?
+  en: Which is a good argument from authority for choosing the font size of the application?
+opciones:
+- texto:
+    es: Lo que recomienda una guía reconocida de accesibilidad
+    en: What a recognised accessibility guide recommends
+  correcta: true
+  porque:
+    es: Es una fuente experta en ese asunto.
+    en: It is an expert source on that matter.
+- texto:
+    es: Lo que prefiere la persona que dirige la empresa
+    en: What the head of the company prefers
+  porque:
+    es: Tiene autoridad para decidir, no para demostrar qué se lee mejor.
+    en: They have the authority to decide, not to prove what reads best.
+- texto:
+    es: Lo que hace una aplicación muy famosa de música
+    en: What a very famous music application does
+  porque:
+    es: Es una comparación, y con un caso distinto.
+    en: It is a comparison, and with a different case.
+- texto:
+    es: Lo que contó un amigo que estudia informática
+    en: What a friend who studies computing said
+  porque:
+    es: No es una fuente reconocida en accesibilidad.
+    en: It is not a recognised source on accessibility.
+pistas:
+- es: La fuente tiene que saber de ese tema.
+  en: The source has to know about that subject.
+explicacion:
+  es: 'Una [[tipos-de-argumento|autoridad]] vale en lo suyo: importa que sepa, no que mande ni que sea
+    famosa.'
+  en: 'An [[tipos-de-argumento|authority]] is valid in its own field: what matters is that it knows, not
+    that it is in charge or famous.'

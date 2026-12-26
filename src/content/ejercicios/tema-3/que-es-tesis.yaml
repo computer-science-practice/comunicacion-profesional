@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- argumentar
+enunciado:
+  es: ¿Cuál de estas frases es la tesis de una propuesta?
+  en: Which of these sentences is the thesis of a proposal?
+opciones:
+- texto:
+    es: En marzo, 60 personas no encontraron sala libre.
+    en: En marzo, 60 personas no encontraron sala libre.
+  porque:
+    es: 'Es un dato: sirve de argumento.'
+    en: 'It is a fact: it works as an argument.'
+- texto:
+    es: La biblioteca del Puerto necesita dos salas más.
+    en: La biblioteca del Puerto necesita dos salas más.
+  correcta: true
+  porque:
+    es: Es la idea que hay que aceptar.
+    en: It is the idea to be accepted.
+- texto:
+    es: Las salas se reservan de dos en dos horas.
+    en: Las salas se reservan de dos en dos horas.
+  porque:
+    es: Es información sobre cómo funciona.
+    en: It is information about how it works.
+- texto:
+    es: La planta baja tiene un almacén que no se usa.
+    en: La planta baja tiene un almacén que no se usa.
+  porque:
+    es: Es un dato que apoya la propuesta.
+    en: It is a fact that supports the proposal.
+pistas:
+- es: ¿Con cuál se puede estar en desacuerdo?
+  en: Which one can you disagree with?
+explicacion:
+  es: Los datos se comprueban; la tesis se defiende. Las otras tres pueden servir para sostenerla.
+  en: Facts are checked; a thesis is defended. The other three can be used to support it.

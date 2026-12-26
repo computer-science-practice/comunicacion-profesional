@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- secuencias-textuales
+- argumentar
+enunciado:
+  es: ¿Qué hace sobre todo este texto?
+  en: What does this text mainly do?
+figura:
+  texto: 'Conviene ampliar el horario de reservas a los domingos: en la encuesta, dos de cada tres personas
+    dijeron que ese es el día que más tiempo tienen.'
+opciones:
+- texto:
+    es: Dar instrucciones
+    en: Giving instructions
+  porque:
+    es: No dice qué pasos hay que seguir.
+    en: It does not say which steps to follow.
+- texto:
+    es: Describir
+    en: Describing
+  porque:
+    es: No dice cómo es algo ni qué partes tiene.
+    en: It does not say what something is like or what parts it has.
+- texto:
+    es: Narrar
+    en: Narrating
+  porque:
+    es: No cuenta hechos ocurridos en el tiempo.
+    en: It does not tell events that happened over time.
+- texto:
+    es: Argumentar
+    en: Arguing
+  correcta: true
+  porque:
+    es: Defiende una idea y da una razón.
+    en: It defends an idea and gives a reason.
+pistas:
+- es: Busca una idea con la que alguien podría no estar de acuerdo.
+  en: Look for an idea someone might disagree with.
+explicacion:
+  es: 'La tesis es "conviene ampliar el horario", y el dato de la encuesta la sostiene: se está [[argumentar|argumentando]].'
+  en: 'The thesis is "conviene ampliar el horario", and the survey figure supports it: this is [[argumentar|arguing]].'
