@@ -1,0 +1,42 @@
+---
+title: Lessons
+description: Professional Communication lessons, topic by topic.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A full explanation of each topic in the subject.
+
+## Thinking the text through
+
+1. Who you write for and why
+2. What makes a text good
+3. Narrating, describing, explaining and arguing
+4. Planning a text
+
+## Writing it
+
+5. The paragraph
+6. Introductions, conclusions and definitions
+7. Summarising
+8. A formal, objective tone
+9. Clear sentences
+10. Connectors
+11. Precise words, terms and foreign words
+
+## Correcting it
+
+12. The comma
+13. The other punctuation marks
+14. Spelling and grammar doubts
+15. Capitals, italics, numbers and lists
+16. Revising a text
+
+## Texts at work
+
+17. The professional email
+18. The meeting notice and the minutes
+19. The project proposal
+20. The final report
+21. Technical documentation

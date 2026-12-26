@@ -1,0 +1,14 @@
+/* Estilos propios de Comunicación Profesional. */
+
+/* Paleta: el salmón de su logo (tono 3). En modo claro, un tono oscuro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(3, 35%, 16%);
+	--sl-color-accent: hsl(4, 60%, 71%);
+	--sl-color-accent-high: hsl(4, 80%, 90%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(6, 70%, 94%);
+	--sl-color-accent: hsl(3, 48%, 39%);
+	--sl-color-accent-high: hsl(3, 50%, 23%);
+}

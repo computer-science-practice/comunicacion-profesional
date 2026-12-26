@@ -1,0 +1,68 @@
+---
+title: Professional Communication
+description: Study material for learning to write in Spanish at work (planning, writing clearly, correcting, and preparing emails, minutes, proposals, reports and documentation) for Computer Science degree students.
+tableOfContents: false
+---
+
+People who work in computing write every day: emails, minutes, reports, proposals, the final project report, the README of a project. A good
+program badly explained is little used, and a confusing email costs three more emails. Writing well at work is not writing beautifully: it
+means that the reader understands, first time, what they need to know and what they are being asked to do.
+
+**This subject teaches writing in Spanish.** In this version, the explanations, the questions and the solutions are in English, but the
+sample texts, and the ones you write, are in Spanish. It is meant for English speakers who want to write in Spanish at work.
+
+The subject follows the order in which you write: **thinking** the text through (who it is for, what you want to achieve, in what order you
+tell it), **writing** it, **correcting** it and, at the end, the **texts used at work** one by one.
+
+A single example runs through the subject: Irene is doing an internship at Brújula, a small invented software company, and takes part in an
+application for booking rooms in the libraries of a city. The texts are the ones this job asks of her.
+
+You need a good reading level of Spanish. You do not need to know how to program.
+
+Depending on the university, this subject has other names in Spanish, such as "Comunicación Profesional", "Expresión Oral y Escrita" or
+"Habilidades de Comunicación". The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with sample texts before and after correcting them.
+- **Concepts**: one card per rule, piece of advice or idea. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### Thinking the text through
+
+1. Who you write for and why
+2. What makes a text good
+3. Narrating, describing, explaining and arguing
+4. Planning a text
+
+### Writing it
+
+5. The paragraph
+6. Introductions, conclusions and definitions
+7. Summarising
+8. A formal, objective tone
+9. Clear sentences
+10. Connectors
+11. Precise words, terms and foreign words
+
+### Correcting it
+
+12. The comma
+13. The other punctuation marks
+14. Spelling and grammar doubts
+15. Capitals, italics, numbers and lists
+16. Revising a text
+
+### Texts at work
+
+17. The professional email
+18. The meeting notice and the minutes
+19. The project proposal
+20. The final report
+21. Technical documentation
+

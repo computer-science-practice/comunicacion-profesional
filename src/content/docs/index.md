@@ -1,0 +1,65 @@
+---
+title: Comunicación Profesional
+description: Material de refuerzo para aprender a escribir en el trabajo (planificar, redactar con claridad, corregir y preparar correos, actas, propuestas, memorias y documentación) para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Quien trabaja en informática escribe todos los días: correos, actas, informes, propuestas, la memoria del trabajo final, el README de un
+proyecto. Un buen programa mal explicado se usa poco, y un correo confuso cuesta tres correos más. Escribir bien en el trabajo no es escribir
+bonito: es que quien lee entienda a la primera lo que necesita saber y lo que se le pide.
+
+La asignatura sigue el orden en que se escribe: **pensar** el texto (para quién es, qué se quiere conseguir, en qué orden se cuenta),
+**escribirlo**, **corregirlo** y, al final, los **textos del trabajo** uno por uno.
+
+Un mismo ejemplo recorre la asignatura: Irene hace las prácticas en Brújula, una empresa pequeña de software inventada, y participa en una
+aplicación para reservar salas en las bibliotecas de una ciudad. Los textos son los que ese trabajo le va pidiendo.
+
+Solo se da por sabido el español del bachillerato. No hace falta saber programar.
+
+Según la universidad, esta materia tiene otros nombres, como "Comunicación Profesional", "Expresión Oral y Escrita" o "Habilidades de
+Comunicación". El contenido también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con textos de ejemplo antes y después de corregirlos.
+- **Conceptos**: una ficha por norma, consejo o idea. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Pensar el texto
+
+1. Para quién y para qué se escribe
+2. Qué hace bueno un texto
+3. Narrar, describir, exponer y argumentar
+4. Planificar un texto
+
+### Escribirlo
+
+5. El párrafo
+6. Introducciones, conclusiones y definiciones
+7. Resumir
+8. Tono formal y objetivo
+9. Frases claras
+10. Conectores
+11. Palabras precisas, términos y extranjerismos
+
+### Corregirlo
+
+12. La coma
+13. Los demás signos de puntuación
+14. Dudas de ortografía y gramática
+15. Mayúsculas, cursiva, números y listas
+16. Revisar un texto
+
+### Textos del trabajo
+
+17. El correo profesional
+18. La convocatoria y el acta de reunión
+19. La propuesta de proyecto
+20. La memoria final
+21. Documentación técnica
+

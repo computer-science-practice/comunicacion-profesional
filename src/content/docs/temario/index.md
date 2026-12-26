@@ -1,0 +1,42 @@
+---
+title: Temario
+description: Temario de Comunicación Profesional, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura.
+
+## Pensar el texto
+
+1. Para quién y para qué se escribe
+2. Qué hace bueno un texto
+3. Narrar, describir, exponer y argumentar
+4. Planificar un texto
+
+## Escribirlo
+
+5. El párrafo
+6. Introducciones, conclusiones y definiciones
+7. Resumir
+8. Tono formal y objetivo
+9. Frases claras
+10. Conectores
+11. Palabras precisas, términos y extranjerismos
+
+## Corregirlo
+
+12. La coma
+13. Los demás signos de puntuación
+14. Dudas de ortografía y gramática
+15. Mayúsculas, cursiva, números y listas
+16. Revisar un texto
+
+## Textos del trabajo
+
+17. El correo profesional
+18. La convocatoria y el acta de reunión
+19. La propuesta de proyecto
+20. La memoria final
+21. Documentación técnica
