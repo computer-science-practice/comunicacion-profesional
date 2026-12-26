@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-de-la-frase
+enunciado:
+  es: Marta revisó una guía. ¿Qué frase se puede entender mal?
+  en: Marta checked a guide. Which sentence can be misunderstood?
+opciones:
+- texto:
+    es: Enviamos la guía a las bibliotecas que había revisado Marta.
+    en: Enviamos la guía a las bibliotecas que había revisado Marta.
+  correcta: true
+  porque:
+    es: Parece que Marta revisó las bibliotecas.
+    en: It looks as if Marta checked the libraries.
+- texto:
+    es: Marta revisó la guía y la enviamos a las bibliotecas.
+    en: Marta revisó la guía y la enviamos a las bibliotecas.
+  porque:
+    es: No hay duda.
+    en: There is no doubt.
+- texto:
+    es: La guía que había revisado Marta se envió a las bibliotecas.
+    en: La guía que había revisado Marta se envió a las bibliotecas.
+  porque:
+    es: No hay duda.
+    en: There is no doubt.
+- texto:
+    es: Enviamos a las bibliotecas la guía que había revisado Marta.
+    en: Enviamos a las bibliotecas la guía que había revisado Marta.
+  porque:
+    es: '"Que había revisado Marta" va pegado a "la guía".'
+    en: '"Que había revisado Marta" goes right after "la guía".'
+pistas:
+- es: Mira qué palabra hay justo antes de "que".
+  en: Look at the word right before "que".
+explicacion:
+  es: 'Al acercar la aclaración a "la guía", la duda desaparece: ver [[orden-de-la-frase|orden de la frase]].'
+  en: 'When the clarification is moved next to "la guía", the doubt disappears: see [[orden-de-la-frase|order
+    of the sentence]].'

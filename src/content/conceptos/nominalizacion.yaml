@@ -1,0 +1,10 @@
+nombre: { es: "Nominalización", en: "Nominalisation" }
+tipo: definicion
+definicion:
+  es: "Convertir la acción en un nombre y sostenerla con un verbo comodín: \"realizar una revisión\" en vez de \"revisar\"."
+  en: "Turning the action into a noun and holding it up with an all-purpose verb: \"realizar una revisión\" instead of \"revisar\"."
+ejemplo:
+  es: "\"Proceder a la instalación de\" → \"instalar\"."
+  en: "\"Proceder a la instalación de\" → \"instalar\"."
+alias: { es: ["verbo comodín", "realizar", "efectuar", "llevar a cabo", "proceder a"], en: ["all-purpose verb", "weak verb"] }
+relacionados: [falsa-formalidad, rodeos]

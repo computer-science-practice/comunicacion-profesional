@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nominalizacion
+enunciado:
+  es: ¿En qué frase la nominalización está bien usada?
+  en: In which sentence is nominalisation properly used?
+opciones:
+- texto:
+    es: La instalación dura diez minutos.
+    en: La instalación dura diez minutos.
+  correcta: true
+  porque:
+    es: La acción es el tema de la frase.
+    en: The action is the subject of the sentence.
+- texto:
+    es: Se llevó a cabo la instalación el lunes.
+    en: Se llevó a cabo la instalación el lunes.
+  porque:
+    es: '"Se instaló el lunes".'
+    en: '"Se instaló el lunes".'
+- texto:
+    es: Procederemos a su instalación mañana.
+    en: Procederemos a su instalación mañana.
+  porque:
+    es: '"Lo instalaremos mañana".'
+    en: '"Lo instalaremos mañana".'
+- texto:
+    es: Pablo efectuó la instalación del programa.
+    en: Pablo efectuó la instalación del programa.
+  porque:
+    es: '"Pablo instaló el programa".'
+    en: '"Pablo instaló el programa".'
+pistas:
+- es: ¿En cuál no hay un verbo comodín?
+  en: Which one has no all-purpose verb?
+explicacion:
+  es: 'El problema no es el nombre, sino el verbo vacío que lo sostiene: ver [[nominalizacion|nominalización]].'
+  en: 'The problem is not the noun, but the empty verb that holds it up: see [[nominalizacion|nominalisation]].'

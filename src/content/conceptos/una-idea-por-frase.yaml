@@ -1,0 +1,7 @@
+nombre: { es: "Una idea por frase", en: "One idea per sentence" }
+tipo: regla
+definicion:
+  es: "Cada frase lleva una idea principal. Las interminables suelen ser varias frases unidas por \"y\", \"que\" o \"lo cual\"."
+  en: "Each sentence has one main idea. Endless ones are usually several sentences joined by \"y\", \"que\" or \"lo cual\"."
+alias: { es: ["partir frases"], en: ["splitting sentences"] }
+relacionados: [longitud-de-la-frase, parrafo]

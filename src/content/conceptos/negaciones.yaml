@@ -1,0 +1,13 @@
+nombre: { es: "Frases en positivo", en: "Positive sentences" }
+tipo: regla
+definicion:
+  es: "Se entienden antes que las negativas. Dos negaciones que se anulan obligan a hacer cuentas."
+  en: "They are understood sooner than negative ones. Two negations that cancel out force the reader to do sums."
+ejemplo:
+  es: "\"No es infrecuente que falle\" → \"Falla a menudo\"."
+  en: "\"No es infrecuente que falle\" → \"Falla a menudo\"."
+alias: { es: ["doble negación"], en: ["double negation"] }
+relacionados: [longitud-de-la-frase]
+errores:
+  - es: "Creer que \"no viene nadie\" es incorrecto: es la negación normal del español."
+    en: "Thinking that \"no viene nadie\" is incorrect: it is the normal negation in Spanish."

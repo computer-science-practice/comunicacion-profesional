@@ -1,0 +1,10 @@
+nombre: { es: "Incisos", en: "Asides" }
+tipo: definicion
+definicion:
+  es: "Aclaraciones en medio de la frase, entre comas, rayas o paréntesis. Cortos ayudan; largos la parten en dos."
+  en: "Clarifications in the middle of the sentence, between commas, dashes or brackets. Short ones help; long ones break it in two."
+alias: { es: ["aclaraciones", "frase entre comas"], en: ["parenthetical phrases"] }
+relacionados: [orden-de-la-frase, longitud-de-la-frase]
+errores:
+  - es: "Meter un inciso dentro de otro."
+    en: "Putting one aside inside another."

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- voz-pasiva
+enunciado:
+  es: ¿Cuál es la forma activa de "La guía fue escrita por Irene"?
+  en: What is the active form of "La guía fue escrita por Irene"?
+opciones:
+- texto:
+    es: Irene escribió la guía.
+    en: Irene escribió la guía.
+  correcta: true
+  porque:
+    es: Quien hace la acción es el sujeto.
+    en: Whoever does the action is the subject.
+- texto:
+    es: Se escribió la guía.
+    en: Se escribió la guía.
+  porque:
+    es: No dice quién.
+    en: It does not say who.
+- texto:
+    es: La guía la fue escribiendo Irene.
+    en: La guía la fue escribiendo Irene.
+  porque:
+    es: 'Cambia el sentido: poco a poco.'
+    en: 'It changes the meaning: little by little.'
+- texto:
+    es: La guía es de Irene.
+    en: La guía es de Irene.
+  porque:
+    es: Dice de quién es, no quién la escribió.
+    en: It says whose it is, not who wrote it.
+pistas:
+- es: ¿Quién escribe? Ponlo el primero.
+  en: Who writes? Put them first.
+explicacion:
+  es: En español, la [[voz-pasiva|activa]] suele ser más natural.
+  en: In Spanish, the [[voz-pasiva|active]] is usually more natural.

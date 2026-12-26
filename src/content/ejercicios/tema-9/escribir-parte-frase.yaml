@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- una-idea-por-frase
+enunciado:
+  es: Parte esta frase en dos o tres.
+  en: Split this sentence into two or three.
+partida: La biblioteca de Montes, que cierra los lunes por la tarde, ha pedido cambiar la formación al
+  martes, ya que además ese día está todo el personal, y nos ha preguntado si la puede dar Álvaro, porque
+  ya lo conocen.
+extension:
+  min: 25
+  max: 50
+criterios:
+- es: Hay dos o tres frases, cada una con una idea principal.
+  en: There are two or three sentences, each with one main idea.
+- es: Se conserva por qué piden el martes y por qué piden a Álvaro.
+  en: It keeps why they ask for Tuesday and why they ask for Álvaro.
+- es: Las frases se enlazan bien.
+  en: The sentences are well linked.
+ejemplo: La biblioteca de Montes ha pedido cambiar la formación al martes, porque los lunes cierra por
+  la tarde y el martes está todo el personal. También nos pregunta si la puede dar Álvaro, porque ya lo
+  conocen.
+pistas:
+- es: Hay dos peticiones.
+  en: There are two requests.
+explicacion:
+  es: Una petición por frase, cada una con su motivo detrás. El inciso del principio se ha convertido
+    en una razón.
+  en: One request per sentence, each followed by its reason. The aside at the beginning has become a reason.

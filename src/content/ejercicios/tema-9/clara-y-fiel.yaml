@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- longitud-de-la-frase
+- nominalizacion
+- orden-de-la-frase
+enunciado:
+  es: ¿Qué versión es más clara sin cambiar lo que dice?
+  en: Which version is clearer without changing what it says?
+figura:
+  texto: La anulación por parte de los usuarios de aquellas reservas cuya utilización no vaya a tener
+    lugar deberá efectuarse con una antelación mínima de dos horas.
+opciones:
+- texto:
+    es: Las reservas se anularán a las dos horas si no se utilizan.
+    en: Las reservas se anularán a las dos horas si no se utilizan.
+  porque:
+    es: 'Dice otra cosa: que se anulan solas.'
+    en: 'It says something else: that they are cancelled automatically.'
+- texto:
+    es: Los usuarios pueden anular sus reservas dos horas antes.
+    en: Los usuarios pueden anular sus reservas dos horas antes.
+  porque:
+    es: '"Deben" ha pasado a "pueden".'
+    en: '"Deben" has become "pueden".'
+- texto:
+    es: Los usuarios deben anular las reservas que no vayan a usar al menos dos horas antes.
+    en: Los usuarios deben anular las reservas que no vayan a usar al menos dos horas antes.
+  correcta: true
+  porque:
+    es: Están quién, qué, cuáles y el plazo.
+    en: It has who, what, which ones and the time limit.
+- texto:
+    es: La anulación de las reservas no utilizadas se efectuará dos horas antes.
+    en: La anulación de las reservas no utilizadas se efectuará dos horas antes.
+  porque:
+    es: No dice quién y sigue nominalizada.
+    en: It does not say who and is still nominalised.
+pistas:
+- es: 'Contesta: ¿quién tiene que hacer qué, y cuándo?'
+  en: 'Answer: who has to do what, and when?'
+explicacion:
+  es: Al deshacer la [[nominalizacion|nominalización]] aparece el sujeto. Y hay que vigilar que una obligación
+    no se convierta en permiso.
+  en: When you undo the [[nominalizacion|nominalisation]], the subject appears. And you have to make sure
+    that an obligation does not turn into permission.

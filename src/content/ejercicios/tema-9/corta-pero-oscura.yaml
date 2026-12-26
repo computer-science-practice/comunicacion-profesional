@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nominalizacion
+- rodeos
+enunciado:
+  es: Esta frase solo tiene once palabras. ¿Por qué no se entiende bien?
+  en: This sentence has only eleven words. Why is it hard to understand?
+figura:
+  texto: La no recepción del código implica la imposibilidad de su validación.
+opciones:
+- texto:
+    es: Porque tiene un inciso que la interrumpe
+    en: Because it has an aside interrupting it
+  porque:
+    es: No tiene ninguno.
+    en: It has none.
+- texto:
+    es: Porque usa el gerundio de manera incorrecta
+    en: Because it uses the gerund incorrectly
+  porque:
+    es: No hay gerundios.
+    en: There are no gerunds.
+- texto:
+    es: Porque la acción está en nombres y no dice quién
+    en: Because the action is in nouns and it does not say who
+  correcta: true
+  porque:
+    es: '"Recepción", "imposibilidad", "validación".'
+    en: '"Recepción", "imposibilidad", "validación".'
+- texto:
+    es: Porque es demasiado larga para leerla de una vez
+    en: Because it is too long to read in one go
+  porque:
+    es: Es corta.
+    en: It is short.
+pistas:
+- es: Busca los verbos. ¿Cuántos hay?
+  en: Look for the verbs. How many are there?
+explicacion:
+  es: '"Si no recibe el código, no podrá validar la reserva" es algo más larga y mucho más clara. La brevedad
+    no lo es todo.'
+  en: '"Si no recibe el código, no podrá validar la reserva" is slightly longer and much clearer. Being
+    brief is not everything.'

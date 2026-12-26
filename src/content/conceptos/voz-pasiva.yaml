@@ -1,0 +1,10 @@
+nombre: { es: "Voz activa y voz pasiva", en: "Active and passive voice" }
+tipo: definicion
+definicion:
+  es: "En la activa alguien hace algo; en la pasiva, algo es hecho por alguien. En español es más natural la activa, o la forma con \"se\" si no importa quién."
+  en: "In the active someone does something; in the passive something is done by someone. In Spanish the active is more natural, or the form with \"se\" if it does not matter who."
+ejemplo:
+  es: "\"El servidor fue revisado por Pablo\" → \"Pablo revisó el servidor\"."
+  en: "\"El servidor fue revisado por Pablo\" → \"Pablo revisó el servidor\"."
+alias: { es: ["pasiva", "activa"], en: ["passive", "active"] }
+relacionados: [persona-del-texto, orden-de-la-frase]

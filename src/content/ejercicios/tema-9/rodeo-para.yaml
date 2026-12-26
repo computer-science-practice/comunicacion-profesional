@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rodeos
+enunciado:
+  es: ¿Qué palabra sustituye a "con la finalidad de"?
+  en: Which word replaces "con la finalidad de"?
+opciones:
+- texto:
+    es: porque
+    en: porque
+  porque:
+    es: Expresa la causa, no la finalidad.
+    en: It expresses cause, not purpose.
+- texto:
+    es: cuando
+    en: cuando
+  porque:
+    es: Expresa el momento.
+    en: It expresses time.
+- texto:
+    es: aunque
+    en: aunque
+  porque:
+    es: Expresa una dificultad.
+    en: It expresses a difficulty.
+- texto:
+    es: para
+    en: para
+  correcta: true
+  porque:
+    es: Dice lo mismo.
+    en: It says the same.
+pistas:
+- es: 'Prueba: "Lo hicimos … ahorrar tiempo".'
+  en: 'Try: "Lo hicimos … ahorrar tiempo".'
+explicacion:
+  es: 'Cuatro palabras por una: es un [[rodeos|rodeo]].'
+  en: 'Four words for one: it is a [[rodeos|roundabout phrase]].'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- longitud-de-la-frase
+enunciado:
+  es: ¿Cuál es el problema de este párrafo?
+  en: What is the problem with this paragraph?
+figura:
+  texto: El servidor es antiguo. Falla mucho. Cuesta 1800 euros. Hay dinero. No es suficiente. Pedimos
+    ayuda.
+opciones:
+- texto:
+    es: Son tan cortas que no se ve su relación
+    en: They are so short that you cannot see how they are related
+  correcta: true
+  porque:
+    es: ¿Cuesta 1800 el viejo o uno nuevo?
+    en: Does the old one cost 1800, or a new one?
+- texto:
+    es: Las frases tienen más de una idea cada una
+    en: The sentences have more than one idea each
+  porque:
+    es: Cada una tiene una.
+    en: Each one has one.
+- texto:
+    es: Abusa de la voz pasiva
+    en: It overuses the passive voice
+  porque:
+    es: No hay ninguna.
+    en: There is none.
+- texto:
+    es: Repite varias veces la misma información
+    en: It repeats the same information several times
+  porque:
+    es: Cada frase dice algo distinto.
+    en: Each sentence says something different.
+pistas:
+- es: Intenta leerlo como si no supieras nada.
+  en: Try to read it as if you knew nothing.
+explicacion:
+  es: Cortar no es el fin, sino entenderse. "El servidor es antiguo y falla mucho. Uno nuevo cuesta 1800
+    euros y no nos alcanza el dinero, así que pedimos ayuda".
+  en: Cutting is not the goal; being understood is. "El servidor es antiguo y falla mucho. Uno nuevo cuesta
+    1800 euros y no nos alcanza el dinero, así que pedimos ayuda".

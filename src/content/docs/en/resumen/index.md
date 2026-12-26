@@ -21,7 +21,7 @@ A condensed version of each topic, for revision.
 6. [Introductions, conclusions and definitions](tema-6/)
 7. [Summarising](tema-7/)
 8. [A formal, objective tone](tema-8/)
-9. Clear sentences
+9. [Clear sentences](tema-9/)
 10. Connectors
 11. Precise words, terms and foreign words
 

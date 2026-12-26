@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- negaciones
+enunciado:
+  es: ¿Qué frase se entiende antes y dice lo mismo que "No deje de avisar si no va a venir"?
+  en: Which sentence is understood sooner and says the same as "No deje de avisar si no va a venir"?
+opciones:
+- texto:
+    es: No avise si va a venir.
+    en: No avise si va a venir.
+  porque:
+    es: Dice otra cosa.
+    en: It says something else.
+- texto:
+    es: Deje de avisar si no viene.
+    en: Deje de avisar si no viene.
+  porque:
+    es: Dice lo contrario.
+    en: It says the opposite.
+- texto:
+    es: Avise si no va a venir.
+    en: Avise si no va a venir.
+  correcta: true
+  porque:
+    es: Quita una de las negaciones.
+    en: It removes one of the negations.
+- texto:
+    es: No deje de no avisar.
+    en: No deje de no avisar.
+  porque:
+    es: Es un trabalenguas.
+    en: It is a tongue-twister.
+pistas:
+- es: '"No deje de" quiere decir "hágalo".'
+  en: '"No deje de" means "do it".'
+explicacion:
+  es: Una petición [[negaciones|en positivo]] se sigue sin hacer cuentas.
+  en: A [[negaciones|positive]] request is followed without doing sums.

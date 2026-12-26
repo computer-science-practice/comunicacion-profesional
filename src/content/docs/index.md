@@ -43,7 +43,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 6. [Introducciones, conclusiones y definiciones](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/)
 7. [Resumir](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/)
 8. [Tono formal y objetivo](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/)
-9. Frases claras
+9. [Frases claras](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/)
 10. Conectores
 11. Palabras precisas, términos y extranjerismos
 

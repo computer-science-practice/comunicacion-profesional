@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- una-idea-por-frase
+enunciado:
+  es: ¿Por dónde partirías esta frase?
+  en: Where would you split this sentence?
+figura:
+  texto: La formación será el martes 17 en la sala 2 y quienes no puedan asistir tendrán que avisar a
+    Irene antes del viernes.
+opciones:
+- texto:
+    es: Después de "quienes no puedan asistir"
+    en: After "quienes no puedan asistir"
+  porque:
+    es: Separa el sujeto de su verbo.
+    en: It separates the subject from its verb.
+- texto:
+    es: Después de "Irene"
+    en: After "Irene"
+  porque:
+    es: Deja la fecha suelta.
+    en: It leaves the date loose.
+- texto:
+    es: Después de "martes 17"
+    en: After "martes 17"
+  porque:
+    es: Deja "en la sala 2" suelto.
+    en: It leaves "en la sala 2" loose.
+- texto:
+    es: Después de "sala 2"
+    en: After "sala 2"
+  correcta: true
+  porque:
+    es: Ahí termina una idea y empieza otra.
+    en: That is where one idea ends and another begins.
+pistas:
+- es: ¿Cuántas noticias hay?
+  en: How many pieces of news are there?
+explicacion:
+  es: 'Cuándo y dónde es una idea; qué hacer si no se puede, otra: [[una-idea-por-frase|una idea por frase]].'
+  en: 'When and where is one idea; what to do if you cannot, another: [[una-idea-por-frase|one idea per
+    sentence]].'

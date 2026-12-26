@@ -1,0 +1,10 @@
+nombre: { es: "Orden de la frase", en: "Order of the sentence" }
+tipo: regla
+definicion:
+  es: "El más fácil de leer es sujeto, verbo y complementos, con el sujeto cerca del verbo y cada cosa junto a lo que completa."
+  en: "The easiest to read is subject, verb and complements, with the subject close to the verb and each thing next to what it completes."
+alias: { es: ["sujeto y verbo", "orden lógico"], en: ["subject and verb", "logical order"] }
+relacionados: [incisos, progresion-de-la-informacion]
+errores:
+  - es: "Meter veinte palabras entre el sujeto y el verbo."
+    en: "Putting twenty words between the subject and the verb."

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- gerundio
+enunciado:
+  es: ¿Cómo se corrige "El técnico llegó tarde, retrasándose la reunión media hora"?
+  en: How do you correct "El técnico llegó tarde, retrasándose la reunión media hora"?
+opciones:
+- texto:
+    es: El técnico llegando tarde, la reunión se retrasó media hora.
+    en: El técnico llegando tarde, la reunión se retrasó media hora.
+  porque:
+    es: Es otro gerundio forzado.
+    en: It is another forced gerund.
+- texto:
+    es: Retrasándose la reunión media hora, el técnico llegó tarde.
+    en: Retrasándose la reunión media hora, el técnico llegó tarde.
+  porque:
+    es: El problema es el mismo.
+    en: The problem is the same.
+- texto:
+    es: El técnico llegó tarde, la cual se retrasó media hora.
+    en: El técnico llegó tarde, la cual se retrasó media hora.
+  porque:
+    es: '"La cual" no tiene a qué referirse.'
+    en: '"La cual" has nothing to refer to.'
+- texto:
+    es: El técnico llegó tarde y la reunión se retrasó media hora.
+    en: El técnico llegó tarde y la reunión se retrasó media hora.
+  correcta: true
+  porque:
+    es: La consecuencia va con un verbo normal.
+    en: The consequence goes with a normal verb.
+pistas:
+- es: ¿Qué ocurrió después?
+  en: What happened afterwards?
+explicacion:
+  es: La norma desaconseja el [[gerundio|gerundio]] para la consecuencia.
+  en: The norm advises against the [[gerundio|gerund]] for the consequence.

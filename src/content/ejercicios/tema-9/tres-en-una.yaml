@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- una-idea-por-frase
+- longitud-de-la-frase
+enunciado:
+  es: ¿Cuántas ideas principales hay en esta frase?
+  en: How many main ideas are there in this sentence?
+figura:
+  texto: El código caduca a los diez minutos, lo cual molesta a muchos usuarios, por lo que lo ampliaremos
+    a una hora, cambio que estará listo el lunes.
+opciones:
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: Prueba a decirlo en una sola noticia.
+    en: Try saying it as a single piece of news.
+- texto:
+    es: Siete
+    en: Seven
+  porque:
+    es: Hay cuatro verbos conjugados.
+    en: There are four conjugated verbs.
+- texto:
+    es: Cuatro
+    en: Four
+  correcta: true
+  porque:
+    es: Lo que pasa, la queja, la solución y la fecha.
+    en: What happens, the complaint, the solution and the date.
+- texto:
+    es: Dos
+    en: Two
+  porque:
+    es: 'Cuenta los verbos: caduca, molesta, ampliaremos, estará.'
+    en: 'Count the verbs: caduca, molesta, ampliaremos, estará.'
+pistas:
+- es: Cuenta los verbos conjugados.
+  en: Count the conjugated verbs.
+explicacion:
+  es: '"El código caduca a los diez minutos, y eso molesta a muchos usuarios. Desde el lunes durará una
+    hora". [[una-idea-por-frase|Dos frases]] bastan.'
+  en: '"El código caduca a los diez minutos, y eso molesta a muchos usuarios. Desde el lunes durará una
+    hora". [[una-idea-por-frase|Two sentences]] are enough.'

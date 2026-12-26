@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- negaciones
+enunciado:
+  es: ¿Verdadero o falso? La frase "No ha venido nadie" es incorrecta, porque dos negaciones se anulan.
+  en: True or false? The sentence "No ha venido nadie" is incorrect, because two negations cancel out.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba a decirla sin el "no".
+  en: Try saying it without the "no".
+explicacion:
+  es: 'Es la forma normal del español cuando "nadie", "nada" o "nunca" van detrás del verbo. Lo que confunde
+    son las que de verdad se anulan, como "no es infrecuente": ver [[negaciones|frases en positivo]].'
+  en: 'It is the normal form in Spanish when "nadie", "nada" or "nunca" come after the verb. What confuses
+    are those that really cancel out, such as "no es infrecuente": see [[negaciones|positive sentences]].'

@@ -1,0 +1,52 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- orden-de-la-frase
+- negaciones
+- rodeos
+enunciado:
+  es: Reescribe estas normas de uso de las salas en un lenguaje claro, para un cartel. Puedes cambiar
+    el orden.
+  en: Rewrite these rules for using the rooms in plain language, for a poster. You can change the order.
+partida: 'PRIMERO. La utilización de las salas de estudio quedará supeditada a la previa realización de
+  la correspondiente reserva.
+
+  SEGUNDO. Transcurridos quince minutos desde el inicio del periodo reservado sin que se haya producido
+  la personación del titular, se procederá a la liberación de la sala.
+
+  TERCERO. No está permitido el no abandono de la sala una vez finalizado el tiempo de reserva, aun cuando
+  no hubiera usuarios en espera.
+
+  CUARTO. Queda prohibida la ingesta de alimentos, no así la de agua.'
+extension:
+  min: 40
+  max: 85
+criterios:
+- es: Están las cuatro normas, con el mismo sentido.
+  en: All four rules are there, with the same meaning.
+- es: Cada una dice primero lo que hay que hacer.
+  en: Each one first says what has to be done.
+- es: Las palabras son corrientes.
+  en: The words are everyday ones.
+- es: Todas llevan la misma forma.
+  en: They all have the same form.
+- es: Se conservan los quince minutos y la excepción del agua.
+  en: The fifteen minutes and the exception for water are kept.
+ejemplo: 'PARA USAR UNA SALA
+
+
+  1. Reserve antes de venir.
+
+  2. Llegue a su hora: a los quince minutos, la sala queda libre para otra persona.
+
+  3. Salga cuando acabe su tiempo, aunque no haya nadie esperando.
+
+  4. No coma dentro de la sala. Puede beber agua.'
+pistas:
+- es: ¿Cómo se lo dirías a alguien en la puerta?
+  en: How would you say it to someone at the door?
+explicacion:
+  es: Las cuatro empiezan por un verbo y van de usted. La cuarta es negativa porque es una prohibición,
+    y ahí el "no" es lo más claro.
+  en: All four start with a verb and use usted. The fourth is negative because it is a ban, and there
+    "no" is clearest.

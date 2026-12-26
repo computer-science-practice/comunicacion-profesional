@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- longitud-de-la-frase
+enunciado:
+  es: ¿Qué se puede decir de esta frase de 33 palabras?
+  en: What can be said about this 33-word sentence?
+figura:
+  texto: Para reservar una sala, entre en la aplicación con el número de su carné, elija la biblioteca,
+    el día y la hora, y confirme la reserva con el código que recibirá por correo.
+opciones:
+- texto:
+    es: Es larga, pero se sigue bien porque avanza en orden
+    en: It is long, but easy to follow because it moves forward in order
+  correcta: true
+  porque:
+    es: Una acción detrás de otra, sin desvíos.
+    en: One action after another, with no detours.
+- texto:
+    es: Es incorrecta, porque pasa de 25 palabras
+    en: It is incorrect, because it goes over 25 words
+  porque:
+    es: Es una orientación, no una norma.
+    en: It is a guide, not a rule.
+- texto:
+    es: Es ambigua, porque no se sabe quién confirma
+    en: It is ambiguous, because it is not clear who confirms
+  porque:
+    es: Se dirige siempre al lector.
+    en: It always addresses the reader.
+- texto:
+    es: Tiene demasiados incisos que la interrumpen
+    en: It has too many asides interrupting it
+  porque:
+    es: No hay ningún inciso.
+    en: There are no asides.
+pistas:
+- es: Léela en voz alta.
+  en: Read it aloud.
+explicacion:
+  es: La [[longitud-de-la-frase|longitud]] sola no decide. En un cartel, eso sí, estaría mejor como lista
+    de pasos.
+  en: '[[longitud-de-la-frase|Length]] alone does not decide. On a poster, though, it would be better
+    as a list of steps.'

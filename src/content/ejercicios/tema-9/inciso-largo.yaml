@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- incisos
+enunciado:
+  es: ¿Qué versión arregla mejor el inciso?
+  en: Which version best fixes the aside?
+figura:
+  texto: Marta, que dirige la biblioteca del Puerto desde 2012 y que fue quien propuso probar la aplicación
+    allí, ha pedido una reunión.
+opciones:
+- texto:
+    es: Marta (que dirige la biblioteca del Puerto desde 2012 y que fue quien propuso probar la aplicación
+      allí) ha pedido una reunión.
+    en: Marta (que dirige la biblioteca del Puerto desde 2012 y que fue quien propuso probar la aplicación
+      allí) ha pedido una reunión.
+  porque:
+    es: Cambia los signos, no la longitud.
+    en: It changes the marks, not the length.
+- texto:
+    es: Ha pedido una reunión. Dirige la biblioteca del Puerto desde 2012 y fue quien propuso probar la
+      aplicación allí.
+    en: Ha pedido una reunión. Dirige la biblioteca del Puerto desde 2012 y fue quien propuso probar la
+      aplicación allí.
+  porque:
+    es: No dice quién.
+    en: It does not say who.
+- texto:
+    es: Marta ha pedido una reunión. Dirige la biblioteca del Puerto desde 2012 y fue quien propuso probar
+      la aplicación allí.
+    en: Marta ha pedido una reunión. Dirige la biblioteca del Puerto desde 2012 y fue quien propuso probar
+      la aplicación allí.
+  correcta: true
+  porque:
+    es: La noticia primero; los detalles, en su frase.
+    en: The news first; the details, in their own sentence.
+- texto:
+    es: Marta, directora de la biblioteca del Puerto desde 2012, persona que propuso probar la aplicación
+      allí, ha pedido una reunión.
+    en: Marta, directora de la biblioteca del Puerto desde 2012, persona que propuso probar la aplicación
+      allí, ha pedido una reunión.
+  porque:
+    es: El inciso sigue siendo largo.
+    en: The aside is still long.
+pistas:
+- es: ¿Cuál es la noticia?
+  en: What is the news?
+explicacion:
+  es: 'Si el lector ya sabe quién es Marta, la segunda frase sobra: ver [[incisos|incisos]].'
+  en: 'If the reader already knows who Marta is, the second sentence is unnecessary: see [[incisos|asides]].'

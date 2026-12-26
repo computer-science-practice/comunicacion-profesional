@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- orden-de-la-frase
+- negaciones
+- nominalizacion
+enunciado:
+  es: Reescribe este aviso para que cualquiera lo entienda a la primera.
+  en: Rewrite this notice so that anyone understands it the first time.
+partida: No se admitirá la devolución de aquellos ordenadores portátiles en préstamo cuya entrega no se
+  efectúe con el cargador correspondiente, no pudiendo asimismo realizarse la misma fuera del horario
+  de 9.00 a 14.00 horas, salvo los viernes, en que el mismo finaliza a las 13.00.
+extension:
+  min: 20
+  max: 50
+criterios:
+- es: Las frases van en positivo siempre que se puede.
+  en: The sentences are positive whenever possible.
+- es: 'Se conservan las tres condiciones: cargador, horario y viernes.'
+  en: 'The three conditions are kept: charger, hours and Fridays.'
+- es: No hay verbos comodín ni "el mismo".
+  en: There are no all-purpose verbs or "el mismo".
+- es: Lo que hay que hacer se ve enseguida.
+  en: What has to be done is easy to see.
+ejemplo: 'Para devolver un portátil prestado, tráigalo con su cargador.
+
+
+  Horario de devolución: de lunes a jueves, de 9.00 a 14.00; los viernes, hasta las 13.00.'
+pistas:
+- es: Imagina que lo escribes en una tarjeta para el mostrador.
+  en: Imagine you are writing it on a card for the counter.
+explicacion:
+  es: Una instrucción y un horario. "El mismo" y "la misma" para retomar algo son un vicio del lenguaje
+    administrativo que casi siempre se puede quitar.
+  en: An instruction and a timetable. Using "el mismo" and "la misma" to refer back is a habit of administrative
+    language that can almost always be removed.

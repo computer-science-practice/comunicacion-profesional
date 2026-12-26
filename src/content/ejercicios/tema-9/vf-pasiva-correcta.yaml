@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- voz-pasiva
+enunciado:
+  es: ¿Verdadero o falso? La voz pasiva con "ser" es correcta en español, aunque conviene no abusar de
+    ella.
+  en: True or false? The passive voice with "ser" is correct in Spanish, although it should not be overused.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Una cosa es la norma y otra, el estilo.
+  en: The rule is one thing and style another.
+explicacion:
+  es: 'Es útil para destacar lo que recibe la acción. En lo demás, la activa o la forma con "se" son más
+    naturales: ver [[voz-pasiva|voz pasiva]].'
+  en: 'It is useful for highlighting what receives the action. Otherwise, the active or the form with
+    "se" are more natural: see [[voz-pasiva|passive voice]].'

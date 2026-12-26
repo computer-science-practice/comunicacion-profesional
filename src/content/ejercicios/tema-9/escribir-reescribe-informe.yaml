@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- longitud-de-la-frase
+- nominalizacion
+- voz-pasiva
+- gerundio
+enunciado:
+  es: Reescribe este párrafo de un informe para que se lea sin esfuerzo. Busca una frase larguísima, dos
+    verbos comodín, una pasiva innecesaria y un gerundio mal usado.
+  en: Rewrite this paragraph from a report so that it is effortless to read. Look for a very long sentence,
+    two all-purpose verbs, an unnecessary passive and a misused gerund.
+partida: El pasado lunes fue llevada a cabo por el equipo técnico la sustitución del disco del servidor,
+  operación que, a pesar de haber sido planificada para las ocho de la mañana, hora a la que la biblioteca
+  se encuentra todavía cerrada, no pudo comenzar hasta las nueve y media, ya que la pieza llegó tarde,
+  retrasándose la apertura de las reservas hasta las once.
+extension:
+  min: 40
+  max: 80
+criterios:
+- es: Ninguna frase pasa de unas 25 palabras.
+  en: No sentence goes over about 25 words.
+- es: Los verbos dicen la acción y se sabe quién la hace.
+  en: The verbs state the action and it is clear who does it.
+- es: No hay gerundios para lo que pasó después.
+  en: There are no gerunds for what happened afterwards.
+- es: Los hechos van en el orden en que ocurrieron, o empiezan por el resultado.
+  en: The events are in the order they happened, or start with the outcome.
+- es: No se pierde ninguna hora ni el motivo del retraso.
+  en: No time is lost, nor the reason for the delay.
+ejemplo: El lunes, las reservas no se abrieron hasta las once. El equipo técnico tenía previsto cambiar
+  el disco del servidor a las ocho, con la biblioteca aún cerrada. Sin embargo, la pieza llegó tarde y
+  el cambio no empezó hasta las nueve y media.
+pistas:
+- es: Escribe los hechos en una lista con su hora y después únelos.
+  en: Write the events in a list with their times and then join them.
+explicacion:
+  es: El resultado, que estaba al final en un [[gerundio|gerundio]], abre ahora el párrafo. Tres frases,
+    tres pasos.
+  en: The outcome, which was at the end in a [[gerundio|gerund]], now opens the paragraph. Three sentences,
+    three steps.

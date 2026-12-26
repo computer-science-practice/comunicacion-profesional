@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- incisos
+- una-idea-por-frase
+enunciado:
+  es: ¿Qué falla en esta frase?
+  en: What is wrong with this sentence?
+figura:
+  texto: El servidor (que compramos en 2014, cuando la red —entonces tenía solo cinco bibliotecas— empezó
+    a prestar salas) ya no se fabrica.
+opciones:
+- texto:
+    es: Tiene un gerundio de posterioridad
+    en: It has a gerund for a later event
+  porque:
+    es: No hay gerundios.
+    en: There are no gerunds.
+- texto:
+    es: Tiene un inciso dentro de otro
+    en: It has one aside inside another
+  correcta: true
+  porque:
+    es: El de las rayas está dentro del paréntesis.
+    en: The one between dashes is inside the brackets.
+- texto:
+    es: Usa una palabra técnica sin definirla
+    en: It uses a technical word without defining it
+  porque:
+    es: '"Servidor" puede ser conocida o no; el problema es otro.'
+    en: '"Servidor" may be known or not; the problem is another.'
+- texto:
+    es: Está en voz pasiva y no dice quién
+    en: It is in the passive and does not say who
+  porque:
+    es: '"Se fabrica" no necesita decir quién.'
+    en: '"Se fabrica" does not need to say who.'
+pistas:
+- es: Quédate solo con lo que hay fuera del paréntesis.
+  en: Keep only what is outside the brackets.
+explicacion:
+  es: 'La noticia es "El servidor ya no se fabrica". Lo demás, si interesa, va en otra frase: ver [[incisos|incisos]].'
+  en: 'The news is "El servidor ya no se fabrica". The rest, if it matters, goes in another sentence:
+    see [[incisos|asides]].'

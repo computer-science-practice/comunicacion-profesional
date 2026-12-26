@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rodeos
+enunciado:
+  es: ¿Qué expresión repite lo que ya dice?
+  en: Which expression repeats what it already says?
+opciones:
+- texto:
+    es: volver a repetir lo mismo
+    en: volver a repetir lo mismo
+  correcta: true
+  porque:
+    es: Repetir ya es volver a hacer lo mismo.
+    en: Repeating is already doing the same thing again.
+- texto:
+    es: volver a llamar
+    en: volver a llamar
+  porque:
+    es: '"Llamar" no incluye la idea de repetir.'
+    en: '"Llamar" does not include the idea of repeating.'
+- texto:
+    es: repetir la prueba
+    en: repetir la prueba
+  porque:
+    es: Es exacta.
+    en: It is exact.
+- texto:
+    es: probar por segunda vez
+    en: probar por segunda vez
+  porque:
+    es: Es exacta.
+    en: It is exact.
+pistas:
+- es: Quita palabras y mira si falta algo.
+  en: Remove words and see whether anything is missing.
+explicacion:
+  es: Basta con "repetir", si se trata de la segunda vez. Es otra clase de [[rodeos|rodeo]].
+  en: '"Repetir" is enough, if it is the second time. It is another kind of [[rodeos|roundabout phrase]].'

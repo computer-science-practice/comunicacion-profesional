@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- voz-pasiva
+enunciado:
+  es: ¿En qué caso está justificada la pasiva?
+  en: In which case is the passive justified?
+opciones:
+- texto:
+    es: El café fue preparado por Álvaro.
+    en: El café fue preparado por Álvaro.
+  porque:
+    es: '"Álvaro preparó el café" es más natural.'
+    en: '"Álvaro preparó el café" is more natural.'
+- texto:
+    es: El servidor fue robado durante la noche.
+    en: El servidor fue robado durante la noche.
+  correcta: true
+  porque:
+    es: No se sabe quién, e interesa el servidor.
+    en: Nobody knows who, and the server is what matters.
+- texto:
+    es: La reunión fue empezada tarde por nosotros.
+    en: La reunión fue empezada tarde por nosotros.
+  porque:
+    es: '"Empezamos tarde la reunión" es más natural.'
+    en: '"Empezamos tarde la reunión" is more natural.'
+- texto:
+    es: Los correos serán contestados por mí.
+    en: Los correos serán contestados por mí.
+  porque:
+    es: '"Contestaré los correos" es más natural.'
+    en: '"Contestaré los correos" is more natural.'
+pistas:
+- es: ¿En cuál falta el "por"?
+  en: Which one has no "por"?
+explicacion:
+  es: Si se sabe quién y se dice con "por", casi siempre gana la [[voz-pasiva|activa]].
+  en: If you know who and say it with "por", the [[voz-pasiva|active]] almost always wins.

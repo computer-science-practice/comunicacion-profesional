@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- nominalizacion
+- rodeos
+enunciado:
+  es: Reescribe estas tres frases con verbos que digan la acción.
+  en: Rewrite these three sentences with verbs that state the action.
+partida: '1. Se procederá a la revisión de los ordenadores.
+
+  2. Marta realizó la entrega de los carnés.
+
+  3. Con el fin de evitar errores, hay que efectuar una comprobación de la lista.'
+extension:
+  min: 12
+  max: 30
+criterios:
+- es: No quedan "proceder a", "realizar" ni "efectuar".
+  en: No "proceder a", "realizar" or "efectuar" are left.
+- es: Cada frase dice lo mismo que la original.
+  en: Each sentence says the same as the original.
+- es: Son más cortas.
+  en: They are shorter.
+ejemplo: '1. Se revisarán los ordenadores.
+
+  2. Marta entregó los carnés.
+
+  3. Para evitar errores, hay que comprobar la lista.'
+pistas:
+- es: 'El verbo está dentro del nombre: "revisión", "entrega", "comprobación".'
+  en: 'The verb is inside the noun: "revisión", "entrega", "comprobación".'
+explicacion:
+  es: La primera mantiene el "se" porque el original no dice quién; si se sabe, mejor "Pablo revisará".
+  en: The first keeps "se" because the original does not say who; if you know, "Pablo revisará" is better.

@@ -21,7 +21,7 @@ Versión condensada de cada tema, pensada para repasar.
 6. [Introducciones, conclusiones y definiciones](tema-6/)
 7. [Resumir](tema-7/)
 8. [Tono formal y objetivo](tema-8/)
-9. Frases claras
+9. [Frases claras](tema-9/)
 10. Conectores
 11. Palabras precisas, términos y extranjerismos
 

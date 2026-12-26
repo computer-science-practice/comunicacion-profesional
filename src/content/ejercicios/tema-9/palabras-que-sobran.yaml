@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- rodeos
+enunciado:
+  es: ¿Qué versión no ha perdido nada?
+  en: Which version has lost nothing?
+figura:
+  texto: Hay que tener en cuenta que, en la actualidad, un gran número de personas usuarias hace uso de
+    la aplicación desde el móvil.
+opciones:
+- texto:
+    es: Ahora muchas personas usan la aplicación desde el móvil.
+    en: Ahora muchas personas usan la aplicación desde el móvil.
+  correcta: true
+  porque:
+    es: Conserva quién, qué, desde dónde y cuándo.
+    en: It keeps who, what, where from and when.
+- texto:
+    es: Todas las personas usan ya el móvil.
+    en: Todas las personas usan ya el móvil.
+  porque:
+    es: '"Un gran número" no son todas.'
+    en: '"Un gran número" is not everyone.'
+- texto:
+    es: En la actualidad hay que tener en cuenta el móvil.
+    en: En la actualidad hay que tener en cuenta el móvil.
+  porque:
+    es: Pierde quién y qué hace.
+    en: It loses who and what they do.
+- texto:
+    es: El móvil se usa mucho.
+    en: El móvil se usa mucho.
+  porque:
+    es: Pierde que es para la aplicación.
+    en: It loses that it is for the application.
+pistas:
+- es: Cambia cada rodeo por una palabra.
+  en: Replace each roundabout phrase with a word.
+explicacion:
+  es: '"Hay que tener en cuenta que" se quita; "en la actualidad" es "ahora"; "hace uso de", "usa": ver
+    [[rodeos|rodeos]].'
+  en: '"Hay que tener en cuenta que" is removed; "en la actualidad" is "ahora"; "hace uso de", "usa":
+    see [[rodeos|roundabout phrases]].'

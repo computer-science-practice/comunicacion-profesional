@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- rodeos
+enunciado:
+  es: Deja este párrafo en la mitad de palabras sin perder información.
+  en: Cut this paragraph to half its words without losing information.
+partida: En primer lugar, es importante señalar que, a día de hoy, un total de 18 personas del personal
+  ha llevado a cabo la formación. Debido al hecho de que las 6 personas restantes se encontraban de vacaciones
+  en ese momento, se ha tomado la decisión de volver a repetir de nuevo la formación en el mes de abril,
+  con el objetivo de que todas ellas puedan realizarla.
+extension:
+  min: 18
+  max: 35
+criterios:
+- es: Se conservan los números, el motivo y la fecha.
+  en: The numbers, the reason and the date are kept.
+- es: Los verbos dicen la acción.
+  en: The verbs state the action.
+- es: No queda ninguna palabra que se pueda quitar sin perder nada.
+  en: No word is left that can be removed without losing anything.
+ejemplo: Ya han hecho la formación 18 personas. Las 6 restantes estaban de vacaciones, así que la repetiremos
+  en abril para ellas.
+pistas:
+- es: Subraya primero solo los datos.
+  en: First underline only the facts.
+explicacion:
+  es: De 67 palabras a 21. "Volver a repetir de nuevo" decía tres veces lo mismo; "tomar la decisión de"
+    ha desaparecido porque basta con decir lo decidido.
+  en: From 67 words to 21. "Volver a repetir de nuevo" said the same thing three times; "tomar la decisión
+    de" has gone because it is enough to say what was decided.

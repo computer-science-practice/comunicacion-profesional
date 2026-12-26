@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- nominalizacion
+- rodeos
+enunciado:
+  es: ¿Qué versión es más clara y conserva todo?
+  en: Which version is clearer and keeps everything?
+figura:
+  texto: Se ha procedido a la realización de un estudio con el objetivo de llevar a cabo una mejora de
+    los avisos.
+opciones:
+- texto:
+    es: Los avisos han mejorado gracias a un estudio.
+    en: Los avisos han mejorado gracias a un estudio.
+  porque:
+    es: No dice que hayan mejorado ya.
+    en: It does not say they have improved yet.
+- texto:
+    es: Se ha estudiado.
+    en: Se ha estudiado.
+  porque:
+    es: Pierde qué y para qué.
+    en: It loses what and what for.
+- texto:
+    es: Hemos estudiado cómo mejorar los avisos.
+    en: Hemos estudiado cómo mejorar los avisos.
+  correcta: true
+  porque:
+    es: Dos verbos con fuerza.
+    en: Two strong verbs.
+- texto:
+    es: Se ha realizado un estudio para efectuar una mejora de los avisos.
+    en: Se ha realizado un estudio para efectuar una mejora de los avisos.
+  porque:
+    es: Mantiene los verbos comodín.
+    en: It keeps the all-purpose verbs.
+pistas:
+- es: Busca los verbos dentro de los nombres.
+  en: Look for the verbs inside the nouns.
+explicacion:
+  es: 'De veintiuna palabras a seis: "estudio" y "mejora" vuelven a ser "estudiar" y "mejorar".'
+  en: 'From twenty-one words to six: "estudio" and "mejora" are "estudiar" and "mejorar" again.'

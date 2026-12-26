@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nominalizacion
+enunciado:
+  es: ¿Con qué verbo se dice en una palabra "llevar a cabo la revisión de"?
+  en: Which verb says "llevar a cabo la revisión de" in one word?
+opciones:
+- texto:
+    es: revisar
+    en: revisar
+  correcta: true
+  porque:
+    es: La acción vuelve al verbo.
+    en: The action goes back to the verb.
+- texto:
+    es: terminar
+    en: terminar
+  porque:
+    es: Significa otra cosa.
+    en: It means something else.
+- texto:
+    es: realizar
+    en: realizar
+  porque:
+    es: Es otro verbo comodín.
+    en: It is another all-purpose verb.
+- texto:
+    es: reverificar
+    en: reverificar
+  porque:
+    es: No existe con ese sentido ni hace falta.
+    en: It does not exist in that sense and is not needed.
+pistas:
+- es: El verbo está escondido en el nombre.
+  en: The verb is hidden in the noun.
+explicacion:
+  es: '"Revisión" es la [[nominalizacion|nominalización]] de "revisar".'
+  en: '"Revisión" is the [[nominalizacion|nominalisation]] of "revisar".'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- gerundio
+enunciado:
+  es: ¿Qué gerundio está bien usado?
+  en: Which gerund is properly used?
+opciones:
+- texto:
+    es: Salió de la oficina a las dos, volviendo a las cinco.
+    en: Salió de la oficina a las dos, volviendo a las cinco.
+  porque:
+    es: 'Volver es posterior: "y volvió".'
+    en: 'Coming back is later: "y volvió".'
+- texto:
+    es: El servidor se estropeó el lunes, cambiándolo el jueves.
+    en: El servidor se estropeó el lunes, cambiándolo el jueves.
+  porque:
+    es: 'El cambio es posterior: "y lo cambiaron".'
+    en: 'The replacement is later: "y lo cambiaron".'
+- texto:
+    es: Hemos recibido una caja conteniendo tres teclados.
+    en: Hemos recibido una caja conteniendo tres teclados.
+  porque:
+    es: 'Describe una cosa: "con tres teclados".'
+    en: 'It describes a thing: "con tres teclados".'
+- texto:
+    es: Se reserva pulsando el botón verde.
+    en: Se reserva pulsando el botón verde.
+  correcta: true
+  porque:
+    es: Dice la manera de hacerlo.
+    en: It says the way of doing it.
+pistas:
+- es: ¿En cuál ocurren las dos cosas a la vez?
+  en: In which do both things happen at the same time?
+explicacion:
+  es: El [[gerundio|gerundio]] expresa simultaneidad, anterioridad o manera.
+  en: The [[gerundio|gerund]] expresses simultaneity, an earlier event or manner.

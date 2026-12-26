@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-de-la-frase
+- negaciones
+enunciado:
+  es: ¿Cuál es la mejor redacción de esta norma?
+  en: Which is the best wording of this rule?
+figura:
+  texto: No se permitirá la entrada a quienes no lleven el carné, salvo que no lo hayan recogido todavía.
+opciones:
+- texto:
+    es: Salvo quienes no lo hayan recogido, no se permitirá la entrada sin carné.
+    en: Salvo quienes no lo hayan recogido, no se permitirá la entrada sin carné.
+  porque:
+    es: Empieza por la excepción y sigue negando.
+    en: It starts with the exception and keeps negating.
+- texto:
+    es: No podrán no entrar quienes no hayan recogido el carné.
+    en: No podrán no entrar quienes no hayan recogido el carné.
+  porque:
+    es: No hay quien la entienda.
+    en: Nobody can understand it.
+- texto:
+    es: Es obligatorio llevar siempre el carné para entrar, sin ninguna excepción.
+    en: Es obligatorio llevar siempre el carné para entrar, sin ninguna excepción.
+  porque:
+    es: Borra la excepción.
+    en: It removes the exception.
+- texto:
+    es: Para entrar hay que enseñar el carné. Si aún no lo ha recogido, dígalo en el mostrador.
+    en: Para entrar hay que enseñar el carné. Si aún no lo ha recogido, dígalo en el mostrador.
+  correcta: true
+  porque:
+    es: Primero la regla y luego la excepción, en positivo.
+    en: First the rule and then the exception, in the positive.
+pistas:
+- es: Tres "no" en una frase son muchos.
+  en: Three "no"s in one sentence is a lot.
+explicacion:
+  es: La regla general en una frase, la excepción en otra. "Dígalo en el mostrador" añade qué hacer; hay
+    que asegurarse de que sea así.
+  en: The general rule in one sentence, the exception in another. "Dígalo en el mostrador" adds what to
+    do; make sure that is how it works.

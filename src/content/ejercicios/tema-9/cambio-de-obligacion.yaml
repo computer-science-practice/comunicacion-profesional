@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rodeos
+- negaciones
+enunciado:
+  es: ¿Cuál dice lo mismo que "No será necesario confirmar la reserva"?
+  en: Which one says the same as "No será necesario confirmar la reserva"?
+opciones:
+- texto:
+    es: La reserva no se puede confirmar.
+    en: La reserva no se puede confirmar.
+  porque:
+    es: Dice que es imposible.
+    en: It says it is impossible.
+- texto:
+    es: Puede usar la sala sin confirmar la reserva.
+    en: Puede usar la sala sin confirmar la reserva.
+  correcta: true
+  porque:
+    es: Que no haga falta quiere decir que se puede prescindir de ello.
+    en: Not needing to means you can do without it.
+- texto:
+    es: No se debe confirmar la reserva.
+    en: No se debe confirmar la reserva.
+  porque:
+    es: Lo prohíbe.
+    en: It forbids it.
+- texto:
+    es: La reserva queda sin confirmar.
+    en: La reserva queda sin confirmar.
+  porque:
+    es: Habla del estado de la reserva.
+    en: It is about the state of the booking.
+pistas:
+- es: '"No es necesario" no es "no debe".'
+  en: '"No es necesario" is not "no debe".'
+explicacion:
+  es: Al pasar una frase a positivo hay que conservar si es obligación, permiso o prohibición.
+  en: When you turn a sentence into the positive, you have to keep whether it is an obligation, permission
+    or a ban.

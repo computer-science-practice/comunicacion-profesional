@@ -1,0 +1,13 @@
+nombre: { es: "Gerundio", en: "Gerund" }
+tipo: regla
+definicion:
+  es: "Expresa algo simultáneo o anterior, o la manera de hacerlo. Se desaconseja para lo que ocurre después y para describir una cosa."
+  en: "It expresses something simultaneous or earlier, or the way of doing it. It is advised against for what happens afterwards and for describing a thing."
+ejemplo:
+  es: "\"Falló, reiniciándose a las diez\" → \"Falló y se reinició a las diez\"."
+  en: "\"Falló, reiniciándose a las diez\" → \"Falló y se reinició a las diez\"."
+alias: { es: ["gerundio de posterioridad", "-ando, -iendo"], en: ["Spanish gerund"] }
+relacionados: [una-idea-por-frase]
+errores:
+  - es: "\"Un correo conteniendo el código\", por \"un correo con el código\"."
+    en: "\"Un correo conteniendo el código\", for \"un correo con el código\"."

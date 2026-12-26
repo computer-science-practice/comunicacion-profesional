@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gerundio
+enunciado:
+  es: ¿En qué frase hay que cambiar el gerundio?
+  en: In which sentence does the gerund have to be changed?
+opciones:
+- texto:
+    es: Marta sigue atendiendo el teléfono por las mañanas.
+    en: Marta sigue atendiendo el teléfono por las mañanas.
+  porque:
+    es: '"Seguir" y gerundio es una construcción normal.'
+    en: '"Seguir" plus gerund is a normal construction.'
+- texto:
+    es: Habiendo terminado la prueba, recogieron la sala.
+    en: Habiendo terminado la prueba, recogieron la sala.
+  porque:
+    es: Es anterior.
+    en: It comes before.
+- texto:
+    es: Se publicó la versión nueva el lunes, corrigiéndose los fallos el jueves.
+    en: Se publicó la versión nueva el lunes, corrigiéndose los fallos el jueves.
+  correcta: true
+  porque:
+    es: 'Corregir es posterior: "y los fallos se corrigieron el jueves".'
+    en: 'Correcting comes later: "y los fallos se corrigieron el jueves".'
+- texto:
+    es: Revisando los avisos, Irene encontró dos errores.
+    en: Revisando los avisos, Irene encontró dos errores.
+  porque:
+    es: Ocurre a la vez.
+    en: It happens at the same time.
+pistas:
+- es: Ordena los hechos en el tiempo.
+  en: Put the events in order of time.
+explicacion:
+  es: Solo la primera cuenta algo que pasa [[gerundio|después]] del verbo principal.
+  en: Only the first tells something that happens [[gerundio|after]] the main verb.

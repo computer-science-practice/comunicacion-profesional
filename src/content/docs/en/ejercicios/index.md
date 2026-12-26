@@ -27,3 +27,4 @@ for the AI" copies the task, the criteria and what you have written, ready to pa
 6. [Introductions, conclusions and definitions](tema-6/)
 7. [Summarising](tema-7/)
 8. [A formal, objective tone](tema-8/)
+9. [Clear sentences](tema-9/)

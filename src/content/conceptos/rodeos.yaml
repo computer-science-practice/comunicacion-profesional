@@ -1,0 +1,10 @@
+nombre: { es: "Rodeos", en: "Roundabout phrases" }
+tipo: definicion
+definicion:
+  es: "Varias palabras que hacen el trabajo de una, pares de sinónimos y cosas ya dichas. Se quitan si no se pierde nada."
+  en: "Several words doing the job of one, pairs of synonyms and things already said. They are removed if nothing is lost."
+ejemplo:
+  es: "\"Debido al hecho de que\" → \"porque\"."
+  en: "\"Debido al hecho de que\" → \"porque\"."
+alias: { es: ["redundancia", "palabras de relleno", "perífrasis"], en: ["redundancy", "padding", "wordiness"] }
+relacionados: [falsa-formalidad, nominalizacion]

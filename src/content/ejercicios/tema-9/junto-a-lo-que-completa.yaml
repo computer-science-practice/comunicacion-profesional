@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-la-frase
+enunciado:
+  es: ¿Qué frase no se puede entender mal?
+  en: Which sentence cannot be misunderstood?
+opciones:
+- texto:
+    es: Hemos comprado sillas para niños de madera.
+    en: Hemos comprado sillas para niños de madera.
+  porque:
+    es: Parece que los niños son de madera.
+    en: It looks as if the children were wooden.
+- texto:
+    es: De madera hemos comprado sillas y niños.
+    en: De madera hemos comprado sillas y niños.
+  porque:
+    es: Es peor todavía.
+    en: It is even worse.
+- texto:
+    es: Hemos comprado para los niños sillas de madera.
+    en: Hemos comprado para los niños sillas de madera.
+  correcta: true
+  porque:
+    es: '"De madera" va pegado a "sillas".'
+    en: '"De madera" goes right after "sillas".'
+- texto:
+    es: Hemos comprado para niños de madera unas sillas.
+    en: Hemos comprado para niños de madera unas sillas.
+  porque:
+    es: Sigue pasando.
+    en: It still happens.
+pistas:
+- es: Mira qué palabra hay justo antes de "de madera".
+  en: Look at the word right before "de madera".
+explicacion:
+  es: También "sillas de madera para niños". Cada cosa va [[orden-de-la-frase|junto a lo que completa]].
+  en: Also "sillas de madera para niños". Each thing goes [[orden-de-la-frase|next to what it completes]].

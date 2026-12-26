@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- longitud-de-la-frase
+enunciado:
+  es: ¿Verdadero o falso? Lo mejor es escribir siempre frases de menos de ocho palabras.
+  en: True or false? It is best always to write sentences of fewer than eight words.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Suena a telegrama.
+  en: It sounds like a telegram.
+explicacion:
+  es: Conviene [[longitud-de-la-frase|alternar]]. Con frases demasiado cortas se pierden las relaciones
+    entre las ideas.
+  en: It is best to [[longitud-de-la-frase|alternate]]. With sentences that are too short, the relationships
+    between ideas get lost.

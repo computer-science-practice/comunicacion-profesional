@@ -1,0 +1,10 @@
+nombre: { es: "Longitud de la frase", en: "Sentence length" }
+tipo: regla
+definicion:
+  es: "Como orientación, entre 10 y 25 palabras, alternando cortas y largas. Si al leerla en voz alta falta el aire, hay que partirla."
+  en: "As a guide, between 10 and 25 words, alternating short and long ones. If you run out of breath reading it aloud, it has to be split."
+alias: { es: ["frases largas", "frase corta"], en: ["long sentences", "short sentence"] }
+relacionados: [una-idea-por-frase, incisos]
+errores:
+  - es: "Escribir solo frases cortísimas: suena a telegrama y se pierden las relaciones."
+    en: "Writing only very short sentences: it sounds like a telegram and the relationships get lost."

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- voz-pasiva
+enunciado:
+  es: ¿Qué diferencia hay entre estas dos frases en el informe de una avería?
+  en: What is the difference between these two sentences in the report of a breakdown?
+figura:
+  texto: '(1) La copia de seguridad no fue hecha.
+
+    (2) No hicimos la copia de seguridad.'
+opciones:
+- texto:
+    es: La primera es más clara porque es más corta
+    en: The first is clearer because it is shorter
+  porque:
+    es: Ni es más corta ni es más clara.
+    en: It is neither shorter nor clearer.
+- texto:
+    es: La primera es incorrecta y la segunda no
+    en: The first is incorrect and the second is not
+  porque:
+    es: Las dos son correctas.
+    en: Both are correct.
+- texto:
+    es: La segunda dice quién tenía que hacerla
+    en: The second says who had to make it
+  correcta: true
+  porque:
+    es: La primera deja fuera al responsable.
+    en: The first leaves out who was responsible.
+- texto:
+    es: 'Ninguna: las dos dan la misma información'
+    en: 'None: both give the same information'
+  porque:
+    es: Falta el quién.
+    en: The "who" is missing.
+pistas:
+- es: ¿A quién le preguntarías después de leer la 1?
+  en: Who would you ask after reading sentence 1?
+explicacion:
+  es: En una avería, saber quién es útil para que no se repita. La [[voz-pasiva|pasiva]] sirve para destacar,
+    no para esconder.
+  en: In a breakdown, knowing who is useful so that it does not happen again. The [[voz-pasiva|passive]]
+    is for highlighting, not for hiding.

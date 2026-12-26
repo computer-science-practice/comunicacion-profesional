@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-de-la-frase
+enunciado:
+  es: ¿Por qué cuesta leer esta frase?
+  en: Why is this sentence hard to read?
+figura:
+  texto: La sala que está al fondo del pasillo de la segunda planta, junto a la máquina de café, estará
+    cerrada.
+opciones:
+- texto:
+    es: Porque tiene palabras demasiado técnicas
+    en: Because its words are too technical
+  porque:
+    es: Son todas corrientes.
+    en: They are all everyday words.
+- texto:
+    es: Porque no dice cuál es la sala
+    en: Because it does not say which room it is
+  porque:
+    es: Lo dice con mucho detalle.
+    en: It says so in great detail.
+- texto:
+    es: Porque el verbo principal llega muy lejos del sujeto
+    en: Because the main verb comes very far from the subject
+  correcta: true
+  porque:
+    es: Hay que recordar "la sala" durante más de quince palabras.
+    en: You have to remember "la sala" for over fifteen words.
+- texto:
+    es: Porque está en voz pasiva
+    en: Because it is in the passive voice
+  porque:
+    es: '"Estará cerrada" describe un estado, y no es lo que molesta.'
+    en: '"Estará cerrada" describes a state, and that is not what is annoying.'
+pistas:
+- es: ¿Cuándo te enteras de lo que pasa?
+  en: When do you find out what is happening?
+explicacion:
+  es: '"Estará cerrada la sala del fondo de la segunda planta, junto a la máquina de café": [[orden-de-la-frase|la
+    noticia y el sujeto, juntos]].'
+  en: '"Estará cerrada la sala del fondo de la segunda planta, junto a la máquina de café": [[orden-de-la-frase|the
+    news and the subject, together]].'

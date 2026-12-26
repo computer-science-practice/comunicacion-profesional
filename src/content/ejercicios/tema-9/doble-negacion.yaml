@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- negaciones
+enunciado:
+  es: ¿Qué quiere decir "No es imposible que no llegue a tiempo"?
+  en: What does "No es imposible que no llegue a tiempo" mean?
+opciones:
+- texto:
+    es: Que ya ha llegado tarde
+    en: That it has already arrived late
+  porque:
+    es: Habla de una posibilidad.
+    en: It talks about a possibility.
+- texto:
+    es: Que es imposible que llegue
+    en: That it is impossible for it to arrive
+  porque:
+    es: Dice "no es imposible".
+    en: It says "no es imposible".
+- texto:
+    es: Que puede que llegue tarde
+    en: That it may arrive late
+  correcta: true
+  porque:
+    es: '"No es imposible" es "es posible"; "no llegue", que llegue tarde.'
+    en: '"No es imposible" is "it is possible"; "no llegue", arriving late.'
+- texto:
+    es: Que seguro que llega a tiempo
+    en: That it will surely arrive on time
+  porque:
+    es: Dice que hay una posibilidad de que no.
+    en: It says there is a chance that it will not.
+pistas:
+- es: Quita las negaciones de dos en dos.
+  en: Remove the negations two by two.
+explicacion:
+  es: Si hay que resolverla como una cuenta, está mal escrita. "Puede que llegue tarde" se lee sin pararse.
+  en: If you have to solve it like a sum, it is badly written. "Puede que llegue tarde" is read without
+    stopping.
