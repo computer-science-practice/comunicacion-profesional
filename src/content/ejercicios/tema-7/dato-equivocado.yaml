@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pasos-para-resumir
+enunciado:
+  es: Irene resume de memoria y escribe "24 personas". El original dice "24 personas del turno de mañana".
+    ¿En qué paso se descubre?
+  en: Irene summarises from memory and writes "24 personas". The original says "24 personas del turno
+    de mañana". At which step is it found?
+opciones:
+- texto:
+    es: Al cerrar el original para escribir
+    en: When closing the original to write
+  porque:
+    es: Ahí es donde se cuela el error.
+    en: That is where the error slips in.
+- texto:
+    es: 'En ninguno: es un detalle sin importancia'
+    en: 'At none: it is an unimportant detail'
+  porque:
+    es: Sin el turno, parece que son todas las personas.
+    en: Without the shift, it looks as if they were everyone.
+- texto:
+    es: Al comparar con el original, al final
+    en: When comparing with the original, at the end
+  correcta: true
+  porque:
+    es: Por eso no se puede saltar ese paso.
+    en: That is why that step cannot be skipped.
+- texto:
+    es: Al decir de qué trata en una frase
+    en: When saying what it is about in one sentence
+  porque:
+    es: Todavía no se trabaja con los datos.
+    en: You are not working with the facts yet.
+pistas:
+- es: Escribir de memoria tiene una ventaja y un riesgo.
+  en: Writing from memory has an advantage and a risk.
+explicacion:
+  es: Cerrar el original evita copiar; abrirlo después evita equivocarse. Hacen falta los dos [[pasos-para-resumir|pasos]].
+  en: Closing the original prevents copying; opening it afterwards prevents mistakes. Both [[pasos-para-resumir|steps]]
+    are needed.

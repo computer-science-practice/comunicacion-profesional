@@ -1,0 +1,58 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- resumen-de-un-hilo
+enunciado:
+  es: Resume este hilo para Nuria, que acaba de volver de viaje.
+  en: Summarise this thread for Nuria, who has just come back from a trip.
+partida: 'ÁLVARO: La biblioteca de Montes quiere empezar en abril. ¿Podemos?
+
+  PABLO: Por la parte técnica, sí. Faltan los ordenadores nuevos.
+
+  ÁLVARO: ¿Cuándo llegan?
+
+  PABLO: Dicen que el 25. No me fío mucho.
+
+  MARTA: Yo puedo prestarles dos de los nuestros si no llegan.
+
+  ÁLVARO: Perfecto. Entonces, abrimos el lunes 6 de abril.
+
+  PABLO: Vale. Pero hay que formar al personal antes. ¿Quién se encarga?
+
+  ÁLVARO: Yo no puedo hasta mayo.
+
+  MARTA: Lo hablamos cuando vuelva Nuria.'
+extension:
+  min: 35
+  max: 75
+criterios:
+- es: Dice lo que se ha decidido, con la fecha.
+  en: It says what has been decided, with the date.
+- es: Dice lo que falta por decidir.
+  en: It says what is still to be decided.
+- es: Se ve qué se espera de Nuria.
+  en: It is clear what is expected of Nuria.
+- es: No cuenta la conversación turno por turno.
+  en: It does not tell the conversation turn by turn.
+ejemplo: 'Hola, Nuria:
+
+
+  Te resumo el hilo de Montes. Abrimos allí el lunes 6 de abril. Los ordenadores nuevos llegan, en principio,
+  el 25 de marzo; si se retrasan, Marta presta dos.
+
+
+  Falta por decidir quién forma al personal antes de abrir. Álvaro no puede hasta mayo, y esperaban tu
+  decisión.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Busca la pregunta que se quedó sin contestar.
+  en: Look for the question that was left unanswered.
+explicacion:
+  es: '"En principio" conserva la duda de Pablo sin contar que "no se fía". Lo pendiente va en párrafo
+    aparte, porque es lo que Nuria tiene que resolver.'
+  en: '"En principio" keeps Pablo''s doubt without saying that he "does not trust it". What is pending
+    goes in a separate paragraph, because it is what Nuria has to settle.'

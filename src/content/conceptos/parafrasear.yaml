@@ -1,0 +1,10 @@
+nombre: { es: "Parafrasear", en: "Paraphrasing" }
+tipo: metodo
+definicion:
+  es: "Decir la misma idea con palabras y frases propias. La idea sigue siendo de su autor y hay que decir de dónde sale."
+  en: "Saying the same idea with your own words and sentences. The idea still belongs to its author and you have to say where it comes from."
+alias: { es: ["paráfrasis", "decir con palabras propias", "plagio"], en: ["paraphrase", "in your own words", "plagiarism"] }
+relacionados: [resumen]
+errores:
+  - es: "Cambiar dos palabras por sinónimos y dejar la frase igual."
+    en: "Replacing two words with synonyms and leaving the sentence the same."

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- resumen-ejecutivo
+enunciado:
+  es: ¿Cuál es un buen resumen ejecutivo?
+  en: Which is a good executive summary?
+opciones:
+- texto:
+    es: Este documento tiene cinco apartados. En el primero se explican los avisos; en el segundo, los
+      mensajes; en los demás, los costes, los plazos y las conclusiones.
+    en: Este documento tiene cinco apartados. En el primero se explican los avisos; en el segundo, los
+      mensajes; en los demás, los costes, los plazos y las conclusiones.
+  porque:
+    es: Cuenta el índice.
+    en: It tells the table of contents.
+- texto:
+    es: Los avisos son una parte esencial de cualquier servicio moderno. En este informe se reflexiona
+      sobre su importancia y sobre las distintas maneras de enviarlos.
+    en: Los avisos son una parte esencial de cualquier servicio moderno. En este informe se reflexiona
+      sobre su importancia y sobre las distintas maneras de enviarlos.
+  porque:
+    es: No propone nada.
+    en: It proposes nothing.
+- texto:
+    es: Proponemos cambiar los avisos por correo por mensajes al móvil. Cuesta 40 euros al mes y evitaría
+      unas veinte salas vacías cada semana. Necesitamos la aprobación antes del viernes 20.
+    en: Proponemos cambiar los avisos por correo por mensajes al móvil. Cuesta 40 euros al mes y evitaría
+      unas veinte salas vacías cada semana. Necesitamos la aprobación antes del viernes 20.
+  correcta: true
+  porque:
+    es: Qué, cuánto, por qué y qué se necesita.
+    en: What, how much, why and what is needed.
+- texto:
+    es: Durante tres semanas, Pablo y Álvaro estudiaron los avisos. Primero revisaron los correos de marzo
+      y luego hablaron con el personal de dos bibliotecas.
+    en: Durante tres semanas, Pablo y Álvaro estudiaron los avisos. Primero revisaron los correos de marzo
+      y luego hablaron con el personal de dos bibliotecas.
+  porque:
+    es: Cuenta cómo se hizo, no qué se propone.
+    en: It tells how it was done, not what is proposed.
+pistas:
+- es: ¿Con cuál podrías decir que sí o que no?
+  en: With which one could you say yes or no?
+explicacion:
+  es: El [[resumen-ejecutivo|resumen ejecutivo]] resume la propuesta, no el documento.
+  en: The [[resumen-ejecutivo|executive summary]] sums up the proposal, not the document.

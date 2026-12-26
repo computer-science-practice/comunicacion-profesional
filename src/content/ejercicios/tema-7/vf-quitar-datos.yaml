@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- fidelidad-del-resumen
+enunciado:
+  es: ¿Verdadero o falso? Un resumen puede dejar fuera datos verdaderos del original y seguir siendo fiel.
+  en: True or false? A summary can leave out true facts from the original and still be faithful.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Quitar no es lo mismo que cambiar.
+  en: Removing is not the same as changing.
+explicacion:
+  es: Resumir es elegir. Deja de ser [[fidelidad-del-resumen|fiel]] si lo que se quita cambia el sentido,
+    como un "casi" o un resultado en contra.
+  en: Summarising is choosing. It stops being [[fidelidad-del-resumen|faithful]] if what is removed changes
+    the meaning, like a "casi" or an unfavourable result.

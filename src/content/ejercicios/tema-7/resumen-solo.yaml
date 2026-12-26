@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- resumen
+enunciado:
+  es: ¿Qué resumen no se entiende sin el original?
+  en: Which summary cannot be understood without the original?
+opciones:
+- texto:
+    es: Se elige la segunda opción, por las razones del apartado 3.
+    en: Se elige la segunda opción, por las razones del apartado 3.
+  correcta: true
+  porque:
+    es: No dice qué opción es ni qué razones.
+    en: It does not say which option it is or what the reasons are.
+- texto:
+    es: Se elige el aviso por mensaje, porque evita más salas vacías.
+    en: Se elige el aviso por mensaje, porque evita más salas vacías.
+  porque:
+    es: Lo dice todo.
+    en: It says it all.
+- texto:
+    es: De los dos avisos probados, el mensaje dio mejor resultado que el correo.
+    en: De los dos avisos probados, el mensaje dio mejor resultado que el correo.
+  porque:
+    es: Se entiende.
+    en: It is clear.
+- texto:
+    es: El aviso por mensaje cuesta 40 euros al mes y es el que mejor funciona.
+    en: El aviso por mensaje cuesta 40 euros al mes y es el que mejor funciona.
+  porque:
+    es: Se entiende.
+    en: It is clear.
+pistas:
+- es: Imagina que solo recibes esa línea.
+  en: Imagine you receive only that line.
+explicacion:
+  es: 'Un [[resumen|resumen]] se lee muchas veces solo: no puede remitir a lo que resume.'
+  en: 'A [[resumen|summary]] is often read alone: it cannot refer back to what it sums up.'

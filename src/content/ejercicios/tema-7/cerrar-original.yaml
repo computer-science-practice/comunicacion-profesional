@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pasos-para-resumir
+enunciado:
+  es: ¿Para qué sirve cerrar el original antes de escribir el resumen?
+  en: What is the point of closing the original before writing the summary?
+opciones:
+- texto:
+    es: Para que el resumen tenga más datos
+    en: So that the summary has more facts
+  porque:
+    es: Suele tener menos.
+    en: It usually has fewer.
+- texto:
+    es: Para no tener que volver a leerlo
+    en: To avoid having to read it again
+  porque:
+    es: Hay que abrirlo al final, para comparar.
+    en: You have to open it at the end, to compare.
+- texto:
+    es: Para poder añadir ideas propias
+    en: To be able to add your own ideas
+  porque:
+    es: Un resumen no las lleva.
+    en: A summary does not have any.
+- texto:
+    es: Para no copiar sus frases sin darse cuenta
+    en: To avoid copying its sentences without noticing
+  correcta: true
+  porque:
+    es: Se escribe lo entendido, no lo leído.
+    en: You write what you understood, not what you read.
+pistas:
+- es: ¿Qué pasa si escribes con la frase delante?
+  en: What happens if you write with the sentence in front of you?
+explicacion:
+  es: Es el cuarto de los [[pasos-para-resumir|pasos]]. El quinto es abrirlo y comprobar los datos.
+  en: It is the fourth of the [[pasos-para-resumir|steps]]. The fifth is to open it and check the facts.

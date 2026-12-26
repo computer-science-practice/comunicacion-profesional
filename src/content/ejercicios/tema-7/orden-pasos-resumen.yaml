@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- pasos-para-resumir
+enunciado:
+  es: ¿En qué orden conviene hacer esto?
+  en: In what order should this be done?
+figura:
+  texto: '(A) Escribir el resumen con el original cerrado
+
+    (B) Comparar los datos con el original
+
+    (C) Decir en una frase de qué trata
+
+    (D) Leer el original entero'
+opciones:
+- texto:
+    es: D, A, C, B
+    en: D, A, C, B
+  porque:
+    es: Antes de escribir hay que saber cuál es la idea.
+    en: Before writing you have to know what the idea is.
+- texto:
+    es: D, C, A, B
+    en: D, C, A, B
+  correcta: true
+  porque:
+    es: Leer, entender, escribir y comprobar.
+    en: Read, understand, write and check.
+- texto:
+    es: D, C, B, A
+    en: D, C, B, A
+  porque:
+    es: No hay nada que comparar todavía.
+    en: There is nothing to compare yet.
+- texto:
+    es: C, D, A, B
+    en: C, D, A, B
+  porque:
+    es: No se puede decir de qué trata sin leerlo.
+    en: You cannot say what it is about without reading it.
+pistas:
+- es: Comprobar es lo último.
+  en: Checking comes last.
+explicacion:
+  es: 'Falta un paso entre el C y el A: volver a leer y marcar la idea de cada apartado.'
+  en: 'There is one step missing between C and A: reading again and marking the idea of each section.'

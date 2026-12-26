@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fidelidad-del-resumen
+enunciado:
+  es: 'El original dice: "La aplicación ha reducido las llamadas a la mitad, pero las quejas de las personas
+    mayores se han triplicado". ¿Qué resumen es engañoso, aunque no diga nada falso?'
+  en: 'The original says: "La aplicación ha reducido las llamadas a la mitad, pero las quejas de las personas
+    mayores se han triplicado". Which summary is misleading, even though it says nothing false?'
+opciones:
+- texto:
+    es: Bajan las llamadas y suben las quejas de los mayores.
+    en: Bajan las llamadas y suben las quejas de los mayores.
+  porque:
+    es: Da las dos, sin cifras.
+    en: It gives both, without figures.
+- texto:
+    es: La aplicación reduce las llamadas, pero perjudica a las personas mayores.
+    en: La aplicación reduce las llamadas, pero perjudica a las personas mayores.
+  porque:
+    es: Interpreta un poco, y no esconde nada.
+    en: It interprets a little, and hides nothing.
+- texto:
+    es: Hay la mitad de llamadas y el triple de quejas de personas mayores.
+    en: Hay la mitad de llamadas y el triple de quejas de personas mayores.
+  porque:
+    es: Da las dos.
+    en: It gives both.
+- texto:
+    es: La aplicación ha reducido las llamadas a la mitad.
+    en: La aplicación ha reducido las llamadas a la mitad.
+  correcta: true
+  porque:
+    es: Calla la mitad que no conviene.
+    en: It keeps quiet about the inconvenient half.
+pistas:
+- es: ¿Qué decidiría alguien que solo leyera esa frase?
+  en: What would someone decide who read only that sentence?
+explicacion:
+  es: Quitar es legítimo mientras no cambie la conclusión del lector. Aquí la cambia.
+  en: Removing is legitimate as long as it does not change the reader's conclusion. Here it does.

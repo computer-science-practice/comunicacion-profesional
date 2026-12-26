@@ -1,0 +1,10 @@
+nombre: { es: "Resumen de un trabajo (abstract)", en: "Abstract" }
+tipo: definicion
+definicion:
+  es: "Párrafo que cuenta el problema, cómo se ha trabajado, el resultado y la conclusión, para decidir si interesa leerlo. Lo siguen las palabras clave."
+  en: "Paragraph that tells the problem, how the work was done, the result and the conclusion, to decide whether it is worth reading. Keywords follow it."
+alias: { es: ["abstract", "palabras clave"], en: ["keywords"] }
+relacionados: [resumen, resumen-o-introduccion]
+errores:
+  - es: "Anunciar que \"se presentan los resultados\" sin decirlos."
+    en: "Announcing that \"the results are presented\" without stating them."

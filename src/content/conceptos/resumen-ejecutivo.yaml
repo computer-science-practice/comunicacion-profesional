@@ -1,0 +1,9 @@
+nombre: { es: "Resumen ejecutivo", en: "Executive summary" }
+tipo: definicion
+definicion:
+  es: "Va al principio de un informe o una propuesta, para quien decide: qué se propone, por qué, cuánto cuesta y qué se necesita."
+  en: "It goes at the beginning of a report or proposal, for whoever decides: what is proposed, why, how much it costs and what is needed."
+relacionados: [resumen, lo-principal-primero]
+errores:
+  - es: "Contar las partes del documento en vez de la propuesta."
+    en: "Listing the parts of the document instead of the proposal."

@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- resumen-academico
+enunciado:
+  es: Escribe el resumen de un trabajo a partir de estas notas, y añade tres palabras clave.
+  en: Write the abstract of a paper from these notes, and add three keywords.
+partida: 'tema: por qué la gente no anula las reservas que no usa
+
+  antes: 30 de cada 100 reservas quedaban vacías
+
+  qué se hizo: tres grupos de 200 personas durante ocho semanas; a uno no se le avisaba, a otro se le
+  avisaba por correo y al tercero, por mensaje con un enlace para anular
+
+  resultado: vacías, 31 de cada 100 sin aviso, 24 con correo, 12 con mensaje
+
+  conclusión: importa más lo fácil que es anular que recordarlo; falta por ver si el efecto dura más de
+  ocho semanas'
+extension:
+  min: 80
+  max: 140
+criterios:
+- es: Están el problema, cómo se trabajó, el resultado y la conclusión.
+  en: The problem, how the work was done, the result and the conclusion are there.
+- es: El resultado se dice con cifras, no solo se anuncia.
+  en: The result is given with figures, not just announced.
+- es: Se entiende sin leer el trabajo.
+  en: It can be understood without reading the paper.
+- es: Se conserva el límite del estudio.
+  en: The limit of the study is kept.
+- es: Las palabras clave son términos con los que alguien lo buscaría.
+  en: The keywords are terms someone would search for.
+ejemplo: 'Cerca de un tercio de las reservas de salas de estudio no se usa ni se anula. Este trabajo estudia
+  si un aviso reduce ese problema. Durante ocho semanas se siguió a tres grupos de 200 personas: uno sin
+  aviso, otro con un correo y otro con un mensaje que llevaba un enlace para anular. Quedaron vacías 31,
+  24 y 12 de cada 100 reservas, respectivamente. Los datos indican que facilitar la anulación es más eficaz
+  que recordar la reserva, aunque falta comprobar si el efecto se mantiene más allá de ocho semanas.
+
+
+  Palabras clave: reservas, bibliotecas, avisos.'
+pistas:
+- es: Una o dos frases por cada línea de las notas.
+  en: One or two sentences for each line of the notes.
+explicacion:
+  es: '"Los datos indican" y "falta comprobar" conservan la prudencia del estudio. "Respectivamente" ahorra
+    una frase, porque los grupos se han nombrado en el mismo orden.'
+  en: '"Los datos indican" and "falta comprobar" keep the caution of the study. "Respectivamente" saves
+    a sentence, because the groups were named in the same order.'

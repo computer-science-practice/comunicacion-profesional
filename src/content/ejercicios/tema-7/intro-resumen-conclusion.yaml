@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resumen-o-introduccion
+enunciado:
+  es: Los tres textos son del mismo trabajo. ¿Cuáles son, en orden, el resumen, la introducción y la conclusión?
+  en: The three texts are from the same paper. Which are, in order, the summary, the introduction and
+    the conclusion?
+figura:
+  texto: '(A) Muchas salas reservadas se quedan vacías. Este trabajo compara dos avisos para saber cuál
+    lo evita mejor.
+
+    (B) Por tanto, el mensaje es preferible, aunque convendría repetir la prueba en verano.
+
+    (C) Muchas salas reservadas se quedan vacías. Se compararon dos avisos durante un mes: con el mensaje
+    quedaron 20 y con el correo, 40. Se recomienda el mensaje.'
+opciones:
+- texto:
+    es: B, A, C
+    en: B, A, C
+  porque:
+    es: B no se entiende sola.
+    en: B does not make sense on its own.
+- texto:
+    es: A, C, B
+    en: A, C, B
+  porque:
+    es: 'A no dice el resultado: no es el resumen.'
+    en: 'A does not give the result: it is not the summary.'
+- texto:
+    es: C, B, A
+    en: C, B, A
+  porque:
+    es: 'B empieza por "Por tanto": da el resto por leído.'
+    en: 'B starts with "Por tanto": it assumes the rest has been read.'
+- texto:
+    es: C, A, B
+    en: C, A, B
+  correcta: true
+  porque:
+    es: C lo cuenta todo, A prepara y B contesta.
+    en: C tells everything, A prepares and B answers.
+pistas:
+- es: ¿Cuál podrías leer en lugar del trabajo?
+  en: Which one could you read instead of the paper?
+explicacion:
+  es: Ver [[resumen-o-introduccion|resumen, introducción y conclusión]].
+  en: See [[resumen-o-introduccion|summary, introduction and conclusion]].

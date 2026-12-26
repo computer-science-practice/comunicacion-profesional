@@ -1,0 +1,10 @@
+nombre: { es: "Resumen", en: "Summary" }
+tipo: definicion
+definicion:
+  es: "Texto nuevo que dice lo esencial de otro en mucho menos espacio: breve, fiel, comprensible por sí solo y con palabras propias."
+  en: "New text that says the essentials of another in much less space: short, faithful, understandable on its own and in your own words."
+alias: { es: ["resumir", "síntesis"], en: ["summarise", "synopsis"] }
+relacionados: [fidelidad-del-resumen, pasos-para-resumir, parafrasear]
+errores:
+  - es: "Recortar frases del original y pegarlas."
+    en: "Cutting sentences from the original and pasting them."

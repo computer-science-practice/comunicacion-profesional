@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- fidelidad-del-resumen
+enunciado:
+  es: 'El original dice: "El fallo podría deberse al servidor de correo, aunque aún no se ha comprobado".
+    ¿Qué resumen es fiel?'
+  en: 'The original says: "El fallo podría deberse al servidor de correo, aunque aún no se ha comprobado".
+    Which summary is faithful?'
+opciones:
+- texto:
+    es: El fallo no se debe al servidor de correo.
+    en: El fallo no se debe al servidor de correo.
+  porque:
+    es: Dice lo contrario.
+    en: It says the opposite.
+- texto:
+    es: Se sospecha del servidor de correo.
+    en: Se sospecha del servidor de correo.
+  correcta: true
+  porque:
+    es: Mantiene la duda en pocas palabras.
+    en: It keeps the doubt in a few words.
+- texto:
+    es: El servidor de correo causó el fallo.
+    en: El servidor de correo causó el fallo.
+  porque:
+    es: Convierte una sospecha en un hecho.
+    en: It turns a suspicion into a fact.
+- texto:
+    es: No se sabe nada del fallo.
+    en: No se sabe nada del fallo.
+  porque:
+    es: 'Se sabe algo: hay una sospecha.'
+    en: 'Something is known: there is a suspicion.'
+pistas:
+- es: ¿Qué palabra del original expresa duda?
+  en: Which word of the original expresses doubt?
+explicacion:
+  es: Es corto y [[fidelidad-del-resumen|fiel]]. Que un resumen sea breve no le da permiso para estar
+    más seguro que el original.
+  en: It is short and [[fidelidad-del-resumen|faithful]]. Being brief does not allow a summary to be more
+    certain than the original.

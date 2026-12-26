@@ -1,0 +1,12 @@
+nombre: { es: "Quitar, generalizar y unir", en: "Remove, generalise and join" }
+tipo: metodo
+definicion:
+  es: "Las tres operaciones para acortar: quitar lo que no cambia el sentido, cambiar una lista por la palabra que la reúne y decir en una frase lo de varias."
+  en: "The three operations for shortening: remove what does not change the meaning, replace a list with the word that covers it and say in one sentence what several say."
+ejemplo:
+  es: "\"Teclados, ratones y pantallas\" → \"material informático\"."
+  en: "\"Teclados, ratones y pantallas\" → \"material informático\"."
+relacionados: [resumen, pasos-para-resumir]
+errores:
+  - es: "Generalizar hasta no decir nada: \"Hubo varios problemas técnicos\"."
+    en: "Generalising until nothing is said: \"Hubo varios problemas técnicos\"."

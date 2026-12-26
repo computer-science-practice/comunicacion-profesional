@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- resumen-ejecutivo
+enunciado:
+  es: Escribe el resumen ejecutivo de una propuesta con estos datos.
+  en: Write the executive summary of a proposal with these facts.
+partida: 'apartado 1: el teléfono de reservas se atiende solo por la mañana · apartado 2: en marzo, 140
+  llamadas sin contestar · apartado 3: se proponen tres opciones: contestador, ampliar horario o asistente
+  automático · apartado 4: el contestador cuesta 15 euros al mes, ampliar el horario 900, el asistente
+  200 · apartado 5: se recomienda el contestador, porque basta con devolver la llamada al día siguiente
+  · hay que decidir antes del 31 de marzo'
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: Empieza por lo que se propone.
+  en: It starts with what is proposed.
+- es: Dice por qué y cuánto cuesta.
+  en: It says why and how much it costs.
+- es: Dice qué se necesita del lector y para cuándo.
+  en: It says what is needed from the reader and by when.
+- es: No describe los apartados del documento.
+  en: It does not describe the sections of the document.
+ejemplo: Proponemos poner un contestador en el teléfono de reservas, que solo se atiende por la mañana.
+  En marzo quedaron 140 llamadas sin contestar. Con el contestador se devolverían al día siguiente, por
+  15 euros al mes; las otras dos opciones estudiadas, un asistente automático y ampliar el horario, cuestan
+  200 y 900. Necesitamos la decisión antes del 31 de marzo.
+pistas:
+- es: Lee solo lo que le importa a quien paga.
+  en: Read only what matters to whoever pays.
+explicacion:
+  es: La recomendación, que en el documento estaba en el apartado 5, abre el resumen. Las otras opciones
+    se nombran porque explican el precio elegido.
+  en: The recommendation, which was in section 5 of the document, opens the summary. The other options
+    are named because they explain the chosen price.

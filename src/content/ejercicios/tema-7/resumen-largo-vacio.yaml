@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tecnicas-de-resumen
+- resumen
+enunciado:
+  es: Este resumen de un informe tiene casi 50 palabras. ¿Qué datos da al lector?
+  en: This summary of a report has almost 50 words. What facts does it give the reader?
+figura:
+  texto: El informe aborda de manera detallada la situación de los avisos, analiza sus principales ventajas
+    e inconvenientes desde distintos puntos de vista y ofrece una serie de propuestas de gran interés
+    que, sin duda, contribuirán a mejorar de forma significativa la calidad del servicio que se presta
+    actualmente.
+opciones:
+- texto:
+    es: Las propuestas para mejorar
+    en: The proposals for improvement
+  porque:
+    es: Dice que hay propuestas, no cuáles.
+    en: It says there are proposals, not which ones.
+- texto:
+    es: Cuánto mejorará el servicio
+    en: How much the service will improve
+  porque:
+    es: '"De forma significativa" no es una cantidad.'
+    en: '"De forma significativa" is not an amount.'
+- texto:
+    es: Las ventajas y los inconvenientes
+    en: The advantages and drawbacks
+  porque:
+    es: Dice que se analizan, no cuáles son.
+    en: It says they are analysed, not what they are.
+- texto:
+    es: Solo que el informe trata de los avisos
+    en: Only that the report is about the notices
+  correcta: true
+  porque:
+    es: Lo demás vale para cualquier informe.
+    en: The rest would do for any report.
+pistas:
+- es: 'Intenta contestar: ¿qué se propone?'
+  en: 'Try to answer: what is proposed?'
+explicacion:
+  es: Habla *del* informe en vez de decir *lo que dice* el informe. Es la trampa más común al resumir.
+  en: It talks *about* the report instead of saying *what the report says*. It is the most common trap
+    when summarising.

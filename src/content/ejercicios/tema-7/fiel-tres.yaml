@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fidelidad-del-resumen
+enunciado:
+  es: 'El original dice: "Casi todas las personas encuestadas prefieren reservar por internet". ¿Qué resumen
+    es fiel?'
+  en: 'The original says: "Casi todas las personas encuestadas prefieren reservar por internet". Which
+    summary is faithful?'
+opciones:
+- texto:
+    es: La mayoría de los encuestados prefiere internet.
+    en: La mayoría de los encuestados prefiere internet.
+  correcta: true
+  porque:
+    es: Conserva que no son todos y que son los encuestados.
+    en: It keeps that they are not all, and that they are the people surveyed.
+- texto:
+    es: Los usuarios ya no quieren llamar por teléfono.
+    en: Los usuarios ya no quieren llamar por teléfono.
+  porque:
+    es: El original no habla de no querer llamar.
+    en: The original says nothing about not wanting to phone.
+- texto:
+    es: Por suerte, casi todos prefieren internet.
+    en: Por suerte, casi todos prefieren internet.
+  porque:
+    es: '"Por suerte" es una opinión.'
+    en: '"Por suerte" is an opinion.'
+- texto:
+    es: Todo el mundo prefiere internet.
+    en: Todo el mundo prefiere internet.
+  porque:
+    es: Se ha perdido el "casi".
+    en: The "casi" has been lost.
+pistas:
+- es: Busca las palabras pequeñas del original.
+  en: Look for the small words of the original.
+explicacion:
+  es: '"La mayoría" pierde un poco de fuerza frente a "casi todas", pero no dice nada falso.'
+  en: '"La mayoría" is a little weaker than "casi todas", but says nothing untrue.'

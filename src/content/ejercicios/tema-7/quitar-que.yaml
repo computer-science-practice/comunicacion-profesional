@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tecnicas-de-resumen
+enunciado:
+  es: Hay que resumir este texto en una frase. ¿Qué se puede quitar?
+  en: This text has to be summed up in one sentence. What can be removed?
+figura:
+  texto: La biblioteca de Montes cerrará el lunes 16 por obras. Es una pena, porque los lunes viene mucha
+    gente. Abrirá de nuevo el martes 17.
+opciones:
+- texto:
+    es: El nombre de la biblioteca
+    en: The name of the library
+  porque:
+    es: Sin él no se sabe cuál cierra.
+    en: Without it you do not know which one closes.
+- texto:
+    es: El comentario de que es una pena
+    en: The comment that it is a pity
+  correcta: true
+  porque:
+    es: No cambia lo que el lector necesita.
+    en: It does not change what the reader needs.
+- texto:
+    es: La fecha en que abre
+    en: The date it opens
+  porque:
+    es: El lector la necesita.
+    en: The reader needs it.
+- texto:
+    es: La fecha en que cierra
+    en: The date it closes
+  porque:
+    es: Es el dato principal.
+    en: It is the main fact.
+pistas:
+- es: ¿Qué frase no da ningún dato para actuar?
+  en: Which sentence gives no fact to act on?
+explicacion:
+  es: 'Queda: "La biblioteca de Montes estará cerrada por obras el lunes 16". Si se dice el día, ya se
+    entiende cuándo abre.'
+  en: 'What is left: "La biblioteca de Montes estará cerrada por obras el lunes 16". If the day is given,
+    it is clear when it opens.'

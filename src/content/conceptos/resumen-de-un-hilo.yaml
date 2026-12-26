@@ -1,0 +1,10 @@
+nombre: { es: "Resumir una conversación", en: "Summarising a conversation" }
+tipo: metodo
+definicion:
+  es: "Decir cómo ha quedado la cosa: qué se ha decidido, qué falta por decidir y quién hace qué, y para cuándo."
+  en: "Saying how things stand: what has been decided, what is still to be decided and who does what, and by when."
+alias: { es: ["resumir un hilo", "resumir una llamada"], en: ["summarise a thread", "summarise a call"] }
+relacionados: [resumen]
+errores:
+  - es: "Contar quién dijo qué, en orden."
+    en: "Telling who said what, in order."

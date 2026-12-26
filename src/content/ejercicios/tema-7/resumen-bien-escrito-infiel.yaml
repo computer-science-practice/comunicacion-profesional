@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fidelidad-del-resumen
+enunciado:
+  es: Compara el original y el resumen. ¿Qué ha cambiado?
+  en: Compare the original and the summary. What has changed?
+figura:
+  texto: 'ORIGINAL: De las 40 personas que contestaron la encuesta, 30 reservarían desde el móvil si la
+    aplicación lo permitiera.
+
+
+    RESUMEN: Tres de cada cuatro usuarios reservan ya desde el móvil, según nuestra encuesta.'
+opciones:
+- texto:
+    es: Añade una opinión sobre la encuesta
+    en: It adds an opinion about the survey
+  porque:
+    es: No hay ninguna opinión.
+    en: There is no opinion.
+- texto:
+    es: Convierte algo que harían en algo que ya hacen
+    en: It turns something they would do into something they already do
+  correcta: true
+  porque:
+    es: '"Reservarían si" no es "reservan ya".'
+    en: '"Reservarían si" is not "reservan ya".'
+- texto:
+    es: 'Nada: solo lo dice con otras palabras'
+    en: 'Nothing: it just says it in other words'
+  porque:
+    es: Mira los verbos.
+    en: Look at the verbs.
+- texto:
+    es: Cambia la proporción de personas encuestadas
+    en: It changes the proportion of people surveyed
+  porque:
+    es: 30 de 40 son tres de cada cuatro.
+    en: 30 out of 40 is three out of four.
+pistas:
+- es: Las cuentas están bien. Mira los verbos.
+  en: The sums are right. Look at the verbs.
+explicacion:
+  es: Además, cambia "personas que contestaron" por "usuarios". Los tiempos de los verbos también forman
+    parte de la [[fidelidad-del-resumen|fidelidad]].
+  en: It also changes "personas que contestaron" to "usuarios". Verb tenses are part of [[fidelidad-del-resumen|faithfulness]]
+    too.

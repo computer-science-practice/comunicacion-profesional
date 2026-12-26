@@ -1,0 +1,28 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- tecnicas-de-resumen
+enunciado:
+  es: Resume este párrafo en una sola frase.
+  en: Sum up this paragraph in a single sentence.
+partida: El lunes por la mañana, Álvaro fue a la biblioteca del Puerto para instalar la versión nueva.
+  Primero hizo una copia de los datos, por si acaso. La instalación duró unos veinte minutos. Después
+  probó con Marta a reservar una sala, a cambiarla y a cancelarla, y todo funcionó a la primera.
+extension:
+  min: 12
+  max: 30
+criterios:
+- es: Es una sola frase.
+  en: It is a single sentence.
+- es: Dice qué se hizo, dónde y con qué resultado.
+  en: It says what was done, where and with what result.
+- es: No conserva detalles como la duración o la copia.
+  en: It does not keep details such as the duration or the copy.
+ejemplo: El lunes, Álvaro instaló la versión nueva en la biblioteca del Puerto y comprobó con Marta que
+  funciona.
+pistas:
+- es: ¿Qué le contarías a Nuria si te la cruzaras por el pasillo?
+  en: What would you tell Nuria if you met her in the corridor?
+explicacion:
+  es: '"Reservar, cambiar y cancelar" se ha convertido en "funciona": eso es [[tecnicas-de-resumen|generalizar]].'
+  en: '"Reservar, cambiar y cancelar" has become "funciona": that is [[tecnicas-de-resumen|generalising]].'

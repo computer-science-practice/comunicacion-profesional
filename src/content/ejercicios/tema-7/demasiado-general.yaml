@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- tecnicas-de-resumen
+- fidelidad-del-resumen
+enunciado:
+  es: Un informe dice que fallaron el botón Confirmar, la lista de salas y el aviso por correo. ¿Qué resumen
+    es más útil si solo cabe una línea?
+  en: A report says that the Confirmar button, the list of rooms and the email notice failed. Which summary
+    is most useful if there is room for only one line?
+opciones:
+- texto:
+    es: La aplicación no funciona bien.
+    en: La aplicación no funciona bien.
+  porque:
+    es: Es una opinión, y exagera.
+    en: It is an opinion, and exaggerates.
+- texto:
+    es: Fallaron el botón Confirmar, la lista de salas y los avisos.
+    en: Fallaron el botón Confirmar, la lista de salas y los avisos.
+  correcta: true
+  porque:
+    es: Cabe en una línea y no pierde nada.
+    en: It fits on one line and loses nothing.
+- texto:
+    es: Falló el botón Confirmar, entre otras cosas.
+    en: Falló el botón Confirmar, entre otras cosas.
+  porque:
+    es: Las otras también importan.
+    en: The others matter too.
+- texto:
+    es: Se detectaron algunos problemas en la aplicación.
+    en: Se detectaron algunos problemas en la aplicación.
+  porque:
+    es: No dice cuáles ni cuántos.
+    en: It does not say which or how many.
+pistas:
+- es: No siempre hay que generalizar.
+  en: You do not always have to generalise.
+explicacion:
+  es: Se [[tecnicas-de-resumen|generaliza]] cuando la lista es larga o el detalle no importa. Aquí son
+    tres y son lo que importa.
+  en: You [[tecnicas-de-resumen|generalise]] when the list is long or the detail does not matter. Here
+    there are three and they are what matters.

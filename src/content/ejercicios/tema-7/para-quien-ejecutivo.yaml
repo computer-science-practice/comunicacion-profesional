@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resumen-ejecutivo
+enunciado:
+  es: ¿Para quién es el resumen ejecutivo de una propuesta?
+  en: Who is the executive summary of a proposal for?
+opciones:
+- texto:
+    es: Para quien va a programar lo que se propone
+    en: For whoever is going to program what is proposed
+  porque:
+    es: Necesitará los detalles del documento.
+    en: They will need the details of the document.
+- texto:
+    es: Para quien quiere comprobar cada dato
+    en: For whoever wants to check every fact
+  porque:
+    es: Irá al documento entero.
+    en: They will go to the whole document.
+- texto:
+    es: Para quien tiene que decidir y quizá no lea más
+    en: For whoever has to decide and may not read any more
+  correcta: true
+  porque:
+    es: Por eso lleva lo necesario para decidir.
+    en: That is why it has what is needed to decide.
+- texto:
+    es: Para quien no va a leer nada de la propuesta
+    en: For whoever will not read any of the proposal
+  porque:
+    es: Precisamente es lo único que se leerá.
+    en: It is precisely the only thing that will be read.
+pistas:
+- es: ¿Quién tiene poco tiempo y mucha responsabilidad?
+  en: Who has little time and a lot of responsibility?
+explicacion:
+  es: El [[resumen-ejecutivo|resumen ejecutivo]] dice qué, por qué, cuánto y qué se necesita del lector.
+  en: The [[resumen-ejecutivo|executive summary]] says what, why, how much and what is needed from the
+    reader.

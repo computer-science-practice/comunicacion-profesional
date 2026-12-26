@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resumen
+enunciado:
+  es: ¿Qué no debe hacer un resumen?
+  en: What should a summary not do?
+opciones:
+- texto:
+    es: Dar la opinión de quien resume
+    en: Give the opinion of whoever is summarising
+  correcta: true
+  porque:
+    es: El lector quiere saber qué dice el original.
+    en: The reader wants to know what the original says.
+- texto:
+    es: Contar cómo acaba el texto
+    en: Tell how the text ends
+  porque:
+    es: Tiene que hacerlo.
+    en: It has to.
+- texto:
+    es: Dejar fuera los ejemplos
+    en: Leave out the examples
+  porque:
+    es: Es lo normal.
+    en: That is usual.
+- texto:
+    es: Usar palabras distintas de las del original
+    en: Use words other than those of the original
+  porque:
+    es: Tiene que hacerlo.
+    en: It has to.
+pistas:
+- es: '¿Quién habla en el resumen: el original o tú?'
+  en: 'Who is speaking in the summary: the original or you?'
+explicacion:
+  es: Un [[resumen|resumen]] es [[fidelidad-del-resumen|fiel]]. La opinión, si se pide, va aparte.
+  en: A [[resumen|summary]] is [[fidelidad-del-resumen|faithful]]. An opinion, if asked for, goes separately.

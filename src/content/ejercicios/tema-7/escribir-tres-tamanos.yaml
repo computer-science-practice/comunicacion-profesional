@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- resumen
+- tecnicas-de-resumen
+enunciado:
+  es: 'Elige un texto largo que hayas leído hace poco (un artículo, un capítulo, una noticia) y resúmelo
+    tres veces: en unas 60 palabras, en una frase y en un título.'
+  en: 'Choose a long text you have read recently (an article, a chapter, a news story) and summarise it
+    three times: in about 60 words, in one sentence and in a heading.'
+extension:
+  min: 70
+  max: 125
+criterios:
+- es: Las tres versiones dicen lo mismo, cada una con menos detalle.
+  en: The three versions say the same thing, each with less detail.
+- es: El resultado o la idea principal está en las tres.
+  en: The result or main idea is in all three.
+- es: No hay opiniones de quien resume.
+  en: There are no opinions from whoever is summarising.
+- es: No hay frases copiadas del original.
+  en: There are no sentences copied from the original.
+- es: Se dice qué texto es.
+  en: It says which text it is.
+ejemplo: 'Texto: un artículo de divulgación sobre los árboles en las calles.
+
+
+  EN UN PÁRRAFO. El artículo cuenta que las calles con árboles están en verano entre dos y cuatro grados
+  más frescas que las que no los tienen. La sombra explica una parte; el resto se debe al agua que sueltan
+  las hojas. El efecto desaparece si los árboles no se riegan, así que plantar no basta: hay que cuidarlos.
+
+
+  EN UNA FRASE. Los árboles refrescan la calle varios grados, siempre que se rieguen.
+
+
+  EN UN TÍTULO. Plantar árboles no basta para refrescar la calle'
+pistas:
+- es: Empieza por el largo y ve quitando; o empieza por el título y ve añadiendo.
+  en: Start with the long one and keep removing; or start with the heading and keep adding.
+explicacion:
+  es: La condición, que se rieguen, llega viva hasta el título. Perderla habría cambiado el mensaje.
+  en: The condition, that they are watered, survives all the way to the heading. Losing it would have
+    changed the message.

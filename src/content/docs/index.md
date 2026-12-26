@@ -41,7 +41,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 5. [El párrafo](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/)
 6. [Introducciones, conclusiones y definiciones](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/)
-7. Resumir
+7. [Resumir](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/)
 8. Tono formal y objetivo
 9. Frases claras
 10. Conectores

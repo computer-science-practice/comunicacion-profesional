@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tecnicas-de-resumen
+enunciado:
+  es: ¿Qué frase une las cuatro sin perder nada importante?
+  en: Which sentence joins all four without losing anything important?
+figura:
+  texto: El servidor de Montes es de 2014. Se ha estropeado tres veces este año. Cada avería deja la biblioteca
+    sin reservas un día entero. Un servidor nuevo cuesta 1800 euros.
+opciones:
+- texto:
+    es: El servidor de Montes es antiguo y se estropea a menudo, lo que causa problemas a la biblioteca.
+    en: El servidor de Montes es antiguo y se estropea a menudo, lo que causa problemas a la biblioteca.
+  porque:
+    es: Pierde los datos y el precio.
+    en: It loses the facts and the price.
+- texto:
+    es: El servidor de Montes, de 2014, ha dejado tres veces a la biblioteca sin reservas todo un día
+      este año; uno nuevo cuesta 1800 euros.
+    en: El servidor de Montes, de 2014, ha dejado tres veces a la biblioteca sin reservas todo un día
+      este año; uno nuevo cuesta 1800 euros.
+  correcta: true
+  porque:
+    es: Están la edad, las averías, su efecto y el precio.
+    en: It has the age, the breakdowns, their effect and the price.
+- texto:
+    es: Hay que comprar un servidor nuevo para Montes, que cuesta 1800 euros.
+    en: Hay que comprar un servidor nuevo para Montes, que cuesta 1800 euros.
+  porque:
+    es: Añade una recomendación que el original no hace.
+    en: It adds a recommendation that the original does not make.
+- texto:
+    es: Un servidor nuevo para Montes cuesta 1800 euros, porque el actual es de 2014.
+    en: Un servidor nuevo para Montes cuesta 1800 euros, porque el actual es de 2014.
+  porque:
+    es: 'Une mal: el precio no se debe a la edad.'
+    en: 'It joins them badly: the price is not due to the age.'
+pistas:
+- es: Comprueba uno por uno los cuatro datos.
+  en: Check the four facts one by one.
+explicacion:
+  es: '[[tecnicas-de-resumen|Unir]] pide ver qué relación hay entre los datos y no inventar otra.'
+  en: '[[tecnicas-de-resumen|Joining]] means seeing how the facts are related and not inventing another
+    relationship.'

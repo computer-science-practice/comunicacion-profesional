@@ -1,0 +1,9 @@
+nombre: { es: "Pasos para resumir", en: "Steps for summarising" }
+tipo: metodo
+definicion:
+  es: "Leer entero, decir en una frase de qué trata, marcar las ideas principales, escribir con el original cerrado y comparar al final."
+  en: "Read it whole, say in one sentence what it is about, mark the main ideas, write with the original closed and compare at the end."
+relacionados: [resumen, idea-principal-y-secundaria, tecnicas-de-resumen]
+errores:
+  - es: "Resumir frase por frase con el original delante."
+    en: "Summarising sentence by sentence with the original in front of you."

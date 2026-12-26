@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resumen
+enunciado:
+  es: Hay que reducir un resumen de tres frases a una sola. ¿Cuál se queda?
+  en: A three-sentence summary has to be cut to one. Which one stays?
+figura:
+  texto: (1) El aviso por mensaje reduce a la mitad las salas vacías. (2) Se probó durante un mes en dos
+    bibliotecas. (3) Las personas mayores lo prefieren al correo.
+opciones:
+- texto:
+    es: La 2, porque dice cómo se ha sabido
+    en: Sentence 2, because it says how it was found out
+  porque:
+    es: Sin el resultado no interesa.
+    en: Without the result it is of no interest.
+- texto:
+    es: 'Ninguna: hay que escribir otra más general'
+    en: 'None: a more general one has to be written'
+  porque:
+    es: La 1 ya vale tal como está.
+    en: Sentence 1 is fine as it is.
+- texto:
+    es: La 3, porque habla de las personas
+    en: Sentence 3, because it is about people
+  porque:
+    es: Es un resultado secundario.
+    en: It is a secondary result.
+- texto:
+    es: La 1, porque es el resultado principal
+    en: Sentence 1, because it is the main result
+  correcta: true
+  porque:
+    es: Las otras dos la completan.
+    en: The other two complete it.
+pistas:
+- es: Si solo recordaran una cosa, ¿cuál debería ser?
+  en: If they remembered only one thing, which should it be?
+explicacion:
+  es: 'Un buen [[resumen|resumen]] se puede cortar por el final: lo más importante está al principio.'
+  en: 'A good [[resumen|summary]] can be cut from the end: the most important part comes first.'

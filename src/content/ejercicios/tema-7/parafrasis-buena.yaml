@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- parafrasear
+enunciado:
+  es: ¿Cuál es una paráfrasis de verdad de esta frase?
+  en: Which is a true paraphrase of this sentence?
+figura:
+  texto: La ausencia de un sistema de avisos provoca que un elevado número de salas permanezca sin utilizar.
+opciones:
+- texto:
+    es: Muchas salas no se utilizan porque son pequeñas y no gustan a los usuarios.
+    en: Muchas salas no se utilizan porque son pequeñas y no gustan a los usuarios.
+  porque:
+    es: Cambia la causa.
+    en: It changes the cause.
+- texto:
+    es: Hacen falta más salas, porque las que hay no bastan para todos los usuarios.
+    en: Hacen falta más salas, porque las que hay no bastan para todos los usuarios.
+  porque:
+    es: Dice otra cosa.
+    en: It says something else.
+- texto:
+    es: La falta de un sistema de avisos causa que un gran número de salas permanezca sin usar.
+    en: La falta de un sistema de avisos causa que un gran número de salas permanezca sin usar.
+  porque:
+    es: Es la misma frase con sinónimos.
+    en: It is the same sentence with synonyms.
+- texto:
+    es: Como nadie recuerda las reservas a los usuarios, muchas salas se quedan vacías.
+    en: Como nadie recuerda las reservas a los usuarios, muchas salas se quedan vacías.
+  correcta: true
+  porque:
+    es: Misma idea, frase nueva.
+    en: Same idea, new sentence.
+pistas:
+- es: Compara la forma de la frase, no solo las palabras.
+  en: Compare the shape of the sentence, not just the words.
+explicacion:
+  es: Quien copia el molde y cambia las piezas no [[parafrasear|parafrasea]].
+  en: Whoever copies the mould and changes the pieces is not [[parafrasear|paraphrasing]].

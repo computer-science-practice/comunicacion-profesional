@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- resumen-academico
+enunciado:
+  es: ¿Qué parte le falta a este resumen de un trabajo?
+  en: Which part is missing from this abstract?
+figura:
+  texto: Muchas reservas de salas no se usan. En este trabajo se comparó durante un mes el aviso por correo
+    con el aviso por mensaje, en dos bibliotecas. Se recomienda el mensaje.
+opciones:
+- texto:
+    es: El problema que se estudia
+    en: The problem being studied
+  porque:
+    es: Es la primera frase.
+    en: It is the first sentence.
+- texto:
+    es: La conclusión
+    en: The conclusion
+  porque:
+    es: Es la última frase.
+    en: It is the last sentence.
+- texto:
+    es: El resultado de la comparación
+    en: The result of the comparison
+  correcta: true
+  porque:
+    es: Se pasa del método a la recomendación.
+    en: It goes from the method to the recommendation.
+- texto:
+    es: Cómo se ha trabajado
+    en: How the work was done
+  porque:
+    es: Está en la segunda.
+    en: It is in the second.
+pistas:
+- es: ¿Por qué se recomienda el mensaje?
+  en: Why is the text message recommended?
+explicacion:
+  es: Bastaría con "con el mensaje quedaron la mitad de salas vacías". Un [[resumen-academico|resumen
+    académico]] tiene problema, método, resultado y conclusión.
+  en: '"Con el mensaje quedaron la mitad de salas vacías" would be enough. An [[resumen-academico|abstract]]
+    has problem, method, result and conclusion.'

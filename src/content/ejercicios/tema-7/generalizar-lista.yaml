@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tecnicas-de-resumen
+enunciado:
+  es: ¿Qué palabra resume mejor "teléfonos, portátiles y tabletas"?
+  en: Which word best sums up "teléfonos, portátiles y tabletas"?
+opciones:
+- texto:
+    es: cosas
+    en: cosas
+  porque:
+    es: Es tan general que no dice nada.
+    en: It is so general that it says nothing.
+- texto:
+    es: ordenadores
+    en: ordenadores
+  porque:
+    es: Un teléfono no se suele llamar así.
+    en: A phone is not usually called that.
+- texto:
+    es: dispositivos portátiles
+    en: dispositivos portátiles
+  correcta: true
+  porque:
+    es: Los reúne a los tres.
+    en: It covers all three.
+- texto:
+    es: material de oficina
+    en: material de oficina
+  porque:
+    es: Son mesas, papel o grapadoras.
+    en: Those are desks, paper or staplers.
+pistas:
+- es: 'La palabra justa: ni una más amplia ni otra que deje algo fuera.'
+  en: 'The right word: neither a broader one nor one that leaves something out.'
+explicacion:
+  es: 'Es [[tecnicas-de-resumen|generalizar]]: cambiar una lista por la palabra que la reúne.'
+  en: 'That is [[tecnicas-de-resumen|generalising]]: replacing a list with the word that covers it.'

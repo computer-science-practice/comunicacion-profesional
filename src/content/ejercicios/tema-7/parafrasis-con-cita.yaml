@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- parafrasear
+enunciado:
+  es: ¿Cuál de estos usos de un texto ajeno es correcto?
+  en: Which of these uses of somebody else's text is correct?
+figura:
+  texto: 'ORIGINAL (de un manual): "Un buen aviso se lee en menos de cinco segundos".'
+opciones:
+- texto:
+    es: Según el manual, un buen aviso se lee en menos de cinco segundos.
+    en: Según el manual, un buen aviso se lee en menos de cinco segundos.
+  porque:
+    es: Nombra la fuente, pero copia la frase sin comillas.
+    en: It names the source, but copies the sentence without quotation marks.
+- texto:
+    es: Según el manual, un aviso tiene que poder leerse casi de un vistazo.
+    en: Según el manual, un aviso tiene que poder leerse casi de un vistazo.
+  correcta: true
+  porque:
+    es: Lo dice con otras palabras y nombra la fuente.
+    en: It says it in other words and names the source.
+- texto:
+    es: Pienso que un aviso debe leerse en cinco segundos.
+    en: Pienso que un aviso debe leerse en cinco segundos.
+  porque:
+    es: Se presenta como idea propia.
+    en: It is presented as your own idea.
+- texto:
+    es: Un buen aviso se lee en menos de cinco segundos.
+    en: Un buen aviso se lee en menos de cinco segundos.
+  porque:
+    es: Es una copia sin comillas ni fuente.
+    en: It is a copy without quotation marks or source.
+pistas:
+- es: 'Hay dos cosas que cumplir: las palabras y la fuente.'
+  en: 'There are two things to do: the words and the source.'
+explicacion:
+  es: Si se copia, comillas y fuente; si se [[parafrasear|parafrasea]], frase propia y fuente.
+  en: If you copy, quotation marks and source; if you [[parafrasear|paraphrase]], your own sentence and
+    source.

@@ -1,0 +1,28 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- parafrasear
+enunciado:
+  es: Di lo mismo con tus propias palabras, de manera que lo entienda cualquiera.
+  en: Say the same in your own words, so that anyone can understand it.
+partida: Con el objeto de garantizar la disponibilidad del servicio, se recomienda a los usuarios que
+  procedan a la anulación de aquellas reservas de las que no vayan a hacer uso.
+extension:
+  min: 10
+  max: 30
+criterios:
+- es: La frase es nueva, no la misma con sinónimos.
+  en: The sentence is new, not the same one with synonyms.
+- es: Dice lo que hay que hacer y para qué.
+  en: It says what to do and what for.
+- es: No añade nada que el original no diga.
+  en: It adds nothing the original does not say.
+ejemplo: Si no vas a usar una sala que has reservado, anula la reserva para que pueda usarla otra persona.
+pistas:
+- es: Cierra el original antes de escribir.
+  en: Close the original before writing.
+explicacion:
+  es: La "disponibilidad del servicio" es, en la práctica, que otra persona pueda usar la sala. [[parafrasear|Parafrasear]]
+    obliga a entender.
+  en: '"Disponibilidad del servicio" means, in practice, that someone else can use the room. [[parafrasear|Paraphrasing]]
+    forces you to understand.'

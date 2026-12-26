@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resumen-de-un-hilo
+enunciado:
+  es: Nuria ha estado de viaje y pide un resumen de un hilo de veinte correos. ¿Qué le interesa más?
+  en: Nuria has been away and asks for a summary of a thread of twenty emails. What interests her most?
+opciones:
+- texto:
+    es: Quién escribió primero y quién contestó
+    en: Who wrote first and who replied
+  porque:
+    es: Es el orden de la conversación, no su resultado.
+    en: That is the order of the conversation, not its outcome.
+- texto:
+    es: Qué se ha decidido y qué falta por decidir
+    en: What has been decided and what is still to be decided
+  correcta: true
+  porque:
+    es: Es lo que necesita para seguir.
+    en: It is what she needs to carry on.
+- texto:
+    es: Las frases más importantes, copiadas
+    en: The most important sentences, copied
+  porque:
+    es: Tendría que reconstruir ella lo que se decidió.
+    en: She would have to work out herself what was decided.
+- texto:
+    es: Cuántos correos envió cada persona
+    en: How many emails each person sent
+  porque:
+    es: No sirve para nada.
+    en: It is of no use.
+pistas:
+- es: ¿Qué hará Nuria después de leerlo?
+  en: What will Nuria do after reading it?
+explicacion:
+  es: 'Y también quién hace qué y para cuándo: ver [[resumen-de-un-hilo|resumir una conversación]].'
+  en: 'And also who does what and by when: see [[resumen-de-un-hilo|summarising a conversation]].'

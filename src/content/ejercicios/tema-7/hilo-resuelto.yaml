@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resumen-de-un-hilo
+enunciado:
+  es: ¿Qué resumen recoge bien cómo queda este hilo?
+  en: Which summary correctly captures how this thread ends?
+figura:
+  texto: 'Pablo: Podríamos hacer la prueba el jueves.
+
+    Marta: El jueves la sala está ocupada. ¿El viernes?
+
+    Pablo: Por mí, bien.
+
+    Álvaro: Yo el viernes no estoy, pero no hago falta.
+
+    Marta: Pues reservo la 2 el viernes a las 10. Alguien tendrá que traer los carnés.'
+opciones:
+- texto:
+    es: La prueba será el viernes a las 10 en la sala 2. Pablo llevará los carnés.
+    en: La prueba será el viernes a las 10 en la sala 2. Pablo llevará los carnés.
+  porque:
+    es: Nadie ha dicho que los lleve Pablo.
+    en: Nobody has said that Pablo will take them.
+- texto:
+    es: La prueba se ha retrasado porque Álvaro no puede ir el viernes.
+    en: La prueba se ha retrasado porque Álvaro no puede ir el viernes.
+  porque:
+    es: Álvaro dice que no hace falta.
+    en: Álvaro says he is not needed.
+- texto:
+    es: La prueba será el viernes a las 10 en la sala 2, sin Álvaro. Falta decidir quién lleva los carnés.
+    en: La prueba será el viernes a las 10 en la sala 2, sin Álvaro. Falta decidir quién lleva los carnés.
+  correcta: true
+  porque:
+    es: Lo decidido y lo pendiente.
+    en: What is decided and what is pending.
+- texto:
+    es: Pablo propuso el jueves, Marta prefirió el viernes y Álvaro dijo que no estaría.
+    en: Pablo propuso el jueves, Marta prefirió el viernes y Álvaro dijo que no estaría.
+  porque:
+    es: Cuenta la conversación, no el resultado.
+    en: It tells the conversation, not the outcome.
+pistas:
+- es: Separa lo que está cerrado de lo que está abierto.
+  en: Separate what is settled from what is open.
+explicacion:
+  es: 'Lo más fácil de pasar por alto en un [[resumen-de-un-hilo|hilo]] es lo que quedó en el aire: "alguien
+    tendrá que…".'
+  en: 'The easiest thing to miss in a [[resumen-de-un-hilo|thread]] is what was left hanging: "alguien
+    tendrá que…".'

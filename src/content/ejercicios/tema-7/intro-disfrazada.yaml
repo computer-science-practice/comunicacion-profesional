@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- resumen-o-introduccion
+enunciado:
+  es: ¿Qué le falta a este texto para ser un resumen?
+  en: What does this text lack to be a summary?
+figura:
+  texto: Este trabajo estudia tres maneras de avisar a los usuarios. Se describe cada una, se explica
+    cómo se probaron y se presentan los resultados y las conclusiones.
+opciones:
+- texto:
+    es: Dar las gracias a quienes participaron
+    en: Thanking those who took part
+  porque:
+    es: No es el sitio.
+    en: It is not the place.
+- texto:
+    es: Decir cuáles son los resultados
+    en: Saying what the results are
+  correcta: true
+  porque:
+    es: Los anuncia, pero no los cuenta.
+    en: It announces them but does not tell them.
+- texto:
+    es: Tener al menos dos párrafos
+    en: Having at least two paragraphs
+  porque:
+    es: Un resumen puede tener uno.
+    en: A summary can have one.
+- texto:
+    es: Explicar por qué se eligió el tema
+    en: Explaining why the subject was chosen
+  porque:
+    es: Es propio de una introducción.
+    en: That belongs in an introduction.
+pistas:
+- es: ¿Sabes qué manera de avisar funcionó mejor?
+  en: Do you know which way of notifying worked best?
+explicacion:
+  es: Quien lee un [[resumen-o-introduccion|resumen]] tiene que saber cómo acaba.
+  en: Whoever reads a [[resumen-o-introduccion|summary]] has to know how it ends.

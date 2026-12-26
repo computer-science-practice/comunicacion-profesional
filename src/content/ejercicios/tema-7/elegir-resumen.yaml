@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resumen-ejecutivo
+- resumen-academico
+- resumen-de-un-hilo
+enunciado:
+  es: 'Un trabajo de fin de grado empieza con un párrafo que dice: "Necesitamos que se apruebe el gasto
+    de 40 euros al mes antes del viernes". ¿Qué ha pasado?'
+  en: 'A final-year project starts with a paragraph that says: "Necesitamos que se apruebe el gasto de
+    40 euros al mes antes del viernes". What has happened?'
+opciones:
+- texto:
+    es: Se ha puesto un resumen ejecutivo donde iba uno académico
+    en: An executive summary has been put where an abstract should go
+  correcta: true
+  porque:
+    es: Quien evalúa un trabajo no aprueba gastos.
+    en: Whoever assesses a project does not approve expenses.
+- texto:
+    es: Se ha puesto la conclusión en lugar de la introducción
+    en: The conclusion has been put instead of the introduction
+  porque:
+    es: Una conclusión contesta; esto pide dinero.
+    en: A conclusion answers; this asks for money.
+- texto:
+    es: Nada, porque todos los resúmenes piden algo
+    en: Nothing, because all summaries ask for something
+  porque:
+    es: El académico informa, no pide.
+    en: An abstract informs; it does not ask.
+- texto:
+    es: Se ha puesto un resumen académico donde iba uno ejecutivo
+    en: An abstract has been put where an executive summary should go
+  porque:
+    es: 'Es al revés: pide una decisión.'
+    en: 'It is the other way round: it asks for a decision.'
+pistas:
+- es: ¿Quién lee un trabajo de fin de grado, y para qué?
+  en: Who reads a final-year project, and what for?
+explicacion:
+  es: 'Cada resumen responde a un lector: el [[resumen-ejecutivo|ejecutivo]], a quien decide; el [[resumen-academico|académico]],
+    a quien busca.'
+  en: 'Each summary answers a reader: the [[resumen-ejecutivo|executive summary]], whoever decides; the
+    [[resumen-academico|abstract]], whoever is searching.'

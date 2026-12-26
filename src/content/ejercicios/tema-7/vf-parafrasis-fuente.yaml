@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- parafrasear
+enunciado:
+  es: ¿Verdadero o falso? Aunque se cuente con palabras propias, hay que decir de quién es la idea.
+  en: True or false? Even if you tell it in your own words, you have to say whose idea it is.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Las palabras son tuyas; la idea, no.
+  en: The words are yours; the idea is not.
+explicacion:
+  es: '[[parafrasear|Parafrasear]] evita copiar las frases, pero no te convierte en autor de la idea.'
+  en: '[[parafrasear|Paraphrasing]] avoids copying the sentences, but does not make you the author of
+    the idea.'

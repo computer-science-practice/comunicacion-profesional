@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- tecnicas-de-resumen
+- fidelidad-del-resumen
+enunciado:
+  es: ¿Qué frase resume mejor este párrafo?
+  en: Which sentence best sums up this paragraph?
+figura:
+  texto: 'Durante la primera semana, el ordenador de la entrada se usó poco: apenas ocho reservas. En
+    la segunda pusimos un cartel que explicaba cómo funcionaba y hubo 65. Muchas personas nos dijeron
+    que no sabían que era para ellas.'
+opciones:
+- texto:
+    es: El ordenador de la entrada casi no se usó hasta que un cartel explicó para qué era.
+    en: El ordenador de la entrada casi no se usó hasta que un cartel explicó para qué era.
+  correcta: true
+  porque:
+    es: Recoge el cambio y su motivo.
+    en: It captures the change and its reason.
+- texto:
+    es: El ordenador de la entrada se usó 73 veces en dos semanas.
+    en: El ordenador de la entrada se usó 73 veces en dos semanas.
+  porque:
+    es: Da un total y pierde lo importante.
+    en: It gives a total and loses what matters.
+- texto:
+    es: Los carteles son la mejor manera de informar a los usuarios.
+    en: Los carteles son la mejor manera de informar a los usuarios.
+  porque:
+    es: Va mucho más allá de este caso.
+    en: It goes far beyond this case.
+- texto:
+    es: Pusimos un cartel en la entrada de la biblioteca.
+    en: Pusimos un cartel en la entrada de la biblioteca.
+  porque:
+    es: Es un detalle, sin el resultado.
+    en: It is a detail, without the result.
+pistas:
+- es: ¿Qué cambió entre una semana y otra, y por qué?
+  en: What changed from one week to the other, and why?
+explicacion:
+  es: Une en una frase los datos y su causa. "Casi no se usó" conserva que hubo ocho reservas; "no se
+    usó" habría sido falso.
+  en: It joins in one sentence the facts and their cause. "Casi no se usó" keeps the fact that there were
+    eight bookings; "no se usó" would have been untrue.

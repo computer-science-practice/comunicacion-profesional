@@ -1,0 +1,6 @@
+nombre: { es: "Resumen, introducción y conclusión", en: "Summary, introduction and conclusion" }
+tipo: regla
+definicion:
+  es: "El resumen lo cuenta todo, también el resultado; la introducción prepara y no dice cómo acaba; la conclusión contesta y da lo demás por leído."
+  en: "The summary tells everything, including the result; the introduction prepares and does not say how it ends; the conclusion answers and assumes the rest has been read."
+relacionados: [resumen, introduccion, conclusion]

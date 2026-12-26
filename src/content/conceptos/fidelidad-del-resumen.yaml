@@ -1,0 +1,12 @@
+nombre: { es: "Fidelidad del resumen", en: "Faithfulness of a summary" }
+tipo: regla
+definicion:
+  es: "Un resumen no añade, no opina y no cambia la fuerza de lo que dice el original."
+  en: "A summary does not add, does not give opinions and does not change the strength of what the original says."
+ejemplo:
+  es: "De \"dos de tres personas\" no se pasa a \"los usuarios\"."
+  en: "You do not go from \"dos de tres personas\" to \"los usuarios\"."
+relacionados: [resumen, conclusiones-que-fallan]
+errores:
+  - es: "Perder un \"quizá\" o un \"casi\"."
+    en: "Losing a \"quizá\" or a \"casi\"."

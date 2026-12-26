@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resumen-academico
+enunciado:
+  es: ¿Para qué sirven las palabras clave de un trabajo?
+  en: What are the keywords of a paper for?
+opciones:
+- texto:
+    es: Para explicar los términos difíciles
+    en: To explain the difficult terms
+  porque:
+    es: Eso lo hace un glosario.
+    en: A glossary does that.
+- texto:
+    es: Para numerar los apartados
+    en: To number the sections
+  porque:
+    es: No tienen nada que ver.
+    en: They have nothing to do with it.
+- texto:
+    es: Para resumir el trabajo en una frase
+    en: To sum up the work in one sentence
+  porque:
+    es: Son términos sueltos.
+    en: They are separate terms.
+- texto:
+    es: Para que lo encuentre quien busca ese tema
+    en: So that whoever searches for that subject can find it
+  correcta: true
+  porque:
+    es: Son los términos que escribiría en el buscador.
+    en: They are the terms they would type in the search box.
+pistas:
+- es: Piensa en un buscador.
+  en: Think of a search engine.
+explicacion:
+  es: Suelen ser de tres a seis, y van detrás del [[resumen-academico|resumen]].
+  en: There are usually three to six, and they go after the [[resumen-academico|abstract]].
