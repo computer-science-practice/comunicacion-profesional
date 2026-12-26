@@ -1,0 +1,40 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- termino-tecnico
+enunciado:
+  es: 'Explica qué ha pasado a dos lectores: Pablo, que es técnico, y Marta, que no lo es. Los hechos:
+    el certificado de seguridad de la web caducó el domingo; los navegadores muestran un aviso de "sitio
+    no seguro"; los datos no han corrido peligro; se renueva hoy.'
+  en: 'Explain what has happened to two readers: Pablo, who is a technician, and Marta, who is not. The
+    facts: the website''s security certificate expired on Sunday; browsers show a "sitio no seguro" warning;
+    the data has not been at risk; it is being renewed today.'
+extension:
+  min: 45
+  max: 95
+criterios:
+- es: A Pablo se le habla con el término exacto y sin explicarlo.
+  en: Pablo is addressed with the exact term, without explaining it.
+- es: A Marta se le explica lo que nota y lo que significa para ella.
+  en: Marta is told what she notices and what it means for her.
+- es: No se dicen cosas contradictorias.
+  en: Contradictory things are not said.
+- es: En ninguno de los dos hay jerga.
+  en: There is no jargon in either.
+ejemplo: 'A PABLO
+
+  El certificado de la web caducó el domingo. ¿Puedes renovarlo esta mañana?
+
+
+  A MARTA
+
+  Desde el domingo, al entrar en la web de reservas aparece un aviso de "sitio no seguro". Los datos no
+  han corrido peligro: ha caducado el certificado, el documento que identifica nuestra web ante el navegador.
+  Lo renovamos hoy y el aviso desaparecerá.'
+pistas:
+- es: ¿Qué miedo puede tener Marta al leer "no seguro"?
+  en: What might Marta fear when she reads "no seguro"?
+explicacion:
+  es: Marta recibe primero la tranquilidad y luego el término, explicado en una línea por si lo vuelve
+    a oír.
+  en: Marta is first reassured and then given the term, explained in one line in case she hears it again.

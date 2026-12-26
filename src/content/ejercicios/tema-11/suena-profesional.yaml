@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extranjerismo
+- palabra-precisa
+enunciado:
+  es: Este mensaje a una clienta suena muy profesional. ¿Qué problema tiene?
+  en: This message to a client sounds very professional. What is wrong with it?
+figura:
+  texto: Tras el kick-off, haremos un onboarding del staff para que el go-live sea smooth y con el mínimo
+    churn.
+opciones:
+- texto:
+    es: Es demasiado breve para ser profesional
+    en: It is too short to be professional
+  porque:
+    es: La brevedad no es el problema.
+    en: Being brief is not the problem.
+- texto:
+    es: Las palabras inglesas van sin cursiva
+    en: The English words are not in italics
+  porque:
+    es: Con cursiva se entendería igual de mal.
+    en: With italics it would be just as hard to understand.
+- texto:
+    es: La clienta tiene que saber inglés de empresa para entenderlo
+    en: The client has to know business English to understand it
+  correcta: true
+  porque:
+    es: Hay seis palabras que no son corrientes en español.
+    en: There are six words that are not common in Spanish.
+- texto:
+    es: Mezcla los tratamientos de tú y de usted
+    en: It mixes the tú and usted forms
+  porque:
+    es: No se dirige a nadie.
+    en: It does not address anyone.
+pistas:
+- es: Intenta contarle a Marta qué va a pasar.
+  en: Try telling Marta what is going to happen.
+explicacion:
+  es: '"Después de la primera reunión, formaremos al personal para que la apertura vaya bien y no se vayan
+    usuarios". Lo que suena técnico muchas veces solo suena.'
+  en: '"Después de la primera reunión, formaremos al personal para que la apertura vaya bien y no se vayan
+    usuarios". What sounds technical often just sounds.'

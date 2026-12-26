@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- palabras-comodin
+- palabra-precisa
+enunciado:
+  es: ¿Qué versión sustituye los comodines sin cambiar el sentido?
+  en: Which version replaces the all-purpose words without changing the meaning?
+figura:
+  texto: Hicimos una cosa para que la gente ponga sus datos.
+opciones:
+- texto:
+    es: Realizamos algo para que las personas pongan sus datos.
+    en: Realizamos algo para que las personas pongan sus datos.
+  porque:
+    es: Mantiene dos comodines y añade otro.
+    en: It keeps two all-purpose words and adds another.
+- texto:
+    es: Elaboramos un instrumento para la incorporación de datos.
+    en: Elaboramos un instrumento para la incorporación de datos.
+  porque:
+    es: Es más pomposa y no más clara.
+    en: It is more pompous and no clearer.
+- texto:
+    es: Preparamos un formulario para que los usuarios escriban sus datos.
+    en: Preparamos un formulario para que los usuarios escriban sus datos.
+  correcta: true
+  porque:
+    es: Dice qué, quién y cómo.
+    en: It says what, who and how.
+- texto:
+    es: Hicimos un tema para que la gente tenga sus datos.
+    en: Hicimos un tema para que la gente tenga sus datos.
+  porque:
+    es: Cambia el sentido.
+    en: It changes the meaning.
+pistas:
+- es: ¿Qué "cosa" sirve para que alguien escriba sus datos?
+  en: What "cosa" is for someone to write their details?
+explicacion:
+  es: Tres [[palabras-comodin|comodines]] ("hacer", "cosa", "poner") por tres palabras exactas.
+  en: Three [[palabras-comodin|all-purpose words]] ("hacer", "cosa", "poner") for three exact ones.

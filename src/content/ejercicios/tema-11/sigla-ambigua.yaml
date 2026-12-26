@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- siglas
+- constancia-de-terminos
+enunciado:
+  es: En un documento, "CP" aparece como "código postal" y como "Comunicación Pública". ¿Qué conviene
+    hacer?
+  en: In a document, "CP" appears as "código postal" and as "Comunicación Pública". What should be done?
+opciones:
+- texto:
+    es: Usar la sigla para una sola y escribir la otra entera
+    en: Use the acronym for only one and write the other in full
+  correcta: true
+  porque:
+    es: Un nombre, una cosa.
+    en: One name, one thing.
+- texto:
+    es: Poner puntos en una y no en la otra
+    en: Put full stops in one and not in the other
+  porque:
+    es: Las siglas van sin puntos, y nadie notaría la diferencia.
+    en: Acronyms have no full stops, and nobody would notice the difference.
+- texto:
+    es: Dejarlo así, porque el contexto lo aclara
+    en: Leave it as it is, because the context makes it clear
+  porque:
+    es: Obliga a adivinar cada vez.
+    en: It forces people to guess each time.
+- texto:
+    es: Escribir una en mayúsculas y otra en minúsculas
+    en: Write one in capitals and the other in lower case
+  porque:
+    es: Se confundirían igual.
+    en: They would be just as easily confused.
+pistas:
+- es: ¿Cuál sale más veces?
+  en: Which one comes up more often?
+explicacion:
+  es: 'Es la segunda mitad de la [[constancia-de-terminos|regla]]: un nombre no puede servir para dos
+    cosas.'
+  en: 'It is the second half of the [[constancia-de-terminos|rule]]: one name cannot serve for two things.'

@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- constancia-de-terminos
+enunciado:
+  es: Este texto llama de varias maneras a lo mismo. Decide un nombre para cada cosa, escribe la lista
+    y corrige el texto.
+  en: This text calls the same things by several names. Decide on one name for each thing, write the list
+    and correct the text.
+partida: Para reservar una sala, entre en la aplicación con su clave. Elija el aula y confirme la solicitud.
+  Si después quiere cancelar la petición, abra el programa, introduzca la contraseña y pulse "Anular".
+  El espacio quedará libre.
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: La lista tiene un solo nombre por cosa.
+  en: The list has a single name for each thing.
+- es: El texto usa solo los nombres de la lista.
+  en: The text uses only the names on the list.
+- es: Las repeticiones se evitan con pronombres o quitando palabras, no con sinónimos.
+  en: Repetitions are avoided with pronouns or by removing words, not with synonyms.
+- es: No se pierde ningún paso.
+  en: No step is lost.
+ejemplo: 'NOMBRES
+
+  sala (no aula, espacio) · aplicación (no programa) · contraseña (no clave) · reserva (no solicitud,
+  petición) · anular (no cancelar)
+
+
+  TEXTO
+
+  Para reservar una sala, entre en la aplicación con su contraseña, elíjala y confirme la reserva. Si
+  después quiere anularla, entre otra vez y pulse "Anular". La sala quedará libre.'
+pistas:
+- es: 'El botón se llama "Anular": eso ya decide uno de los nombres.'
+  en: 'The button is called "Anular": that already decides one of the names.'
+explicacion:
+  es: 'Los nombres del texto son los que se ven en la pantalla. Ojo con "elíjala": tan cerca de "contraseña"
+    se podría dudar. "Elija la sala" sería todavía más claro.'
+  en: 'The names in the text are the ones seen on the screen. Watch out for "elíjala": so close to "contraseña"
+    it might raise a doubt. "Elija la sala" would be even clearer.'

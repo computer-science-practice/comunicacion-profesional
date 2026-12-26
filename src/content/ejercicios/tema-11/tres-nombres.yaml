@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- constancia-de-terminos
+enunciado:
+  es: ¿Qué falla en estas instrucciones?
+  en: What is wrong with these instructions?
+figura:
+  texto: Elija una sala. Cuando el aula aparezca en verde, pulse sobre el espacio.
+opciones:
+- texto:
+    es: Usa palabras técnicas que no explica
+    en: It uses technical words it does not explain
+  porque:
+    es: Son palabras corrientes.
+    en: They are everyday words.
+- texto:
+    es: Tiene extranjerismos innecesarios
+    en: It has unnecessary foreign words
+  porque:
+    es: No hay ninguno.
+    en: There are none.
+- texto:
+    es: Los pasos están en desorden
+    en: The steps are out of order
+  porque:
+    es: El orden es correcto.
+    en: The order is right.
+- texto:
+    es: Llama de tres maneras a la misma cosa
+    en: It calls the same thing by three names
+  correcta: true
+  porque:
+    es: '"Sala", "aula" y "espacio".'
+    en: '"Sala", "aula" and "espacio".'
+pistas:
+- es: Subraya los nombres de lo que hay que pulsar.
+  en: Underline the names of what has to be pressed.
+explicacion:
+  es: '"Elija una sala. Cuando aparezca en verde, púlsela". [[constancia-de-terminos|Una cosa, un nombre]].'
+  en: '"Elija una sala. Cuando aparezca en verde, púlsela". [[constancia-de-terminos|One thing, one name]].'

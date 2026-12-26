@@ -1,0 +1,29 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- extranjerismo
+enunciado:
+  es: Escribe este mensaje sin palabras inglesas innecesarias.
+  en: Write this message without unnecessary English words.
+partida: 'Hola, team: mañana tenemos un meeting online para ver los bugs de la app. Os paso el link por
+  mail. Porfa, haced antes un backup de vuestros files.'
+extension:
+  min: 20
+  max: 45
+criterios:
+- es: No quedan palabras inglesas que tengan un equivalente corriente.
+  en: No English words with an everyday equivalent are left.
+- es: 'Se conserva todo: qué, cuándo, cómo y qué hay que hacer antes.'
+  en: 'Everything is kept: what, when, how and what has to be done first.'
+- es: El tono sigue siendo el de un compañero.
+  en: The tone is still that of a colleague.
+ejemplo: 'Hola a todos: mañana tenemos una reunión en línea para ver los errores de la aplicación. Os
+  envío el enlace por correo. Antes, haced una copia de vuestros archivos, por favor.'
+pistas:
+- es: Busca primero las siete palabras inglesas o recortadas.
+  en: First look for the seven English or shortened words.
+explicacion:
+  es: 'Ni una palabra es rara, y lo entiende también quien no trabaja en informática. "En línea" o "por
+    videollamada": la segunda dice más.'
+  en: 'Not one word is odd, and someone who does not work in computing also understands it. "En línea"
+    or "por videollamada": the second says more.'

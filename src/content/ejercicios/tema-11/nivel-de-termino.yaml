@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- termino-tecnico
+enunciado:
+  es: ¿Qué versión es adecuada para una directora que no es informática, pero que tiene que decidir la
+    compra?
+  en: Which version is right for a director who is not a computer specialist but has to decide on the
+    purchase?
+opciones:
+- texto:
+    es: El disco es un dispositivo de almacenamiento persistente que forma parte del servidor.
+    en: El disco es un dispositivo de almacenamiento persistente que forma parte del servidor.
+  porque:
+    es: Define y no dice qué ocurre.
+    en: It defines and does not say what is happening.
+- texto:
+    es: El disco del servidor, donde se guardan las reservas, está casi lleno; si se llena, dejará de
+      admitir reservas nuevas.
+    en: El disco del servidor, donde se guardan las reservas, está casi lleno; si se llena, dejará de
+      admitir reservas nuevas.
+  correcta: true
+  porque:
+    es: Explica el término y la consecuencia.
+    en: It explains the term and the consequence.
+- texto:
+    es: El disco está al 97 % y sin margen para los registros; hay que ampliar el volumen.
+    en: El disco está al 97 % y sin margen para los registros; hay que ampliar el volumen.
+  porque:
+    es: Es para el equipo técnico.
+    en: That is for the technical team.
+- texto:
+    es: Un aparato nuestro está casi lleno y puede pasar algo malo si no lo cambiamos.
+    en: Un aparato nuestro está casi lleno y puede pasar algo malo si no lo cambiamos.
+  porque:
+    es: No dice qué ni qué pasaría.
+    en: It does not say what, or what would happen.
+pistas:
+- es: Tiene que poder decidir sin preguntar.
+  en: She has to be able to decide without asking.
+explicacion:
+  es: 'Ni jerga ni vaguedad: el [[termino-tecnico|término]] justo, con su aclaración y su consecuencia.'
+  en: 'Neither jargon nor vagueness: the right [[termino-tecnico|term]], with its clarification and its
+    consequence.'

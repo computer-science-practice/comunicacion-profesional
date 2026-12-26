@@ -1,0 +1,13 @@
+nombre: { es: "Una cosa, un nombre", en: "One thing, one name" }
+tipo: regla
+definicion:
+  es: "Cada cosa se llama siempre igual en todo el texto. Los sinónimos hacen creer que se habla de cosas distintas."
+  en: "Each thing is always called the same throughout the text. Synonyms make people believe that different things are meant."
+ejemplo:
+  es: "\"Clave\", \"contraseña\" y \"código\" para lo mismo: hay que elegir una."
+  en: "\"Clave\", \"contraseña\" and \"código\" for the same thing: you have to choose one."
+alias: { es: ["sinónimos", "coherencia terminológica"], en: ["synonyms", "terminological consistency"] }
+relacionados: [termino-tecnico, cohesion]
+errores:
+  - es: "Buscar sinónimos para no repetir un término."
+    en: "Looking for synonyms to avoid repeating a term."

@@ -29,3 +29,4 @@ for the AI" copies the task, the criteria and what you have written, ready to pa
 8. [A formal, objective tone](tema-8/)
 9. [Clear sentences](tema-9/)
 10. [Connectors](tema-10/)
+11. [Precise words, terms and foreign words](tema-11/)

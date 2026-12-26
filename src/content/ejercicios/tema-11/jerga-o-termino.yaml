@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- termino-tecnico
+enunciado:
+  es: ¿Cuál es jerga y no un término técnico?
+  en: Which is jargon and not a technical term?
+opciones:
+- texto:
+    es: El servidor guarda una copia de seguridad.
+    en: El servidor guarda una copia de seguridad.
+  porque:
+    es: Son términos con un significado exacto.
+    en: They are terms with an exact meaning.
+- texto:
+    es: La contraseña está cifrada.
+    en: La contraseña está cifrada.
+  porque:
+    es: '"Cifrada" es un término exacto.'
+    en: '"Cifrada" is an exact term.'
+- texto:
+    es: El disco del servidor está lleno.
+    en: El disco del servidor está lleno.
+  porque:
+    es: '"Disco" es un término exacto.'
+    en: '"Disco" is an exact term.'
+- texto:
+    es: El servidor se ha petado.
+    en: El servidor se ha petado.
+  correcta: true
+  porque:
+    es: Es una expresión de grupo, menos exacta que "ha fallado".
+    en: It is a group expression, less exact than "ha fallado".
+pistas:
+- es: ¿Cuál no pondrías en un informe?
+  en: Which one would you not put in a report?
+explicacion:
+  es: La jerga une al grupo; el [[termino-tecnico|término]] dice algo exacto.
+  en: Jargon binds the group; the [[termino-tecnico|term]] says something exact.

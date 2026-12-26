@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- calcos
+enunciado:
+  es: En España, ¿cómo se dice "aplicar a una beca"?
+  en: In Spain, how do you say "aplicar a una beca"?
+opciones:
+- texto:
+    es: suplicar una beca
+    en: suplicar una beca
+  porque:
+    es: Es rogar.
+    en: That is begging.
+- texto:
+    es: aplicarse en una beca
+    en: aplicarse en una beca
+  porque:
+    es: '"Aplicarse" es esforzarse.'
+    en: '"Aplicarse" is making an effort.'
+- texto:
+    es: implementar una beca
+    en: implementar una beca
+  porque:
+    es: Significa ponerla en marcha.
+    en: It means putting it into operation.
+- texto:
+    es: solicitar una beca
+    en: solicitar una beca
+  correcta: true
+  porque:
+    es: Es lo que significa el inglés "apply" en este caso.
+    en: It is what "apply" means in this case.
+pistas:
+- es: ¿Qué haces al rellenar el formulario?
+  en: What do you do when you fill in the form?
+explicacion:
+  es: Es un [[calcos|calco]] normal en buena parte de América y extraño en España.
+  en: It is a [[calcos|calque]] that is normal in much of the Americas and odd in Spain.

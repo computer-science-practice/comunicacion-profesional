@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extranjerismo
+enunciado:
+  es: ¿Cuál de estos cambios empeora la frase?
+  en: Which of these changes makes the sentence worse?
+opciones:
+- texto:
+    es: '"backup" → "copia de seguridad"'
+    en: '"backup" → "copia de seguridad"'
+  porque:
+    es: Se usa y se entiende.
+    en: It is in use and understood.
+- texto:
+    es: '"meeting" → "reunión"'
+    en: '"meeting" → "reunión"'
+  porque:
+    es: Se usa y se entiende.
+    en: It is in use and understood.
+- texto:
+    es: '"software" → "soporte lógico inmaterial"'
+    en: '"software" → "soporte lógico inmaterial"'
+  correcta: true
+  porque:
+    es: Casi nadie lo entendería.
+    en: Hardly anyone would understand it.
+- texto:
+    es: '"password" → "contraseña"'
+    en: '"password" → "contraseña"'
+  porque:
+    es: Se usa y se entiende.
+    en: It is in use and understood.
+pistas:
+- es: 'No basta con que exista una traducción: ¿se usa?'
+  en: 'It is not enough for a translation to exist: is it used?'
+explicacion:
+  es: El objetivo es que se entienda. Si el equivalente es más oscuro, se deja el [[extranjerismo|extranjerismo]]
+    o se busca otra palabra corriente, como "programa".
+  en: The goal is to be understood. If the equivalent is more obscure, keep the [[extranjerismo|foreign
+    word]] or look for another everyday word, such as "programa".

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- calcos
+enunciado:
+  es: '"Asumimos que la sala estaba libre" puede entenderse mal. ¿Qué frase dice sin dudas que lo dieron
+    por hecho?'
+  en: '"Asumimos que la sala estaba libre" can be misunderstood. Which sentence says without doubt that
+    they took it for granted?'
+opciones:
+- texto:
+    es: Sabíamos que la sala estaba libre.
+    en: Sabíamos que la sala estaba libre.
+  porque:
+    es: Tenían la certeza.
+    en: They were certain.
+- texto:
+    es: Confirmamos que la sala estaba libre.
+    en: Confirmamos que la sala estaba libre.
+  porque:
+    es: Lo comprobaron.
+    en: They checked it.
+- texto:
+    es: Aceptamos que la sala estaba libre.
+    en: Aceptamos que la sala estaba libre.
+  porque:
+    es: Reconocieron un hecho.
+    en: They acknowledged a fact.
+- texto:
+    es: Supusimos que la sala estaba libre.
+    en: Supusimos que la sala estaba libre.
+  correcta: true
+  porque:
+    es: Es el verbo exacto.
+    en: It is the exact verb.
+pistas:
+- es: '"Dar por hecho" es creer algo sin comprobarlo.'
+  en: Taking something for granted is believing it without checking.
+explicacion:
+  es: '"Asumir" es, ante todo, hacerse cargo de algo: "asumió el gasto". Por eso conviene evitar el [[calcos|calco]].'
+  en: '"Asumir" is, above all, taking something on: "asumió el gasto". That is why it is best to avoid
+    the [[calcos|calque]].'

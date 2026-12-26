@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- termino-tecnico
+enunciado:
+  es: La aplicación no funciona porque ha fallado el servidor. ¿Qué se pone en el cartel para los usuarios?
+  en: The application is not working because the server has failed. What do you put on the notice for
+    users?
+opciones:
+- texto:
+    es: Ha caído el servidor. Disculpen las molestias.
+    en: Ha caído el servidor. Disculpen las molestias.
+  porque:
+    es: Muchos no sabrán qué significa para ellos.
+    en: Many will not know what it means for them.
+- texto:
+    es: El back está KO hasta nuevo aviso.
+    en: El back está KO hasta nuevo aviso.
+  porque:
+    es: Es jerga.
+    en: It is jargon.
+- texto:
+    es: La aplicación no funciona hoy. Reserve en el mostrador.
+    en: La aplicación no funciona hoy. Reserve en el mostrador.
+  correcta: true
+  porque:
+    es: Lo que pasa y lo que pueden hacer.
+    en: What is happening and what they can do.
+- texto:
+    es: Error 503 en el servicio de reservas.
+    en: Error 503 en el servicio de reservas.
+  porque:
+    es: Solo le sirve a quien lo arregla.
+    en: It is only useful to whoever fixes it.
+pistas:
+- es: ¿Necesitan saber la causa?
+  en: Do they need to know the cause?
+explicacion:
+  es: Un [[termino-tecnico|término técnico]] que no hace falta se quita.
+  en: A [[termino-tecnico|technical term]] that is not needed is removed.

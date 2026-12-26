@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- escritura-de-extranjerismos
+enunciado:
+  es: En un folleto para el público, ¿qué palabra debe ir en cursiva?
+  en: In a leaflet for the public, which word must go in italics?
+opciones:
+- texto:
+    es: eslogan
+    en: eslogan
+  porque:
+    es: 'Está adaptada: en inglés es "slogan".'
+    en: 'It is adapted: in English it is "slogan".'
+- texto:
+    es: backup
+    en: backup
+  correcta: true
+  porque:
+    es: Es un extranjerismo crudo.
+    en: It is a raw foreign word.
+- texto:
+    es: escáner
+    en: escáner
+  porque:
+    es: 'Está adaptada: lleva hasta tilde.'
+    en: 'It is adapted: it even has an accent mark.'
+- texto:
+    es: clic
+    en: clic
+  porque:
+    es: Está adaptada.
+    en: It is adapted.
+pistas:
+- es: ¿Cuál se escribe igual que en inglés?
+  en: Which one is written as in English?
+explicacion:
+  es: 'Y mejor aún, "copia de seguridad", que no necesita nada: ver [[escritura-de-extranjerismos|cómo
+    se escriben]].'
+  en: 'Better still, "copia de seguridad", which needs nothing: see [[escritura-de-extranjerismos|how
+    they are written]].'

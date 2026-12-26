@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- palabras-comodin
+- palabra-precisa
+enunciado:
+  es: Reescribe estas frases con palabras precisas. Inventa el detalle que haga falta.
+  en: Rewrite these sentences with precise words. Make up any detail you need.
+partida: '1. Hubo una cosa rara en la sala 2.
+
+  2. Hay que hacer algo con el tema de los carnés.
+
+  3. Pon ahí los datos de la gente.'
+extension:
+  min: 20
+  max: 45
+criterios:
+- es: No quedan "cosa", "tema", "algo" ni "gente".
+  en: No "cosa", "tema", "algo" or "gente" are left.
+- es: Cada frase se entiende sin preguntar nada.
+  en: Each sentence is understood without asking anything.
+- es: Los verbos dicen la acción exacta.
+  en: The verbs state the exact action.
+ejemplo: '1. En la sala 2 saltó la alarma sin motivo.
+
+  2. Hay que imprimir los carnés que faltan.
+
+  3. Escribe en la primera hoja el nombre y el teléfono de cada usuario.'
+pistas:
+- es: 'Contesta a las preguntas que te harían: ¿qué cosa?, ¿qué hay que hacer?'
+  en: 'Answer the questions you would be asked: what thing? what has to be done?'
+explicacion:
+  es: Cada comodín escondía un dato que quien escribía sabía y quien leía, no.
+  en: Each all-purpose word was hiding a fact that the writer knew and the reader did not.

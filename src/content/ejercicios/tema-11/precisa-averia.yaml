@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- palabra-precisa
+enunciado:
+  es: ¿Qué frase da más información?
+  en: Which sentence gives more information?
+opciones:
+- texto:
+    es: El tema de la impresora está mal.
+    en: El tema de la impresora está mal.
+  porque:
+    es: '"Tema" no añade nada.'
+    en: '"Tema" adds nothing.'
+- texto:
+    es: A la impresora le pasa algo.
+    en: A la impresora le pasa algo.
+  porque:
+    es: Dice todavía menos.
+    en: It says even less.
+- texto:
+    es: Hay un problema con la impresora.
+    en: Hay un problema con la impresora.
+  porque:
+    es: Obliga a preguntar cuál.
+    en: It forces you to ask which.
+- texto:
+    es: La impresora no tiene tinta.
+    en: La impresora no tiene tinta.
+  correcta: true
+  porque:
+    es: Dice qué pasa y casi cómo se arregla.
+    en: It says what is wrong and almost how to fix it.
+pistas:
+- es: ¿Con cuál sabrías qué llevar?
+  en: With which one would you know what to bring?
+explicacion:
+  es: La [[palabra-precisa|palabra precisa]] ahorra una pregunta.
+  en: The [[palabra-precisa|precise word]] saves a question.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- calcos
+- palabra-precisa
+enunciado:
+  es: ¿Qué frase tiene un calco del inglés?
+  en: Which sentence has a calque from English?
+opciones:
+- texto:
+    es: La mesa soporta cien kilos.
+    en: La mesa soporta cien kilos.
+  porque:
+    es: 'Es el sentido propio: aguanta un peso.'
+    en: 'That is the proper sense: it bears a weight.'
+- texto:
+    es: Marta no soporta el ruido.
+    en: Marta no soporta el ruido.
+  porque:
+    es: 'Es el sentido propio: tolera.'
+    en: 'That is the proper sense: it tolerates.'
+- texto:
+    es: La aplicación soporta archivos de imagen.
+    en: La aplicación soporta archivos de imagen.
+  correcta: true
+  porque:
+    es: '"Support" es aquí "admitir".'
+    en: '"Support" here is "admitir".'
+- texto:
+    es: El muro soporta el tejado.
+    en: El muro soporta el tejado.
+  porque:
+    es: 'Es el sentido propio: sostiene.'
+    en: 'That is the proper sense: it holds up.'
+pistas:
+- es: ¿En cuál no se aguanta nada?
+  en: In which one is nothing being borne?
+explicacion:
+  es: '"Admite archivos de imagen". Es un [[calcos|calco]] muy extendido en informática; se entiende,
+    pero hay una palabra más exacta.'
+  en: '"Admite archivos de imagen". It is a very widespread [[calcos|calque]] in computing; it is understood,
+    but there is a more exact word.'

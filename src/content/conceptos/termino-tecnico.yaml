@@ -1,0 +1,10 @@
+nombre: { es: "Término técnico", en: "Technical term" }
+tipo: definicion
+definicion:
+  es: "Palabra con un significado exacto en una especialidad. Según el lector, se quita, se explica o se usa sin más."
+  en: "Word with an exact meaning in a speciality. Depending on the reader, you remove it, explain it or just use it."
+alias: { es: ["tecnicismo", "terminología", "jerga"], en: ["terminology", "jargon"] }
+relacionados: [constancia-de-terminos, cuando-definir, contexto-compartido]
+errores:
+  - es: "Confundirlo con la jerga, que es más cerrada pero no más exacta."
+    en: "Confusing it with jargon, which is more closed but not more exact."

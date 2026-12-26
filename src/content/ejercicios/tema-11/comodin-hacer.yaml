@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- palabras-comodin
+enunciado:
+  es: ¿Qué verbo es más preciso en "hacer un informe"?
+  en: Which verb is more precise in "hacer un informe"?
+opciones:
+- texto:
+    es: fabricar
+    en: fabricar
+  porque:
+    es: Se dice de objetos.
+    en: It is used for objects.
+- texto:
+    es: realizar
+    en: realizar
+  porque:
+    es: Es otro comodín.
+    en: It is another all-purpose word.
+- texto:
+    es: poner
+    en: poner
+  porque:
+    es: Es otro comodín.
+    en: It is another all-purpose word.
+- texto:
+    es: redactar
+    en: redactar
+  correcta: true
+  porque:
+    es: Es lo que se hace con un texto.
+    en: It is what you do with a text.
+pistas:
+- es: ¿Qué se hace con un texto?
+  en: What do you do with a text?
+explicacion:
+  es: También "escribir". Cambiar un [[palabras-comodin|comodín]] por otro no mejora nada.
+  en: Also "escribir". Replacing one [[palabras-comodin|all-purpose word]] with another improves nothing.

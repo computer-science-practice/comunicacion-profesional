@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escritura-de-extranjerismos
+enunciado:
+  es: Un informe técnico para programadores escribe "software" veinte veces en letra normal y dos en cursiva.
+    ¿Qué hay que corregir?
+  en: A technical report for programmers writes "software" twenty times in normal type and twice in italics.
+    What has to be corrected?
+opciones:
+- texto:
+    es: Nada, porque cada vez se puede elegir una forma
+    en: Nothing, because you can choose a form each time
+  porque:
+    es: Mezclar confunde.
+    en: Mixing confuses.
+- texto:
+    es: Las veinte veces, porque la cursiva es obligatoria siempre
+    en: The twenty times, because italics are always compulsory
+  porque:
+    es: En un texto técnico se admite la letra normal.
+    en: In a technical text normal type is accepted.
+- texto:
+    es: Que el criterio no sea el mismo en todo el texto
+    en: That the criterion is not the same throughout the text
+  correcta: true
+  porque:
+    es: La letra normal se admite aquí, si es siempre.
+    en: Normal type is accepted here, if it is used always.
+- texto:
+    es: Las veintidós, porque hay que decir "logicial"
+    en: All twenty-two, because you have to say "logicial"
+  porque:
+    es: Es una palabra que en español no se usa.
+    en: It is a word not used in Spanish.
+pistas:
+- es: ¿Para quién es el texto?
+  en: Who is the text for?
+explicacion:
+  es: La RAE [[escritura-de-extranjerismos|admite]] la letra normal en textos para especialistas. Lo que
+    no se admite es cambiar sobre la marcha.
+  en: The RAE [[escritura-de-extranjerismos|accepts]] normal type in texts for specialists. What is not
+    acceptable is changing as you go.

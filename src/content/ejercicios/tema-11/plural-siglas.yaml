@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- siglas
+enunciado:
+  es: ¿Cómo se escribe el plural de "ONG"?
+  en: How do you write the plural of "ONG" in Spanish?
+opciones:
+- texto:
+    es: las ONG
+    en: las ONG
+  correcta: true
+  porque:
+    es: Las siglas no cambian en plural al escribirlas.
+    en: Acronyms do not change in the plural in writing.
+- texto:
+    es: las ONG's
+    en: las ONG's
+  porque:
+    es: El apóstrofo tampoco se usa.
+    en: Nor is the apostrophe used.
+- texto:
+    es: las ONGs
+    en: las ONGs
+  porque:
+    es: La -s es una costumbre del inglés.
+    en: The -s is an English habit.
+- texto:
+    es: las O.N.G.
+    en: las O.N.G.
+  porque:
+    es: Las siglas van sin puntos.
+    en: Acronyms have no full stops.
+pistas:
+- es: El artículo ya dice que son varias.
+  en: The article already says there are several.
+explicacion:
+  es: 'Se lee "oenegés", pero se escribe "ONG": ver [[siglas|siglas]].'
+  en: 'It is read "oenegés", but written "ONG": see [[siglas|acronyms]].'

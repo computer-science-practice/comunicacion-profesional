@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- termino-tecnico
+enunciado:
+  es: Los usuarios van a leer a menudo la expresión "lista de espera". ¿Qué conviene hacer en la guía?
+  en: Users will often read the expression "lista de espera". What should be done in the guide?
+opciones:
+- texto:
+    es: Explicarla la primera vez y usarla siempre así
+    en: Explain it the first time and always use it that way
+  correcta: true
+  porque:
+    es: La van a volver a encontrar.
+    en: They will meet it again.
+- texto:
+    es: Cambiarla cada vez por una explicación distinta
+    en: Replace it each time with a different explanation
+  porque:
+    es: Parecerían cosas distintas.
+    en: They would look like different things.
+- texto:
+    es: No explicarla, porque es muy conocida
+    en: Not explain it, because it is well known
+  porque:
+    es: No saben cómo funciona aquí.
+    en: They do not know how it works here.
+- texto:
+    es: Quitarla, porque es un término técnico
+    en: Remove it, because it is a technical term
+  porque:
+    es: La necesitan para usar la aplicación.
+    en: They need it to use the application.
+pistas:
+- es: ¿Va a salir una vez o muchas?
+  en: Will it come up once or many times?
+explicacion:
+  es: Se quita lo que no van a necesitar; se [[cuando-definir|define]] lo que sí.
+  en: You remove what they will not need; you [[cuando-definir|define]] what they will.

@@ -1,0 +1,7 @@
+nombre: { es: "Extranjerismo", en: "Foreign word" }
+tipo: definicion
+definicion:
+  es: "Palabra tomada de otra lengua. Si hay una española que se usa, se prefiere: enlace, contraseña, copia de seguridad."
+  en: "Word taken from another language. If there is a Spanish one in use, it is preferred: enlace, contraseña, copia de seguridad."
+alias: { es: ["anglicismo", "préstamo", "inglés"], en: ["anglicism", "loanword"] }
+relacionados: [escritura-de-extranjerismos, calcos]

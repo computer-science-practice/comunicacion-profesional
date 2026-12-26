@@ -1,0 +1,10 @@
+nombre: { es: "Cómo se escriben los extranjerismos", en: "How foreign words are written" }
+tipo: regla
+definicion:
+  es: "Los adaptados van en letra normal (eslogan, escáner); los crudos, en cursiva o entre comillas. En textos técnicos se admite la letra normal para los de uso común."
+  en: "Adapted ones go in normal type (eslogan, escáner); raw ones, in italics or quotation marks. In technical texts normal type is accepted for those in common use."
+alias: { es: ["cursiva", "extranjerismo crudo", "extranjerismo adaptado"], en: ["italics", "raw foreign word", "adapted foreign word"] }
+relacionados: [extranjerismo]
+errores:
+  - es: "Cambiar de criterio de una página a otra."
+    en: "Changing criterion from one page to the next."

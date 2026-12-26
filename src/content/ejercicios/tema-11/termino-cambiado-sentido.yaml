@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- constancia-de-terminos
+enunciado:
+  es: 'Un manual usa "anular" para borrar una reserva. En la página 6 dice: "Pulse Cancelar para volver
+    atrás sin borrar nada". ¿Es un fallo de constancia?'
+  en: 'A manual uses "anular" for deleting a booking. On page 6 it says: "Pulse Cancelar para volver atrás
+    sin borrar nada". Is that a lack of consistency?'
+opciones:
+- texto:
+    es: No importa, porque los usuarios no leen el manual
+    en: It does not matter, because users do not read the manual
+  porque:
+    es: Precisamente se escribe para quien lo lea.
+    en: It is written precisely for those who do.
+- texto:
+    es: 'No: son dos acciones distintas y tienen dos nombres'
+    en: 'No: they are two different actions and have two names'
+  correcta: true
+  porque:
+    es: Es justo lo que pide la regla.
+    en: That is exactly what the rule asks for.
+- texto:
+    es: 'Sí: hay que llamar "anular" a las dos cosas'
+    en: 'Yes: both things should be called "anular"'
+  porque:
+    es: Se confundirían.
+    en: They would be confused.
+- texto:
+    es: 'Sí: hay que llamar "cancelar" a las dos cosas'
+    en: 'Yes: both things should be called "cancelar"'
+  porque:
+    es: 'Es peor: volver atrás parecería borrar.'
+    en: 'That is worse: going back would look like deleting.'
+pistas:
+- es: Una cosa, un nombre; y al revés.
+  en: One thing, one name; and the other way round.
+explicacion:
+  es: 'La [[constancia-de-terminos|regla]] tiene dos mitades: no llamar de dos maneras a lo mismo ni igual
+    a dos cosas distintas.'
+  en: 'The [[constancia-de-terminos|rule]] has two halves: do not call the same thing by two names, or
+    two different things by the same one.'

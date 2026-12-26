@@ -1,0 +1,13 @@
+nombre: { es: "Calcos", en: "Calques" }
+tipo: definicion
+definicion:
+  es: "Palabras españolas con un significado copiado del inglés: \"aplicar a\" por \"solicitar\", \"asumir\" por \"suponer\"."
+  en: "Spanish words with a meaning copied from English: \"aplicar a\" for \"solicitar\", \"asumir\" for \"suponer\"."
+ejemplo:
+  es: "\"La aplicación soporta PDF\" → \"admite PDF\"."
+  en: "\"La aplicación soporta PDF\" → \"admite PDF\"."
+alias: { es: ["falsos amigos", "aplicar", "eventualmente", "asumir", "soportar"], en: ["false friends"] }
+relacionados: [extranjerismo, palabra-precisa]
+errores:
+  - es: "Creer que \"eventualmente\" significa \"al final\"."
+    en: "Thinking that \"eventualmente\" means \"in the end\"."

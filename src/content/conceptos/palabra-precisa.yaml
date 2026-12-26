@@ -1,0 +1,13 @@
+nombre: { es: "Palabra precisa", en: "Precise word" }
+tipo: definicion
+definicion:
+  es: "La que dice justo lo que se quiere decir, ni más ni menos. Suele ser una palabra corriente."
+  en: "The one that says exactly what you mean, no more and no less. It is usually an everyday word."
+ejemplo:
+  es: "\"Hay un problema con la sala\" → \"La sala está inundada\"."
+  en: "\"Hay un problema con la sala\" → \"La sala está inundada\"."
+alias: { es: ["precisión", "vocabulario"], en: ["precision", "vocabulary"] }
+relacionados: [palabras-comodin, termino-tecnico]
+errores:
+  - es: "Confundir precisión con rareza: \"óbice\" no dice más que \"obstáculo\"."
+    en: "Confusing precision with rarity: \"óbice\" says no more than \"obstáculo\"."

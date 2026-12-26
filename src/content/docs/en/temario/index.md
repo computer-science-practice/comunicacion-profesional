@@ -23,7 +23,7 @@ A full explanation of each topic in the subject.
 8. [A formal, objective tone](tema-8/)
 9. [Clear sentences](tema-9/)
 10. [Connectors](tema-10/)
-11. Precise words, terms and foreign words
+11. [Precise words, terms and foreign words](tema-11/)
 
 ## Correcting it
 

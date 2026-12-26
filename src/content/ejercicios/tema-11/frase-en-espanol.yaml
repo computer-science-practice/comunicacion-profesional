@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- extranjerismo
+enunciado:
+  es: ¿Qué versión dice lo mismo en español corriente?
+  en: Which version says the same in everyday Spanish?
+figura:
+  texto: Necesito tu feedback del draft antes del deadline del viernes.
+opciones:
+- texto:
+    es: Necesito que termines el borrador antes del viernes.
+    en: Necesito que termines el borrador antes del viernes.
+  porque:
+    es: Pide otra cosa.
+    en: It asks for something else.
+- texto:
+    es: Necesito tu alimentación del borrador antes de la línea muerta del viernes.
+    en: Necesito tu alimentación del borrador antes de la línea muerta del viernes.
+  porque:
+    es: Traduce palabra por palabra.
+    en: It translates word for word.
+- texto:
+    es: Necesito tu "feedback" del "draft" antes del "deadline" del viernes.
+    en: Necesito tu "feedback" del "draft" antes del "deadline" del viernes.
+  porque:
+    es: Las comillas no lo traducen.
+    en: Quotation marks do not translate it.
+- texto:
+    es: Necesito tus comentarios sobre el borrador antes del viernes, que es la fecha límite.
+    en: Necesito tus comentarios sobre el borrador antes del viernes, que es la fecha límite.
+  correcta: true
+  porque:
+    es: Tres equivalentes que se usan.
+    en: Three equivalents in use.
+pistas:
+- es: '"Draft" es la primera versión de un texto.'
+  en: '"Draft" is the first version of a text.'
+explicacion:
+  es: 'También "tu opinión sobre el borrador": ver [[extranjerismo|extranjerismo]].'
+  en: 'Also "tu opinión sobre el borrador": see [[extranjerismo|foreign word]].'

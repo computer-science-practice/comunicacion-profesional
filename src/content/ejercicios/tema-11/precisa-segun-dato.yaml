@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- palabra-precisa
+enunciado:
+  es: 'Marta escribe: "El aviso no lo recibí hasta el jueves, y era para el miércoles". ¿Qué palabra nombra
+    mejor el problema?'
+  en: 'Marta writes: "El aviso no lo recibí hasta el jueves, y era para el miércoles". Which word best
+    names the problem?'
+opciones:
+- texto:
+    es: retraso
+    en: retraso
+  correcta: true
+  porque:
+    es: El aviso llegó, pero tarde.
+    en: The notice arrived, but late.
+- texto:
+    es: pérdida
+    en: pérdida
+  porque:
+    es: 'El aviso no se perdió: llegó.'
+    en: 'The notice was not lost: it arrived.'
+- texto:
+    es: error
+    en: error
+  porque:
+    es: Lo es, pero no dice cuál.
+    en: It is one, but it does not say which.
+- texto:
+    es: ausencia
+    en: ausencia
+  porque:
+    es: El aviso sí llegó.
+    en: The notice did arrive.
+pistas:
+- es: Hay una correcta pero vaga.
+  en: One is right but vague.
+explicacion:
+  es: '"Error" no es falso; "[[palabra-precisa|retraso]]" ya apunta a lo que hay que revisar.'
+  en: '"Error" is not untrue; "[[palabra-precisa|retraso]]" already points to what has to be checked.'

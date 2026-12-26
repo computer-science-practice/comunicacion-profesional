@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- siglas
+enunciado:
+  es: Un informe de dos páginas dice una sola vez "Comisión de Horarios de Verano (CHV)". ¿Qué sobra?
+  en: A two-page report says only once "Comisión de Horarios de Verano (CHV)". What is not needed?
+opciones:
+- texto:
+    es: Los paréntesis, porque la sigla va entre comas
+    en: The brackets, because the acronym goes between commas
+  porque:
+    es: El paréntesis es correcto.
+    en: The brackets are right.
+- texto:
+    es: 'Nada: toda comisión necesita su sigla'
+    en: 'Nothing: every committee needs its acronym'
+  porque:
+    es: Solo si ayuda.
+    en: Only if it helps.
+- texto:
+    es: El nombre completo, porque ya está la sigla
+    en: The full name, because the acronym is there
+  porque:
+    es: Sin él no se entendería.
+    en: Without it, it would not be understood.
+- texto:
+    es: La sigla, porque no se vuelve a usar
+    en: The acronym, because it is not used again
+  correcta: true
+  porque:
+    es: Se presenta para usarla después.
+    en: You introduce it in order to use it later.
+pistas:
+- es: ¿Para qué se presenta una sigla?
+  en: What do you introduce an acronym for?
+explicacion:
+  es: Cada [[siglas|sigla]] es una palabra nueva que el lector tiene que aprender.
+  en: Each [[siglas|acronym]] is a new word the reader has to learn.

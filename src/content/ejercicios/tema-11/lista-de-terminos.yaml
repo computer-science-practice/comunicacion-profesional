@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- constancia-de-terminos
+enunciado:
+  es: Cuatro personas van a escribir las guías de la aplicación. ¿Qué evita mejor que cada una use palabras
+    distintas?
+  en: Four people are going to write the guides for the application. What best prevents each one from
+    using different words?
+opciones:
+- texto:
+    es: Pedirles que escriban con palabras muy sencillas
+    en: Asking them to write with very simple words
+  porque:
+    es: '"Quitar", "borrar" y "anular" son sencillas y distintas.'
+    en: '"Quitar", "borrar" and "anular" are simple and different.'
+- texto:
+    es: Un glosario para los lectores con todos los sinónimos
+    en: A glossary for readers with all the synonyms
+  porque:
+    es: Pasa el trabajo al lector.
+    en: It passes the work on to the reader.
+- texto:
+    es: Una lista con el nombre acordado de cada cosa
+    en: A list with the agreed name for each thing
+  correcta: true
+  porque:
+    es: Se decide una vez y todos la siguen.
+    en: It is decided once and everyone follows it.
+- texto:
+    es: Una revisión final que cambie todos los sinónimos
+    en: A final check that changes all the synonyms
+  porque:
+    es: Llega tarde y es fácil que se escape alguno.
+    en: It comes late and it is easy to miss some.
+pistas:
+- es: Mejor antes que después.
+  en: Better before than after.
+explicacion:
+  es: 'Basta con una tabla de dos columnas: el nombre que se usa y los que no. Es la herramienta de la
+    [[constancia-de-terminos|constancia]].'
+  en: 'A two-column table is enough: the name to use and the ones not to. It is the tool of [[constancia-de-terminos|consistency]].'

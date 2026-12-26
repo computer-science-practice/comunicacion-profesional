@@ -45,7 +45,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 8. [Tono formal y objetivo](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/)
 9. [Frases claras](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/)
 10. [Conectores](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/)
-11. Palabras precisas, términos y extranjerismos
+11. [Palabras precisas, términos y extranjerismos](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/)
 
 ### Corregirlo
 

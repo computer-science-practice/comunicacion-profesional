@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- escritura-de-extranjerismos
+enunciado:
+  es: En un mensaje de texto no se puede poner cursiva. ¿Cómo se marca un extranjerismo crudo?
+  en: In a text message you cannot use italics. How do you mark a raw foreign word?
+opciones:
+- texto:
+    es: Con una tilde
+    en: With an accent mark
+  porque:
+    es: Sería adaptarlo, no marcarlo.
+    en: That would be adapting it, not marking it.
+- texto:
+    es: En mayúsculas
+    en: In capitals
+  porque:
+    es: Las mayúsculas no sirven para eso.
+    en: Capitals are not for that.
+- texto:
+    es: Subrayado y en negrita
+    en: Underlined and in bold
+  porque:
+    es: Tampoco se puede en un mensaje, y no es la norma.
+    en: That is not possible in a message either, and it is not the rule.
+- texto:
+    es: Entre comillas
+    en: In quotation marks
+  correcta: true
+  porque:
+    es: Es la alternativa a la cursiva.
+    en: It is the alternative to italics.
+pistas:
+- es: También se usan a mano.
+  en: They are also used when writing by hand.
+explicacion:
+  es: Cursiva o, si no es posible, comillas.
+  en: Italics or, if not possible, quotation marks.

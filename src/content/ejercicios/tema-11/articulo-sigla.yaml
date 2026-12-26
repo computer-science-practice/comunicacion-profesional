@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- siglas
+enunciado:
+  es: Un documento crea la sigla OAR, "Oficina de Atención a la Red". ¿Qué artículo le corresponde?
+  en: A document creates the acronym OAR, "Oficina de Atención a la Red". Which article goes with it?
+opciones:
+- texto:
+    es: lo OAR
+    en: lo OAR
+  porque:
+    es: '"Lo" no acompaña a nombres.'
+    en: '"Lo" does not go with nouns.'
+- texto:
+    es: las OAR
+    en: las OAR
+  porque:
+    es: Solo hay una.
+    en: There is only one.
+- texto:
+    es: la OAR
+    en: la OAR
+  correcta: true
+  porque:
+    es: La primera palabra es "oficina", femenina.
+    en: The first word is "oficina", feminine.
+- texto:
+    es: el OAR
+    en: el OAR
+  porque:
+    es: No hay ninguna palabra masculina que lo pida.
+    en: There is no masculine word calling for it.
+pistas:
+- es: ¿Qué palabra hay detrás de la O?
+  en: Which word is behind the O?
+explicacion:
+  es: El artículo de una [[siglas|sigla]] es el del núcleo de su nombre completo.
+  en: The article of an [[siglas|acronym]] is that of the main word of its full name.

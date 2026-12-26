@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- extranjerismo
+- termino-tecnico
+enunciado:
+  es: Marta ha recibido este correo y no lo entiende. Escríbelo para ella, en español corriente. Conserva
+    o explica solo los términos que le hagan falta.
+  en: Marta has received this email and does not understand it. Write it for her, in everyday Spanish.
+    Keep or explain only the terms she needs.
+partida: 'Hi, Marta: en el sprint de esta semana hemos fixeado el bug del login y dejado ready la feature
+  de la waiting list. Falta el testing con users reales, que haremos en vuestra location. ASAP nos dices
+  un slot. El release sería el 30, si no hay blockers.'
+extension:
+  min: 45
+  max: 90
+criterios:
+- es: No hay jerga ni palabras inglesas innecesarias.
+  en: There is no jargon or unnecessary English words.
+- es: Se entiende qué se ha hecho, qué falta y cuándo se abre.
+  en: It is clear what has been done, what is left and when it opens.
+- es: La petición a Marta destaca.
+  en: The request to Marta stands out.
+- es: No se pierde ninguna información que le importe.
+  en: No information that matters to her is lost.
+ejemplo: 'Hola, Marta:
+
+
+  ¿Qué día de la semana que viene podríamos ir a tu biblioteca para probar la aplicación con usuarios?
+
+
+  Esta semana hemos corregido el error que impedía entrar en ella y hemos terminado la lista de espera,
+  que avisa cuando queda libre una sala. Si la prueba va bien, la versión nueva se abrirá el día 30.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Traduce primero para ti cada palabra y después piensa qué necesita ella.
+  en: First translate each word for yourself and then think about what she needs.
+explicacion:
+  es: La pregunta pasa al principio. "Sprint" desaparece, porque la manera de organizarse del equipo no
+    le afecta, y la lista de espera se explica en una línea.
+  en: The question moves to the beginning. "Sprint" disappears, because the way the team organises itself
+    does not affect her, and the waiting list is explained in one line.

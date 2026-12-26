@@ -23,7 +23,7 @@ Versión condensada de cada tema, pensada para repasar.
 8. [Tono formal y objetivo](tema-8/)
 9. [Frases claras](tema-9/)
 10. [Conectores](tema-10/)
-11. Palabras precisas, términos y extranjerismos
+11. [Palabras precisas, términos y extranjerismos](tema-11/)
 
 ## Corregirlo
 

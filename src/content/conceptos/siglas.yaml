@@ -1,0 +1,10 @@
+nombre: { es: "Siglas", en: "Acronyms" }
+tipo: definicion
+definicion:
+  es: "Se forman con las iniciales de un nombre. Van sin puntos, no cambian en plural y la primera vez se acompañan del nombre completo."
+  en: "They are formed with the initials of a name. They have no full stops, do not change in the plural and the first time go with the full name."
+ejemplo:
+  es: "\"Las ONG\", no \"las ONGs\" ni \"las O.N.G.\"."
+  en: "\"Las ONG\", not \"las ONGs\" or \"las O.N.G.\"."
+alias: { es: ["acrónimos", "plural de las siglas", "ONG"], en: ["initialisms", "plural of acronyms"] }
+relacionados: [cuando-definir]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- calcos
+enunciado:
+  es: En español, ¿qué quiere decir "Eventualmente atenderemos por teléfono"?
+  en: In Spanish, what does "Eventualmente atenderemos por teléfono" mean?
+opciones:
+- texto:
+    es: Que ya no se va a hacer
+    en: That it will no longer be done
+  porque:
+    es: Dice lo contrario.
+    en: It says the opposite.
+- texto:
+    es: Que al final se acabará haciendo
+    en: That in the end it will be done
+  porque:
+    es: Es el sentido del inglés "eventually".
+    en: That is the sense of English "eventually".
+- texto:
+    es: Que se hará algunas veces, si se da el caso
+    en: That it will be done sometimes, if the case arises
+  correcta: true
+  porque:
+    es: Es el sentido de "eventual".
+    en: That is the sense of "eventual".
+- texto:
+    es: Que se hará a partir de ahora
+    en: That it will be done from now on
+  porque:
+    es: No habla de empezar.
+    en: It is not about starting.
+pistas:
+- es: Un trabajo eventual, ¿es para siempre?
+  en: Is an "eventual" job a permanent one?
+explicacion:
+  es: 'Es un [[calcos|calco]] peligroso: la frase es correcta con los dos sentidos y cada lector entiende
+    uno.'
+  en: 'It is a dangerous [[calcos|calque]]: the sentence is well formed with both senses and each reader
+    understands one.'

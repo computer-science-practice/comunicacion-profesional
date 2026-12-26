@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extranjerismo
+enunciado:
+  es: ¿Cuál es el equivalente español de "link"?
+  en: What is the Spanish equivalent of "link"?
+opciones:
+- texto:
+    es: linque
+    en: linque
+  porque:
+    es: Nadie lo usa.
+    en: Nobody uses it.
+- texto:
+    es: unión web
+    en: unión web
+  porque:
+    es: No se dice así.
+    en: It is not said that way.
+- texto:
+    es: enlace
+    en: enlace
+  correcta: true
+  porque:
+    es: Es la palabra que se usa.
+    en: It is the word in use.
+- texto:
+    es: página
+    en: página
+  porque:
+    es: El enlace lleva a una página.
+    en: A link leads to a page.
+pistas:
+- es: Lo pulsas para ir a otra página.
+  en: You click it to go to another page.
+explicacion:
+  es: 'Si hay una palabra española que se usa, se prefiere: ver [[extranjerismo|extranjerismo]].'
+  en: 'If there is a Spanish word in use, it is preferred: see [[extranjerismo|foreign word]].'

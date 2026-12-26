@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- constancia-de-terminos
+enunciado:
+  es: ¿Verdadero o falso? En un manual conviene usar sinónimos para no repetir el mismo término.
+  en: True or false? In a manual, it is a good idea to use synonyms so as not to repeat the same term.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué pensará quien lea "clave" y después "contraseña"?
+  en: What will someone think who reads "clave" and then "contraseña"?
+explicacion:
+  es: '[[constancia-de-terminos|Una cosa, un nombre]]. Repetir el término es una virtud en un texto técnico.'
+  en: '[[constancia-de-terminos|One thing, one name]]. Repeating the term is a virtue in a technical text.'

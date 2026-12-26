@@ -1,0 +1,10 @@
+nombre: { es: "Palabras comodín", en: "All-purpose words" }
+tipo: definicion
+definicion:
+  es: "Las que valen para todo y dicen poco: cosa, tema, algo, hacer, tener, poner, haber."
+  en: "Those that work for everything and say little: cosa, tema, algo, hacer, tener, poner, haber."
+ejemplo:
+  es: "\"Hacer un informe\" → \"redactar un informe\"."
+  en: "\"Hacer un informe\" → \"redactar un informe\"."
+alias: { es: ["cosa", "tema", "hacer"], en: ["filler words"] }
+relacionados: [palabra-precisa, nominalizacion]

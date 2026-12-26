@@ -48,7 +48,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 8. [A formal, objective tone](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/)
 9. [Clear sentences](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/)
 10. [Connectors](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/)
-11. Precise words, terms and foreign words
+11. [Precise words, terms and foreign words](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/)
 
 ### Correcting it
 

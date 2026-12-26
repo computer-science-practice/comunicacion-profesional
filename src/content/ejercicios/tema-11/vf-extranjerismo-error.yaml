@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extranjerismo
+enunciado:
+  es: '¿Verdadero o falso? Usar un extranjerismo no es siempre un error: algunos no tienen un equivalente
+    que se use.'
+  en: 'True or false? Using a foreign word is not always a mistake: some have no equivalent in use.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Piensa en "software".
+  en: Think of "software".
+explicacion:
+  es: 'Se prefiere la palabra española cuando la hay y se usa: ver [[extranjerismo|extranjerismo]].'
+  en: 'The Spanish word is preferred when there is one in use: see [[extranjerismo|foreign word]].'

@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- siglas
+- termino-tecnico
+enunciado:
+  es: Escribe un párrafo de presentación para un folleto dirigido a usuarios nuevos. Tienen que aparecer
+    la Red de Bibliotecas Municipales (varias veces), el carné único de lectura (varias veces) y el préstamo
+    entre bibliotecas (una vez). Decide qué siglas usas.
+  en: Write an introductory paragraph for a leaflet for new users. It has to mention the Red de Bibliotecas
+    Municipales (several times), the carné único de lectura (several times) and the préstamo entre bibliotecas
+    (once). Decide which acronyms to use.
+extension:
+  min: 60
+  max: 110
+criterios:
+- es: Solo hay sigla para lo que se repite, o no hay ninguna.
+  en: There is an acronym only for what is repeated, or none at all.
+- es: Cada sigla se presenta con su nombre completo la primera vez.
+  en: Each acronym is introduced with its full name the first time.
+- es: Las siglas van sin puntos y con el artículo correcto.
+  en: Acronyms have no full stops and the right article.
+- es: Los términos nuevos se explican.
+  en: New terms are explained.
+- es: Se entiende sin conocer la red.
+  en: It can be understood without knowing the network.
+ejemplo: 'La Red de Bibliotecas Municipales (RBM) reúne las ocho bibliotecas de la ciudad. Para usarlas
+  basta un solo documento, el carné único, que se hace en cualquier mostrador y es gratis. Con él puede
+  reservar salas, llevarse libros y pedir los que estén en otro centro: es lo que llamamos préstamo entre
+  bibliotecas, y tarda dos días. El carné vale para toda la RBM y no caduca.'
+pistas:
+- es: ¿De verdad hace falta una sigla para el carné?
+  en: Is an acronym for the card really needed?
+explicacion:
+  es: Una sola sigla. Para el carné basta con acortar el nombre, "el carné", que cualquiera entiende.
+  en: A single acronym. For the card it is enough to shorten the name, "el carné", which anyone understands.

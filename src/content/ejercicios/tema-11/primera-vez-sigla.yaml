@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- siglas
+enunciado:
+  es: ¿Cómo se presenta una sigla que el lector no conoce?
+  en: How do you introduce an acronym the reader does not know?
+opciones:
+- texto:
+    es: La RBM, una sigla muy conocida, abre el lunes.
+    en: La RBM, una sigla muy conocida, abre el lunes.
+  porque:
+    es: No la explica.
+    en: It does not explain it.
+- texto:
+    es: La Red de Bibliotecas Municipales (RBM) abre el lunes.
+    en: La Red de Bibliotecas Municipales (RBM) abre el lunes.
+  correcta: true
+  porque:
+    es: Nombre completo y, entre paréntesis, la sigla.
+    en: Full name and, in brackets, the acronym.
+- texto:
+    es: La RBM abre el lunes.
+    en: La RBM abre el lunes.
+  porque:
+    es: No se sabe qué es.
+    en: It is not clear what it is.
+- texto:
+    es: La R.B.M. abre el lunes.
+    en: La R.B.M. abre el lunes.
+  porque:
+    es: No se sabe qué es, y lleva puntos.
+    en: It is not clear what it is, and it has full stops.
+pistas:
+- es: La primera vez, todo.
+  en: The first time, everything.
+explicacion:
+  es: Desde ahí basta con la [[siglas|sigla]].
+  en: From then on the [[siglas|acronym]] is enough.
