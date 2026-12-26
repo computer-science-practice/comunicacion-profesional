@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- definicion
+- cuando-definir
+enunciado:
+  es: ¿Verdadero o falso? Un ejemplo ayuda a entender una definición, pero no la sustituye.
+  en: True or false? An example helps to understand a definition, but does not replace it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: '"Un mamífero es, por ejemplo, un perro". ¿Sabrías si lo es un murciélago?'
+  en: '"Un mamífero es, por ejemplo, un perro". Would you know whether a bat is one?'
+explicacion:
+  es: El ejemplo enseña un caso; la [[definicion|definición]] permite decidir en todos.
+  en: The example shows one case; the [[definicion|definition]] lets you decide in all of them.

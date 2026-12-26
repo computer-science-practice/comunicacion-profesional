@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- introduccion-al-final
+enunciado:
+  es: ¿Por qué conviene revisar la introducción cuando el texto está acabado?
+  en: Why should you check the introduction when the text is finished?
+opciones:
+- texto:
+    es: Porque al principio no se puede escribir nada
+    en: Because at the beginning nothing can be written
+  porque:
+    es: Se puede, pero quizá haya que cambiarlo.
+    en: It can, but it may have to be changed.
+- texto:
+    es: Porque tiene que ser más larga que la conclusión
+    en: Because it has to be longer than the conclusion
+  porque:
+    es: No existe esa norma.
+    en: There is no such rule.
+- texto:
+    es: Porque el lector la lee en último lugar
+    en: Because the reader reads it last
+  porque:
+    es: La lee la primera.
+    en: They read it first.
+- texto:
+    es: Porque puede prometer algo que al final no está
+    en: Because it may promise something that in the end is not there
+  correcta: true
+  porque:
+    es: El texto cambia mientras se escribe.
+    en: The text changes as you write.
+pistas:
+- es: Compara lo que se quería decir con lo que se ha dicho.
+  en: Compare what you meant to say with what you have said.
+explicacion:
+  es: Solo al [[introduccion-al-final|final]] se sabe qué se ha contado de verdad.
+  en: Only at the [[introduccion-al-final|end]] do you know what you have really told.

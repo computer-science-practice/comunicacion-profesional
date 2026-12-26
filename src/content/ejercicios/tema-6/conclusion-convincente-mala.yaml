@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conclusiones-que-fallan
+enunciado:
+  es: Un informe comparó dos programas por su precio y su rapidez. Esta conclusión se lee bien, pero falla.
+    ¿Por qué?
+  en: A report compared two programs by price and speed. This conclusion reads well, but fails. Why?
+figura:
+  texto: Tras analizar los dos programas, recomendamos el segundo. Aunque es algo más caro y un poco más
+    lento, su diseño es más atractivo y transmite una imagen más moderna de la biblioteca.
+opciones:
+- texto:
+    es: Se apoya en un criterio que el informe no había estudiado
+    en: It relies on a criterion that the report had not studied
+  correcta: true
+  porque:
+    es: El diseño aparece por primera vez, y según lo estudiado gana el otro.
+    en: Design appears for the first time, and by what was studied the other one wins.
+- texto:
+    es: Reconoce las desventajas de lo que recomienda
+    en: It acknowledges the drawbacks of what it recommends
+  porque:
+    es: Reconocerlas es honesto.
+    en: Acknowledging them is honest.
+- texto:
+    es: No repite los precios de los dos programas
+    en: It does not repeat the prices of the two programs
+  porque:
+    es: No hace falta repetirlos.
+    en: There is no need to repeat them.
+- texto:
+    es: Recomienda en lugar de resumir la comparación
+    en: It recommends instead of summing up the comparison
+  porque:
+    es: Recomendar es lo que se espera.
+    en: Recommending is what is expected.
+pistas:
+- es: ¿Con qué criterios se había comparado?
+  en: Which criteria had been used to compare?
+explicacion:
+  es: Si el diseño decide, tenía que estar en la comparación. Así, el lector no puede comprobar la [[conclusion|conclusión]].
+  en: If design decides, it had to be in the comparison. As it is, the reader cannot check the [[conclusion|conclusion]].

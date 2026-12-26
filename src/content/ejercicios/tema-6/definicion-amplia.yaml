@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- definiciones-que-fallan
+enunciado:
+  es: '¿Qué falla en esta definición: "Un teclado es un aparato que se conecta al ordenador"?'
+  en: 'What is wrong with this definition: "Un teclado es un aparato que se conecta al ordenador"?'
+opciones:
+- texto:
+    es: 'Es circular: repite la palabra que define'
+    en: 'It is circular: it repeats the word it defines'
+  porque:
+    es: '"Teclado" no aparece en la explicación.'
+    en: '"Teclado" does not appear in the explanation.'
+- texto:
+    es: Es más difícil que la palabra definida
+    en: It is harder than the word defined
+  porque:
+    es: Se entiende muy bien.
+    en: It is easy to understand.
+- texto:
+    es: 'Es demasiado estrecha: deja fuera algunos teclados'
+    en: 'It is too narrow: it leaves out some keyboards'
+  porque:
+    es: El problema es lo que deja entrar.
+    en: The problem is what it lets in.
+- texto:
+    es: 'Es demasiado amplia: también vale para una impresora'
+    en: 'It is too broad: it would also do for a printer'
+  correcta: true
+  porque:
+    es: Falta decir que sirve para escribir.
+    en: It fails to say that it is for typing.
+pistas:
+- es: Busca algo que encaje y no sea un teclado.
+  en: Look for something that fits and is not a keyboard.
+explicacion:
+  es: 'Tiene la clase y le falta [[definicion|lo que la distingue]]: "con teclas para escribir".'
+  en: 'It has the class and lacks [[definicion|what sets it apart]]: "con teclas para escribir".'

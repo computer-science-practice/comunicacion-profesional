@@ -1,0 +1,10 @@
+nombre: { es: "Definición", en: "Definition" }
+tipo: definicion
+definicion:
+  es: "Dice qué significa una palabra en un texto: a qué clase pertenece y qué la distingue de las demás de su clase."
+  en: "It says what a word means in a text: which class it belongs to and what sets it apart from the others in its class."
+ejemplo:
+  es: "\"La lista de espera es una lista de personas que quieren una sala ocupada, en el orden en que se apuntaron\"."
+  en: "\"La lista de espera es una lista de personas que quieren una sala ocupada, en el orden en que se apuntaron\"."
+alias: { es: ["definir", "género y diferencia"], en: ["define", "genus and differentia"] }
+relacionados: [definiciones-que-fallan, cuando-definir]

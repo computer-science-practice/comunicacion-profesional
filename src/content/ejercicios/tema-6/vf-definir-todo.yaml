@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-definir
+enunciado:
+  es: ¿Verdadero o falso? En un buen informe se definen todas las palabras técnicas, aunque el lector
+    las use a diario.
+  en: True or false? In a good report all technical terms are defined, even if the reader uses them every
+    day.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Depende de quién lea.
+  en: It depends on who is reading.
+explicacion:
+  es: Se definen las que [[cuando-definir|el lector puede no conocer]] y las que tienen un sentido especial
+    en ese texto.
+  en: You define those [[cuando-definir|the reader may not know]] and those with a special sense in that
+    text.

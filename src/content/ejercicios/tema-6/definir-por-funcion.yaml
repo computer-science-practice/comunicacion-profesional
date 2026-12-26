@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- definicion
+enunciado:
+  es: 'Un manual dice: "El panel es la zona gris de la izquierda". En la versión siguiente el panel es
+    azul y está arriba. ¿Qué definición habría aguantado el cambio?'
+  en: 'A manual says: "El panel es la zona gris de la izquierda". In the next version the panel is blue
+    and at the top. Which definition would have survived the change?'
+opciones:
+- texto:
+    es: El panel es la zona de color de la pantalla principal.
+    en: El panel es la zona de color de la pantalla principal.
+  porque:
+    es: Depende del color, y puede haber más.
+    en: It depends on the colour, and there may be others.
+- texto:
+    es: El panel es la zona de la pantalla que está a la izquierda de la lista.
+    en: El panel es la zona de la pantalla que está a la izquierda de la lista.
+  porque:
+    es: Depende del sitio.
+    en: It depends on the place.
+- texto:
+    es: El panel es la parte más importante de la pantalla.
+    en: El panel es la parte más importante de la pantalla.
+  porque:
+    es: Es una opinión y no ayuda a encontrarlo.
+    en: It is an opinion and does not help to find it.
+- texto:
+    es: El panel es la zona de la pantalla con los botones para manejar las reservas.
+    en: El panel es la zona de la pantalla con los botones para manejar las reservas.
+  correcta: true
+  porque:
+    es: Lo distingue por su función, que no ha cambiado.
+    en: It sets it apart by its function, which has not changed.
+pistas:
+- es: ¿Qué es lo que no ha cambiado?
+  en: What has not changed?
+explicacion:
+  es: Lo que [[definicion|distingue]] una cosa puede ser su aspecto, su sitio o su función. La función
+    suele durar más.
+  en: What [[definicion|sets a thing apart]] can be its look, its place or its function. The function
+    usually lasts longer.

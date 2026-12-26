@@ -18,7 +18,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Escribirlo
 
 5. [El párrafo](tema-5/)
-6. Introducciones, conclusiones y definiciones
+6. [Introducciones, conclusiones y definiciones](tema-6/)
 7. Resumir
 8. Tono formal y objetivo
 9. Frases claras

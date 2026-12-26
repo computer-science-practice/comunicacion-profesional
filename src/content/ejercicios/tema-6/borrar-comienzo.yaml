@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comienzos-vacios
+- introduccion
+enunciado:
+  es: ¿En qué frase empieza de verdad este informe?
+  en: In which sentence does this report really start?
+figura:
+  texto: (1) Desde siempre, las personas han necesitado lugares tranquilos para estudiar. (2) Las bibliotecas
+    cumplen un papel esencial en nuestra sociedad. (3) En la del Puerto, 60 personas se quedaron sin sala
+    en marzo. (4) Este informe explica por qué y propone tres soluciones.
+opciones:
+- texto:
+    es: En la 3
+    en: In sentence 3
+  correcta: true
+  porque:
+    es: Es lo primero que solo puede decir este informe.
+    en: It is the first thing only this report can say.
+- texto:
+    es: En la 1
+    en: In sentence 1
+  porque:
+    es: Vale para cualquier trabajo sobre estudiar.
+    en: It would do for any essay on studying.
+- texto:
+    es: En la 4
+    en: In sentence 4
+  porque:
+    es: También podría ser, pero se perdería el problema, que la justifica.
+    en: It could be, but the problem that justifies it would be lost.
+- texto:
+    es: En la 2
+    en: In sentence 2
+  porque:
+    es: Es un tópico.
+    en: It is a cliché.
+pistas:
+- es: Ve borrando frases mientras no se pierda nada.
+  en: Keep deleting sentences as long as nothing is lost.
+explicacion:
+  es: 'Las dos primeras son un [[comienzos-vacios|comienzo vacío]]. La 3 y la 4 ya son una buena [[introduccion|introducción]]:
+    problema y objetivo.'
+  en: 'The first two are an [[comienzos-vacios|empty beginning]]. Sentences 3 and 4 are already a good
+    [[introduccion|introduction]]: problem and goal.'

@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- definicion
+enunciado:
+  es: 'Define estas tres palabras para alguien que nunca ha usado un ordenador: "archivo", "carpeta" y
+    "contraseña".'
+  en: 'Define these three words for someone who has never used a computer: "archivo", "carpeta" and "contraseña".'
+extension:
+  min: 35
+  max: 75
+criterios:
+- es: Cada definición dice la clase de cosa que es y qué la distingue.
+  en: Each definition gives the kind of thing it is and what sets it apart.
+- es: Ninguna usa la palabra que define ni empieza por "es cuando".
+  en: None uses the word it defines or starts with "es cuando".
+- es: No hay palabras más difíciles que las definidas.
+  en: There are no words harder than the ones defined.
+ejemplo: 'Un archivo es un documento guardado en el ordenador: una carta, una foto o una canción.
+
+
+  Una carpeta es un lugar del ordenador, con un nombre, donde se guardan juntos varios archivos.
+
+
+  Una contraseña es una palabra secreta que solo conoces tú y que demuestra que eres quien dices ser.'
+pistas:
+- es: '"Archivo" y "carpeta" existían antes que los ordenadores: aprovéchalo.'
+  en: '"Archivo" and "carpeta" existed before computers: use that.'
+explicacion:
+  es: Las clases son "documento", "lugar" y "palabra", que cualquiera conoce. En la primera, tres ejemplos
+    aclaran que un documento no es solo un texto.
+  en: The classes are "documento", "lugar" and "palabra", which anyone knows. In the first, three examples
+    make it clear that a document is not just a text.

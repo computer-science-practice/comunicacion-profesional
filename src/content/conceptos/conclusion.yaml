@@ -1,0 +1,10 @@
+nombre: { es: "Conclusión", en: "Conclusion" }
+tipo: definicion
+definicion:
+  es: "Contesta a la pregunta que abrió el texto: la respuesta, lo que significa y lo que queda por hacer."
+  en: "It answers the question that opened the text: the answer, what it means and what is left to do."
+alias: { es: ["cierre", "final de un texto"], en: ["closing", "ending"] }
+relacionados: [introduccion, conclusiones-que-fallan]
+errores:
+  - es: "Confundirla con un resumen de todo el texto."
+    en: "Confusing it with a summary of the whole text."

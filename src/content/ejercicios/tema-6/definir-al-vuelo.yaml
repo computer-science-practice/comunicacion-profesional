@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-definir
+- definicion
+enunciado:
+  es: ¿Qué frase define el término sin interrumpir la lectura?
+  en: Which sentence defines the term without interrupting the reading?
+opciones:
+- texto:
+    es: Los avisos rebotados, que como su nombre indica son avisos que han rebotado, fueron 38.
+    en: Los avisos rebotados, que como su nombre indica son avisos que han rebotado, fueron 38.
+  porque:
+    es: Es circular.
+    en: It is circular.
+- texto:
+    es: Los avisos rebotados, los que vuelven porque el correo ya no existe, fueron 38.
+    en: Los avisos rebotados, los que vuelven porque el correo ya no existe, fueron 38.
+  correcta: true
+  porque:
+    es: Una explicación corta entre comas.
+    en: A short explanation between commas.
+- texto:
+    es: Los avisos rebotados (véase el glosario del anexo 3, página 14) fueron 38.
+    en: Los avisos rebotados (véase el glosario del anexo 3, página 14) fueron 38.
+  porque:
+    es: Obliga a irse a otra página por una explicación de una línea.
+    en: It forces the reader to go to another page for a one-line explanation.
+- texto:
+    es: Los avisos rebotados fueron 38. Más adelante se explica qué es un aviso rebotado.
+    en: Los avisos rebotados fueron 38. Más adelante se explica qué es un aviso rebotado.
+  porque:
+    es: Deja al lector sin entender.
+    en: It leaves the reader without understanding.
+pistas:
+- es: Corta y en el momento.
+  en: Short and on the spot.
+explicacion:
+  es: Un glosario es útil si hay muchos términos; para uno solo, basta una aclaración entre comas.
+  en: A glossary is useful if there are many terms; for a single one, a clarification between commas is
+    enough.

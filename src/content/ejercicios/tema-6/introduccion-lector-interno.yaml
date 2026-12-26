@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- introduccion
+- lector
+enunciado:
+  es: Irene escribe al equipo técnico, que conoce el proyecto de sobra. ¿Qué comienzo conviene?
+  en: Irene is writing to the technical team, who know the project very well. Which beginning is best?
+opciones:
+- texto:
+    es: Como todos sabéis, llevamos meses trabajando en esta aplicación, que tanta ilusión nos hace.
+    en: Como todos sabéis, llevamos meses trabajando en esta aplicación, que tanta ilusión nos hace.
+  porque:
+    es: No dice nada nuevo.
+    en: It says nothing new.
+- texto:
+    es: La aplicación de reservas permite elegir sala desde el móvil o el ordenador. Tiene un código de
+      confirmación.
+    en: La aplicación de reservas permite elegir sala desde el móvil o el ordenador. Tiene un código de
+      confirmación.
+  porque:
+    es: Lo saben mejor que nadie.
+    en: They know it better than anyone.
+- texto:
+    es: Un código de confirmación es un número de seis cifras que demuestra quién ha reservado.
+    en: Un código de confirmación es un número de seis cifras que demuestra quién ha reservado.
+  porque:
+    es: Lo programaron.
+    en: They programmed it.
+- texto:
+    es: El código de confirmación caduca antes de llegar en el 12 % de las reservas. Propongo dos arreglos.
+    en: El código de confirmación caduca antes de llegar en el 12 % de las reservas. Propongo dos arreglos.
+  correcta: true
+  porque:
+    es: Problema y objetivo, sin contexto que ya tienen.
+    en: Problem and goal, without context they already have.
+pistas:
+- es: ¿Qué pieza de la introducción sobra con este lector?
+  en: Which piece of the introduction is unnecessary with this reader?
+explicacion:
+  es: 'Las piezas de la [[introduccion|introducción]] dependen del lector: aquí sobra el contexto.'
+  en: 'The pieces of the [[introduccion|introduction]] depend on the reader: here the context is unnecessary.'

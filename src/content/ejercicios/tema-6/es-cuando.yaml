@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- definiciones-que-fallan
+enunciado:
+  es: ¿Qué definición conviene cambiar en un informe?
+  en: Which definition should be changed in a report?
+opciones:
+- texto:
+    es: Una cancelación es el aviso de que no se va a usar la sala reservada.
+    en: Una cancelación es el aviso de que no se va a usar la sala reservada.
+  porque:
+    es: Tiene clase y diferencia.
+    en: It has class and difference.
+- texto:
+    es: Una falta es una reserva que no se usa ni se cancela.
+    en: Una falta es una reserva que no se usa ni se cancela.
+  porque:
+    es: Tiene clase y diferencia.
+    en: It has class and difference.
+- texto:
+    es: Una reserva es el derecho a usar una sala durante un tiempo fijado.
+    en: Una reserva es el derecho a usar una sala durante un tiempo fijado.
+  porque:
+    es: Tiene clase y diferencia.
+    en: It has class and difference.
+- texto:
+    es: Una cancelación es cuando alguien no va a usar la sala.
+    en: Una cancelación es cuando alguien no va a usar la sala.
+  correcta: true
+  porque:
+    es: '"Es cuando" no dice qué clase de cosa es.'
+    en: '"Es cuando" does not say what kind of thing it is.'
+pistas:
+- es: Mira lo que va detrás de "es".
+  en: Look at what comes after "es".
+explicacion:
+  es: '"Es cuando" se oye al hablar; por escrito se busca la clase: "es el aviso", "es el derecho".'
+  en: '"Es cuando" is heard in speech; in writing you look for the class: "es el aviso", "es el derecho".'

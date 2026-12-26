@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- conclusiones-que-fallan
+enunciado:
+  es: ¿Qué falla en esta conclusión de un informe sobre los avisos por correo?
+  en: What is wrong with this conclusion to a report on email notices?
+figura:
+  texto: En resumen, los avisos por correo llegan tarde y conviene enviarlos por la mañana. Además, los
+    ordenadores de la biblioteca de Montes son muy antiguos y habría que cambiarlos.
+opciones:
+- texto:
+    es: Da una recomendación, y eso no le corresponde
+    en: It gives a recommendation, and that is not its job
+  porque:
+    es: Recomendar es muy propio de una conclusión.
+    en: Recommending is very typical of a conclusion.
+- texto:
+    es: Es demasiado breve para cerrar un informe
+    en: It is too short to close a report
+  porque:
+    es: La brevedad no es un defecto.
+    en: Being brief is not a fault.
+- texto:
+    es: Añade un asunto que no se había tratado
+    en: It adds a matter that had not been dealt with
+  correcta: true
+  porque:
+    es: Los ordenadores aparecen por primera vez.
+    en: The computers appear for the first time.
+- texto:
+    es: Contesta a la pregunta del informe demasiado pronto
+    en: It answers the report's question too soon
+  porque:
+    es: En la conclusión es donde toca.
+    en: The conclusion is where it belongs.
+pistas:
+- es: ¿De qué trataba el informe?
+  en: What was the report about?
+explicacion:
+  es: 'Lo nuevo no cabe en el [[conclusiones-que-fallan|cierre]]: si importa, va en su apartado o en otro
+    informe.'
+  en: 'Nothing new fits in the [[conclusiones-que-fallan|closing]]: if it matters, it goes in its own
+    section or in another report.'

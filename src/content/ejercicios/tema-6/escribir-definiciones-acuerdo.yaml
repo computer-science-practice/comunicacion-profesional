@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- definicion
+- cuando-definir
+enunciado:
+  es: 'Dos bibliotecas cuentan de manera distinta las "salas ocupadas": una cuenta las reservadas y otra,
+    aquellas en las que hay alguien. Escribe un párrafo para las dos que defina el término, diga cómo
+    se cuenta y ponga un caso dudoso resuelto.'
+  en: 'Two libraries count "salas ocupadas" differently: one counts those booked and the other those with
+    someone in them. Write a paragraph for both that defines the term, says how it is counted and gives
+    a doubtful case with its answer.'
+extension:
+  min: 60
+  max: 110
+criterios:
+- es: La definición tiene clase y diferencia, y permite decidir sin dudas.
+  en: The definition has class and difference, and allows deciding without doubt.
+- es: Se explica por qué hacía falta ponerse de acuerdo.
+  en: It explains why an agreement was needed.
+- es: El caso dudoso se resuelve aplicando la definición.
+  en: The doubtful case is solved by applying the definition.
+- es: La palabra se usa después siempre con ese sentido.
+  en: The word is then always used in that sense.
+ejemplo: Hasta ahora, cada biblioteca contaba las salas ocupadas a su manera, y las cifras no se podían
+  comparar. Desde el lunes, una sala ocupada es la que tiene al menos una persona dentro en el momento
+  de contar, la haya reservado o no. Se cuenta a las 11.00 y a las 18.00. Por ejemplo, una sala reservada
+  de 10.30 a 12.00 a la que a las 11.00 no ha llegado nadie no se cuenta como ocupada.
+pistas:
+- es: El mejor caso dudoso es justo aquel en el que las dos bibliotecas no coincidían.
+  en: The best doubtful case is precisely the one on which the two libraries disagreed.
+explicacion:
+  es: '"La haya reservado o no" cierra la duda en la propia [[definicion|definición]], y el ejemplo la
+    prueba con el caso que las enfrentaba.'
+  en: '"La haya reservado o no" settles the doubt within the [[definicion|definition]] itself, and the
+    example tests it with the case that divided them.'

@@ -1,0 +1,10 @@
+nombre: { es: "Definiciones que fallan", en: "Definitions that fail" }
+tipo: definicion
+definicion:
+  es: "Las circulares, las que empiezan por \"es cuando\", las que solo dicen lo que no es, las más difíciles que la palabra y las demasiado amplias o estrechas."
+  en: "Circular ones, those starting with \"es cuando\", those that only say what the thing is not, those harder than the word and those that are too broad or too narrow."
+ejemplo:
+  es: "\"Una reserva es la acción de reservar\" (circular)."
+  en: "\"Una reserva es la acción de reservar\" (circular)."
+alias: { es: ["definición circular", "es cuando"], en: ["circular definition"] }
+relacionados: [definicion]

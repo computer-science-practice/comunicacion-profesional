@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-definir
+enunciado:
+  es: ¿Dónde se explica una palabra que el lector puede no conocer?
+  en: Where do you explain a word the reader may not know?
+opciones:
+- texto:
+    es: Cada vez que se usa
+    en: Every time it is used
+  porque:
+    es: Con una basta.
+    en: Once is enough.
+- texto:
+    es: La primera vez que aparece
+    en: The first time it appears
+  correcta: true
+  porque:
+    es: Desde ahí ya se entiende.
+    en: From then on it is understood.
+- texto:
+    es: En la conclusión
+    en: In the conclusion
+  porque:
+    es: El lector ya se habría perdido.
+    en: The reader would already be lost.
+- texto:
+    es: Solo si alguien pregunta
+    en: Only if somebody asks
+  porque:
+    es: En un texto no se puede preguntar.
+    en: In a text you cannot ask.
+pistas:
+- es: ¿Cuándo la necesita el lector?
+  en: When does the reader need it?
+explicacion:
+  es: 'Se define la primera vez y después se usa siempre igual: ver [[cuando-definir|cuándo definir]].'
+  en: 'You define it the first time and then always use it in the same way: see [[cuando-definir|when
+    to define]].'

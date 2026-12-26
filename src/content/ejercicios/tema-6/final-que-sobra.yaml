@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conclusiones-que-fallan
+enunciado:
+  es: ¿Qué frase de esta conclusión se puede quitar sin perder nada?
+  en: Which sentence of this conclusion can be removed without losing anything?
+figura:
+  texto: (1) La lista de espera evitó 62 salas vacías en abril. (2) Recomendamos activarla en las ocho
+    bibliotecas. (3) Antes hay que cambiar el texto del aviso, que se entiende mal. (4) Sin duda, las
+    nuevas tecnologías seguirán transformando nuestras vidas en el futuro.
+opciones:
+- texto:
+    es: La 2
+    en: Sentence 2
+  porque:
+    es: Es la recomendación.
+    en: It is the recommendation.
+- texto:
+    es: La 3
+    en: Sentence 3
+  porque:
+    es: Es lo que queda por hacer.
+    en: It is what is left to do.
+- texto:
+    es: La 1
+    en: Sentence 1
+  porque:
+    es: Es la respuesta.
+    en: It is the answer.
+- texto:
+    es: La 4
+    en: Sentence 4
+  correcta: true
+  porque:
+    es: No dice nada del informe.
+    en: It says nothing about the report.
+pistas:
+- es: Aplica la prueba del comienzo vacío al final.
+  en: Apply the empty-beginning test to the ending.
+explicacion:
+  es: Un texto puede acabar en lo último útil. Las tres primeras frases son ya una [[conclusion|conclusión]]
+    completa.
+  en: A text can end with the last useful thing. The first three sentences are already a complete [[conclusion|conclusion]].

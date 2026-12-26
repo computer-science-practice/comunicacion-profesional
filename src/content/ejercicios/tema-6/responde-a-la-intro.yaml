@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- conclusion
+- introduccion
+enunciado:
+  es: 'La introducción dice: "Este informe estudia si conviene reservar las salas por horas o por medias
+    horas". ¿Qué conclusión le corresponde?'
+  en: 'The introduction says: "Este informe estudia si conviene reservar las salas por horas o por medias
+    horas". Which conclusion matches it?'
+opciones:
+- texto:
+    es: 'Recomendamos las medias horas: la mitad de las reservas dura menos de cuarenta minutos.'
+    en: 'Recomendamos las medias horas: la mitad de las reservas dura menos de cuarenta minutos.'
+  correcta: true
+  porque:
+    es: Contesta a la pregunta y da la razón.
+    en: It answers the question and gives the reason.
+- texto:
+    es: Las salas de estudio son un servicio cada vez más valorado por los usuarios.
+    en: Las salas de estudio son un servicio cada vez más valorado por los usuarios.
+  porque:
+    es: No elige entre las dos opciones.
+    en: It does not choose between the two options.
+- texto:
+    es: En este informe hemos estudiado las reservas por horas y por medias horas.
+    en: En este informe hemos estudiado las reservas por horas y por medias horas.
+  porque:
+    es: Repite lo que se iba a hacer.
+    en: It repeats what was going to be done.
+- texto:
+    es: Recomendamos comprar una pantalla para la sala 4, que es la más grande.
+    en: Recomendamos comprar una pantalla para la sala 4, que es la más grande.
+  porque:
+    es: Contesta a otra pregunta.
+    en: It answers another question.
+pistas:
+- es: Lee la introducción como una pregunta.
+  en: Read the introduction as a question.
+explicacion:
+  es: Es la prueba de leer seguidas la [[introduccion|introducción]] y la [[conclusion|conclusión]].
+  en: It is the test of reading the [[introduccion|introduction]] and the [[conclusion|conclusion]] one
+    after the other.

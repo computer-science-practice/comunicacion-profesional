@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conclusion
+enunciado:
+  es: ¿Qué debe contener una conclusión?
+  en: What should a conclusion contain?
+opciones:
+- texto:
+    es: La respuesta a lo que planteaba la introducción
+    en: The answer to what the introduction raised
+  correcta: true
+  porque:
+    es: Es su función principal.
+    en: That is its main job.
+- texto:
+    es: Una frase bonita sobre el futuro de la tecnología
+    en: A nice sentence about the future of technology
+  porque:
+    es: No dice nada del trabajo.
+    en: It says nothing about the work.
+- texto:
+    es: Un argumento nuevo que deje buen sabor de boca
+    en: A new argument that leaves a good impression
+  porque:
+    es: Lo nuevo va en el texto, no en el cierre.
+    en: New things go in the text, not in the closing.
+- texto:
+    es: La introducción repetida con otras palabras
+    en: The introduction repeated in other words
+  porque:
+    es: El lector ya la ha leído.
+    en: The reader has already read it.
+pistas:
+- es: ¿Qué espera saber quien llega al final?
+  en: What does whoever reaches the end expect to know?
+explicacion:
+  es: Una [[conclusion|conclusión]] contesta, dice qué significa y qué queda por hacer.
+  en: A [[conclusion|conclusion]] answers, says what it means and what is left to do.

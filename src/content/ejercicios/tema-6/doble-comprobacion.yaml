@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- definiciones-que-fallan
+enunciado:
+  es: Se define "reserva vacía" como "reserva de una sala a la que no fue nadie". Después, el informe
+    cuenta como vacías las que se cancelaron a tiempo. ¿Qué ocurre?
+  en: '"Reserva vacía" is defined as "reserva de una sala a la que no fue nadie". Later the report counts
+    as empty those that were cancelled in time. What is happening?'
+opciones:
+- texto:
+    es: No pasa nada, porque el lector se da cuenta
+    en: Nothing, because the reader notices
+  porque:
+    es: No se dará cuenta, y creerá un número equivocado.
+    en: They will not notice, and will believe a wrong number.
+- texto:
+    es: La definición es circular y no se puede aplicar
+    en: The definition is circular and cannot be applied
+  porque:
+    es: Se puede aplicar sin problema.
+    en: It can be applied without trouble.
+- texto:
+    es: La definición tendría que ir en la conclusión
+    en: The definition should go in the conclusion
+  porque:
+    es: El sitio era correcto.
+    en: Its place was right.
+- texto:
+    es: La palabra se usa con otro sentido del que se había definido
+    en: The word is used in a different sense from the one defined
+  correcta: true
+  porque:
+    es: O cambia la definición o cambia la cuenta.
+    en: Either the definition changes or the count does.
+pistas:
+- es: Una reserva cancelada a tiempo, ¿es una sala a la que "no fue nadie"?
+  en: Is a booking cancelled in time a room to which "no fue nadie"?
+explicacion:
+  es: Quien cancela a tiempo deja la sala libre para otros. Una vez [[cuando-definir|definida]], la palabra
+    tiene que significar siempre lo mismo.
+  en: Whoever cancels in time leaves the room free for others. Once [[cuando-definir|defined]], the word
+    has to mean always the same.

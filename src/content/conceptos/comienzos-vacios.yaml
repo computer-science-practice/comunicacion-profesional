@@ -1,0 +1,10 @@
+nombre: { es: "Comienzos vacíos", en: "Empty beginnings" }
+tipo: definicion
+definicion:
+  es: "Primeras frases que valdrían para cualquier texto: historia universal, tópicos, anuncios y disculpas."
+  en: "First sentences that would do for any text: history of the world, clichés, announcements and apologies."
+ejemplo:
+  es: "\"Hoy en día, vivimos en una sociedad cada vez más digital\"."
+  en: "\"Hoy en día, vivimos en una sociedad cada vez más digital\"."
+alias: { es: ["tópicos", "frases hechas", "relleno"], en: ["clichés", "filler"] }
+relacionados: [introduccion, lo-principal-primero]

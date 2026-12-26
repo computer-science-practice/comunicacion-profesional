@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- introduccion
+- conclusion
+enunciado:
+  es: Elige un problema pequeño que conozcas (de tu casa, tu clase o tu trabajo) y escribe la introducción
+    y la conclusión de un informe sobre él, sin el centro.
+  en: Choose a small problem you know (at home, in class or at work) and write the introduction and the
+    conclusion of a report on it, without the middle.
+extension:
+  min: 90
+  max: 160
+criterios:
+- es: La introducción dice el contexto, el problema y el objetivo.
+  en: The introduction gives the context, the problem and the goal.
+- es: La conclusión contesta exactamente a ese objetivo.
+  en: The conclusion answers exactly that goal.
+- es: La conclusión no repite las frases de la introducción.
+  en: The conclusion does not repeat the sentences of the introduction.
+- es: Leídas seguidas, se entienden y encajan.
+  en: Read one after the other, they make sense and fit.
+- es: No hay frases que valdrían para cualquier texto.
+  en: There are no sentences that would do for any text.
+ejemplo: 'INTRODUCCIÓN
+
+
+  En nuestro piso vivimos cuatro personas y compartimos la compra. Cada una paga lo que compra y apunta
+  el gasto en una libreta, pero a final de mes las cuentas no cuadran: en enero faltaron 38 euros. Este
+  informe estudia si es mejor tener un fondo común. Describe cómo se apunta ahora, compara las dos maneras
+  y propone una.
+
+
+  CONCLUSIÓN
+
+
+  El fondo común resuelve el problema, porque ya no hay que apuntar quién paga cada cosa: con 120 euros
+  al mes por persona se cubre la compra habitual. Proponemos probarlo en marzo y en abril y guardar todos
+  los recibos en una caja. Queda por decidir qué se hace cuando alguien pasa fuera más de una semana.'
+pistas:
+- es: Escribe primero la pregunta del informe en una línea. Las dos partes giran a su alrededor.
+  en: First write the report's question in one line. Both parts revolve around it.
+explicacion:
+  es: La introducción pregunta "si es mejor tener un fondo común" y la conclusión empieza contestando.
+    El límite, qué pasa cuando alguien está fuera, se reconoce en vez de esconderse.
+  en: The introduction asks "si es mejor tener un fondo común" and the conclusion starts by answering.
+    The limit, what happens when someone is away, is acknowledged instead of hidden.

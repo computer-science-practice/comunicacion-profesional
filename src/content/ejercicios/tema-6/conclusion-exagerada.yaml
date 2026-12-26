@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- conclusiones-que-fallan
+enunciado:
+  es: Una prueba con tres personas salió bien. ¿Qué conclusión es la más ajustada?
+  en: A trial with three people went well. Which conclusion is most accurate?
+opciones:
+- texto:
+    es: No se puede decir nada, porque tres personas son muy pocas para sacar una conclusión.
+    en: No se puede decir nada, porque tres personas son muy pocas para sacar una conclusión.
+  porque:
+    es: Algo se ha visto, y se puede contar.
+    en: Something was seen, and it can be told.
+- texto:
+    es: La aplicación es fácil para todo el mundo y se puede abrir ya en las ocho bibliotecas.
+    en: La aplicación es fácil para todo el mundo y se puede abrir ya en las ocho bibliotecas.
+  porque:
+    es: Va mucho más allá de tres personas.
+    en: It goes far beyond three people.
+- texto:
+    es: Las tres personas reservaron sin ayuda; convendría repetir la prueba con un grupo mayor.
+    en: Las tres personas reservaron sin ayuda; convendría repetir la prueba con un grupo mayor.
+  correcta: true
+  porque:
+    es: Dice lo que se vio y su límite.
+    en: It says what was seen and its limit.
+- texto:
+    es: Ha sido una prueba muy interesante en la que hemos aprendido muchas cosas nuevas.
+    en: Ha sido una prueba muy interesante en la que hemos aprendido muchas cosas nuevas.
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+pistas:
+- es: Ni más ni menos de lo que se ha comprobado.
+  en: No more and no less than what was checked.
+explicacion:
+  es: 'Reconocer el límite no quita valor: evita [[conclusiones-que-fallan|decir más de lo demostrado]].'
+  en: 'Acknowledging the limit does not take away value: it avoids [[conclusiones-que-fallan|saying more
+    than has been shown]].'

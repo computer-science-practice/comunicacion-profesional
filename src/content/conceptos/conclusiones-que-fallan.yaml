@@ -1,0 +1,6 @@
+nombre: { es: "Conclusiones que fallan", en: "Conclusions that fail" }
+tipo: definicion
+definicion:
+  es: "Las que repiten la introducción, añaden algo que no estaba en el texto o dicen más de lo que se ha demostrado."
+  en: "Those that repeat the introduction, add something that was not in the text or say more than has been shown."
+relacionados: [conclusion, argumentos-que-fallan]

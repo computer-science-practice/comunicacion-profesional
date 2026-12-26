@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conclusion
+- conclusiones-que-fallan
+enunciado:
+  es: ¿Qué final es una conclusión y no un resumen?
+  en: Which ending is a conclusion and not a summary?
+opciones:
+- texto:
+    es: Se han probado dos avisos, uno por correo y otro por mensaje, durante cuatro semanas.
+    en: Se han probado dos avisos, uno por correo y otro por mensaje, durante cuatro semanas.
+  porque:
+    es: Cuenta lo que se hizo.
+    en: It tells what was done.
+- texto:
+    es: Con el correo quedaron 40 salas vacías; con el mensaje, 20. El mensaje cuesta 40 euros al mes.
+    en: Con el correo quedaron 40 salas vacías; con el mensaje, 20. El mensaje cuesta 40 euros al mes.
+  porque:
+    es: Da los datos, y deja la cuenta al lector.
+    en: It gives the facts and leaves the reader to work it out.
+- texto:
+    es: El aviso por mensaje reduce a la mitad las salas vacías, así que compensa los 40 euros al mes
+      que cuesta.
+    en: El aviso por mensaje reduce a la mitad las salas vacías, así que compensa los 40 euros al mes
+      que cuesta.
+  correcta: true
+  porque:
+    es: Saca algo en claro de lo estudiado.
+    en: It draws something from what was studied.
+- texto:
+    es: En el apartado 1 se han visto los avisos y en el 2, los resultados de cada uno.
+    en: En el apartado 1 se han visto los avisos y en el 2, los resultados de cada uno.
+  porque:
+    es: Repasa las partes.
+    en: It goes over the parts.
+pistas:
+- es: ¿Cuál contesta a "¿y entonces, qué hacemos?"?
+  en: Which one answers "so what do we do?"
+explicacion:
+  es: 'El último resumen tiene todos los datos, pero le falta el paso: "así que compensa".'
+  en: 'The last summary has all the facts, but lacks the step: "así que compensa".'

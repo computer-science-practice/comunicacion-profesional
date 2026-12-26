@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- introduccion-al-final
+- conclusion
+enunciado:
+  es: 'Una introducción termina así: "Primero se describen los fallos; después, sus causas, y por último,
+    lo que costaría arreglarlos". El texto acaba en las causas. ¿Qué dos arreglos son posibles?'
+  en: 'An introduction ends like this: "Primero se describen los fallos; después, sus causas, y por último,
+    lo que costaría arreglarlos". The text ends with the causes. Which two fixes are possible?'
+opciones:
+- texto:
+    es: Escribir la parte del coste o no anunciarla
+    en: Write the part on cost or not announce it
+  correcta: true
+  porque:
+    es: Lo prometido y lo dado tienen que coincidir.
+    en: What is promised and what is given have to match.
+- texto:
+    es: Quitar la introducción o quitar las causas
+    en: Remove the introduction or remove the causes
+  porque:
+    es: Ninguna de las dos resuelve la promesa.
+    en: Neither solves the promise.
+- texto:
+    es: Añadir una conclusión o añadir un título
+    en: Add a conclusion or add a heading
+  porque:
+    es: El coste seguiría sin aparecer.
+    en: The cost would still not appear.
+- texto:
+    es: Pedir perdón en la conclusión o en un anexo
+    en: Apologise in the conclusion or in an appendix
+  porque:
+    es: Se arregla, no se disculpa.
+    en: You fix it, you do not apologise for it.
+pistas:
+- es: O se cumple o no se promete.
+  en: Either you keep the promise or you do not make it.
+explicacion:
+  es: 'Por eso se [[introduccion-al-final|revisa al final]]: el recorrido tiene que ser el del texto que
+    se entrega.'
+  en: 'That is why it is [[introduccion-al-final|checked at the end]]: the route has to be that of the
+    text you hand in.'

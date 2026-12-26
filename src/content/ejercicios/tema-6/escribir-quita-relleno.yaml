@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- comienzos-vacios
+enunciado:
+  es: Reescribe este comienzo para que diga desde la primera frase algo que solo valga para este informe.
+  en: Rewrite this beginning so that from the first sentence it says something only this report could
+    say.
+partida: Hoy en día, el tiempo es un bien muy preciado en nuestra sociedad. Todos sabemos lo importante
+  que es no perderlo. En este sentido, en el presente informe se va a proceder a analizar la cuestión
+  de las colas en la biblioteca del Puerto, que en marzo fueron de unos doce minutos de media, con el
+  fin de proponer una serie de mejoras.
+extension:
+  min: 15
+  max: 40
+criterios:
+- es: La primera frase habla ya de la biblioteca del Puerto.
+  en: The first sentence already talks about the Puerto library.
+- es: Se dice el problema y el objetivo.
+  en: The problem and the goal are stated.
+- es: No quedan frases que valdrían para otro texto.
+  en: No sentences are left that would do for another text.
+ejemplo: En marzo, quienes fueron a la biblioteca del Puerto esperaron unos doce minutos de media en la
+  cola. Este informe explica las causas y propone tres mejoras.
+pistas:
+- es: ¿Cuál es el primer dato concreto? Empieza por él.
+  en: What is the first specific fact? Start with it.
+explicacion:
+  es: De sesenta palabras a menos de treinta. "Se va a proceder a analizar" se ha quedado en "explica".
+    Si no se sabe cuántas mejoras hay, vale "varias mejoras".
+  en: From sixty words to under thirty. "Se va a proceder a analizar" has become "explica". If you do
+    not know how many improvements there are, "varias mejoras" will do.

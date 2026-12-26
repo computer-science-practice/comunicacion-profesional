@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- definicion
+enunciado:
+  es: '"Un glosario es una lista de palabras con su explicación". ¿Cuál es la clase?'
+  en: '"Un glosario es una lista de palabras con su explicación". Which is the class?'
+opciones:
+- texto:
+    es: de palabras con su explicación
+    en: de palabras con su explicación
+  porque:
+    es: Es lo que lo distingue de otras listas.
+    en: It is what sets it apart from other lists.
+- texto:
+    es: una lista
+    en: una lista
+  correcta: true
+  porque:
+    es: Es el tipo de cosa que es.
+    en: It is the kind of thing it is.
+- texto:
+    es: con su explicación
+    en: con su explicación
+  porque:
+    es: Es parte de lo que lo distingue.
+    en: It is part of what sets it apart.
+- texto:
+    es: un glosario
+    en: un glosario
+  porque:
+    es: Es la palabra que se define.
+    en: It is the word being defined.
+pistas:
+- es: ¿Qué clase de cosa es un glosario?
+  en: What kind of thing is a glossary?
+explicacion:
+  es: Una [[definicion|definición]] une la clase ("lista") y lo que la distingue ("de palabras con su
+    explicación").
+  en: A [[definicion|definition]] joins the class ("lista") and what sets it apart ("de palabras con su
+    explicación").

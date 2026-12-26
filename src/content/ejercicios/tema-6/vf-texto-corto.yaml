@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- introduccion
+enunciado:
+  es: ¿Verdadero o falso? Un informe de una página puede empezar directamente por el objetivo.
+  en: True or false? A one-page report can start straight with the goal.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: No siempre hacen falta las cuatro piezas.
+  en: The four pieces are not always needed.
+explicacion:
+  es: Las piezas de la [[introduccion|introducción]] se eligen según la extensión y lo que el lector ya
+    sabe.
+  en: The pieces of the [[introduccion|introduction]] are chosen according to the length and what the
+    reader already knows.

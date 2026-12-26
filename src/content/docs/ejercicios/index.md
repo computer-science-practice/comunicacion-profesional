@@ -24,3 +24,4 @@ IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarl
 ## Escribirlo
 
 5. [El párrafo](tema-5/)
+6. [Introducciones, conclusiones y definiciones](tema-6/)

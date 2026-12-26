@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- introduccion
+enunciado:
+  es: Escribe la introducción de un informe sobre estos datos, con contexto, problema, objetivo y recorrido.
+  en: Write the introduction to a report on these facts, with context, problem, goal and route.
+partida: 'red de ocho bibliotecas · formación del personal: siempre presencial, una mañana al año · el
+  año pasado faltaron 19 de 54 personas · se propone un curso por internet · el informe explica cómo sería,
+  cuánto costaría y cómo se comprobaría que funciona'
+extension:
+  min: 50
+  max: 95
+criterios:
+- es: Se distinguen las cuatro piezas, en un orden que se sigue bien.
+  en: The four pieces can be told apart, in an order that is easy to follow.
+- es: La primera frase es concreta.
+  en: The first sentence is specific.
+- es: El objetivo se dice con claridad.
+  en: The goal is clearly stated.
+- es: El recorrido anuncia las partes en el orden en que van a aparecer.
+  en: The route announces the parts in the order they will appear.
+ejemplo: El personal de las ocho bibliotecas de la red recibe cada año una mañana de formación presencial.
+  El año pasado faltaron 19 de las 54 personas, y no hubo otra fecha para ellas. Este informe propone
+  sustituir esa mañana por un curso por internet. Primero explica cómo sería; después, cuánto costaría,
+  y por último, cómo se comprobaría que funciona.
+pistas:
+- es: Una frase por pieza es una buena medida.
+  en: One sentence per piece is a good measure.
+explicacion:
+  es: Cuatro frases, cuatro piezas. "No hubo otra fecha para ellas" es un detalle añadido; si no se sabe,
+    no se pone.
+  en: Four sentences, four pieces. "No hubo otra fecha para ellas" is an added detail; if you do not know
+    it, leave it out.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- definicion
+- definiciones-que-fallan
+enunciado:
+  es: ¿Qué definición de "usuario activo" es la más útil para contar cuántos hay?
+  en: Which definition of "usuario activo" is most useful for counting how many there are?
+opciones:
+- texto:
+    es: Persona que muestra actividad como usuario.
+    en: Persona que muestra actividad como usuario.
+  porque:
+    es: 'Es casi circular: "activo", "actividad".'
+    en: 'It is almost circular: "activo", "actividad".'
+- texto:
+    es: Persona que no ha dejado de usar la aplicación.
+    en: Persona que no ha dejado de usar la aplicación.
+  porque:
+    es: No dice cuándo se considera que la ha dejado.
+    en: It does not say when they are considered to have stopped.
+- texto:
+    es: Persona que usa la aplicación con bastante frecuencia.
+    en: Persona que usa la aplicación con bastante frecuencia.
+  porque:
+    es: '"Bastante" es distinto para cada uno.'
+    en: '"Bastante" is different for each person.'
+- texto:
+    es: Persona que ha hecho al menos una reserva en los últimos treinta días.
+    en: Persona que ha hecho al menos una reserva en los últimos treinta días.
+  correcta: true
+  porque:
+    es: Dos personas que cuenten obtendrán el mismo número.
+    en: Two people counting will get the same number.
+pistas:
+- es: Imagina que tienes que decidir caso por caso.
+  en: Imagine you have to decide case by case.
+explicacion:
+  es: Cuando una [[definicion|definición]] va a servir para medir, tiene que permitir decidir sin dudas.
+  en: When a [[definicion|definition]] is going to be used to measure, it has to allow deciding without
+    doubt.

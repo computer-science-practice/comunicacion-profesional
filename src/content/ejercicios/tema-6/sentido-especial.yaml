@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-definir
+enunciado:
+  es: En un informe, ¿cuál de estas expresiones hay que definir aunque todos conozcan sus palabras?
+  en: In a report, which of these expressions has to be defined even though everyone knows its words?
+opciones:
+- texto:
+    es: número de teléfono
+    en: número de teléfono
+  porque:
+    es: Se entiende sin más.
+    en: It is understood as it is.
+- texto:
+    es: sala de estudio
+    en: sala de estudio
+  porque:
+    es: Se entiende sin más.
+    en: It is understood as it is.
+- texto:
+    es: reserva perdida
+    en: reserva perdida
+  correcta: true
+  porque:
+    es: No se sabe si es la que se borró, la que no se usó o la que se olvidó.
+    en: It is not clear whether it is the one deleted, not used or forgotten.
+- texto:
+    es: horario de apertura
+    en: horario de apertura
+  porque:
+    es: Se entiende sin más.
+    en: It is understood as it is.
+pistas:
+- es: ¿Cuál podrían entender dos personas de dos maneras?
+  en: Which one could two people understand in two ways?
+explicacion:
+  es: 'Las palabras corrientes con un sentido especial son las más peligrosas: nadie pregunta, porque
+    cree haberlo entendido.'
+  en: 'Ordinary words with a special sense are the most dangerous: nobody asks, because they think they
+    have understood.'

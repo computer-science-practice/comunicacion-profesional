@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- conclusion
+enunciado:
+  es: 'Escribe la conclusión de un informe que empezaba así: "Este informe estudia si conviene poner un
+    ordenador en la entrada para reservar sala sin pasar por recepción". Usa los datos.'
+  en: 'Write the conclusion to a report that started like this: "Este informe estudia si conviene poner
+    un ordenador en la entrada para reservar sala sin pasar por recepción". Use the facts.'
+partida: prueba de dos semanas · 180 reservas en el ordenador de la entrada · la cola bajó de 12 a 5 minutos
+  · 14 personas pidieron ayuda, casi todas por el tamaño de la letra · cuesta 600 euros · solo se probó
+  en la del Puerto
+extension:
+  min: 45
+  max: 90
+criterios:
+- es: La primera frase contesta a la pregunta del informe.
+  en: The first sentence answers the report's question.
+- es: Se apoya en uno o dos datos, no en todos.
+  en: It relies on one or two facts, not on all of them.
+- es: Dice qué se recomienda o qué falta por saber.
+  en: It says what is recommended or what is still unknown.
+- es: No va más allá de lo que se ha probado.
+  en: It does not go beyond what has been tried.
+ejemplo: Conviene poner el ordenador en la entrada de la biblioteca del Puerto. En dos semanas de prueba
+  se hicieron 180 reservas en él y la cola bajó de 12 a 5 minutos, a cambio de 600 euros. Antes de dejarlo
+  fijo hay que aumentar el tamaño de la letra, que fue la causa de casi todas las peticiones de ayuda.
+  En las demás bibliotecas habría que hacer una prueba propia.
+pistas:
+- es: La pregunta era "si conviene". Empieza por ahí.
+  en: The question was "whether it is a good idea". Start there.
+explicacion:
+  es: 'Contesta, da la razón, dice qué hay que cambiar y reconoce el límite: solo se probó en una.'
+  en: 'It answers, gives the reason, says what has to change and acknowledges the limit: it was tried
+    in only one.'

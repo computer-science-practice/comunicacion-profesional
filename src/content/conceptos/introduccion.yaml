@@ -1,0 +1,10 @@
+nombre: { es: "Introducción", en: "Introduction" }
+tipo: definicion
+definicion:
+  es: "Prepara al lector: contexto, problema, objetivo y recorrido. En un texto corto bastan una o dos piezas."
+  en: "It prepares the reader: context, problem, goal and route. In a short text one or two pieces are enough."
+alias: { es: ["comienzo", "presentación de un texto"], en: ["opening", "beginning"] }
+relacionados: [comienzos-vacios, introduccion-al-final, conclusion]
+errores:
+  - es: "Contar el contexto y no llegar a decir qué pretende el texto."
+    en: "Telling the context and never saying what the text sets out to do."

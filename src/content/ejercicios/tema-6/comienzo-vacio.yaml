@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comienzos-vacios
+enunciado:
+  es: ¿Qué primera frase valdría para cualquier trabajo y por eso conviene borrarla?
+  en: Which first sentence would do for any piece of work and so should be deleted?
+opciones:
+- texto:
+    es: Hoy en día, la tecnología está presente en todos los aspectos de la vida.
+    en: Hoy en día, la tecnología está presente en todos los aspectos de la vida.
+  correcta: true
+  porque:
+    es: No dice nada de este texto.
+    en: It says nothing about this text.
+- texto:
+    es: Una de cada cuatro llamadas para reservar sala se queda sin atender.
+    en: Una de cada cuatro llamadas para reservar sala se queda sin atender.
+  porque:
+    es: Va al problema.
+    en: It goes to the problem.
+- texto:
+    es: La red tiene ocho bibliotecas y 23 salas de estudio.
+    en: La red tiene ocho bibliotecas y 23 salas de estudio.
+  porque:
+    es: Da un contexto concreto.
+    en: It gives a specific context.
+- texto:
+    es: Este informe propone cambiar el sistema de reservas.
+    en: Este informe propone cambiar el sistema de reservas.
+  porque:
+    es: Dice el objetivo.
+    en: It states the goal.
+pistas:
+- es: ¿Cuál serviría para un trabajo sobre coches?
+  en: Which one would do for an essay on cars?
+explicacion:
+  es: Es un [[comienzos-vacios|comienzo vacío]], un tópico. Las demás solo pueden abrir este informe.
+  en: It is an [[comienzos-vacios|empty beginning]], a cliché. The others can only open this report.

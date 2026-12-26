@@ -1,0 +1,13 @@
+nombre: { es: "Cuándo definir", en: "When to define" }
+tipo: regla
+definicion:
+  es: "Cuando el lector puede no conocer la palabra o se usa en un sentido especial. La primera vez que aparece, y después siempre con el mismo sentido."
+  en: "When the reader may not know the word or it is used in a special sense. The first time it appears, and afterwards always with the same sense."
+ejemplo:
+  es: "\"Los usuarios activos, es decir, los que han reservado en el último mes, son 640\"."
+  en: "\"Los usuarios activos, es decir, los que han reservado en el último mes, son 640\"."
+alias: { es: ["glosario"], en: ["glossary"] }
+relacionados: [definicion, contexto-compartido]
+errores:
+  - es: "Definir lo que todos saben o usar la palabra tres páginas antes de explicarla."
+    en: "Defining what everybody knows or using the word three pages before explaining it."

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- definiciones-que-fallan
+enunciado:
+  es: ¿Qué definición es circular?
+  en: Which definition is circular?
+opciones:
+- texto:
+    es: La instalación es el proceso de instalar un programa.
+    en: La instalación es el proceso de instalar un programa.
+  correcta: true
+  porque:
+    es: Quien no sepa qué es instalar se queda igual.
+    en: Whoever does not know what "instalar" is learns nothing.
+- texto:
+    es: El carné es la tarjeta que identifica a un usuario de la biblioteca.
+    en: El carné es la tarjeta que identifica a un usuario de la biblioteca.
+  porque:
+    es: No usa la palabra que define.
+    en: It does not use the word it defines.
+- texto:
+    es: Un borrador es la primera versión de un texto, sin corregir.
+    en: Un borrador es la primera versión de un texto, sin corregir.
+  porque:
+    es: Dice la clase y lo que la distingue.
+    en: It gives the class and what sets it apart.
+- texto:
+    es: Un acta es el documento que recoge lo acordado en una reunión.
+    en: Un acta es el documento que recoge lo acordado en una reunión.
+  porque:
+    es: No usa la palabra que define.
+    en: It does not use the word it defines.
+pistas:
+- es: Busca la palabra definida dentro de la definición.
+  en: Look for the defined word inside the definition.
+explicacion:
+  es: '"Instalación" se explica con "instalar". Mejor: "el proceso de copiar un programa en un ordenador
+    y prepararlo para que funcione".'
+  en: '"Instalación" is explained with "instalar". Better: "el proceso de copiar un programa en un ordenador
+    y prepararlo para que funcione".'

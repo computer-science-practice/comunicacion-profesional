@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- introduccion
+enunciado:
+  es: ¿Qué frase de esta introducción dice el objetivo?
+  en: Which sentence of this introduction states the goal?
+figura:
+  texto: (1) La biblioteca del Puerto abre los sábados desde enero. (2) Los sábados no hay nadie que atienda
+    el teléfono. (3) Este documento propone tres maneras de reservar sala ese día. (4) Al final se comparan
+    sus costes.
+opciones:
+- texto:
+    es: La 2
+    en: Sentence 2
+  porque:
+    es: Es el problema.
+    en: It is the problem.
+- texto:
+    es: La 4
+    en: Sentence 4
+  porque:
+    es: Anuncia el recorrido.
+    en: It announces the route.
+- texto:
+    es: La 1
+    en: Sentence 1
+  porque:
+    es: Es el contexto.
+    en: It is the context.
+- texto:
+    es: La 3
+    en: Sentence 3
+  correcta: true
+  porque:
+    es: Dice qué pretende el documento.
+    en: It says what the document sets out to do.
+pistas:
+- es: Busca "este documento…".
+  en: Look for "este documento…".
+explicacion:
+  es: 'La [[introduccion|introducción]] tiene las cuatro piezas, en orden: contexto, problema, objetivo
+    y recorrido.'
+  en: 'The [[introduccion|introduction]] has all four pieces, in order: context, problem, goal and route.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- introduccion
+enunciado:
+  es: ¿Qué le falta a esta introducción?
+  en: What is missing from this introduction?
+figura:
+  texto: La red de bibliotecas tiene ocho centros y 23 salas. Desde abril se reservan por internet. La
+    aplicación la usan ya 640 personas, que pueden elegir entre salas pequeñas y grandes.
+opciones:
+- texto:
+    es: Explicar qué es una biblioteca
+    en: Explaining what a library is
+  porque:
+    es: Cualquier lector lo sabe.
+    en: Any reader knows.
+- texto:
+    es: Decir para qué se ha escrito el texto
+    en: Saying what the text was written for
+  correcta: true
+  porque:
+    es: 'Todo es contexto: no hay problema ni objetivo.'
+    en: 'It is all context: there is no problem or goal.'
+- texto:
+    es: Dar más datos sobre las salas y los centros
+    en: Giving more facts about the rooms and the centres
+  porque:
+    es: Ya hay bastantes.
+    en: There are already enough.
+- texto:
+    es: Terminar con una frase que resuma los datos
+    en: Ending with a sentence that sums up the facts
+  porque:
+    es: No diría hacia dónde va el texto.
+    en: It would not say where the text is going.
+pistas:
+- es: ¿Sabes de qué va a tratar el resto?
+  en: Do you know what the rest will be about?
+explicacion:
+  es: 'Es el fallo más común de las [[introduccion|introducciones]]: contar la situación y olvidar el
+    objetivo.'
+  en: 'It is the most common fault of [[introduccion|introductions]]: telling the situation and forgetting
+    the goal.'

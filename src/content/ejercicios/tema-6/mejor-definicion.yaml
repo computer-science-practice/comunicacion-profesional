@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- definicion
+enunciado:
+  es: ¿Qué definición de "copia de seguridad" sirve mejor para un usuario?
+  en: Which definition of "copia de seguridad" is best for a user?
+opciones:
+- texto:
+    es: Es un duplicado de tus archivos, guardado en otro sitio por si se pierden los originales.
+    en: Es un duplicado de tus archivos, guardado en otro sitio por si se pierden los originales.
+  correcta: true
+  porque:
+    es: Clase, diferencia y para qué sirve, con palabras corrientes.
+    en: Class, difference and purpose, in everyday words.
+- texto:
+    es: Es cuando copias los archivos para que sean más seguros.
+    en: Es cuando copias los archivos para que sean más seguros.
+  porque:
+    es: '"Es cuando" no dice la clase, y "seguros" confunde.'
+    en: '"Es cuando" does not give the class, and "seguros" is confusing.'
+- texto:
+    es: Es una réplica redundante de los datos en un soporte de almacenamiento secundario.
+    en: Es una réplica redundante de los datos en un soporte de almacenamiento secundario.
+  porque:
+    es: Es más difícil que la palabra.
+    en: It is harder than the word.
+- texto:
+    es: Es una cosa muy importante que todo el mundo debería hacer a menudo.
+    en: Es una cosa muy importante que todo el mundo debería hacer a menudo.
+  porque:
+    es: Aconseja, pero no define.
+    en: It advises, but does not define.
+pistas:
+- es: ¿Con cuál sabría hacerla alguien que no la conoce?
+  en: With which one would someone who does not know it understand what it is?
+explicacion:
+  es: 'Una [[definicion|definición]] también se adapta al lector: la segunda podría valer entre especialistas.'
+  en: 'A [[definicion|definition]] also adapts to the reader: the second could do among specialists.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- definiciones-que-fallan
+enunciado:
+  es: '¿Qué falla en esta definición: "Un documento es un texto impreso en papel de tamaño A4"?'
+  en: 'What is wrong with this definition: "Un documento es un texto impreso en papel de tamaño A4"?'
+opciones:
+- texto:
+    es: 'Es demasiado estrecha: deja fuera los que no se imprimen'
+    en: 'It is too narrow: it leaves out those that are not printed'
+  correcta: true
+  porque:
+    es: Un archivo en la pantalla también es un documento.
+    en: A file on screen is also a document.
+- texto:
+    es: Le falta la clase a la que pertenece
+    en: It lacks the class it belongs to
+  porque:
+    es: 'La tiene: "un texto".'
+    en: 'It has it: "un texto".'
+- texto:
+    es: Solo dice lo que un documento no es
+    en: It only says what a document is not
+  porque:
+    es: Es afirmativa.
+    en: It is affirmative.
+- texto:
+    es: 'Es demasiado amplia: caben cosas que no son documentos'
+    en: 'It is too broad: things that are not documents fit'
+  porque:
+    es: Más bien pide de más.
+    en: If anything, it asks too much.
+pistas:
+- es: Piensa en un documento que no cumpla lo que pide.
+  en: Think of a document that does not meet what it asks for.
+explicacion:
+  es: 'Se comprueba en los dos sentidos: que no entre nada de más y que no se quede nada fuera.'
+  en: 'Check it both ways: nothing extra should fit in, and nothing should be left out.'

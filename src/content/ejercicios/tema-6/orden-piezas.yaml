@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- introduccion
+enunciado:
+  es: ¿En qué orden forman una introducción?
+  en: In which order do they form an introduction?
+figura:
+  texto: '(A) Este informe compara dos maneras de avisar a los usuarios.
+
+    (B) En las bibliotecas de la red, las salas se reservan por internet desde abril.
+
+    (C) Sin embargo, tres de cada diez reservas no se usan ni se cancelan.'
+opciones:
+- texto:
+    es: B, C, A
+    en: B, C, A
+  correcta: true
+  porque:
+    es: Contexto, problema y objetivo.
+    en: Context, problem and goal.
+- texto:
+    es: C, B, A
+    en: C, B, A
+  porque:
+    es: '"Sin embargo" necesita algo delante.'
+    en: '"Sin embargo" needs something before it.'
+- texto:
+    es: A, C, B
+    en: A, C, B
+  porque:
+    es: '"Sin embargo" se opondría al objetivo, y el contexto llega al final.'
+    en: '"Sin embargo" would oppose the goal, and the context comes last.'
+- texto:
+    es: B, A, C
+    en: B, A, C
+  porque:
+    es: El objetivo llega antes de saber cuál es el problema.
+    en: The goal comes before you know what the problem is.
+pistas:
+- es: Busca la frase que no puede ir la primera.
+  en: Look for the sentence that cannot go first.
+explicacion:
+  es: 'Es el orden habitual de una [[introduccion|introducción]]: la situación, lo que falla y lo que
+    se va a hacer.'
+  en: 'It is the usual order of an [[introduccion|introduction]]: the situation, what fails and what will
+    be done.'

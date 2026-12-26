@@ -1,0 +1,9 @@
+nombre: { es: "La introducción se escribe al final", en: "The introduction is written last" }
+tipo: regla
+definicion:
+  es: "Se lee la primera, pero solo al final se sabe qué se ha dicho. Como mínimo, se revisa entonces."
+  en: "It is read first, but only at the end do you know what you have said. At the very least, check it then."
+relacionados: [introduccion, guion-del-texto]
+errores:
+  - es: "Prometer un apartado que ya no existe."
+    en: "Promising a section that no longer exists."

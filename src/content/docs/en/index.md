@@ -43,7 +43,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Writing it
 
 5. [The paragraph](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/)
-6. Introductions, conclusions and definitions
+6. [Introductions, conclusions and definitions](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/)
 7. Summarising
 8. A formal, objective tone
 9. Clear sentences
