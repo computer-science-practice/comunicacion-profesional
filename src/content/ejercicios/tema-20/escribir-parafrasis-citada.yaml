@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- cita-textual-y-parafrasis
+- cita-apa
+enunciado:
+  es: Cuenta este fragmento con tus palabras, en una o dos frases, y cítalo en APA. La autora es Marina
+    Otero, y el año, 2023.
+  en: Tell this fragment in your own words, in one or two sentences, and cite it in APA. The author is
+    Marina Otero, and the year, 2023.
+partida: La mayoría de los usuarios que no acuden a una sala reservada no lo hacen por desinterés, sino
+  por olvido; de ahí que un recordatorio resulte más eficaz que una sanción.
+extension:
+  min: 15
+  max: 45
+criterios:
+- es: Dice lo mismo que el original.
+  en: It says the same as the original.
+- es: No repite sus frases.
+  en: It does not repeat its sentences.
+- es: Lleva autora y año.
+  en: It has author and year.
+ejemplo: Según Otero (2023), la mayor parte de quienes no van a su sala simplemente se han olvidado. Por
+  eso funciona mejor un aviso que un castigo.
+pistas:
+- es: Lee el original, tápalo y escribe.
+  en: Read the original, cover it and write.
+explicacion:
+  es: '"La mayoría" se ha convertido en "la mayor parte", que dice lo mismo. Con "casi todos" se habría
+    cambiado el dato: conviene comparar siempre al terminar.'
+  en: '"La mayoría" has become "la mayor parte", which says the same. With "casi todos" the fact would
+    have changed: it is always worth comparing at the end.'

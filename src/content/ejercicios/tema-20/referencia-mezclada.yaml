@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-el-estilo
+- cita-ieee
+- cita-apa
+enunciado:
+  es: Esta lista parece cuidada. ¿Qué error tiene?
+  en: This list looks careful. What mistake does it have?
+figura:
+  texto: '[1] L. Prado, Citas y ausencias. Lugo, España: Ed. Faro, 2021.
+
+    [2] Otero, M. (2023). Salas vacías. Revista de Bibliotecas, 8(2), 14-20.'
+opciones:
+- texto:
+    es: Los números no van entre corchetes
+    en: Numbers do not go in square brackets
+  porque:
+    es: En IEEE, sí.
+    en: In IEEE they do.
+- texto:
+    es: Falta la dirección web del libro
+    en: The book's web address is missing
+  porque:
+    es: Es un libro en papel.
+    en: It is a paper book.
+- texto:
+    es: Mezcla dos estilos
+    en: It mixes two styles
+  correcta: true
+  porque:
+    es: La [1] es IEEE y la [2], APA con un número.
+    en: '[1] is IEEE and [2] is APA with a number.'
+- texto:
+    es: No está en orden alfabético
+    en: It is not in alphabetical order
+  porque:
+    es: En IEEE no hace falta.
+    en: In IEEE it is not necessary.
+pistas:
+- es: Mira dónde está la inicial de cada nombre.
+  en: Look at where the initial of each name is.
+explicacion:
+  es: 'Con IEEE sería: [2] M. Otero, "Salas vacías", Rev. Bibl., vol. 8, n.º 2, pp. 14-20, 2023. Ver [[elegir-el-estilo|qué
+    estilo usar]].'
+  en: 'In IEEE it would be: [2] M. Otero, "Salas vacías", Rev. Bibl., vol. 8, n.º 2, pp. 14-20, 2023.
+    See [[elegir-el-estilo|which style to use]].'

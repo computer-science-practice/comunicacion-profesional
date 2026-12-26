@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diapositivas
+enunciado:
+  es: ¿Qué título de diapositiva informa más?
+  en: Which slide title is most informative?
+opciones:
+- texto:
+    es: 'El móvil gana: 62 de cada 100 reservas'
+    en: 'El móvil gana: 62 de cada 100 reservas'
+  correcta: true
+  porque:
+    es: Dice la idea.
+    en: It states the idea.
+- texto:
+    es: Gráfico 3
+    en: Gráfico 3
+  porque:
+    es: No dice nada.
+    en: It says nothing.
+- texto:
+    es: Análisis de los datos obtenidos
+    en: Análisis de los datos obtenidos
+  porque:
+    es: Dice el tema con más palabras.
+    en: It gives the topic in more words.
+- texto:
+    es: Resultados
+    en: Resultados
+  porque:
+    es: Dice el tema.
+    en: It gives the topic.
+pistas:
+- es: ¿Con cuál te enteras aunque no oigas nada?
+  en: Which one would inform you even if you heard nothing?
+explicacion:
+  es: Es la misma regla de los títulos informativos, en una [[diapositivas|diapositiva]].
+  en: It is the same rule as for informative titles, on a [[diapositivas|slide]].

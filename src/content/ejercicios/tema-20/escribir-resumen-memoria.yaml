@@ -1,0 +1,44 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- partes-de-una-memoria
+- resumen-academico
+enunciado:
+  es: Escribe el resumen de la memoria del proyecto de los avisos con estos datos.
+  en: Write the abstract of the report on the reminder project with this information.
+partida: '- problema: 30 % de reservas vacías en Montes (120 de 400, febrero)
+
+  - qué se hizo: aviso la víspera con botón para cancelar, abril-mayo
+
+  - resultado: 18 % en julio (72 de 400)
+
+  - objetivo: 15 %
+
+  - fallo: 50 usuarios sin teléfono, avisados por correo, casi no contestan
+
+  - propuesta: segundo aviso y pedir el teléfono al hacer el carné'
+extension:
+  min: 80
+  max: 130
+criterios:
+- es: Están el problema, lo que se hizo, el resultado y la conclusión.
+  en: Problem, what was done, result and conclusion are there.
+- es: Se dice que no se llegó al objetivo.
+  en: It says that the objective was not reached.
+- es: Se entiende sin leer la memoria.
+  en: It can be understood without reading the report.
+- es: Es un solo párrafo, en pasado y sin opiniones.
+  en: It is a single paragraph, in the past and without opinions.
+ejemplo: En febrero de 2026, el 30 % de las salas reservadas en la biblioteca de Montes se quedó vacío.
+  Para reducirlo, entre abril y mayo se añadió a la aplicación un aviso que se envía la víspera y permite
+  cancelar con un botón. En julio, las reservas vacías bajaron al 18 %. No se alcanzó el objetivo del
+  15 %. La causa principal fue que unos 50 usuarios no habían dado su teléfono y casi ninguno contestó
+  al aviso por correo. Se propone enviar un segundo aviso y pedir el teléfono al hacer el carné.
+pistas:
+- es: Una frase para cada punto de la lista.
+  en: One sentence for each item on the list.
+explicacion:
+  es: 'Decir "la causa principal fue" es una afirmación fuerte: en la memoria hay que mostrar cómo se
+    sabe. Si no se ha medido, "una posible causa" es más prudente.'
+  en: 'Saying "la causa principal fue" is a strong claim: the report has to show how it is known. If it
+    was not measured, "una posible causa" is more cautious.'

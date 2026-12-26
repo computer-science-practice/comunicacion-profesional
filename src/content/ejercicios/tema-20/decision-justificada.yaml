@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- decisiones-justificadas
+enunciado:
+  es: ¿Qué frase justifica una decisión?
+  en: Which sentence justifies a decision?
+opciones:
+- texto:
+    es: Se avisó a las 18:00 h, como estaba previsto.
+    en: Se avisó a las 18:00 h, como estaba previsto.
+  porque:
+    es: Previsto, ¿por qué?
+    en: Planned, but why?
+- texto:
+    es: Se avisó a las 18:00 h todos los días.
+    en: Se avisó a las 18:00 h todos los días.
+  porque:
+    es: Solo cuenta qué se hizo.
+    en: It only tells what was done.
+- texto:
+    es: Se avisó a las 18:00 h, que es la mejor hora.
+    en: Se avisó a las 18:00 h, que es la mejor hora.
+  porque:
+    es: Afirma, no explica.
+    en: It claims, it does not explain.
+- texto:
+    es: Se avisó a las 18:00 h, porque a esa hora se cancelaba más en la prueba.
+    en: Se avisó a las 18:00 h, porque a esa hora se cancelaba más en la prueba.
+  correcta: true
+  porque:
+    es: Da el motivo.
+    en: It gives the reason.
+pistas:
+- es: Busca un motivo que se pueda comprobar.
+  en: Look for a reason that can be checked.
+explicacion:
+  es: Las [[decisiones-justificadas]] son lo que un tribunal pregunta.
+  en: '[[decisiones-justificadas|Justified decisions]] are what an examining board asks about.'

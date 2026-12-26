@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- memoria-final
+enunciado:
+  es: ¿Qué problema tiene una memoria que cuenta el proyecto día a día?
+  en: What is the problem with a report that tells the project day by day?
+opciones:
+- texto:
+    es: El lector tiene que buscar qué se consiguió
+    en: The reader has to look for what was achieved
+  correcta: true
+  porque:
+    es: El orden de los días no es el de las ideas.
+    en: The order of the days is not that of the ideas.
+- texto:
+    es: Que no se puede escribir en pasado
+    en: That it cannot be written in the past
+  porque:
+    es: Va justo en pasado.
+    en: It is precisely in the past.
+- texto:
+    es: Que solo la entiende quien sabe del tema
+    en: That only experts understand it
+  porque:
+    es: Un diario puede ser sencillo.
+    en: A diary can be simple.
+- texto:
+    es: Que ocupa menos páginas de las debidas
+    en: That it takes up fewer pages than it should
+  porque:
+    es: Suele ocupar más.
+    en: It usually takes up more.
+pistas:
+- es: ¿Le importa a alguien qué pasó el martes?
+  en: Does anyone care what happened on Tuesday?
+explicacion:
+  es: 'Una [[memoria-final|memoria]] se ordena por preguntas: qué se quería, qué se hizo, qué salió.'
+  en: 'A [[memoria-final|report]] is ordered by questions: what was wanted, what was done, what came out.'

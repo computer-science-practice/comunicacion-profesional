@@ -1,0 +1,7 @@
+nombre: { es: "Memoria", en: "Final report" }
+tipo: definicion
+definicion:
+  es: "Documento que explica un proyecto terminado: qué se quería, qué se hizo, qué resultó y qué se aprendió."
+  en: "Document that explains a finished project: what was wanted, what was done, what came out and what was learned."
+alias: { es: ["trabajo de fin de grado", "informe final"], en: ["final degree project", "dissertation"] }
+relacionados: [partes-de-una-memoria, propuesta-de-proyecto]

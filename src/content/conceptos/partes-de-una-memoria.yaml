@@ -1,0 +1,6 @@
+nombre: { es: "Partes de una memoria", en: "Parts of a report" }
+tipo: definicion
+definicion:
+  es: "Portada, resumen, índice, introducción, contexto, desarrollo, resultados, conclusiones, bibliografía y anexos."
+  en: "Cover, abstract, contents, introduction, context, body, results, conclusions, references and appendices."
+relacionados: [memoria-final, resumen-academico, introduccion, conclusion]

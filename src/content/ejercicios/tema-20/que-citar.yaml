@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- por-que-citar
+enunciado:
+  es: ¿Qué hay que citar en una memoria?
+  en: What has to be cited in a report?
+opciones:
+- texto:
+    es: Que la semana tiene siete días
+    en: That a week has seven days
+  porque:
+    es: Lo sabe todo el mundo.
+    en: Everybody knows it.
+- texto:
+    es: Tu propia conclusión
+    en: Your own conclusion
+  porque:
+    es: Es tuya.
+    en: It is yours.
+- texto:
+    es: Un dato que has leído en un estudio
+    en: A fact you have read in a study
+  correcta: true
+  porque:
+    es: No lo has medido tú.
+    en: You did not measure it.
+- texto:
+    es: Un dato que has medido tú
+    en: A fact you measured yourself
+  porque:
+    es: Se cuenta cómo lo mediste.
+    en: You tell how you measured it.
+pistas:
+- es: ¿De dónde ha salido?
+  en: Where did it come from?
+explicacion:
+  es: 'Se cita lo ajeno: palabras, ideas, datos e imágenes. Ver [[por-que-citar|por qué se cita]].'
+  en: 'You cite what is someone else''s: words, ideas, data and images. See [[por-que-citar|why you cite]].'

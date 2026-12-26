@@ -38,5 +38,5 @@ A full explanation of each topic in the subject.
 17. [The professional email](tema-17/)
 18. [The meeting notice and the minutes](tema-18/)
 19. [The project proposal](tema-19/)
-20. The final report
+20. [The final report](tema-20/)
 21. Technical documentation

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-de-una-memoria
+enunciado:
+  es: ¿Dónde van las 14 páginas con todas las respuestas de una encuesta?
+  en: Where do the 14 pages with all the answers to a survey go?
+opciones:
+- texto:
+    es: En la introducción
+    en: In the introduction
+  porque:
+    es: Aún no se ha hablado de ellas.
+    en: They have not been discussed yet.
+- texto:
+    es: En el resumen
+    en: In the abstract
+  porque:
+    es: Es un párrafo.
+    en: It is one paragraph.
+- texto:
+    es: En los resultados
+    en: In the results
+  porque:
+    es: Allí va el resumen.
+    en: The summary goes there.
+- texto:
+    es: En un anexo
+    en: In an appendix
+  correcta: true
+  porque:
+    es: Casi nadie las necesita.
+    en: Hardly anyone needs them.
+pistas:
+- es: ¿Quién las leerá enteras?
+  en: Who will read all of them?
+explicacion:
+  es: En los resultados, lo importante; el detalle, en un [[partes-de-una-memoria|anexo]] que el texto
+    nombre.
+  en: In the results, what matters; the detail, in an [[partes-de-una-memoria|appendix]] that the text
+    mentions.

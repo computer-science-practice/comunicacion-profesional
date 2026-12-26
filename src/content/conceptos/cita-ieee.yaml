@@ -1,0 +1,10 @@
+nombre: { es: "Citar en IEEE", en: "Citing in IEEE style" }
+tipo: metodo
+definicion:
+  es: "Un número entre corchetes en el texto y una lista final en el orden en que aparecen las fuentes."
+  en: "A number in square brackets in the text and a final list in the order in which the sources appear."
+ejemplo:
+  es: "\"[1] L. Prado, Citas y ausencias. Lugo, España: Ed. Faro, 2021.\""
+  en: "\"[1] L. Prado, Citas y ausencias. Lugo, España: Ed. Faro, 2021.\""
+alias: { es: ["bibliografía", "referencias"], en: ["bibliography", "references"] }
+relacionados: [cita-apa, elegir-el-estilo]

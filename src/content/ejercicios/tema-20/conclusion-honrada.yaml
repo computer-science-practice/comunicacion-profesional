@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resultados-y-conclusiones
+enunciado:
+  es: El objetivo era bajar del 30 % al 15 % y se llegó al 18 %. ¿Qué conclusión es la más honrada y completa?
+  en: The objective was to go from 30% to 15% and 18% was reached. Which conclusion is the most honest
+    and complete?
+opciones:
+- texto:
+    es: El proyecto no cumplió su objetivo.
+    en: El proyecto no cumplió su objetivo.
+  porque:
+    es: Es verdad, pero calla la mejora.
+    en: It is true, but leaves out the improvement.
+- texto:
+    es: Las reservas vacías bajaron muchísimo gracias a los avisos.
+    en: Las reservas vacías bajaron muchísimo gracias a los avisos.
+  porque:
+    es: Calla el objetivo.
+    en: It leaves out the objective.
+- texto:
+    es: No se alcanzó el 15 %, pero las reservas vacías bajaron del 30 % al 18 %.
+    en: No se alcanzó el 15 %, pero las reservas vacías bajaron del 30 % al 18 %.
+  correcta: true
+  porque:
+    es: Dice las dos cosas.
+    en: It says both things.
+- texto:
+    es: Se cumplió el objetivo casi por completo.
+    en: Se cumplió el objetivo casi por completo.
+  porque:
+    es: '"Casi" esconde el número.'
+    en: '"Casi" hides the number.'
+pistas:
+- es: ¿Con cuál no hace falta buscar nada en la página 3?
+  en: Which one saves you from looking anything up on page 3?
+explicacion:
+  es: El lector tiene los tres números y [[resultados-y-conclusiones|juzga]].
+  en: The reader has the three numbers and [[resultados-y-conclusiones|judges]].

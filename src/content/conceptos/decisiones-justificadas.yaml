@@ -1,0 +1,6 @@
+nombre: { es: "Decisiones justificadas", en: "Justified decisions" }
+tipo: metodo
+definicion:
+  es: "Contar qué opciones había, cuál se eligió y por qué, y no solo los pasos dados."
+  en: "Telling what options there were, which was chosen and why, and not only the steps taken."
+relacionados: [argumentar, memoria-final]

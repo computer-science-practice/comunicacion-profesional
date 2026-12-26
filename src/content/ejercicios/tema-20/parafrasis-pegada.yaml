@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- plagio
+- cita-textual-y-parafrasis
+enunciado:
+  es: 'Original: "Los avisos enviados la víspera reducen a la mitad las ausencias" (Prado, 2021). ¿Cuál
+    es una paráfrasis correcta?'
+  en: 'Original: "Los avisos enviados la víspera reducen a la mitad las ausencias" (Prado, 2021). Which
+    is a correct paraphrase?'
+opciones:
+- texto:
+    es: Según Prado (2021), basta avisar el día antes para que falte la mitad de gente.
+    en: Según Prado (2021), basta avisar el día antes para que falte la mitad de gente.
+  correcta: true
+  porque:
+    es: Palabras propias, mismo sentido y fuente.
+    en: Own words, same meaning and source.
+- texto:
+    es: Avisar el día antes hace que falte la mitad de gente.
+    en: Avisar el día antes hace que falte la mitad de gente.
+  porque:
+    es: No lleva fuente.
+    en: It has no source.
+- texto:
+    es: Prado (2021) demuestra que los avisos acaban con las ausencias.
+    en: Prado (2021) demuestra que los avisos acaban con las ausencias.
+  porque:
+    es: Dice más que el original.
+    en: It says more than the original.
+- texto:
+    es: Los avisos mandados la víspera reducen a la mitad las ausencias (Prado, 2021).
+    en: Los avisos mandados la víspera reducen a la mitad las ausencias (Prado, 2021).
+  porque:
+    es: 'Solo cambia una palabra: tendría que ir entre comillas.'
+    en: 'Only one word changes: it should be in quotation marks.'
+pistas:
+- es: 'Tres condiciones: palabras, sentido y fuente.'
+  en: 'Three conditions: words, meaning and source.'
+explicacion:
+  es: Fallar en cualquiera de las tres estropea la [[cita-textual-y-parafrasis|paráfrasis]].
+  en: Failing in any of the three spoils the [[cita-textual-y-parafrasis|paraphrase]].

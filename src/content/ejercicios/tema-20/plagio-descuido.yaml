@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- plagio
+enunciado:
+  es: Irene entrega una memoria con un párrafo copiado de una web. Olvidó la fuente. ¿Es plagio?
+  en: Irene hands in a report with a paragraph copied from a website. She forgot the source. Is it plagiarism?
+opciones:
+- texto:
+    es: No, porque no lo hizo a propósito
+    en: No, because she did not do it on purpose
+  porque:
+    es: No depende de la intención.
+    en: It does not depend on intention.
+- texto:
+    es: Solo si copia más de una página
+    en: Only if she copies more than a page
+  porque:
+    es: No hay un mínimo.
+    en: There is no minimum.
+- texto:
+    es: 'Sí: se presenta como suyo y no lo es'
+    en: 'Yes: it is presented as hers and it is not'
+  correcta: true
+  porque:
+    es: El lector no puede saberlo.
+    en: The reader cannot tell.
+- texto:
+    es: No, porque la web es gratuita
+    en: No, because the website is free
+  porque:
+    es: Ser gratis no quita el autor.
+    en: Being free does not remove the author.
+pistas:
+- es: ¿Qué cree quien lo lee?
+  en: What does the reader believe?
+explicacion:
+  es: 'Se evita apuntando la fuente al tomar la nota: ver [[plagio]].'
+  en: 'It is avoided by writing down the source when taking the note: see [[plagio|plagiarism]].'

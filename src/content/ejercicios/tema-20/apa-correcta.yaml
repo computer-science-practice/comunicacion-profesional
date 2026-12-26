@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cita-apa
+enunciado:
+  es: ¿Qué cita en el texto sigue APA?
+  en: Which in-text citation follows APA?
+opciones:
+- texto:
+    es: Los avisos funcionan mejor la víspera (Otero, 2023).
+    en: Los avisos funcionan mejor la víspera (Otero, 2023).
+  correcta: true
+  porque:
+    es: Autor y año.
+    en: Author and year.
+- texto:
+    es: Los avisos funcionan mejor la víspera (Salas vacías).
+    en: Los avisos funcionan mejor la víspera (Salas vacías).
+  porque:
+    es: Es el título.
+    en: That is the title.
+- texto:
+    es: Los avisos funcionan mejor la víspera (M. Otero).
+    en: Los avisos funcionan mejor la víspera (M. Otero).
+  porque:
+    es: Falta el año.
+    en: The year is missing.
+- texto:
+    es: Los avisos funcionan mejor la víspera [2].
+    en: Los avisos funcionan mejor la víspera [2].
+  porque:
+    es: Es IEEE.
+    en: That is IEEE.
+pistas:
+- es: Dos datos, separados por una coma.
+  en: Two facts, separated by a comma.
+explicacion:
+  es: Con eso el lector busca "Otero" en la [[cita-apa|lista alfabética]].
+  en: With that, the reader looks up "Otero" in the [[cita-apa|alphabetical list]].

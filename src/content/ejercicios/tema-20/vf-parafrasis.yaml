@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cita-textual-y-parafrasis
+enunciado:
+  es: ¿Verdadero o falso? Si cuentas una idea ajena con tus palabras, no hace falta citar.
+  en: True or false? If you tell someone else's idea in your own words, there is no need to cite.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De quién es la idea?
+  en: Whose idea is it?
+explicacion:
+  es: 'Cambian las palabras, no el dueño: la [[cita-textual-y-parafrasis|paráfrasis]] también lleva la
+    fuente.'
+  en: 'The words change, not the owner: a [[cita-textual-y-parafrasis|paraphrase]] has its source too.'

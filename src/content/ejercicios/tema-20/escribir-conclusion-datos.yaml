@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- resultados-y-conclusiones
+enunciado:
+  es: Con estos datos, escribe la conclusión de una memoria en un párrafo.
+  en: With this information, write the conclusion of a report in one paragraph.
+partida: 'Objetivo: que 8 de cada 10 asistentes reserven sin ayuda.
+
+  Resultado: 7 de 10.
+
+  Los tres que no pudieron no encontraban el botón de elegir la hora.'
+extension:
+  min: 30
+  max: 65
+criterios:
+- es: Dice si se cumplió el objetivo.
+  en: It says whether the objective was met.
+- es: Usa los números.
+  en: It uses the numbers.
+- es: Dice qué habría que hacer.
+  en: It says what should be done.
+ejemplo: 'El objetivo no se alcanzó por poco: reservaron sin ayuda siete de las diez personas, y se esperaban
+  ocho. Las otras tres se pararon en el mismo punto, porque no encontraban el botón para elegir la hora.
+  Antes de repetir la formación, conviene cambiar ese botón.'
+pistas:
+- es: Vuelve al objetivo antes de explicar nada.
+  en: Go back to the objective before explaining anything.
+explicacion:
+  es: 'Que las tres fallaran en el mismo sitio es lo más útil del resultado: dice qué arreglar.'
+  en: 'That all three failed in the same place is the most useful part of the result: it says what to
+    fix.'

@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- decisiones-justificadas
+enunciado:
+  es: Elige una decisión técnica o de organización que hayas tomado en un trabajo y justifícala como en
+    una memoria.
+  en: Choose a technical or organisational decision you took in a piece of work and justify it as in a
+    report.
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: Se dice qué opciones había.
+  en: It says what options there were.
+- es: El motivo es comprobable, no un gusto.
+  en: The reason can be checked; it is not a matter of taste.
+- es: Se reconoce algo que se perdió con la elección.
+  en: It acknowledges something that was lost with the choice.
+- es: Está en pasado y con un tono neutro.
+  en: It is in the past and in a neutral tone.
+ejemplo: 'Para guardar las respuestas se valoraron dos opciones: una hoja de cálculo compartida y una
+  base de datos. Se eligió la hoja, porque solo se esperaban unas doscientas respuestas y el personal
+  de la biblioteca ya sabía usarla. A cambio, dos personas no podían corregir la misma fila a la vez,
+  lo que ocurrió una vez durante la prueba.'
+pistas:
+- es: ¿Qué te preguntaría alguien que habría elegido lo contrario?
+  en: What would someone who would have chosen the opposite ask you?
+explicacion:
+  es: 'Contar la pega da más fuerza a la decisión: se ve que se conocía.'
+  en: 'Telling the drawback strengthens the decision: it shows that it was known.'

@@ -1,0 +1,6 @@
+nombre: { es: "Presentación oral", en: "Oral presentation" }
+tipo: metodo
+definicion:
+  es: "Contar en voz alta, con un tiempo limitado, tres ideas del trabajo: el problema, lo que se hizo y lo que significa."
+  en: "Telling aloud, within a time limit, three ideas of the work: the problem, what was done and what it means."
+relacionados: [diapositivas, responder-preguntas]

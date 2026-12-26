@@ -1,0 +1,6 @@
+nombre: { es: "Cita textual y paráfrasis", en: "Quotation and paraphrase" }
+tipo: definicion
+definicion:
+  es: "La cita textual copia las palabras entre comillas; la paráfrasis cuenta la idea con palabras propias. Las dos llevan la fuente."
+  en: "A quotation copies the words in quotation marks; a paraphrase tells the idea in your own words. Both have the source."
+relacionados: [parafrasear, comillas]

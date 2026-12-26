@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cita-ieee
+- cita-apa
+enunciado:
+  es: ¿En qué orden va la lista de referencias en IEEE?
+  en: In what order does the reference list go in IEEE style?
+opciones:
+- texto:
+    es: Por año, de la más nueva a la más antigua
+    en: By year, from newest to oldest
+  porque:
+    es: No es ninguno de los dos.
+    en: It is neither.
+- texto:
+    es: Por orden alfabético de apellidos
+    en: In alphabetical order of surnames
+  porque:
+    es: Es el de APA.
+    en: That is APA.
+- texto:
+    es: Primero los libros y luego las webs
+    en: First the books and then the websites
+  porque:
+    es: No se separan por tipo.
+    en: They are not separated by type.
+- texto:
+    es: En el orden en que se citan en el texto
+    en: In the order in which they are cited in the text
+  correcta: true
+  porque:
+    es: La primera citada es la [1].
+    en: The first one cited is [1].
+pistas:
+- es: Cada fuente lleva un número.
+  en: Each source has a number.
+explicacion:
+  es: '[[cita-ieee|IEEE]] numera; [[cita-apa|APA]] ordena por apellidos.'
+  en: '[[cita-ieee|IEEE]] numbers; [[cita-apa|APA]] sorts by surname.'

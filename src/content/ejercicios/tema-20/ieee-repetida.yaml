@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cita-ieee
+enunciado:
+  es: En IEEE, vuelves a citar en la página 9 la fuente que era la [2]. ¿Qué pones?
+  en: In IEEE, on page 9 you cite again the source that was [2]. What do you write?
+opciones:
+- texto:
+    es: '[2] otra vez'
+    en: '[2] again'
+  correcta: true
+  porque:
+    es: Cada fuente tiene un solo número.
+    en: Each source has a single number.
+- texto:
+    es: El número siguiente libre
+    en: The next free number
+  porque:
+    es: La lista tendría la fuente dos veces.
+    en: The list would have the source twice.
+- texto:
+    es: Nada, porque ya se citó
+    en: Nothing, because it was already cited
+  porque:
+    es: Cada dato lleva su cita.
+    en: Each fact has its citation.
+- texto:
+    es: El apellido y el año
+    en: The surname and the year
+  porque:
+    es: Es APA.
+    en: That is APA.
+pistas:
+- es: ¿Cuántas veces sale en la lista?
+  en: How many times is it in the list?
+explicacion:
+  es: El número [[cita-ieee|identifica la fuente]], no la vez que se cita.
+  en: The number [[cita-ieee|identifies the source]], not the time it is cited.

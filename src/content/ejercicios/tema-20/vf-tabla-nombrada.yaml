@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- figuras-y-tablas-en-el-texto
+enunciado:
+  es: ¿Verdadero o falso? Una tabla que el texto no nombra en ningún sitio debería quitarse o nombrarse.
+  en: True or false? A table that the text never mentions should be removed or mentioned.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cómo sabrá el lector para qué está?
+  en: How will the reader know what it is for?
+explicacion:
+  es: El texto dice qué hay que [[figuras-y-tablas-en-el-texto|ver en ella]].
+  en: The text says what to [[figuras-y-tablas-en-el-texto|look at in it]].

@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- responder-preguntas
+- resultados-y-conclusiones
+enunciado:
+  es: 'En la presentación te preguntan: "Si las reservas vacías bajaron también en otras bibliotecas sin
+    avisos, ¿cómo sabe que fue por los avisos?". No lo habías comprobado. Escribe tu respuesta.'
+  en: 'In the presentation you are asked: "Si las reservas vacías bajaron también en otras bibliotecas
+    sin avisos, ¿cómo sabe que fue por los avisos?" (If empty bookings also fell in other libraries without
+    reminders, how do you know it was because of the reminders?). You had not checked it. Write your answer.'
+extension:
+  min: 45
+  max: 100
+criterios:
+- es: La respuesta corta va primero.
+  en: The short answer comes first.
+- es: Reconoces lo que no sabes.
+  en: You admit what you do not know.
+- es: Dices qué sí sabes.
+  en: You say what you do know.
+- es: Propones cómo comprobarlo.
+  en: You suggest how to check it.
+- es: No hay excusas.
+  en: There are no excuses.
+ejemplo: 'No lo sé con seguridad. No comparamos con otras bibliotecas, y tendríamos que haberlo hecho.
+
+
+  Lo que sí sabemos es que en julio 95 personas cancelaron desde el propio aviso, y esas salas quedaron
+  libres. Pero una parte de la bajada puede tener otra causa.
+
+
+  Se puede comprobar con los datos que ya hay: basta mirar los mismos meses en el Puerto, donde no hubo
+  avisos. Lo haré y le enviaré el resultado.'
+pistas:
+- es: Quien pregunta ha visto un hueco real.
+  en: The person asking has seen a real gap.
+explicacion:
+  es: '"Tendríamos que haberlo hecho" cierra la discusión, y la propuesta demuestra que se ha entendido
+    la pregunta.'
+  en: '"Tendríamos que haberlo hecho" closes the argument, and the suggestion shows that the question
+    was understood.'

@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- diapositivas
+enunciado:
+  es: Tienes tres diapositivas tituladas "Problema", "Solución" y "Resultados". Cambia los títulos para
+    que digan la idea, con el proyecto de los avisos (del 30 % al 18 % de reservas vacías).
+  en: You have three slides titled "Problema", "Solución" and "Resultados". Change the titles so that
+    they state the idea, using the reminder project (from 30% to 18% of empty bookings).
+extension:
+  min: 15
+  max: 40
+criterios:
+- es: Cada título se entiende solo.
+  en: Each title can be understood on its own.
+- es: Leídos seguidos cuentan la historia.
+  en: Read one after another they tell the story.
+- es: Ninguno pasa de unas doce palabras.
+  en: None goes over about twelve words.
+ejemplo: '1. Tres de cada diez salas reservadas se quedaban vacías
+
+  2. Un mensaje la víspera permite cancelar con un botón
+
+  3. Las reservas vacías bajaron del 30 % al 18 %'
+pistas:
+- es: Escribe lo que dirías si solo pudieras decir una frase por diapositiva.
+  en: Write what you would say if you could only say one sentence per slide.
+explicacion:
+  es: Con los tres títulos, alguien que llegue tarde se entera de todo.
+  en: With the three titles, someone who arrives late learns everything.

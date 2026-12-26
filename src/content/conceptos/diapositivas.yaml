@@ -1,0 +1,6 @@
+nombre: { es: "Diapositivas", en: "Slides" }
+tipo: definicion
+definicion:
+  es: "Apoyo visual de quien habla: una idea en cada una, pocas palabras y un título que diga esa idea."
+  en: "Visual support for the speaker: one idea on each, few words and a title that states that idea."
+relacionados: [titulos-informativos, presentacion-oral]

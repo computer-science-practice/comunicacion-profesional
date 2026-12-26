@@ -1,0 +1,6 @@
+nombre: { es: "Citar una IA", en: "Citing an AI" }
+tipo: regla
+definicion:
+  es: "Si está permitida, se dice para qué se usó y se añade a la lista si el estilo lo pide. No sirve como fuente de un dato."
+  en: "If it is allowed, say what it was used for and add it to the list if the style asks for it. It is no use as the source of a fact."
+relacionados: [declarar-la-ia, ia-errores]

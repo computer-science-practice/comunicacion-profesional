@@ -1,0 +1,9 @@
+nombre: { es: "Figuras y tablas en el texto", en: "Figures and tables in the text" }
+tipo: regla
+definicion:
+  es: "Llevan número y título, y el texto las nombra y dice qué hay que ver en ellas."
+  en: "They have a number and a title, and the text mentions them and says what to look at."
+ejemplo:
+  es: "\"Como muestra la tabla 2…\"."
+  en: "\"Como muestra la tabla 2…\"."
+relacionados: [titulos-informativos]

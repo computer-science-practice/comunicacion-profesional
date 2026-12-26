@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- resultados-y-conclusiones
+enunciado:
+  es: ¿Qué frase es un resultado y no una conclusión?
+  en: Which sentence is a result and not a conclusion?
+opciones:
+- texto:
+    es: Los avisos son útiles para las bibliotecas pequeñas.
+    en: Los avisos son útiles para las bibliotecas pequeñas.
+  porque:
+    es: Dice qué significa.
+    en: It says what it means.
+- texto:
+    es: Convendría enviar un segundo aviso.
+    en: Convendría enviar un segundo aviso.
+  porque:
+    es: Es una propuesta.
+    en: It is a proposal.
+- texto:
+    es: Contestaron al aviso 310 de los 400 usuarios.
+    en: Contestaron al aviso 310 de los 400 usuarios.
+  correcta: true
+  porque:
+    es: Es lo que se midió.
+    en: It is what was measured.
+- texto:
+    es: El objetivo se ha cumplido en parte.
+    en: El objetivo se ha cumplido en parte.
+  porque:
+    es: Compara con lo que se quería.
+    en: It compares with what was wanted.
+pistas:
+- es: ¿Cuál no opina nada?
+  en: Which one gives no opinion?
+explicacion:
+  es: Los [[resultados-y-conclusiones|resultados]] van sin comentario, para que el lector pueda sacar
+    también su conclusión.
+  en: '[[resultados-y-conclusiones|Results]] go without comment, so that readers can also draw their own
+    conclusion.'

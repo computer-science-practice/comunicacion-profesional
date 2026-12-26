@@ -1,0 +1,7 @@
+nombre: { es: "Qué estilo de cita usar", en: "Which citation style to use" }
+tipo: regla
+definicion:
+  es: "El que pida la universidad o la empresa, el mismo en todo el documento."
+  en: "The one the university or company asks for, the same throughout the document."
+alias: { es: ["Zotero", "gestor de referencias"], en: ["Zotero", "reference manager"] }
+relacionados: [cita-ieee, cita-apa]

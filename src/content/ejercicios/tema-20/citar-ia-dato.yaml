@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- citar-una-ia
+- ia-errores
+enunciado:
+  es: Una IA dice que el 40 % de las reservas de bibliotecas se pierden. Quieres usarlo. ¿Qué haces?
+  en: An AI says that 40% of library bookings are lost. You want to use it. What do you do?
+opciones:
+- texto:
+    es: Buscar el estudio del que sale y citarlo, o no usarlo
+    en: Look for the study it comes from and cite it, or not use it
+  correcta: true
+  porque:
+    es: Hay que poder comprobarlo.
+    en: It has to be possible to check it.
+- texto:
+    es: Ponerlo sin cita, porque es una estimación
+    en: Include it without a citation, because it is an estimate
+  porque:
+    es: Alguien tuvo que estimarlo.
+    en: Someone must have estimated it.
+- texto:
+    es: Preguntar a otra IA y usarlo si coincide
+    en: Ask another AI and use it if they agree
+  porque:
+    es: Pueden repetir el mismo error.
+    en: They may repeat the same mistake.
+- texto:
+    es: Citar a la IA como autora del dato
+    en: Cite the AI as the author of the fact
+  porque:
+    es: No lo ha medido.
+    en: It did not measure it.
+pistas:
+- es: ¿Quién contó las reservas?
+  en: Who counted the bookings?
+explicacion:
+  es: Una [[citar-una-ia|IA]] puede ayudar a buscar, no a probar.
+  en: An [[citar-una-ia|AI]] can help to search, not to prove.

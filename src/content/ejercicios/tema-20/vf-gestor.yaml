@@ -1,0 +1,28 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elegir-el-estilo
+enunciado:
+  es: ¿Verdadero o falso? Un gestor de referencias puede escribir mal una cita si los datos que guardó
+    tenían errores.
+  en: True or false? A reference manager can write a citation wrongly if the data it stored had mistakes.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿De dónde saca el nombre del autor?
+  en: Where does it get the author's name from?
+explicacion:
+  es: Ahorra mucho trabajo, pero [[elegir-el-estilo|hay que revisar]] la lista.
+  en: It saves a lot of work, but [[elegir-el-estilo|the list has to be checked]].

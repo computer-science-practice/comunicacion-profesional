@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- cita-ieee
+- cita-apa
+enunciado:
+  es: 'Escribe en IEEE y en APA la referencia de este libro inventado: Pantallas claras, de Ana Rey, publicado
+    en Vigo (España) por Ediciones Mar en 2024.'
+  en: 'Write in IEEE and in APA the reference for this invented book: Pantallas claras, by Ana Rey, published
+    in Vigo (Spain) by Ediciones Mar in 2024.'
+extension:
+  min: 15
+  max: 35
+criterios:
+- es: En IEEE, la inicial va delante del apellido, y el año, al final.
+  en: In IEEE, the initial goes before the surname, and the year at the end.
+- es: En APA, el apellido va delante y el año, entre paréntesis.
+  en: In APA, the surname comes first and the year is in brackets.
+- es: Están la editorial y, en IEEE, la ciudad.
+  en: The publisher is there and, in IEEE, the city.
+ejemplo: 'IEEE: [1] A. Rey, Pantallas claras. Vigo, España: Ediciones Mar, 2024.
+
+
+  APA: Rey, A. (2024). Pantallas claras. Ediciones Mar.'
+pistas:
+- es: Mira los ejemplos del temario y cambia los datos.
+  en: Look at the examples in the notes and change the details.
+explicacion:
+  es: En un documento, el título del libro iría en cursiva en los dos estilos.
+  en: In a document, the title of the book would be in italics in both styles.

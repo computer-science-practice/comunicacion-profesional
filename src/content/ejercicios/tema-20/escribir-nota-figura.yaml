@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- figuras-y-tablas-en-el-texto
+enunciado:
+  es: Escribe el párrafo que acompañaría a esta tabla en una memoria.
+  en: Write the paragraph that would go with this table in a report.
+partida: 'Tabla 2. Reservas por biblioteca en marzo
+
+  Puerto: 210
+
+  Montes: 185
+
+  Sede: 90'
+extension:
+  min: 25
+  max: 60
+criterios:
+- es: Nombra la tabla por su número.
+  en: It mentions the table by its number.
+- es: Dice qué hay que ver, sin repetir todas las cifras.
+  en: It says what to look at, without repeating every figure.
+- es: Los cálculos son correctos.
+  en: The calculations are correct.
+ejemplo: Como muestra la tabla 2, el Puerto y Montes reúnen ocho de cada diez reservas. La sede, que tiene
+  el mismo número de salas, se usa menos de la mitad que cualquiera de las dos. Por eso la prueba se hizo
+  en Montes.
+pistas:
+- es: Suma y compara.
+  en: Add up and compare.
+explicacion:
+  es: '210 + 185 = 395 de 485, un 81 %; y 90 es menos de la mitad de 185. El dato de las salas de la sede
+    es inventado: en una memoria habría que tenerlo.'
+  en: '210 + 185 = 395 out of 485, 81%; and 90 is less than half of 185. The fact about the number of
+    rooms in the main library is made up: in a report you would need to have it.'

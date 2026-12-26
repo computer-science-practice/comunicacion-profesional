@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- presentacion-oral
+enunciado:
+  es: Escribe lo que dirías en el primer minuto de una presentación sobre un trabajo tuyo.
+  en: Write what you would say in the first minute of a presentation about a piece of work of yours.
+extension:
+  min: 80
+  max: 140
+criterios:
+- es: Empieza por un problema o un caso, no por tu nombre ni por el índice.
+  en: It begins with a problem or a case, not with your name or the contents.
+- es: 'Se entiende al oírlo: frases cortas.'
+  en: 'It can be understood when heard: short sentences.'
+- es: Dice qué se va a contar.
+  en: It says what is going to be told.
+- es: Leído en voz alta dura alrededor de un minuto.
+  en: Read aloud it lasts about a minute.
+ejemplo: 'Un martes de febrero, en la biblioteca de Montes, doce personas buscaban sala y no había ninguna
+  libre. Entré a mirar. Cuatro de las salas reservadas estaban vacías.
+
+
+  No era mala suerte. Ese mes se quedaron vacías tres de cada diez. La gente no lo hacía con mala intención:
+  se le olvidaba.
+
+
+  Nosotros quisimos saber si un simple mensaje, la tarde anterior, podía cambiarlo. Os voy a contar qué
+  hicimos, qué pasó durante tres meses y qué haríamos hoy de otra manera. Empiezo por el mensaje, que
+  nos costó más de lo que parece.'
+pistas:
+- es: Unas 120 palabras son un minuto hablando con calma.
+  en: About 120 words is a minute of calm speaking.
+explicacion:
+  es: La escena, el número y la pregunta caben en un minuto. El nombre y el cargo ya están en la primera
+    diapositiva.
+  en: The scene, the number and the question fit into a minute. Name and position are already on the first
+    slide.

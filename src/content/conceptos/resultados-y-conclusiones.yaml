@@ -1,0 +1,6 @@
+nombre: { es: "Resultados y conclusiones", en: "Results and conclusions" }
+tipo: definicion
+definicion:
+  es: "Los resultados son lo que se midió; las conclusiones dicen qué significa y si se cumplieron los objetivos."
+  en: "Results are what was measured; conclusions say what it means and whether the objectives were met."
+relacionados: [objetivo-medible, hechos-y-opiniones, conclusiones-que-fallan]

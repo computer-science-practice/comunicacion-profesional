@@ -1,0 +1,6 @@
+nombre: { es: "Plagio", en: "Plagiarism" }
+tipo: definicion
+definicion:
+  es: "Presentar como propio lo que es de otra persona, aunque sea por descuido o con algunas palabras cambiadas."
+  en: "Presenting as your own what belongs to someone else, even if by carelessness or with some words changed."
+relacionados: [por-que-citar, parafrasear, declarar-la-ia]

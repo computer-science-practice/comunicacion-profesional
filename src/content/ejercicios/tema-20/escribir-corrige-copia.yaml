@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- plagio
+- por-que-citar
+- cita-ieee
+enunciado:
+  es: Este fragmento de una memoria tiene dos problemas de citas. Arréglalo en IEEE; la fuente del dato
+    es la [4] y la de la frase copiada, la [5].
+  en: This fragment of a report has two citation problems. Fix it in IEEE; the source of the fact is [4]
+    and that of the copied sentence, [5].
+partida: Las bibliotecas pierden cada año miles de horas de sala. El 28 % de las reservas no se usa. Un
+  recordatorio es la forma más barata de devolver una sala a quien la necesita, y por eso hemos elegido
+  este sistema.
+extension:
+  min: 35
+  max: 70
+criterios:
+- es: El dato lleva [4].
+  en: The fact has [4].
+- es: La frase copiada va entre comillas con [5], o se cuenta con otras palabras y [5].
+  en: The copied sentence is in quotation marks with [5], or told in other words with [5].
+- es: Queda claro qué parte es de quien escribe.
+  en: It is clear which part is the writer's own.
+- es: La afirmación sin fuente se quita, se cita o se suaviza.
+  en: The claim without a source is removed, cited or softened.
+ejemplo: Según un estudio reciente, el 28 % de las reservas de sala no se usa [4]. Un recordatorio es,
+  en palabras de otra autora, "la forma más barata de devolver una sala a quien la necesita" [5]. Por
+  ese motivo, y porque la aplicación ya guarda los teléfonos, hemos elegido este sistema.
+pistas:
+- es: ¿Cuál es la frase copiada? La que suena a frase redonda.
+  en: Which is the copied sentence? The one that sounds polished.
+explicacion:
+  es: '"Miles de horas" ha desaparecido, porque no tenía fuente. Lo propio empieza en "hemos elegido",
+    y ahora se ve.'
+  en: '"Miles de horas" has gone, because it had no source. The writer''s own part starts at "hemos elegido",
+    and now it can be seen.'

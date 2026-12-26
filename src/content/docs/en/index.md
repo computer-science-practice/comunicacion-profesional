@@ -63,6 +63,6 @@ Each topic builds on the previous ones, so it is best to follow the order.
 17. [The professional email](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/)
 18. [The meeting notice and the minutes](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/)
 19. [The project proposal](temario/tema-19/) · [summary](resumen/tema-19/) · [exercises](ejercicios/tema-19/)
-20. The final report
+20. [The final report](temario/tema-20/) · [summary](resumen/tema-20/) · [exercises](ejercicios/tema-20/)
 21. Technical documentation
 

@@ -1,0 +1,10 @@
+nombre: { es: "Citar en APA", en: "Citing in APA style" }
+tipo: metodo
+definicion:
+  es: "Autor y año en el texto y una lista final por orden alfabético."
+  en: "Author and year in the text and a final list in alphabetical order."
+ejemplo:
+  es: "\"(Prado, 2021)\"; \"Prado, L. (2021). Citas y ausencias. Faro.\""
+  en: "\"(Prado, 2021)\"; \"Prado, L. (2021). Citas y ausencias. Faro.\""
+alias: { es: ["bibliografía", "referencias"], en: ["bibliography", "references"] }
+relacionados: [cita-ieee, elegir-el-estilo]

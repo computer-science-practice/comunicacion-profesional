@@ -1,0 +1,6 @@
+nombre: { es: "Responder preguntas", en: "Answering questions" }
+tipo: metodo
+definicion:
+  es: "Escuchar hasta el final, dar primero la respuesta corta y reconocer lo que no se sabe."
+  en: "Listening to the end, giving the short answer first and admitting what you do not know."
+relacionados: [presentacion-oral]

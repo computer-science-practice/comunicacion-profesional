@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- responder-preguntas
+enunciado:
+  es: Te hacen una pregunta y no sabes la respuesta. ¿Qué dices?
+  en: You are asked a question and do not know the answer. What do you say?
+opciones:
+- texto:
+    es: No lo sé; lo compruebo y le contesto mañana.
+    en: No lo sé; lo compruebo y le contesto mañana.
+  correcta: true
+  porque:
+    es: Es honrado y resuelve.
+    en: It is honest and helpful.
+- texto:
+    es: Eso no entra en este trabajo.
+    en: Eso no entra en este trabajo.
+  porque:
+    es: Solo si es verdad.
+    en: Only if it is true.
+- texto:
+    es: Creo que sí, más o menos.
+    en: Creo que sí, más o menos.
+  porque:
+    es: Inventa.
+    en: It makes something up.
+- texto:
+    es: Es una pregunta muy interesante. Siguiente.
+    en: Es una pregunta muy interesante. Siguiente.
+  porque:
+    es: La esquiva.
+    en: It dodges it.
+pistas:
+- es: ¿Con cuál seguirían fiándose de ti?
+  en: Which one would keep their trust?
+explicacion:
+  es: Reconocer lo que no se sabe [[responder-preguntas|da más confianza]] que improvisar.
+  en: Admitting what you do not know [[responder-preguntas|inspires more trust]] than improvising.

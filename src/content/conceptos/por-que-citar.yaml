@@ -1,0 +1,6 @@
+nombre: { es: "Por qué se cita", en: "Why you cite" }
+tipo: definicion
+definicion:
+  es: "Para separar lo propio de lo ajeno y que el lector pueda comprobarlo. Se citan palabras, ideas, datos e imágenes."
+  en: "To separate what is yours from what is not and let the reader check it. Words, ideas, data and images are cited."
+relacionados: [plagio, cita-textual-y-parafrasis]

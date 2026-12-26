@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- elegir-el-estilo
+enunciado:
+  es: ¿Verdadero o falso? En ingeniería hay que usar siempre IEEE, diga lo que diga la guía del centro.
+  en: True or false? In engineering you must always use IEEE, whatever the school's guide says.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién pone la nota?
+  en: Who gives the mark?
+explicacion:
+  es: Manda [[elegir-el-estilo|la guía de tu centro]].
+  en: '[[elegir-el-estilo|Your school''s guide]] decides.'

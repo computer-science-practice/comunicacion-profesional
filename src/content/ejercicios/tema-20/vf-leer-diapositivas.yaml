@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diapositivas
+- presentacion-oral
+enunciado:
+  es: ¿Verdadero o falso? Poner en la pantalla todo el texto que vas a decir ayuda al público a seguirte.
+  en: True or false? Putting on the screen all the text you are going to say helps the audience to follow
+    you.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se puede leer una cosa y escuchar otra?
+  en: Can you read one thing and listen to another?
+explicacion:
+  es: 'Leen más deprisa de lo que hablas y dejan de escuchar: ver [[diapositivas]].'
+  en: 'They read faster than you speak and stop listening: see [[diapositivas|slides]].'
