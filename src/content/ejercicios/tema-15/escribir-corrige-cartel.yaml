@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- minusculas-que-parecen-mayusculas
+- fechas-y-horas
+- formato-de-las-cifras
+enunciado:
+  es: Corrige las mayúsculas, las cifras y la hora de este cartel.
+  en: Correct the capitals, the figures and the time on this poster.
+partida: 'Presentación De La Nueva Web
+
+
+  El Martes 24 de Marzo, a las 18,30h, la Directora presentará la Web en la Sala 2. Aforo: 60 Personas.
+  Ocupado ya el 50%.'
+extension:
+  min: 28
+  max: 36
+criterios:
+- es: El título solo lleva mayúscula en la primera palabra.
+  en: The title has a capital only in the first word.
+- es: Día, mes y cargo van en minúscula.
+  en: Day, month and position have small letters.
+- es: La hora y el porcentaje llevan su espacio.
+  en: The time and the percentage have their space.
+ejemplo: 'Presentación de la nueva web
+
+
+  El martes 24 de marzo, a las 18:30 h, la directora presentará la web en la sala 2. Aforo: 60 personas.
+  Ocupado ya el 50 %.'
+pistas:
+- es: Empieza quitando mayúsculas.
+  en: Start by removing capitals.
+explicacion:
+  es: En el texto solo quedan mayúsculas al empezar cada frase. No hay ningún nombre propio.
+  en: In the text, capitals are left only at the start of each sentence. There is no proper name.

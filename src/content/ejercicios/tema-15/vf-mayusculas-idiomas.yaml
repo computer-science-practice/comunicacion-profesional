@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minusculas-que-parecen-mayusculas
+enunciado:
+  es: ¿Verdadero o falso? En español, los idiomas se escriben con mayúscula, como en inglés.
+  en: True or false? In Spanish, languages are written with a capital, as in English.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: '"Hablo español e inglés".'
+  en: '"Hablo español e inglés".'
+explicacion:
+  es: Van en [[minusculas-que-parecen-mayusculas|minúscula]], igual que las nacionalidades.
+  en: They have a [[minusculas-que-parecen-mayusculas|small letter]], like nationalities.

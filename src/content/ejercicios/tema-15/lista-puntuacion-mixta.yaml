@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntuacion-de-las-listas
+enunciado:
+  es: ¿Qué falla en la puntuación de esta lista?
+  en: What is wrong with the punctuation of this list?
+figura:
+  texto: 'Hay que traer:
+
+    - el carné;
+
+    - el código, que llega por correo,
+
+    - un bolígrafo.'
+opciones:
+- texto:
+    es: Los elementos tendrían que empezar por mayúscula
+    en: The items should start with a capital
+  porque:
+    es: No son frases completas.
+    en: They are not complete sentences.
+- texto:
+    es: El segundo elemento lleva coma y los demás, otro sistema
+    en: The second item has a comma and the others follow another system
+  correcta: true
+  porque:
+    es: Tendría que acabar en punto y coma.
+    en: It should end with a semicolon.
+- texto:
+    es: El último no puede acabar en punto
+    en: The last one cannot end with a full stop
+  porque:
+    es: Es lo que cierra la lista.
+    en: That is what closes the list.
+- texto:
+    es: Los dos puntos sobran detrás de "traer"
+    en: The colon after "traer" is not needed
+  porque:
+    es: En una lista vertical se admiten.
+    en: In a vertical list it is accepted.
+pistas:
+- es: Mira el último signo de cada línea.
+  en: Look at the last sign on each line.
+explicacion:
+  es: Como un elemento lleva una coma dentro, conviene [[puntuacion-de-las-listas|punto y coma]] en todos
+    menos el último.
+  en: Since one item has a comma inside, it is best to use a [[puntuacion-de-las-listas|semicolon]] in
+    all but the last.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- cursiva
+- comillas
+enunciado:
+  es: ¿Cómo se citan un capítulo y el libro al que pertenece?
+  en: How are a chapter and the book it belongs to mentioned?
+opciones:
+- texto:
+    es: Los dos en cursiva y sin comillas
+    en: Both in italics without quotation marks
+  porque:
+    es: No se distinguirían.
+    en: They could not be told apart.
+- texto:
+    es: El capítulo entre comillas y el libro en cursiva
+    en: The chapter in quotation marks and the book in italics
+  correcta: true
+  porque:
+    es: La parte y el todo se distinguen.
+    en: The part and the whole are told apart.
+- texto:
+    es: El capítulo en cursiva y el libro entre comillas
+    en: The chapter in italics and the book in quotation marks
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Los dos en negrita y sin cursiva
+    en: Both in bold without italics
+  porque:
+    es: La negrita no marca títulos.
+    en: Bold does not mark titles.
+pistas:
+- es: La obra completa es la que va en cursiva.
+  en: The complete work is the one in italics.
+explicacion:
+  es: 'Lo mismo vale para un artículo y su revista: ver [[cursiva]].'
+  en: 'The same goes for an article and its journal: see [[cursiva|italics]].'

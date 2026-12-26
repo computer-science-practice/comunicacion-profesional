@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cifras-o-palabras
+enunciado:
+  es: ¿Verdadero o falso? En "Nos vemos en la sala 2", el número va con cifra aunque sea pequeño, porque
+    identifica la sala.
+  en: True or false? In "Nos vemos en la sala 2", the number is in figures even though it is small, because
+    it identifies the room.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Dice cuántas salas hay?
+  en: Does it say how many rooms there are?
+explicacion:
+  es: '"Dos salas" es una cantidad; "la sala 2", un nombre. Ver [[cifras-o-palabras|cifras o palabras]].'
+  en: '"Dos salas" is a quantity; "la sala 2", a name. See [[cifras-o-palabras|figures or words]].'

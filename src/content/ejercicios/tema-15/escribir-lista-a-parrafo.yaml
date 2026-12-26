@@ -1,0 +1,39 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- cuando-usar-una-lista
+- conector
+enunciado:
+  es: Convierte esta lista en un párrafo en el que se vea cómo se relacionan las ideas.
+  en: Turn this list into a paragraph that shows how the ideas are related.
+partida: '- Hay 8 bibliotecas.
+
+  - 3 tienen ascensor.
+
+  - La formación es en un segundo piso.
+
+  - Vendrán personas mayores.
+
+  - Se hará en Montes.
+
+  - Montes tiene ascensor.'
+extension:
+  min: 30
+  max: 60
+criterios:
+- es: Es un solo párrafo, sin puntos de lista.
+  en: It is a single paragraph with no bullets.
+- es: La decisión, hacerla en Montes, y su motivo quedan claros.
+  en: The decision, to hold it in Montes, and its reason are clear.
+- es: Los números siguen un mismo criterio.
+  en: The numbers follow one criterion.
+- es: Hay al menos dos conectores bien usados.
+  en: There are at least two well-used connectors.
+ejemplo: La formación se hará en Montes. Como será en un segundo piso y vendrán personas mayores, hace
+  falta un ascensor, y solo lo tienen tres de las ocho bibliotecas. Montes es una de ellas.
+pistas:
+- es: ¿Cuál es la conclusión? Empieza por ella.
+  en: What is the conclusion? Start with it.
+explicacion:
+  es: En la lista, la decisión estaba en quinto lugar y nada decía por qué se tomó.
+  en: In the list, the decision was in fifth place and nothing said why it was taken.

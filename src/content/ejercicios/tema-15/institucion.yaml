@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- mayuscula-inicial
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: Trabaja en la Biblioteca Nacional y antes estuvo en otra Biblioteca.
+    en: Trabaja en la Biblioteca Nacional y antes estuvo en otra Biblioteca.
+  porque:
+    es: La segunda se nombra en general.
+    en: The second is mentioned in general.
+- texto:
+    es: Trabaja en la Biblioteca nacional y antes estuvo en otra biblioteca.
+    en: Trabaja en la Biblioteca nacional y antes estuvo en otra biblioteca.
+  porque:
+    es: Falta la mayúscula de "Nacional".
+    en: The capital of "Nacional" is missing.
+- texto:
+    es: Trabaja en la biblioteca Nacional y antes estuvo en otra Biblioteca.
+    en: Trabaja en la biblioteca Nacional y antes estuvo en otra Biblioteca.
+  porque:
+    es: Están al revés.
+    en: They are the wrong way round.
+- texto:
+    es: Trabaja en la Biblioteca Nacional y antes estuvo en otra biblioteca.
+    en: Trabaja en la Biblioteca Nacional y antes estuvo en otra biblioteca.
+  correcta: true
+  porque:
+    es: La primera es un nombre propio y la segunda, no.
+    en: The first is a proper name and the second is not.
+pistas:
+- es: ¿Cuál es el nombre completo de una institución?
+  en: Which one is the full name of an institution?
+explicacion:
+  es: Se marcan las palabras importantes del [[mayuscula-inicial|nombre completo]].
+  en: The important words of the [[mayuscula-inicial|full name]] are marked.

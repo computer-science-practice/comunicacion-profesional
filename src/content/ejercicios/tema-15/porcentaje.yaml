@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- formato-de-las-cifras
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: Contestó el 35 % de los usuarios.
+    en: Contestó el 35 % de los usuarios.
+  correcta: true
+  porque:
+    es: El símbolo va separado.
+    en: The symbol is separated.
+- texto:
+    es: Contestó el 35 %. de los usuarios.
+    en: Contestó el 35 %. de los usuarios.
+  porque:
+    es: Los símbolos no llevan punto.
+    en: Symbols have no full stop.
+- texto:
+    es: Contestó el treinta y cinco % de los usuarios.
+    en: Contestó el treinta y cinco % de los usuarios.
+  porque:
+    es: Mezcla palabras y símbolo.
+    en: It mixes words and symbol.
+- texto:
+    es: Contestó el 35% de los usuarios.
+    en: Contestó el 35% de los usuarios.
+  porque:
+    es: Falta el espacio.
+    en: The space is missing.
+pistas:
+- es: Se escribe como "35 km".
+  en: It is written like "35 km".
+explicacion:
+  es: Los [[formato-de-las-cifras|símbolos]] se separan de la cifra con un espacio.
+  en: '[[formato-de-las-cifras|Symbols]] are separated from the figure by a space.'

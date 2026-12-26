@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cifras-o-palabras
+enunciado:
+  es: ¿Verdadero o falso? "3 millones" es correcto, aunque combine una cifra y una palabra.
+  en: True or false? "3 millones" is correct, even though it combines a figure and a word.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué clase de palabra es "millón"?
+  en: What kind of word is "millón"?
+explicacion:
+  es: '"Millón" es un nombre y admite una cifra delante. "10 mil", en cambio, no se recomienda: ver [[cifras-o-palabras|cifras
+    o palabras]].'
+  en: '"Millón" is a noun and can take a figure before it. "10 mil", however, is not recommended: see
+    [[cifras-o-palabras|figures or words]].'

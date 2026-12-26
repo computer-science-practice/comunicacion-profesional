@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- fechas-y-horas
+enunciado:
+  es: Vas a escribir a un equipo de varios países. ¿Qué fecha no se puede malinterpretar?
+  en: You are going to write to a team from several countries. Which date cannot be misread?
+opciones:
+- texto:
+    es: 6.5.2026
+    en: 6.5.2026
+  porque:
+    es: Podría ser mayo o junio.
+    en: It could be May or June.
+- texto:
+    es: 5 de junio de 2026
+    en: 5 de junio de 2026
+  correcta: true
+  porque:
+    es: El mes va con letras.
+    en: The month is in letters.
+- texto:
+    es: 5/6/2026
+    en: 5/6/2026
+  porque:
+    es: Para algunos es el 6 de mayo.
+    en: For some it is 6 May.
+- texto:
+    es: 05-06-26
+    en: 05-06-26
+  porque:
+    es: Tampoco se sabe qué es cada número.
+    en: You cannot tell what each number is either.
+pistas:
+- es: ¿Qué parte se confunde al cambiar de país?
+  en: Which part gets confused when you change country?
+explicacion:
+  es: Las formas cortas son correctas, pero dependen de [[fechas-y-horas|quién las lea]].
+  en: The short forms are correct, but they depend on [[fechas-y-horas|who reads them]].

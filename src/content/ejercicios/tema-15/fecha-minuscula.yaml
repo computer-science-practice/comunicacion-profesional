@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minusculas-que-parecen-mayusculas
+- fechas-y-horas
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: el jueves 19 de marzo de 2.026
+    en: el jueves 19 de marzo de 2.026
+  porque:
+    es: Los años no llevan punto.
+    en: Years have no point.
+- texto:
+    es: el jueves, marzo 19, 2026
+    en: el jueves, marzo 19, 2026
+  porque:
+    es: Es el orden de Estados Unidos.
+    en: That is the order used in the United States.
+- texto:
+    es: el jueves 19 de marzo de 2026
+    en: el jueves 19 de marzo de 2026
+  correcta: true
+  porque:
+    es: Día y mes, en minúscula.
+    en: Day and month in small letters.
+- texto:
+    es: el Jueves 19 de Marzo de 2026
+    en: el Jueves 19 de Marzo de 2026
+  porque:
+    es: Sobran las dos mayúsculas.
+    en: Neither capital is needed.
+pistas:
+- es: Del número más pequeño al más grande.
+  en: From the smallest to the largest.
+explicacion:
+  es: Los días y los meses son [[minusculas-que-parecen-mayusculas|nombres comunes]] en español.
+  en: Days and months are [[minusculas-que-parecen-mayusculas|common nouns]] in Spanish.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mayusculas-en-los-titulos
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: guía para usuarios de la biblioteca.
+    en: guía para usuarios de la biblioteca.
+  porque:
+    es: Falta la primera y sobra el punto.
+    en: The first is missing and the full stop is not needed.
+- texto:
+    es: Guía para Usuarios de la Biblioteca
+    en: Guía para Usuarios de la Biblioteca
+  porque:
+    es: Es la costumbre del inglés.
+    en: It is the English custom.
+- texto:
+    es: Guía Para Usuarios De La Biblioteca
+    en: Guía Para Usuarios De La Biblioteca
+  porque:
+    es: Lleva mayúscula en todas.
+    en: It has a capital in every word.
+- texto:
+    es: Guía para usuarios de la biblioteca
+    en: Guía para usuarios de la biblioteca
+  correcta: true
+  porque:
+    es: Solo la primera palabra.
+    en: Only the first word.
+pistas:
+- es: No hay ningún nombre propio.
+  en: There is no proper name.
+explicacion:
+  es: Los [[mayusculas-en-los-titulos|títulos]] en español siguen la regla de una frase normal.
+  en: '[[mayusculas-en-los-titulos|Titles]] in Spanish follow the rule of an ordinary sentence.'

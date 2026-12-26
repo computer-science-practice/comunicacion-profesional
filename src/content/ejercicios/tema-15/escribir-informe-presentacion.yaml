@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cifras-o-palabras
+- formato-de-las-cifras
+- cuando-usar-una-lista
+- mayusculas-en-los-titulos
+enunciado:
+  es: Reescribe este informe breve con un título, un párrafo inicial con lo principal y una lista solo
+    donde ayude.
+  en: Rewrite this short report with a title, an opening paragraph with the main point and a list only
+    where it helps.
+partida: INFORME DE USO. En Marzo la Aplicación tuvo 12.400 visitas. Más que en Febrero, que fueron 9.800.
+  El Puerto fue la Biblioteca con más reservas, doscientas diez, luego Montes, 185, luego la Sede, 90.
+  El 62% se hicieron desde el móvil. Proponemos por eso mejorar primero la versión del móvil.
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: El título informa de lo principal y sigue la norma de las mayúsculas.
+  en: The title says what matters most and follows the rule on capitals.
+- es: La propuesta está al principio y con su motivo.
+  en: The proposal is at the beginning with its reason.
+- es: Los números están bien escritos y con un solo criterio.
+  en: The numbers are correctly written and follow one criterion.
+- es: La lista, si la hay, recoge las reservas por biblioteca.
+  en: The list, if there is one, gives the reservations by library.
+- es: No se ha perdido ni inventado ningún dato.
+  en: No fact has been lost or invented.
+ejemplo: 'Uso de la aplicación en marzo: hay que mejorar el móvil
+
+
+  Proponemos mejorar primero la versión para el móvil, porque desde él se hizo el 62 % de las reservas.
+
+
+  En marzo hubo 12 400 visitas, más que en febrero, con 9800. Las reservas se repartieron así:
+
+
+  - Puerto: 210
+
+  - Montes: 185
+
+  - Sede: 90'
+pistas:
+- es: ¿Qué parte es un razonamiento y qué parte son datos sueltos?
+  en: Which part is reasoning and which part is loose facts?
+explicacion:
+  es: El motivo va en un párrafo y las cantidades, en una lista. "12 400" lleva espacio y "9800" no, porque
+    [[formato-de-las-cifras|tiene cuatro cifras]].
+  en: The reason goes in a paragraph and the amounts in a list. "12 400" has a space and "9800" does not,
+    because [[formato-de-las-cifras|it has four digits]].

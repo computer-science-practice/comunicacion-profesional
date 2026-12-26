@@ -1,0 +1,10 @@
+nombre: { es: "Elementos que empiezan igual", en: "Items that start in the same way" }
+tipo: regla
+definicion:
+  es: "Todos los elementos de una lista tienen la misma forma y encajan con la frase que la presenta."
+  en: "All the items in a list have the same form and fit the sentence that introduces it."
+ejemplo:
+  es: "\"Hay que: abrir…, escribir…, elegir…\"."
+  en: "\"Hay que: abrir…, escribir…, elegir…\"."
+alias: { es: ["paralelismo"], en: ["parallelism"] }
+relacionados: [cuando-usar-una-lista]

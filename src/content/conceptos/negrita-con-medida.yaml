@@ -1,0 +1,6 @@
+nombre: { es: "Negrita con medida", en: "Bold in moderation" }
+tipo: definicion
+definicion:
+  es: "Sirve para encontrar algo al mirar por encima. Dos o tres palabras por párrafo, como mucho."
+  en: "It helps to find something at a glance. Two or three words per paragraph at most."
+relacionados: [cursiva]

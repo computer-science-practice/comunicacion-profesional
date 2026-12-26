@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cursiva
+- negrita-con-medida
+- fechas-y-horas
+- formato-de-las-cifras
+enunciado:
+  es: Tu equipo escribe documentos a la vez y cada persona lo hace a su manera. Redacta una hoja con cuatro
+    acuerdos de estilo, cada uno con un ejemplo.
+  en: Your team writes documents at the same time and each person does it in their own way. Write a sheet
+    with four style agreements, each with an example.
+extension:
+  min: 70
+  max: 140
+criterios:
+- es: Hay cuatro acuerdos distintos.
+  en: There are four different agreements.
+- es: Cada uno tiene un ejemplo correcto.
+  en: Each one has a correct example.
+- es: La hoja cumple sus propios acuerdos.
+  en: The sheet follows its own agreements.
+- es: Los elementos de la lista empiezan igual.
+  en: The items in the list start in the same way.
+- es: Se distingue lo que manda la norma de lo que ha elegido el equipo.
+  en: It tells apart what the norm requires from what the team has chosen.
+ejemplo: 'Acuerdos de estilo del equipo
+
+
+  Los dos primeros son normas del español; los otros dos los hemos elegido nosotros.
+
+
+  1. Escribimos los días, los meses y los cargos con minúscula: "el lunes 16 de marzo, la directora".
+
+  2. Separamos los símbolos con un espacio: "20 %", "17:00 h".
+
+  3. Usamos la coma para los decimales, porque nuestros lectores están en España: "6,5 puntos".
+
+  4. Reservamos la negrita para los plazos: una por párrafo, como mucho.
+
+
+  Si aparece una duda nueva, la decidimos juntos y la añadimos aquí.'
+pistas:
+- es: Elige acuerdos en los que ahora cada persona haga una cosa.
+  en: Choose agreements where each person now does something different.
+explicacion:
+  es: Un acuerdo escrito evita discutir lo mismo en cada documento. La norma deja libres el signo de los
+    decimales y la cantidad de [[negrita-con-medida|negrita]], así que ahí sí decide el equipo.
+  en: A written agreement avoids arguing about the same thing in every document. The norm leaves open
+    the decimal sign and the amount of [[negrita-con-medida|bold]], so there the team decides.

@@ -1,0 +1,10 @@
+nombre: { es: "Formato de las cifras", en: "Format of figures" }
+tipo: regla
+definicion:
+  es: "Miles con un espacio a partir de cinco cifras, decimales con coma o punto y símbolos separados por un espacio."
+  en: "Thousands with a space from five digits, decimals with a comma or a point, and symbols separated by a space."
+ejemplo:
+  es: "\"1500\", \"12 000\", \"6,5\", \"20 %\"."
+  en: "\"1500\", \"12 000\", \"6,5\", \"20 %\"."
+alias: { es: ["separador de miles", "porcentaje"], en: ["thousands separator", "percentage"] }
+relacionados: [cifras-o-palabras]

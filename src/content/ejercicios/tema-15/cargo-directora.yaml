@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- minusculas-que-parecen-mayusculas
+enunciado:
+  es: ¿Cómo se escribe el cargo en "Hablará la ___ de la biblioteca"?
+  en: How is the position written in "Hablará la ___ de la biblioteca"?
+opciones:
+- texto:
+    es: 'Con mayúscula: "Directora", por respeto'
+    en: 'With a capital: "Directora", out of respect'
+  porque:
+    es: El respeto no se marca así.
+    en: Respect is not shown that way.
+- texto:
+    es: Con mayúscula, si se conoce su nombre
+    en: With a capital, if her name is known
+  porque:
+    es: Conocerlo no cambia nada.
+    en: Knowing it changes nothing.
+- texto:
+    es: 'Entre comillas: "la ''directora''"'
+    en: 'In quotation marks: "la ''directora''"'
+  porque:
+    es: Parecería que no lo es.
+    en: It would look as if she were not.
+- texto:
+    es: 'Con minúscula: "directora"'
+    en: 'With a small letter: "directora"'
+  correcta: true
+  porque:
+    es: Los cargos son nombres comunes.
+    en: Positions are common nouns.
+pistas:
+- es: ¿Es un nombre propio?
+  en: Is it a proper name?
+explicacion:
+  es: Los [[minusculas-que-parecen-mayusculas|cargos]] van en minúscula, también delante del nombre.
+  en: '[[minusculas-que-parecen-mayusculas|Positions]] have a small letter, also before the name.'

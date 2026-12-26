@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- elementos-paralelos
+enunciado:
+  es: ¿Qué elemento rompe la lista?
+  en: Which item breaks the list?
+figura:
+  texto: 'La persona encargada tiene que:
+
+    1. abrir la sala,
+
+    2. encender los equipos,
+
+    3. limpieza de las mesas,
+
+    4. anotar las incidencias.'
+opciones:
+- texto:
+    es: El 2
+    en: Number 2
+  porque:
+    es: Encaja con "tiene que".
+    en: It fits "tiene que".
+- texto:
+    es: El 4
+    en: Number 4
+  porque:
+    es: Encaja con "tiene que".
+    en: It fits "tiene que".
+- texto:
+    es: El 1
+    en: Number 1
+  porque:
+    es: Encaja con "tiene que".
+    en: It fits "tiene que".
+- texto:
+    es: El 3
+    en: Number 3
+  correcta: true
+  porque:
+    es: Es un nombre; los demás son verbos.
+    en: It is a noun; the others are verbs.
+pistas:
+- es: Lee "tiene que" delante de cada uno.
+  en: Read "tiene que" before each one.
+explicacion:
+  es: '"Limpiar las mesas". Los [[elementos-paralelos|elementos]] tienen que empezar igual.'
+  en: '"Limpiar las mesas". The [[elementos-paralelos|items]] have to start in the same way.'

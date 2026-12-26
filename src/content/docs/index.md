@@ -52,7 +52,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 12. [La coma](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/)
 13. [Los demás signos de puntuación](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/)
 14. [Dudas de ortografía y gramática](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/)
-15. Mayúsculas, cursiva, números y listas
+15. [Mayúsculas, cursiva, números y listas](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/)
 16. Revisar un texto
 
 ### Textos del trabajo

@@ -1,0 +1,6 @@
+nombre: { es: "Puntuación de las listas", en: "Punctuation of lists" }
+tipo: regla
+definicion:
+  es: "Elementos cortos, minúscula y coma o nada; largos, minúscula y punto y coma; frases completas, mayúscula y punto."
+  en: "Short items, small letter and comma or nothing; long ones, small letter and semicolon; complete sentences, capital and full stop."
+relacionados: [punto-y-coma, dos-puntos-que-sobran]

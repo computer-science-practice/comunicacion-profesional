@@ -1,0 +1,12 @@
+nombre: { es: "Cifras o palabras", en: "Figures or words" }
+tipo: regla
+definicion:
+  es: "Los números pequeños, con palabras en un texto corriente; con cifras si llevan unidad, identifican algo o el texto es técnico."
+  en: "Small numbers in words in ordinary writing; in figures if they have a unit, identify something or the text is technical."
+ejemplo:
+  es: "\"Tres salas\", \"la sala 2\", \"20 %\"."
+  en: "\"Tres salas\", \"la sala 2\", \"20 %\"."
+relacionados: [formato-de-las-cifras]
+errores:
+  - es: "Mezclar en una serie: \"tres sillas y 12 mesas\"."
+    en: "Mixing within a series: \"tres sillas y 12 mesas\"."

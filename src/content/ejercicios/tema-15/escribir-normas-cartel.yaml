@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- elementos-paralelos
+- negrita-con-medida
+- puntuacion-de-las-listas
+enunciado:
+  es: 'Escribe un cartel con cuatro o cinco normas para una sala de estudio: título, una frase que presente
+    la lista y la lista.'
+  en: 'Write a sign with four or five rules for a study room: title, a sentence introducing the list and
+    the list.'
+extension:
+  min: 35
+  max: 75
+criterios:
+- es: El título solo lleva mayúscula en la primera palabra y no acaba en punto.
+  en: The title has a capital only in the first word and has no final full stop.
+- es: Todas las normas empiezan igual y encajan con la frase que las presenta.
+  en: All the rules start in the same way and fit the sentence that introduces them.
+- es: La puntuación de la lista es la misma en todos los elementos.
+  en: The punctuation of the list is the same in all the items.
+- es: Las horas y las cifras siguen la norma.
+  en: Times and figures follow the norm.
+ejemplo: 'Normas de la sala de estudio
+
+
+  Para que todos podamos trabajar, pedimos:
+
+
+  - hablar en voz baja;
+
+  - silenciar el móvil;
+
+  - comer fuera de la sala, en la zona de la entrada;
+
+  - dejar libre la mesa si se sale más de 30 minutos;
+
+  - recoger todo antes de las 20:45 h.'
+pistas:
+- es: Decide primero si cada norma será una frase completa o parte de una.
+  en: Decide first whether each rule will be a complete sentence or part of one.
+explicacion:
+  es: Los elementos continúan la frase "pedimos", así que van con minúscula; como uno lleva una coma dentro,
+    se separan con [[puntuacion-de-las-listas|punto y coma]].
+  en: The items continue the sentence "pedimos", so they have small letters; as one has a comma inside,
+    they are separated by [[puntuacion-de-las-listas|semicolons]].

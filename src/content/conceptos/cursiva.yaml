@@ -1,0 +1,6 @@
+nombre: { es: "Cursiva", en: "Italics" }
+tipo: definicion
+definicion:
+  es: "Letra inclinada para títulos de obras completas, palabras de otro idioma y palabras de las que se habla."
+  en: "Slanted letters for titles of complete works, words from another language and words being talked about."
+relacionados: [comillas, escritura-de-extranjerismos]

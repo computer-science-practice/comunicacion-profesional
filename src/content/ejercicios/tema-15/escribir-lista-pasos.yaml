@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- cuando-usar-una-lista
+- elementos-paralelos
+- puntuacion-de-las-listas
+enunciado:
+  es: Convierte este párrafo en una lista de pasos.
+  en: Turn this paragraph into a list of steps.
+partida: Para sacar el carné hay que rellenar una hoja, y luego la entregas en el mostrador con una foto;
+  después es necesaria la firma, y al final el carné se recoge al día siguiente.
+extension:
+  min: 25
+  max: 45
+criterios:
+- es: La lista está numerada.
+  en: The list is numbered.
+- es: Todos los pasos empiezan con un verbo en la misma forma.
+  en: All the steps start with a verb in the same form.
+- es: La puntuación es igual en todos.
+  en: The punctuation is the same in all of them.
+- es: No falta ningún paso.
+  en: No step is missing.
+ejemplo: 'Para sacar el carné:
+
+
+  1. Rellena la hoja de solicitud.
+
+  2. Entrégala en el mostrador con una foto.
+
+  3. Firma en la pantalla.
+
+  4. Recoge el carné al día siguiente.'
+pistas:
+- es: Escribe solo los verbos y luego completa.
+  en: Write only the verbs and then complete them.
+explicacion:
+  es: 'Cada paso es una frase completa: mayúscula y punto. "Es necesaria la firma" no decía dónde se firma;
+    al pasarlo a verbo, el hueco se ve. Aquí se ha supuesto que es en la pantalla.'
+  en: 'Each step is a complete sentence: capital and full stop. "Es necesaria la firma" did not say where
+    to sign; turning it into a verb shows the gap. Here it has been assumed that it is on the screen.'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cursiva
+- comillas
+enunciado:
+  es: ¿Cómo se marca el título de un libro en un informe?
+  en: How is the title of a book marked in a report?
+opciones:
+- texto:
+    es: Subrayado
+    en: Underlined
+  porque:
+    es: Parecería un enlace.
+    en: It would look like a link.
+- texto:
+    es: Todo en mayúsculas
+    en: All in capitals
+  porque:
+    es: Se lee peor y no es la norma.
+    en: It is harder to read and is not the norm.
+- texto:
+    es: En cursiva
+    en: In italics
+  correcta: true
+  porque:
+    es: Es una obra completa.
+    en: It is a complete work.
+- texto:
+    es: En negrita
+    en: In bold
+  porque:
+    es: La negrita sirve para encontrar datos.
+    en: Bold is for finding facts.
+pistas:
+- es: Un capítulo iría de otra manera.
+  en: A chapter would be done differently.
+explicacion:
+  es: La obra, en [[cursiva]]; sus partes, entre comillas.
+  en: The work, in [[cursiva|italics]]; its parts, in quotation marks.

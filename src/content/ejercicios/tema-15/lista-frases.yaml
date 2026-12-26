@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- puntuacion-de-las-listas
+enunciado:
+  es: Los elementos de una lista son frases completas. ¿Cómo se puntúan?
+  en: The items in a list are complete sentences. How are they punctuated?
+opciones:
+- texto:
+    es: Minúscula al empezar y punto solo en la última
+    en: A small letter at the start and a full stop only in the last
+  porque:
+    es: No cierra las demás frases.
+    en: It does not close the other sentences.
+- texto:
+    es: Mayúscula al empezar y punto y coma al final
+    en: A capital at the start and a semicolon at the end
+  porque:
+    es: Mezcla dos sistemas.
+    en: It mixes two systems.
+- texto:
+    es: Minúscula al empezar y coma al final de cada una
+    en: A small letter at the start and a comma at the end of each
+  porque:
+    es: Es para elementos cortos.
+    en: That is for short items.
+- texto:
+    es: Mayúscula al empezar y punto al final de cada una
+    en: A capital at the start and a full stop at the end of each
+  correcta: true
+  porque:
+    es: Como cualquier frase.
+    en: Like any sentence.
+pistas:
+- es: ¿Cómo se escribe una frase fuera de la lista?
+  en: How is a sentence written outside a list?
+explicacion:
+  es: La [[puntuacion-de-las-listas|puntuación de la lista]] depende de lo que son sus elementos.
+  en: The [[puntuacion-de-las-listas|punctuation of a list]] depends on what its items are.

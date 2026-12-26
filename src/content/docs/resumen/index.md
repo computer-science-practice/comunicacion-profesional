@@ -30,7 +30,7 @@ Versión condensada de cada tema, pensada para repasar.
 12. [La coma](tema-12/)
 13. [Los demás signos de puntuación](tema-13/)
 14. [Dudas de ortografía y gramática](tema-14/)
-15. Mayúsculas, cursiva, números y listas
+15. [Mayúsculas, cursiva, números y listas](tema-15/)
 16. Revisar un texto
 
 ## Textos del trabajo

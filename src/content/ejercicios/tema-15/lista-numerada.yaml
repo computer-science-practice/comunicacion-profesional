@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-usar-una-lista
+enunciado:
+  es: ¿Qué contenido pide una lista numerada?
+  en: Which content calls for a numbered list?
+opciones:
+- texto:
+    es: Los ingredientes, sin ningún orden
+    en: The ingredients, in no order
+  porque:
+    es: Bastan puntos.
+    en: Bullets are enough.
+- texto:
+    es: Los pasos para instalar un programa
+    en: The steps to install a program
+  correcta: true
+  porque:
+    es: El orden importa.
+    en: The order matters.
+- texto:
+    es: Las razones enlazadas de una decisión
+    en: The linked reasons for a decision
+  porque:
+    es: Se explican mejor en un párrafo.
+    en: They are better explained in a paragraph.
+- texto:
+    es: La única condición de un acuerdo
+    en: The only condition of an agreement
+  porque:
+    es: Un solo elemento no es una lista.
+    en: A single item is not a list.
+pistas:
+- es: ¿Dónde pasaría algo si cambias el orden?
+  en: Where would something go wrong if you changed the order?
+explicacion:
+  es: Los [[cuando-usar-una-lista|números]] dicen "primero esto y luego lo otro".
+  en: '[[cuando-usar-una-lista|Numbers]] say "first this and then that".'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- mayuscula-inicial
+enunciado:
+  es: ¿En qué frase es correcto "Bases de Datos", con mayúsculas?
+  en: In which sentence is "Bases de Datos", with capitals, correct?
+opciones:
+- texto:
+    es: Sabe mucho de Bases de Datos.
+    en: Sabe mucho de Bases de Datos.
+  porque:
+    es: Es un campo, no la asignatura.
+    en: It is a field, not the subject.
+- texto:
+    es: Hay que copiar las Bases de Datos cada noche.
+    en: Hay que copiar las Bases de Datos cada noche.
+  porque:
+    es: Son unas bases concretas, pero no su nombre.
+    en: They are specific databases, but not their name.
+- texto:
+    es: Este año da Bases de Datos en segundo.
+    en: Este año da Bases de Datos en segundo.
+  correcta: true
+  porque:
+    es: Es el nombre de una asignatura.
+    en: It is the name of a subject.
+- texto:
+    es: Las empresas guardan Bases de Datos enormes.
+    en: Las empresas guardan Bases de Datos enormes.
+  porque:
+    es: Son bases de datos en general.
+    en: They are databases in general.
+pistas:
+- es: ¿Dónde es el nombre de algo con horario y profesor?
+  en: Where is it the name of something with a timetable and a teacher?
+explicacion:
+  es: Las [[mayuscula-inicial|asignaturas]] llevan mayúscula en las palabras importantes.
+  en: '[[mayuscula-inicial|Subjects]] have capitals in the important words.'

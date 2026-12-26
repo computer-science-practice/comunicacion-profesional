@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- formato-de-las-cifras
+enunciado:
+  es: Un informe para varios países dice que cada equipo cuesta "1.250 euros". ¿Qué riesgo hay?
+  en: A report for several countries says each computer costs "1.250 euros". What is the risk?
+opciones:
+- texto:
+    es: Que alguien lea "ciento veinticinco euros"
+    en: Someone may read "a hundred and twenty-five euros"
+  porque:
+    es: El punto no quita cifras.
+    en: The point does not remove digits.
+- texto:
+    es: Ninguno, porque el punto de miles es universal
+    en: None, because the point for thousands is universal
+  porque:
+    es: No lo es.
+    en: It is not.
+- texto:
+    es: Que el corrector lo marque en rojo
+    en: The spellchecker may mark it in red
+  porque:
+    es: No es ese el problema.
+    en: That is not the problem.
+- texto:
+    es: Que alguien lea "un euro y veinticinco céntimos"
+    en: Someone may read "one euro and twenty-five cents"
+  correcta: true
+  porque:
+    es: En muchos países el punto marca los decimales.
+    en: In many countries the point marks decimals.
+pistas:
+- es: ¿Qué signo usan los decimales en Estados Unidos o en México?
+  en: Which sign do decimals use in the United States or Mexico?
+explicacion:
+  es: '"1250 euros" [[formato-de-las-cifras|no admite dos lecturas]].'
+  en: '"1250 euros" [[formato-de-las-cifras|cannot be read in two ways]].'

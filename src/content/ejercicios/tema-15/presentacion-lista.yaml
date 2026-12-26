@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- elementos-paralelos
+enunciado:
+  es: La lista empieza con "La aplicación permite". ¿Qué tres elementos encajan?
+  en: The list begins with "La aplicación permite". Which three items fit?
+opciones:
+- texto:
+    es: para reservar una sala · para cancelarla · para ver el horario
+    en: para reservar una sala · para cancelarla · para ver el horario
+  porque:
+    es: Son iguales entre sí, pero "permite para" no encaja.
+    en: They match one another, but "permite para" does not fit.
+- texto:
+    es: reservar una sala · cancelar una reserva · ver el horario
+    en: reservar una sala · cancelar una reserva · ver el horario
+  correcta: true
+  porque:
+    es: Los tres completan "permite".
+    en: All three complete "permite".
+- texto:
+    es: reservar una sala · cancelación de reservas · se ve el horario
+    en: reservar una sala · cancelación de reservas · se ve el horario
+  porque:
+    es: Cada uno tiene una forma.
+    en: Each one has a different form.
+- texto:
+    es: que reserves una sala · cancelar una reserva · el horario
+    en: que reserves una sala · cancelar una reserva · el horario
+  porque:
+    es: Cada uno tiene una forma.
+    en: Each one has a different form.
+pistas:
+- es: 'Hay dos condiciones: iguales entre sí y que encajen con el comienzo.'
+  en: 'There are two conditions: the same as one another and fitting the beginning.'
+explicacion:
+  es: Los [[elementos-paralelos|elementos]] continúan la frase que los presenta.
+  en: The [[elementos-paralelos|items]] continue the sentence that introduces them.

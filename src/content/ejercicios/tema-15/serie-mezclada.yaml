@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cifras-o-palabras
+enunciado:
+  es: ¿Qué falla en "Se pidieron tres pantallas, 12 cables y cuatro mesas"?
+  en: What is wrong with "Se pidieron tres pantallas, 12 cables y cuatro mesas"?
+opciones:
+- texto:
+    es: Mezcla palabras y cifras en la misma serie
+    en: It mixes words and figures in the same series
+  correcta: true
+  porque:
+    es: Mejor "3, 12 y 4" o "tres, doce y cuatro".
+    en: Better "3, 12 y 4" or "tres, doce y cuatro".
+- texto:
+    es: Los números pequeños no pueden ir con palabras
+    en: Small numbers cannot be in words
+  porque:
+    es: Sí pueden.
+    en: They can.
+- texto:
+    es: Falta una coma delante de la última "y"
+    en: A comma is missing before the last "y"
+  porque:
+    es: En una serie simple no va.
+    en: It is not used in a simple series.
+- texto:
+    es: Las cantidades tendrían que ir en negrita
+    en: The quantities should be in bold
+  porque:
+    es: No hace falta.
+    en: There is no need.
+pistas:
+- es: Compara los tres números entre sí.
+  en: Compare the three numbers with one another.
+explicacion:
+  es: Cualquiera de las dos formas vale, si se usa en [[cifras-o-palabras|toda la serie]].
+  en: Either form is fine, if it is used in the [[cifras-o-palabras|whole series]].

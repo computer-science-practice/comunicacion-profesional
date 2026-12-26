@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-usar-una-lista
+enunciado:
+  es: ¿Qué le pasa a esta lista?
+  en: What is wrong with this list?
+figura:
+  texto: '- La sala del Puerto es la más grande.
+
+    - Está lejos.
+
+    - Hay autobús.
+
+    - La elegimos.'
+opciones:
+- texto:
+    es: Tiene pocos elementos para ser una lista
+    en: It has too few items to be a list
+  porque:
+    es: Cuatro bastan.
+    en: Four are enough.
+- texto:
+    es: Los elementos deberían ir numerados
+    en: The items should be numbered
+  porque:
+    es: Los números no añaden la relación.
+    en: Numbers do not add the relationship.
+- texto:
+    es: Los elementos deberían llevar coma
+    en: The items should have a comma
+  porque:
+    es: 'Son frases completas: punto.'
+    en: 'They are complete sentences: full stop.'
+- texto:
+    es: Esconde cómo se relacionan las ideas
+    en: It hides how the ideas are related
+  correcta: true
+  porque:
+    es: Falta decir "aunque", "pero", "por eso".
+    en: '"Aunque", "pero", "por eso" are missing.'
+pistas:
+- es: Intenta leerla en voz alta como una explicación.
+  en: Try to read it aloud as an explanation.
+explicacion:
+  es: '"Elegimos la sala del Puerto porque es la más grande. Está lejos, pero hay autobús". Es un [[cuando-usar-una-lista|razonamiento]],
+    no una lista.'
+  en: '"Elegimos la sala del Puerto porque es la más grande. Está lejos, pero hay autobús". It is [[cuando-usar-una-lista|reasoning]],
+    not a list.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- negrita-con-medida
+enunciado:
+  es: Un aviso tiene el ochenta por ciento del texto en negrita. ¿Qué pasa?
+  en: Eighty per cent of a notice is in bold. What happens?
+opciones:
+- texto:
+    es: Es obligatorio en los avisos
+    en: It is compulsory in notices
+  porque:
+    es: No hay tal norma.
+    en: There is no such rule.
+- texto:
+    es: El texto pasa a ser incorrecto
+    en: The text becomes incorrect
+  porque:
+    es: Es un problema de lectura, no de norma.
+    en: It is a reading problem, not a matter of rules.
+- texto:
+    es: Se lee más deprisa y mejor
+    en: It is read faster and better
+  porque:
+    es: Cuesta más.
+    en: It is harder.
+- texto:
+    es: Ya no se ve qué es lo importante
+    en: You can no longer see what is important
+  correcta: true
+  porque:
+    es: Si todo destaca, no destaca nada.
+    en: If everything stands out, nothing does.
+pistas:
+- es: Piensa en para qué sirve destacar.
+  en: Think about what highlighting is for.
+explicacion:
+  es: 'Es un consejo: [[negrita-con-medida|dos o tres palabras]] por párrafo.'
+  en: 'It is advice: [[negrita-con-medida|two or three words]] per paragraph.'

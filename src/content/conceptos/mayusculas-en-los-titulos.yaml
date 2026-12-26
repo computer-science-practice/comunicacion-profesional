@@ -1,0 +1,9 @@
+nombre: { es: "Mayúsculas en los títulos", en: "Capitals in titles" }
+tipo: regla
+definicion:
+  es: "En español, un título solo lleva mayúscula en la primera palabra y en los nombres propios."
+  en: "In Spanish, a title has a capital only in the first word and in proper names."
+ejemplo:
+  es: "\"Cómo reservar una sala en Montes\"."
+  en: "\"Cómo reservar una sala en Montes\"."
+relacionados: [titulos-informativos, titulos-sin-punto]

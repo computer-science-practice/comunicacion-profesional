@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo usar una lista", en: "When to use a list" }
+tipo: definicion
+definicion:
+  es: "Para tres o más elementos del mismo tipo que se miran uno a uno. Numerada, si importa el orden. No sirve para razonar."
+  en: "For three or more items of the same kind that are looked at one by one. Numbered if the order matters. It is no good for reasoning."
+relacionados: [elementos-paralelos, puntuacion-de-las-listas]

@@ -30,7 +30,7 @@ A full explanation of each topic in the subject.
 12. [The comma](tema-12/)
 13. [The other punctuation marks](tema-13/)
 14. [Spelling and grammar doubts](tema-14/)
-15. Capitals, italics, numbers and lists
+15. [Capitals, italics, numbers and lists](tema-15/)
 16. Revising a text
 
 ## Texts at work

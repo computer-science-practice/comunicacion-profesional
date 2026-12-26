@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- formato-de-las-cifras
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: 1'500 usuarios y 12'000 visitas
+    en: 1'500 usuarios y 12'000 visitas
+  porque:
+    es: La comilla no separa cifras.
+    en: The apostrophe does not separate digits.
+- texto:
+    es: 1.500 usuarios y 12.000 visitas
+    en: 1.500 usuarios y 12.000 visitas
+  porque:
+    es: El punto ya no se recomienda.
+    en: The point is no longer recommended.
+- texto:
+    es: 1,500 usuarios y 12,000 visitas
+    en: 1,500 usuarios y 12,000 visitas
+  porque:
+    es: En España la coma marca decimales.
+    en: In Spain the comma marks decimals.
+- texto:
+    es: 1500 usuarios y 12 000 visitas
+    en: 1500 usuarios y 12 000 visitas
+  correcta: true
+  porque:
+    es: Cuatro cifras, juntas; cinco, con un espacio.
+    en: Four digits, together; five, with a space.
+pistas:
+- es: 'Ni punto ni coma: podrían leerse como decimales.'
+  en: 'Neither point nor comma: they could be read as decimals.'
+explicacion:
+  es: Es la forma [[formato-de-las-cifras|que se entiende en todos los países]].
+  en: It is the form [[formato-de-las-cifras|understood in every country]].

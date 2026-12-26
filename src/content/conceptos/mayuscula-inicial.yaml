@@ -1,0 +1,9 @@
+nombre: { es: "Mayúscula inicial", en: "Initial capital" }
+tipo: regla
+definicion:
+  es: "Al empezar una frase, en los nombres propios y en las palabras importantes del nombre completo de una institución."
+  en: "At the start of a sentence, in proper names and in the important words of an institution's full name."
+ejemplo:
+  es: "\"Biblioteca Nacional\", pero \"la biblioteca abre a las nueve\"."
+  en: "\"Biblioteca Nacional\", but \"la biblioteca abre a las nueve\"."
+relacionados: [minusculas-que-parecen-mayusculas, mayusculas-en-los-titulos]

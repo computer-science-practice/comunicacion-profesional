@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fechas-y-horas
+enunciado:
+  es: ¿Qué hora está mal expresada?
+  en: Which time is wrongly expressed?
+opciones:
+- texto:
+    es: a las 17:00
+    en: a las 17:00
+  porque:
+    es: El símbolo se puede quitar.
+    en: The symbol can be left out.
+- texto:
+    es: a las 17:00 de la tarde
+    en: a las 17:00 de la tarde
+  correcta: true
+  porque:
+    es: Mezcla los dos modelos.
+    en: It mixes the two models.
+- texto:
+    es: a las 17:00 h
+    en: a las 17:00 h
+  porque:
+    es: Bien en una convocatoria.
+    en: Fine in a meeting notice.
+- texto:
+    es: a las cinco de la tarde
+    en: a las cinco de la tarde
+  porque:
+    es: Bien en un texto seguido.
+    en: Fine in running text.
+pistas:
+- es: Una dice dos veces la misma información.
+  en: One gives the same information twice.
+explicacion:
+  es: Con el modelo de 24 horas, [[fechas-y-horas|"de la tarde"]] sobra.
+  en: With the 24-hour clock, [[fechas-y-horas|"de la tarde"]] is not needed.

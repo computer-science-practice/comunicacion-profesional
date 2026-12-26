@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cursiva
+- escritura-de-extranjerismos
+enunciado:
+  es: En un informe a ordenador, ¿qué hay que poner en cursiva?
+  en: In a report written on a computer, what has to go in italics?
+opciones:
+- texto:
+    es: El manual Redes para empezar
+    en: The manual Redes para empezar
+  correcta: true
+  porque:
+    es: Es el título de una obra completa.
+    en: It is the title of a complete work.
+- texto:
+    es: El cargo de directora
+    en: The position of directora
+  porque:
+    es: Va en letra normal.
+    en: It goes in normal letters.
+- texto:
+    es: El nombre Biblioteca Nacional
+    en: The name Biblioteca Nacional
+  porque:
+    es: Una institución va en letra normal.
+    en: An institution goes in normal letters.
+- texto:
+    es: El capítulo Las redes locales
+    en: The chapter Las redes locales
+  porque:
+    es: Un capítulo va entre comillas.
+    en: A chapter goes in quotation marks.
+pistas:
+- es: Busca una obra completa.
+  en: Look for a complete work.
+explicacion:
+  es: Instituciones, en letra normal; partes de una obra, entre comillas; obras, en [[cursiva]].
+  en: Institutions, in normal letters; parts of a work, in quotation marks; works, in [[cursiva|italics]].

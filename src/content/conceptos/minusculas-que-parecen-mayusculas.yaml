@@ -1,0 +1,9 @@
+nombre: { es: "Días, meses y cargos en minúscula", en: "Days, months and positions in small letters" }
+tipo: regla
+definicion:
+  es: "Los días, los meses, los cargos, los idiomas y las nacionalidades se escriben con minúscula."
+  en: "Days, months, positions, languages and nationalities are written with a small letter."
+ejemplo:
+  es: "\"El lunes 16 de marzo, la directora hablará en español\"."
+  en: "\"El lunes 16 de marzo, la directora hablará en español\"."
+relacionados: [mayuscula-inicial, fechas-y-horas]

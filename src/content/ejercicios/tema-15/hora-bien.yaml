@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fechas-y-horas
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: La reunión empieza a las 16:30 h de la tarde.
+    en: La reunión empieza a las 16:30 h de la tarde.
+  porque:
+    es: Las 16 ya son de la tarde.
+    en: 16 is already in the afternoon.
+- texto:
+    es: La reunión empieza a las 16,30 h.
+    en: La reunión empieza a las 16,30 h.
+  porque:
+    es: La coma no separa horas y minutos.
+    en: A comma does not separate hours and minutes.
+- texto:
+    es: La reunión empieza a las 16:30h.
+    en: La reunión empieza a las 16:30h.
+  porque:
+    es: Falta el espacio.
+    en: The space is missing.
+- texto:
+    es: La reunión empieza a las 16:30 h.
+    en: La reunión empieza a las 16:30 h.
+  correcta: true
+  porque:
+    es: Dos puntos y espacio delante de la "h".
+    en: Colon and a space before the "h".
+pistas:
+- es: La "h" es un símbolo, como "km".
+  en: '"h" is a symbol, like "km".'
+explicacion:
+  es: Es el formato de las [[fechas-y-horas|horas]] en horarios y convocatorias.
+  en: It is the format for [[fechas-y-horas|times]] in timetables and meeting notices.

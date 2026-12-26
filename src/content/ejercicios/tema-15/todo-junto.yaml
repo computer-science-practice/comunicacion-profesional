@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- minusculas-que-parecen-mayusculas
+- formato-de-las-cifras
+- fechas-y-horas
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: El 3 de abril, el Presidente entregará 15 000 € a las 9:00 h.
+    en: El 3 de abril, el Presidente entregará 15 000 € a las 9:00 h.
+  porque:
+    es: El cargo va en minúscula.
+    en: The position has a small letter.
+- texto:
+    es: El 3 de abril, el presidente entregará 15000€ a las 9:00h.
+    en: El 3 de abril, el presidente entregará 15000€ a las 9:00h.
+  porque:
+    es: Faltan tres espacios.
+    en: Three spaces are missing.
+- texto:
+    es: El 3 de abril, el presidente entregará 15 000 € a las 9:00 h.
+    en: El 3 de abril, el presidente entregará 15 000 € a las 9:00 h.
+  correcta: true
+  porque:
+    es: Mes y cargo en minúscula, miles y símbolos con espacio.
+    en: Month and position in small letters, thousands and symbols with a space.
+- texto:
+    es: El 3 de Abril, el presidente entregará 15 000 € a las 9:00 h.
+    en: El 3 de Abril, el presidente entregará 15 000 € a las 9:00 h.
+  porque:
+    es: El mes va en minúscula.
+    en: The month has a small letter.
+pistas:
+- es: 'Revisa por orden: mes, cargo, cantidad y hora.'
+  en: 'Check in order: month, position, amount and time.'
+explicacion:
+  es: 'Cuatro reglas en una línea: ver [[formato-de-las-cifras|cifras]] y [[minusculas-que-parecen-mayusculas|minúsculas]].'
+  en: 'Four rules in one line: see [[formato-de-las-cifras|figures]] and [[minusculas-que-parecen-mayusculas|small
+    letters]].'

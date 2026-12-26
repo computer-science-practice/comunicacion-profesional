@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mayusculas-en-los-titulos
+- mayuscula-inicial
+enunciado:
+  es: ¿Qué opción sigue la norma?
+  en: Which option follows the norm?
+opciones:
+- texto:
+    es: RESULTADOS de la prueba en Montes y Lugo
+    en: RESULTADOS de la prueba en Montes y Lugo
+  porque:
+    es: La primera palabra no va entera en mayúsculas.
+    en: The first word is not all in capitals.
+- texto:
+    es: Resultados de la Prueba en Montes y Lugo
+    en: Resultados de la Prueba en Montes y Lugo
+  porque:
+    es: '"Prueba" no es un nombre propio.'
+    en: '"Prueba" is not a proper name.'
+- texto:
+    es: Resultados de la prueba en Montes y Lugo
+    en: Resultados de la prueba en Montes y Lugo
+  correcta: true
+  porque:
+    es: La primera palabra y los dos nombres propios.
+    en: The first word and the two proper names.
+- texto:
+    es: Resultados de la prueba en montes y lugo
+    en: Resultados de la prueba en montes y lugo
+  porque:
+    es: Faltan las de los lugares.
+    en: Those of the places are missing.
+pistas:
+- es: Hay dos nombres de lugar.
+  en: There are two place names.
+explicacion:
+  es: Un [[mayusculas-en-los-titulos|título]] solo lleva las mayúsculas que tendría una frase.
+  en: A [[mayusculas-en-los-titulos|title]] has only the capitals that a sentence would have.

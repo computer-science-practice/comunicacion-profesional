@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- mayusculas-en-los-titulos
+- adecuacion
+enunciado:
+  es: 'Álvaro pone el asunto de un correo así: "CAMBIO DE SALA PARA EL JUEVES". ¿Por qué conviene cambiarlo?'
+  en: 'Álvaro writes an email subject like this: "CAMBIO DE SALA PARA EL JUEVES". Why is it best to change
+    it?'
+opciones:
+- texto:
+    es: Un asunto debe acabar con un punto
+    en: A subject must end with a full stop
+  porque:
+    es: No lo lleva.
+    en: It has none.
+- texto:
+    es: Le faltan las tildes en las mayúsculas
+    en: The accents on the capitals are missing
+  porque:
+    es: Ninguna palabra las lleva.
+    en: No word has any.
+- texto:
+    es: '"JUEVES" no puede ir en mayúsculas'
+    en: '"JUEVES" cannot be in capitals'
+  porque:
+    es: En un texto entero en mayúsculas, sí.
+    en: In a text all in capitals, it can.
+- texto:
+    es: Se lee peor y parece un grito
+    en: It is harder to read and looks like shouting
+  correcta: true
+  porque:
+    es: Es un problema de lectura y de tono.
+    en: It is a problem of reading and tone.
+pistas:
+- es: Imagina que alguien te lo dice así en voz alta.
+  en: Imagine someone saying it to you like that aloud.
+explicacion:
+  es: 'Basta [[mayusculas-en-los-titulos|la primera letra]]: "Cambio de sala para el jueves".'
+  en: '[[mayusculas-en-los-titulos|The first letter]] is enough: "Cambio de sala para el jueves".'
