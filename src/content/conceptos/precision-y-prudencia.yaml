@@ -1,0 +1,13 @@
+nombre: { es: "Precisión y prudencia", en: "Precision and caution" }
+tipo: regla
+definicion:
+  es: "Los absolutos (\"todos\", \"nunca\", \"es evidente\") se comprueban; cuando no hay seguridad, se dice con una sola palabra de duda."
+  en: "Absolutes (\"todos\", \"nunca\", \"es evidente\") are checked; when you are not certain, you say so with a single word of doubt."
+ejemplo:
+  es: "\"El fallo parece deberse al servidor\"."
+  en: "\"El fallo parece deberse al servidor\"."
+alias: { es: ["matizar", "absolutos"], en: ["hedging", "absolutes"] }
+relacionados: [hechos-y-opiniones, fidelidad-del-resumen]
+errores:
+  - es: "Acumular dudas: \"quizá podría parecer que tal vez\"."
+    en: "Piling up doubts: \"quizá podría parecer que tal vez\"."

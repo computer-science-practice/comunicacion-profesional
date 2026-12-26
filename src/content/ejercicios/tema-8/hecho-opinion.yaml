@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hechos-y-opiniones
+enunciado:
+  es: ¿Cuál es un hecho y no una opinión?
+  en: Which is a fact and not an opinion?
+opciones:
+- texto:
+    es: La sala 3 tiene ocho sillas.
+    en: La sala 3 tiene ocho sillas.
+  correcta: true
+  porque:
+    es: Se puede contar.
+    en: It can be counted.
+- texto:
+    es: La sala 3 tiene pocas sillas.
+    en: La sala 3 tiene pocas sillas.
+  porque:
+    es: '"Pocas" depende de cuántas se necesiten.'
+    en: '"Pocas" depends on how many you need.'
+- texto:
+    es: La sala 3 es la más cómoda.
+    en: La sala 3 es la más cómoda.
+  porque:
+    es: Depende de a quién se pregunte.
+    en: It depends on who you ask.
+- texto:
+    es: La sala 3 merece una reforma.
+    en: La sala 3 merece una reforma.
+  porque:
+    es: Es una valoración.
+    en: It is a judgement.
+pistas:
+- es: ¿Cuál se puede comprobar?
+  en: Which one can be checked?
+explicacion:
+  es: Un [[hechos-y-opiniones|hecho]] se comprueba, aunque resulte ser falso.
+  en: A [[hechos-y-opiniones|fact]] can be checked, even if it turns out to be false.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- hechos-y-opiniones
+- palabras-que-valoran
+enunciado:
+  es: ¿Qué dato sustituye mejor a la opinión "la formación fue un éxito"?
+  en: Which fact best replaces the opinion "la formación fue un éxito"?
+opciones:
+- texto:
+    es: 22 de las 24 personas hicieron la reserva final sin ayuda.
+    en: 22 de las 24 personas hicieron la reserva final sin ayuda.
+  correcta: true
+  porque:
+    es: Mide lo que se quería conseguir.
+    en: It measures what was meant to be achieved.
+- texto:
+    es: La formación duró dos horas, como estaba previsto.
+    en: La formación duró dos horas, como estaba previsto.
+  porque:
+    es: Es un hecho, pero no dice si se aprendió.
+    en: It is a fact, but does not say whether they learned.
+- texto:
+    es: El café y las pastas se acabaron enseguida.
+    en: El café y las pastas se acabaron enseguida.
+  porque:
+    es: Tampoco dice si se aprendió.
+    en: That does not say whether they learned either.
+- texto:
+    es: La formación fue muy interesante para todos.
+    en: La formación fue muy interesante para todos.
+  porque:
+    es: Es otra opinión.
+    en: It is another opinion.
+pistas:
+- es: ¿Qué demostraría que funcionó?
+  en: What would show that it worked?
+explicacion:
+  es: 'Con el dato, el lector decide solo si fue un éxito: ver [[hechos-y-opiniones|hechos y opiniones]].'
+  en: 'With the fact, readers decide for themselves whether it was a success: see [[hechos-y-opiniones|facts
+    and opinions]].'

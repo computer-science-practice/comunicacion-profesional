@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- coloquialismos
+enunciado:
+  es: ¿Cuántas expresiones coloquiales hay en esta frase?
+  en: How many colloquial expressions are there in this sentence?
+figura:
+  texto: Le echamos un vistazo a la app el finde y va genial.
+opciones:
+- texto:
+    es: Cuatro
+    en: Four
+  correcta: true
+  porque:
+    es: '"Echar un vistazo", "app", "finde" y "va genial".'
+    en: '"Echar un vistazo", "app", "finde" and "va genial".'
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: En un informe, casi toda la frase cambiaría.
+    en: In a report, almost the whole sentence would change.
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: Hay más.
+    en: There are more.
+- texto:
+    es: Dos
+    en: Two
+  porque:
+    es: Mira también cómo se nombra el fin de semana.
+    en: Look also at how the weekend is named.
+pistas:
+- es: Intenta pasarla a un informe palabra por palabra.
+  en: Try putting it into a report word by word.
+explicacion:
+  es: 'Quedaría así: "Revisamos la aplicación el fin de semana y funciona bien".'
+  en: 'It would become: "Revisamos la aplicación el fin de semana y funciona bien".'

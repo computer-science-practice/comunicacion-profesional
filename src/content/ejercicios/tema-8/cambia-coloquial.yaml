@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coloquialismos
+enunciado:
+  es: '¿Qué cambio pasa esta frase a un registro formal sin cambiar lo que dice: "Hubo un montón de fallos"?'
+  en: 'Which change puts this sentence into a formal register without changing what it says: "Hubo un
+    montón de fallos"?'
+opciones:
+- texto:
+    es: Hubo algunos fallos.
+    en: Hubo algunos fallos.
+  porque:
+    es: '"Algunos" son menos que "un montón".'
+    en: '"Algunos" is fewer than "un montón".'
+- texto:
+    es: Hubo un gran desastre.
+    en: Hubo un gran desastre.
+  porque:
+    es: Cambia el sentido.
+    en: It changes the meaning.
+- texto:
+    es: Hubo muchos fallos.
+    en: Hubo muchos fallos.
+  correcta: true
+  porque:
+    es: Dice lo mismo en tono neutro.
+    en: It says the same in a neutral tone.
+- texto:
+    es: Hubo mogollón de fallos.
+    en: Hubo mogollón de fallos.
+  porque:
+    es: Es igual de coloquial.
+    en: It is just as colloquial.
+pistas:
+- es: Mantén la cantidad.
+  en: Keep the amount.
+explicacion:
+  es: 'Y mejor aún, el número: "Hubo 27 fallos".'
+  en: 'And better still, the number: "Hubo 27 fallos".'

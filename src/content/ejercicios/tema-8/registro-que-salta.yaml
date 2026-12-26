@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- registro
+enunciado:
+  es: ¿Qué frase rompe el registro del correo?
+  en: Which sentence breaks the register of the email?
+figura:
+  texto: '(1) Estimada señora Vidal: (2) Le agradecemos su interés por la aplicación. (3) La semana que
+    viene le mandaremos la guía, que está chulísima. (4) Quedamos a su disposición para cualquier duda.'
+opciones:
+- texto:
+    es: La 4
+    en: Sentence 4
+  porque:
+    es: Es una fórmula formal.
+    en: It is a formal set phrase.
+- texto:
+    es: La 3
+    en: Sentence 3
+  correcta: true
+  porque:
+    es: '"Chulísima" es coloquial en un correo formal.'
+    en: '"Chulísima" is colloquial in a formal email.'
+- texto:
+    es: La 2
+    en: Sentence 2
+  porque:
+    es: Es formal y de usted.
+    en: It is formal and uses usted.
+- texto:
+    es: La 1
+    en: Sentence 1
+  porque:
+    es: Es un saludo formal.
+    en: It is a formal greeting.
+pistas:
+- es: ¿Qué palabra no dirías en una reunión con la dirección?
+  en: Which word would you not say in a meeting with the management?
+explicacion:
+  es: El [[registro|registro]] se mantiene de principio a fin.
+  en: '[[registro|Register]] is kept up from beginning to end.'

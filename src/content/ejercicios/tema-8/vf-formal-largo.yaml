@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- falsa-formalidad
+enunciado:
+  es: ¿Verdadero o falso? Para que un texto sea formal hay que usar palabras largas y frases complicadas.
+  en: True or false? For a text to be formal you have to use long words and complicated sentences.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Compara "le informamos" con "procedemos a comunicarle".
+  en: Compare "le informamos" with "procedemos a comunicarle".
+explicacion:
+  es: Eso es [[falsa-formalidad|falsa formalidad]]. Basta con frases completas, un trato adecuado y sin
+    coloquialismos.
+  en: That is [[falsa-formalidad|false formality]]. Complete sentences, the right form of address and
+    no colloquialisms are enough.

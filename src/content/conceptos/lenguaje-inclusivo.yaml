@@ -1,0 +1,7 @@
+nombre: { es: "Lenguaje inclusivo", en: "Inclusive language" }
+tipo: definicion
+definicion:
+  es: "Maneras de escribir que buscan nombrar a mujeres y hombres por igual o evitar el masculino para todos. Cada organización tiene su criterio; se sigue su guía de estilo."
+  en: "Ways of writing that seek to name women and men equally or to avoid the masculine for everyone. Each organisation has its own criterion; follow its style guide."
+alias: { es: ["lenguaje no sexista", "masculino genérico", "desdoblamiento"], en: ["non-sexist language", "generic masculine"] }
+relacionados: [registro]

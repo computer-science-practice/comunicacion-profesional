@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- falsa-formalidad
+- tratamiento
+enunciado:
+  es: 'Un usuario ha recibido este mensaje y no lo entiende. Escríbelo de nuevo: formal, de usted y claro.'
+  en: 'A user has received this message and does not understand it. Write it again: formal, with usted
+    and clear.'
+partida: Por medio de la presente se pone en su conocimiento que, con motivo de la realización de labores
+  de mantenimiento, se procederá a la interrupción del servicio de reservas en fecha 20 de marzo, en horario
+  comprendido entre las 8.00 y las 11.00 horas, no resultando posible la tramitación de solicitudes durante
+  el citado intervalo.
+extension:
+  min: 20
+  max: 50
+criterios:
+- es: Lo principal está en la primera frase.
+  en: The main thing is in the first sentence.
+- es: Se dan el día y las horas.
+  en: The day and the times are given.
+- es: Se trata de usted, o no se trata de nada, sin mezclar.
+  en: Usted is used, or no form of address at all, without mixing.
+- es: No quedan rodeos ni verbos convertidos en nombres.
+  en: There are no roundabout phrases or verbs turned into nouns left.
+ejemplo: El viernes 20 de marzo, de 8.00 a 11.00, no podrá reservar salas en la aplicación, porque vamos
+  a revisarla. Si necesita una sala para esa mañana, resérvela antes del jueves.
+pistas:
+- es: ¿Qué le diría una persona amable en el mostrador?
+  en: What would a kind person at the counter say?
+explicacion:
+  es: De cincuenta palabras a treinta, y con un consejo útil que antes no estaba. Sigue siendo [[registro|formal]].
+  en: From fifty words to thirty, and with useful advice that was not there before. It is still [[registro|formal]].

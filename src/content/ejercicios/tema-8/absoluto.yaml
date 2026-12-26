@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- precision-y-prudencia
+enunciado:
+  es: En una prueba, 11 de 12 personas terminaron la reserva. ¿Qué frase es precisa?
+  en: In a trial, 11 out of 12 people completed the booking. Which sentence is accurate?
+opciones:
+- texto:
+    es: Casi todas las personas terminaron la reserva.
+    en: Casi todas las personas terminaron la reserva.
+  correcta: true
+  porque:
+    es: Se ajusta al dato.
+    en: It matches the figure.
+- texto:
+    es: Quizá alguna persona pudo terminar la reserva.
+    en: Quizá alguna persona pudo terminar la reserva.
+  porque:
+    es: Duda de lo que se sabe.
+    en: It doubts what is known.
+- texto:
+    es: Es evidente que nadie tendrá problemas.
+    en: Es evidente que nadie tendrá problemas.
+  porque:
+    es: Una persona ya los tuvo.
+    en: One person already had them.
+- texto:
+    es: Todo el mundo terminó la reserva.
+    en: Todo el mundo terminó la reserva.
+  porque:
+    es: Faltó una.
+    en: One did not.
+pistas:
+- es: Ni más ni menos seguro que el dato.
+  en: No more and no less certain than the figure.
+explicacion:
+  es: Mejor aún con la cifra. Los [[precision-y-prudencia|absolutos]] caen con un solo caso en contra.
+  en: Better still with the figure. [[precision-y-prudencia|Absolutes]] fall with a single case against
+    them.

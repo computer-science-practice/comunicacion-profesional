@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- registro
+- falsa-formalidad
+- tratamiento
+enunciado:
+  es: ¿Cuál es la mejor respuesta a un usuario desconocido que se queja de que no le llegó el código?
+  en: Which is the best reply to an unknown user who complains that the code did not arrive?
+opciones:
+- texto:
+    es: Lamentamos la incidencia. Se ha procedido a la remisión de un nuevo código, cuya no recepción
+      deberá ser comunicada al 555 01 02.
+    en: Lamentamos la incidencia. Se ha procedido a la remisión de un nuevo código, cuya no recepción
+      deberá ser comunicada al 555 01 02.
+  porque:
+    es: Está hinchada, y la petición se esconde.
+    en: It is inflated, and the request is hidden.
+- texto:
+    es: Sentimos lo ocurrido. Le hemos enviado un código nuevo; si no lo recibe en unos minutos, llámenos
+      al 555 01 02.
+    en: Sentimos lo ocurrido. Le hemos enviado un código nuevo; si no lo recibe en unos minutos, llámenos
+      al 555 01 02.
+  correcta: true
+  porque:
+    es: Formal, claro y de usted en todo.
+    en: Formal, clear and usted throughout.
+- texto:
+    es: Sentimos lo ocurrido. Le hemos enviado un código nuevo; si no lo recibes en unos minutos, llámanos
+      al 555 01 02.
+    en: Sentimos lo ocurrido. Le hemos enviado un código nuevo; si no lo recibes en unos minutos, llámanos
+      al 555 01 02.
+  porque:
+    es: Pasa de usted a tú.
+    en: It goes from usted to tú.
+- texto:
+    es: ¡Uy, qué faena! Ya va otro código para allá. Si no llega, un toque al 555 01 02 y lo vemos.
+    en: ¡Uy, qué faena! Ya va otro código para allá. Si no llega, un toque al 555 01 02 y lo vemos.
+  porque:
+    es: Es demasiado informal para un desconocido.
+    en: It is too informal for a stranger.
+pistas:
+- es: Dos tienen el tono equivocado, por arriba y por abajo; otra, un despiste.
+  en: Two have the wrong tone, too high and too low; another, a slip.
+explicacion:
+  es: Las cuatro dicen lo mismo. Solo una acierta en [[registro|registro]], claridad y [[tratamiento|tratamiento]].
+  en: All four say the same. Only one gets [[registro|register]], clarity and [[tratamiento|form of address]]
+    right.

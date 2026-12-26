@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tratamiento
+enunciado:
+  es: ¿Qué frase mezcla los tratamientos?
+  en: Which sentence mixes the forms of address?
+opciones:
+- texto:
+    es: Si tenéis alguna duda, podéis llamarme por la mañana.
+    en: Si tenéis alguna duda, podéis llamarme por la mañana.
+  porque:
+    es: Todo de vosotros.
+    en: All vosotros.
+- texto:
+    es: Si tienes alguna duda, puedes llamarme por la mañana.
+    en: Si tienes alguna duda, puedes llamarme por la mañana.
+  porque:
+    es: Todo de tú.
+    en: All tú.
+- texto:
+    es: Si tiene alguna duda, puedes llamarme por la mañana.
+    en: Si tiene alguna duda, puedes llamarme por la mañana.
+  correcta: true
+  porque:
+    es: '"Tiene" es de usted y "puedes", de tú.'
+    en: '"Tiene" goes with usted and "puedes" with tú.'
+- texto:
+    es: Si tiene alguna duda, puede llamarme por la mañana.
+    en: Si tiene alguna duda, puede llamarme por la mañana.
+  porque:
+    es: Todo de usted.
+    en: All usted.
+pistas:
+- es: Compara los dos verbos de cada frase.
+  en: Compare the two verbs in each sentence.
+explicacion:
+  es: Mezclar es el fallo más frecuente del [[tratamiento|tratamiento]].
+  en: Mixing is the most frequent fault with the [[tratamiento|form of address]].

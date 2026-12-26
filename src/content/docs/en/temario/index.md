@@ -20,7 +20,7 @@ A full explanation of each topic in the subject.
 5. [The paragraph](tema-5/)
 6. [Introductions, conclusions and definitions](tema-6/)
 7. [Summarising](tema-7/)
-8. A formal, objective tone
+8. [A formal, objective tone](tema-8/)
 9. Clear sentences
 10. Connectors
 11. Precise words, terms and foreign words

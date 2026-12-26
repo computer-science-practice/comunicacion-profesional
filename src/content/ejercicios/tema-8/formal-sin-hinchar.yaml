@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- falsa-formalidad
+enunciado:
+  es: ¿Qué frase es formal y clara a la vez?
+  en: Which sentence is both formal and clear?
+opciones:
+- texto:
+    es: Le confirmamos que su reserva está hecha.
+    en: Le confirmamos que su reserva está hecha.
+  correcta: true
+  porque:
+    es: Trata de usted y se entiende a la primera.
+    en: It uses usted and is understood the first time.
+- texto:
+    es: Procedemos a la confirmación de la realización de su reserva.
+    en: Procedemos a la confirmación de la realización de su reserva.
+  porque:
+    es: Está hinchada.
+    en: It is inflated.
+- texto:
+    es: Por la presente se le hace saber la efectiva tramitación de lo solicitado.
+    en: Por la presente se le hace saber la efectiva tramitación de lo solicitado.
+  porque:
+    es: No se sabe ni de qué habla.
+    en: You cannot even tell what it is about.
+- texto:
+    es: ¡Listo! Ya tienes tu sala.
+    en: ¡Listo! Ya tienes tu sala.
+  porque:
+    es: Es clara, pero no formal.
+    en: It is clear, but not formal.
+pistas:
+- es: Formal no quiere decir largo.
+  en: Formal does not mean long.
+explicacion:
+  es: 'Evita los dos extremos: la conversación y la [[falsa-formalidad|falsa formalidad]].'
+  en: 'It avoids both extremes: conversation and [[falsa-formalidad|false formality]].'

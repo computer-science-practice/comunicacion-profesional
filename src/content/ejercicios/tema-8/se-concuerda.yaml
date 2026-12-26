@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- persona-del-texto
+enunciado:
+  es: ¿Qué frase es correcta?
+  en: Which sentence is correct?
+opciones:
+- texto:
+    es: Se han enviado el aviso el lunes.
+    en: Se han enviado el aviso el lunes.
+  porque:
+    es: '"El aviso" es singular.'
+    en: '"El aviso" is singular.'
+- texto:
+    es: Se enviaron el aviso el lunes.
+    en: Se enviaron el aviso el lunes.
+  porque:
+    es: '"El aviso" es singular.'
+    en: '"El aviso" is singular.'
+- texto:
+    es: Se enviaron los avisos el lunes.
+    en: Se enviaron los avisos el lunes.
+  correcta: true
+  porque:
+    es: El verbo concuerda con "los avisos".
+    en: The verb agrees with "los avisos".
+- texto:
+    es: Se envió los avisos el lunes.
+    en: Se envió los avisos el lunes.
+  porque:
+    es: '"Los avisos" es plural y el verbo está en singular.'
+    en: '"Los avisos" is plural and the verb is singular.'
+pistas:
+- es: Pregunta qué se envió y mira si es uno o varios.
+  en: Ask what was sent and see whether it is one or several.
+explicacion:
+  es: 'Es una norma: en las frases con "se" que hablan de cosas, el verbo [[persona-del-texto|concuerda]]
+    con ellas.'
+  en: 'It is a rule: in sentences with "se" about things, the verb [[persona-del-texto|agrees]] with them.'

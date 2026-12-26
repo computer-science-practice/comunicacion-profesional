@@ -1,0 +1,13 @@
+nombre: { es: "Tratamiento: tú o usted", en: "Form of address: tú or usted" }
+tipo: definicion
+definicion:
+  es: "Manera de dirigirse al lector. Si se duda, de usted; se contesta como escriben, y no se mezclan."
+  en: "Way of speaking to the reader. If in doubt, usted; answer the way they write, and do not mix them."
+ejemplo:
+  es: "\"Le enviamos el informe que nos pidió. Si tiene dudas, escríbanos\"."
+  en: "\"Le enviamos el informe que nos pidió. Si tiene dudas, escríbanos\"."
+alias: { es: ["tutear", "tratar de usted", "vosotros y ustedes"], en: ["polite form", "familiar form"] }
+relacionados: [registro]
+errores:
+  - es: "Mezclarlos: \"Le enviamos el informe que nos pediste\"."
+    en: "Mixing them: \"Le enviamos el informe que nos pediste\"."

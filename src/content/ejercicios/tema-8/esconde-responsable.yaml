@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- persona-del-texto
+enunciado:
+  es: Nuria pregunta quién borró los datos. ¿Qué respuesta usa "se" para esconderlo?
+  en: Nuria asks who deleted the data. Which reply uses "se" to hide it?
+opciones:
+- texto:
+    es: Los borramos entre Álvaro y yo.
+    en: Los borramos entre Álvaro y yo.
+  porque:
+    es: Dice quién fue.
+    en: It says who it was.
+- texto:
+    es: Se borraron los datos sin querer.
+    en: Se borraron los datos sin querer.
+  correcta: true
+  porque:
+    es: No contesta a la pregunta.
+    en: It does not answer the question.
+- texto:
+    es: Los borró Pablo al limpiar el disco.
+    en: Los borró Pablo al limpiar el disco.
+  porque:
+    es: Dice quién fue.
+    en: It says who it was.
+- texto:
+    es: Borré los datos sin querer.
+    en: Borré los datos sin querer.
+  porque:
+    es: Dice quién fue.
+    en: It says who it was.
+pistas:
+- es: ¿Con cuál se queda Nuria como estaba?
+  en: Which one leaves Nuria where she was?
+explicacion:
+  es: La forma [[persona-del-texto|sin persona]] es útil cuando no importa quién; aquí es lo único que
+    se pregunta.
+  en: The form [[persona-del-texto|without a person]] is useful when it does not matter who; here it is
+    the only thing being asked.

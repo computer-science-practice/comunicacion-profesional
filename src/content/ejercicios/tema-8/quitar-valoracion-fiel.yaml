@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- palabras-que-valoran
+enunciado:
+  es: ¿Qué versión quita las valoraciones sin perder datos?
+  en: Which version removes the judgements without losing facts?
+figura:
+  texto: 'Por desgracia, el proveedor volvió a fallarnos: los ordenadores llegaron con un retraso vergonzoso
+    de nueve días.'
+opciones:
+- texto:
+    es: Los ordenadores llegaron con nueve días de retraso; ya había ocurrido antes con este proveedor.
+    en: Los ordenadores llegaron con nueve días de retraso; ya había ocurrido antes con este proveedor.
+  correcta: true
+  porque:
+    es: Conserva el retraso y que no es la primera vez.
+    en: It keeps the delay and that it is not the first time.
+- texto:
+    es: Los ordenadores llegaron con nueve días de retraso.
+    en: Los ordenadores llegaron con nueve días de retraso.
+  porque:
+    es: Pierde que ya había pasado antes.
+    en: It loses that it had happened before.
+- texto:
+    es: El proveedor entregó los ordenadores nueve días después, como es habitual en esta empresa.
+    en: El proveedor entregó los ordenadores nueve días después, como es habitual en esta empresa.
+  porque:
+    es: '"Como es habitual" dice más de lo que se sabe.'
+    en: '"Como es habitual" says more than is known.'
+- texto:
+    es: Los ordenadores llegaron muy tarde por culpa del proveedor.
+    en: Los ordenadores llegaron muy tarde por culpa del proveedor.
+  porque:
+    es: Pierde la cifra y mantiene el reproche.
+    en: It loses the figure and keeps the blame.
+pistas:
+- es: '"Volvió a" esconde un dato.'
+  en: '"Volvió a" hides a fact.'
+explicacion:
+  es: Dentro de una queja suele haber un dato útil. Se rescata y se quita lo demás. Mejor aún si se dice
+    cuántas veces ha pasado.
+  en: Inside a complaint there is usually a useful fact. Rescue it and remove the rest. Better still if
+    you say how many times it has happened.

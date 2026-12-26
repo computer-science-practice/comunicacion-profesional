@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tratamiento
+enunciado:
+  es: ¿Cuál es la versión de usted de esta frase?
+  en: Which is the usted version of this sentence?
+figura:
+  texto: Te envío tu código. Guárdalo y enséñaselo a tu compañero.
+opciones:
+- texto:
+    es: Le envío su código. Guárdalo y enséñaselo a su compañero.
+    en: Le envío su código. Guárdalo y enséñaselo a su compañero.
+  porque:
+    es: Los verbos siguen de tú.
+    en: The verbs are still tú.
+- texto:
+    es: Le envío tu código. Guárdelo y enséñeselo a su compañero.
+    en: Le envío tu código. Guárdelo y enséñeselo a su compañero.
+  porque:
+    es: Queda "tu código".
+    en: '"Tu código" is left.'
+- texto:
+    es: Se envío su código. Guárdese y enséñese a su compañero.
+    en: Se envío su código. Guárdese y enséñese a su compañero.
+  porque:
+    es: Ha cambiado el sentido.
+    en: The meaning has changed.
+- texto:
+    es: Le envío su código. Guárdelo y enséñeselo a su compañero.
+    en: Le envío su código. Guárdelo y enséñeselo a su compañero.
+  correcta: true
+  porque:
+    es: Han cambiado los cinco lugares.
+    en: All five places have changed.
+pistas:
+- es: Cambian los pronombres, los posesivos y los verbos.
+  en: Pronouns, possessives and verbs change.
+explicacion:
+  es: 'El [[tratamiento|usted]] lleva las formas de "él" o "ella": le, su, guarde, enseñe.'
+  en: '[[tratamiento|Usted]] takes the forms of "él" or "ella": le, su, guarde, enseñe.'

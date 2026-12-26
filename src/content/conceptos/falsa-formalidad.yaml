@@ -1,0 +1,10 @@
+nombre: { es: "Falsa formalidad", en: "False formality" }
+tipo: definicion
+definicion:
+  es: "Estilo hinchado para parecer serio: palabras largas, rodeos y verbos convertidos en nombres. Formal no quiere decir complicado."
+  en: "Inflated style to look serious: long words, roundabout phrases and verbs turned into nouns. Formal does not mean complicated."
+ejemplo:
+  es: "\"Se ha llevado a cabo la realización de la instalación\" → \"Hemos instalado el programa\"."
+  en: "\"Se ha llevado a cabo la realización de la instalación\" → \"Hemos instalado el programa\"."
+alias: { es: ["burocratismo", "lenguaje administrativo"], en: ["officialese", "bureaucratic language"] }
+relacionados: [registro, coloquialismos]

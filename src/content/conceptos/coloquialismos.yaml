@@ -1,0 +1,10 @@
+nombre: { es: "Coloquialismos", en: "Colloquialisms" }
+tipo: definicion
+definicion:
+  es: "Palabras y giros propios de la conversación, que en un texto formal se cambian o se quitan."
+  en: "Words and turns of phrase typical of conversation, which are replaced or removed in a formal text."
+ejemplo:
+  es: "\"Un montón de\" → \"muchos\"; \"echar un vistazo\" → \"revisar\"."
+  en: "\"Un montón de\" → \"muchos\"; \"echar un vistazo\" → \"revisar\"."
+alias: { es: ["lenguaje coloquial", "muletillas"], en: ["colloquial language", "fillers"] }
+relacionados: [registro, falsa-formalidad]

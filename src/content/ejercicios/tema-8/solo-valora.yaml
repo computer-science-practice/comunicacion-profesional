@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- palabras-que-valoran
+enunciado:
+  es: ¿En qué frase "solo" introduce una opinión?
+  en: In which sentence does "solo" introduce an opinion?
+opciones:
+- texto:
+    es: Solo Marta tiene la llave.
+    en: Solo Marta tiene la llave.
+  porque:
+    es: Dice que nadie más la tiene.
+    en: It says that nobody else has it.
+- texto:
+    es: El botón solo aparece después de elegir sala.
+    en: El botón solo aparece después de elegir sala.
+  porque:
+    es: Dice una condición.
+    en: It states a condition.
+- texto:
+    es: La sala solo abre por las mañanas.
+    en: La sala solo abre por las mañanas.
+  porque:
+    es: 'Informa del horario: por la tarde no abre.'
+    en: 'It reports the hours: it does not open in the afternoon.'
+- texto:
+    es: Solo contestaron 30 personas.
+    en: Solo contestaron 30 personas.
+  correcta: true
+  porque:
+    es: Da a entender que son pocas.
+    en: It suggests that they are few.
+pistas:
+- es: Quita "solo" y mira si cambia un dato o una impresión.
+  en: Remove "solo" and see whether a fact changes or an impression.
+explicacion:
+  es: 'En las otras tres, quitarlo cambia la información. En esta, cambia lo que parece: 30 puede ser
+    mucho o poco.'
+  en: 'In the other three, removing it changes the information. In this one, it changes the impression:
+    30 may be many or few.'

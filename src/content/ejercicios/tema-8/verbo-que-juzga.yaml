@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- palabras-que-valoran
+enunciado:
+  es: ¿Qué versión cuenta lo que dijo Pablo sin valorarlo?
+  en: Which version tells what Pablo said without judging it?
+opciones:
+- texto:
+    es: Pablo se queja de que la prueba fue corta.
+    en: Pablo se queja de que la prueba fue corta.
+  porque:
+    es: Lo presenta como una protesta.
+    en: It presents it as a complaint.
+- texto:
+    es: Pablo se empeña en que la prueba fue corta.
+    en: Pablo se empeña en que la prueba fue corta.
+  porque:
+    es: Lo presenta como terco.
+    en: It presents him as stubborn.
+- texto:
+    es: Pablo dice que la prueba fue corta.
+    en: Pablo dice que la prueba fue corta.
+  correcta: true
+  porque:
+    es: '"Dice" no añade nada.'
+    en: '"Dice" adds nothing.'
+- texto:
+    es: Pablo reconoce que la prueba fue corta.
+    en: Pablo reconoce que la prueba fue corta.
+  porque:
+    es: Supone que antes lo negaba o que tuvo la culpa.
+    en: It implies he denied it before or was to blame.
+pistas:
+- es: ¿Con cuál no sabes qué piensa quien escribe?
+  en: With which one can you not tell what the writer thinks?
+explicacion:
+  es: Los verbos que cuentan lo que dicen otros son un sitio donde las [[palabras-que-valoran|opiniones]]
+    pasan inadvertidas.
+  en: The verbs that report what others say are a place where [[palabras-que-valoran|opinions]] go unnoticed.

@@ -1,0 +1,13 @@
+nombre: { es: "Yo, nosotros o sin persona", en: "I, we or without a person" }
+tipo: regla
+definicion:
+  es: "Las tres maneras de escribir un texto de trabajo son correctas. Se elige una, según el género, y se mantiene."
+  en: "All three ways of writing a text at work are correct. You choose one, according to the genre, and keep to it."
+ejemplo:
+  es: "\"He revisado\", \"hemos revisado\", \"se han revisado\"."
+  en: "\"He revisado\", \"hemos revisado\", \"se han revisado\"."
+alias: { es: ["impersonal", "primera persona", "se"], en: ["impersonal", "first person"] }
+relacionados: [registro]
+errores:
+  - es: "Usar \"se\" para esconder quién hizo algo."
+    en: "Using \"se\" to hide who did something."

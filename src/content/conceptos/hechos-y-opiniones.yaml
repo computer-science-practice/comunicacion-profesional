@@ -1,0 +1,10 @@
+nombre: { es: "Hechos y opiniones", en: "Facts and opinions" }
+tipo: regla
+definicion:
+  es: "Un hecho se puede comprobar; una opinión depende de quien la da. El lector tiene que saber cuál es cuál."
+  en: "A fact can be checked; an opinion depends on whoever gives it. The reader has to know which is which."
+ejemplo:
+  es: "\"Tarda nueve segundos\" (hecho); \"es lentísima\" (opinión)."
+  en: "\"Tarda nueve segundos\" (fact); \"es lentísima\" (opinion)."
+alias: { es: ["objetividad", "objetivo y subjetivo"], en: ["objectivity", "objective and subjective"] }
+relacionados: [palabras-que-valoran, precision-y-prudencia]

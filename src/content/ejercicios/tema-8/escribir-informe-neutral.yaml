@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- hechos-y-opiniones
+- precision-y-prudencia
+- persona-del-texto
+enunciado:
+  es: Un compañero ha escrito este párrafo para un informe. Reescríbelo en un tono formal y objetivo,
+    sin perder información y sin afirmar más de lo que se sabe.
+  en: A colleague has written this paragraph for a report. Rewrite it in a formal, objective tone, without
+    losing information and without claiming more than is known.
+partida: Lo del nuevo aviso ha sido un puntazo. Lo pusimos el lunes y, claro, las salas vacías bajaron
+  en picado, de 40 a 28 en una semana. Está clarísimo que a la gente le encanta. Eso sí, los de Montes,
+  como siempre, pasaron del tema y no nos mandaron los datos, así que esto es solo de siete bibliotecas.
+extension:
+  min: 40
+  max: 85
+criterios:
+- es: No hay coloquialismos ni palabras que valoren.
+  en: There are no colloquialisms or judging words.
+- es: Las cifras y el límite (siete bibliotecas) se conservan.
+  en: The figures and the limit (seven libraries) are kept.
+- es: No se da por demostrada la causa.
+  en: The cause is not taken as proved.
+- es: La misma persona, o ninguna, habla en todo el párrafo.
+  en: The same person, or none, speaks throughout the paragraph.
+ejemplo: El nuevo aviso se activó el lunes. Durante la primera semana, las salas vacías pasaron de 40
+  a 28 en las siete bibliotecas que han enviado sus datos; faltan los de Montes. La bajada coincide con
+  el cambio, pero hacen falta más semanas para saber si se debe a él.
+pistas:
+- es: De "como siempre, pasaron del tema" solo queda un dato. ¿Cuál?
+  en: From "como siempre, pasaron del tema" only one fact remains. Which?
+explicacion:
+  es: '"Faltan los de Montes" informa sin acusar. "Coincide con" cuenta lo que se ve sin decidir la causa.
+    "A la gente le encanta" desaparece: nadie se lo ha preguntado.'
+  en: '"Faltan los de Montes" informs without accusing. "Coincide con" tells what is seen without deciding
+    the cause. "A la gente le encanta" disappears: nobody asked them.'

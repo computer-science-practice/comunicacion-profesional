@@ -1,0 +1,52 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- registro
+enunciado:
+  es: 'La aplicación no funcionará mañana de 9 a 10. Avísalo en tres mensajes: a un compañero de confianza,
+    a la dirección de la red y a los usuarios, en un cartel.'
+  en: 'The application will not work tomorrow from 9 to 10. Give notice in three messages: to a close
+    colleague, to the management of the network and to the users, on a poster.'
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: Los tres dicen el mismo hecho, sin contradecirse.
+  en: All three state the same fact, without contradicting each other.
+- es: Cada uno tiene su registro y lo mantiene.
+  en: Each has its own register and keeps it.
+- es: Cada uno lleva lo que ese lector necesita, y no más.
+  en: Each has what that reader needs, and no more.
+- es: Ninguno mezcla el tú y el usted.
+  en: None mixes tú and usted.
+ejemplo: 'A PABLO
+
+  Pablo, mañana paro la aplicación de 9 a 10 para cambiar el disco. ¿Estás pendiente del teléfono por
+  si acaso?
+
+
+  A LA DIRECCIÓN
+
+  Buenos días:
+
+  Mañana, jueves 12, la aplicación no funcionará de 9.00 a 10.00, porque vamos a cambiar un disco del
+  servidor. Las bibliotecas ya están avisadas. Le confirmaremos cuando termine.
+
+  Un saludo,
+
+  Irene Lagos
+
+
+  CARTEL
+
+  Jueves 12 de marzo, de 9.00 a 10.00: no se podrán hacer reservas en la aplicación.
+
+  Si necesita una sala, pregunte en el mostrador.'
+pistas:
+- es: Piensa primero qué hará cada lector con el aviso.
+  en: Think first what each reader will do with the notice.
+explicacion:
+  es: A Pablo se le pide algo; a la dirección se le da tranquilidad; al usuario se le ofrece otra manera
+    de reservar. El disco no aparece en el cartel, porque a nadie le sirve.
+  en: Pablo is asked for something; the management is reassured; the user is offered another way to book.
+    The disk does not appear on the poster, because it is of no use to anyone.

@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- hechos-y-opiniones
+- registro
+enunciado:
+  es: Escribe a un proveedor para reclamar por un pedido. Usa los datos y evita las valoraciones.
+  en: Write to a supplier to complain about an order. Use the facts and avoid judgements.
+partida: pedido 881 · doce pantallas · debían llegar el 2 de marzo · llegaron el 9 · dos vienen con la
+  esquina rota · la reunión para la que hacían falta era el 5 · queremos que cambien las dos rotas antes
+  del 18
+extension:
+  min: 50
+  max: 100
+criterios:
+- es: Los hechos se cuentan en orden, con fechas y cantidades.
+  en: The facts are told in order, with dates and quantities.
+- es: Se dice con claridad qué se pide y para cuándo.
+  en: It clearly says what is asked for and by when.
+- es: No hay adjetivos que acusen ni ironías.
+  en: There are no accusing adjectives or irony.
+- es: El trato es el mismo en todo el texto.
+  en: The form of address is the same throughout.
+ejemplo: 'Buenos días:
+
+
+  Les escribo por el pedido 881, de doce pantallas. La entrega estaba fijada para el 2 de marzo y llegó
+  el día 9, después de la reunión para la que las necesitábamos. Además, dos de las pantallas tienen una
+  esquina rota. Les adjunto las fotografías.
+
+
+  Les pedimos que cambien las dos pantallas antes del 18 de marzo y que nos confirmen la fecha de entrega.
+
+
+  Un saludo,
+
+  Irene Lagos'
+pistas:
+- es: Ordena los hechos por fecha y deja la petición para un párrafo propio.
+  en: Order the facts by date and leave the request for a paragraph of its own.
+explicacion:
+  es: 'No hay ni un reproche, y el mensaje es firme: dos fallos comprobables y una petición con fecha.'
+  en: 'There is not one reproach, and the message is firm: two checkable faults and a request with a date.'

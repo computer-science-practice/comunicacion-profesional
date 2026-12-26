@@ -1,0 +1,10 @@
+nombre: { es: "Palabras que valoran", en: "Words that judge" }
+tipo: definicion
+definicion:
+  es: "Adjetivos, adverbios y verbos que cuelan una opinión: \"excelente\", \"lamentablemente\", \"solo\", \"reconoce\"."
+  en: "Adjectives, adverbs and verbs that slip in an opinion: \"excelente\", \"lamentablemente\", \"solo\", \"reconoce\"."
+alias: { es: ["valoración", "subjetividad"], en: ["value judgement", "subjectivity"] }
+relacionados: [hechos-y-opiniones]
+errores:
+  - es: "Usar \"reconoce\" o \"se queja\" donde bastaba \"dice\"."
+    en: "Using \"reconoce\" or \"se queja\" where \"dice\" was enough."

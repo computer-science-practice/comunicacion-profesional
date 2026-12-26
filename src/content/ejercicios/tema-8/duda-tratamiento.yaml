@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tratamiento
+enunciado:
+  es: Irene escribe por primera vez a una directora que no conoce y no sabe cómo tratarla. ¿Qué es lo
+    más prudente?
+  en: Irene is writing for the first time to a director she does not know and is not sure how to address
+    her. What is the most prudent thing to do?
+opciones:
+- texto:
+    es: Mezclar los dos, para no equivocarse
+    en: Mix both, so as not to be wrong
+  porque:
+    es: Es lo único que siempre está mal.
+    en: It is the only thing that is always wrong.
+- texto:
+    es: Preguntárselo a todos sus compañeros
+    en: Ask all her colleagues
+  porque:
+    es: Puede ayudar, pero no hace falta.
+    en: It may help, but there is no need.
+- texto:
+    es: Escribirle de usted y seguir como ella conteste
+    en: Write with usted and carry on the way she replies
+  correcta: true
+  porque:
+    es: Pasar al tú después es fácil.
+    en: Moving to tú later is easy.
+- texto:
+    es: Escribirle de tú, porque es más cercano
+    en: Write with tú, because it is friendlier
+  porque:
+    es: Puede molestar, y es difícil dar marcha atrás.
+    en: It may annoy her, and it is hard to go back.
+pistas:
+- es: ¿Qué error se arregla mejor?
+  en: Which mistake is easier to fix?
+explicacion:
+  es: 'Depende de la empresa y del país, así que es un consejo, no una norma: ver [[tratamiento|tratamiento]].'
+  en: 'It depends on the company and the country, so it is advice, not a rule: see [[tratamiento|form
+    of address]].'

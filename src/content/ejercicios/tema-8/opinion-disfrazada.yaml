@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hechos-y-opiniones
+enunciado:
+  es: ¿Qué frase disfraza de hecho una opinión?
+  en: Which sentence disguises an opinion as a fact?
+opciones:
+- texto:
+    es: Está demostrado que el color azul da más confianza a los usuarios de bibliotecas.
+    en: Está demostrado que el color azul da más confianza a los usuarios de bibliotecas.
+  correcta: true
+  porque:
+    es: Dice "está demostrado" y no dice dónde.
+    en: It says "está demostrado" and does not say where.
+- texto:
+    es: A Marta le parece que el azul da más confianza.
+    en: A Marta le parece que el azul da más confianza.
+  porque:
+    es: Se dice de quién es la opinión.
+    en: It says whose opinion it is.
+- texto:
+    es: En la encuesta, 25 de 40 personas eligieron el azul.
+    en: En la encuesta, 25 de 40 personas eligieron el azul.
+  porque:
+    es: Es un hecho comprobable.
+    en: It is a checkable fact.
+- texto:
+    es: Preferimos el azul porque ya es el color de la red.
+    en: Preferimos el azul porque ya es el color de la red.
+  porque:
+    es: Se presenta como preferencia, con su razón.
+    en: It is presented as a preference, with its reason.
+pistas:
+- es: ¿Cuál no te deja comprobar lo que afirma?
+  en: Which one does not let you check what it claims?
+explicacion:
+  es: '"Está demostrado", "es evidente" o "todo el mundo sabe" piden una fuente. Sin ella, son [[hechos-y-opiniones|opiniones]].'
+  en: '"Está demostrado", "es evidente" or "todo el mundo sabe" call for a source. Without it, they are
+    [[hechos-y-opiniones|opinions]].'

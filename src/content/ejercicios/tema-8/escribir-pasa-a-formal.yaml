@@ -1,0 +1,41 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- registro
+- coloquialismos
+enunciado:
+  es: Pasa este mensaje a un registro formal, para la directora de la biblioteca de Montes. Trátala de
+    usted.
+  en: Put this message into a formal register, for the director of the Montes library. Use usted.
+partida: 'Hola, guapa: que al final lo del lunes nada, que Pablo está malo. ¿Te va bien el miércoles a
+  la misma hora? Dime algo, porfa.'
+extension:
+  min: 25
+  max: 60
+criterios:
+- es: No quedan expresiones coloquiales.
+  en: No colloquial expressions are left.
+- es: Todo va de usted.
+  en: Everything uses usted.
+- es: Se dicen la reunión que se cancela, el motivo y la propuesta nueva.
+  en: It states the meeting that is cancelled, the reason and the new proposal.
+- es: No es más largo ni más complicado de lo necesario.
+  en: It is no longer or more complicated than needed.
+ejemplo: 'Buenos días:
+
+
+  Tenemos que aplazar la reunión del lunes, porque Pablo está enfermo. ¿Le vendría bien el miércoles a
+  la misma hora?
+
+
+  Quedo a la espera de su respuesta. Un saludo,
+
+  Irene Lagos'
+pistas:
+- es: '"Lo del lunes" se entiende entre amigas. ¿Qué era?'
+  en: '"Lo del lunes" is understood among friends. What was it?'
+explicacion:
+  es: La información es la misma. Cambian el saludo, el trato y las palabras; "lo del lunes" ahora tiene
+    nombre.
+  en: The information is the same. The greeting, the form of address and the words change; "lo del lunes"
+    now has a name.

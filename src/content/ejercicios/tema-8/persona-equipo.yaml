@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona-del-texto
+enunciado:
+  es: ¿Qué forma conviene si el informe lo firma un equipo y quiere decir lo que ha hecho?
+  en: Which form is best if a team signs the report and wants to say what it has done?
+opciones:
+- texto:
+    es: Alguien ha comprobado los avisos.
+    en: Alguien ha comprobado los avisos.
+  porque:
+    es: Parece que no se sabe quién.
+    en: It looks as if nobody knows who.
+- texto:
+    es: Hemos comprobado los avisos.
+    en: Hemos comprobado los avisos.
+  correcta: true
+  porque:
+    es: Habla el equipo.
+    en: The team is speaking.
+- texto:
+    es: He comprobado los avisos.
+    en: He comprobado los avisos.
+  porque:
+    es: Habla una sola persona.
+    en: A single person is speaking.
+- texto:
+    es: Habéis comprobado los avisos.
+    en: Habéis comprobado los avisos.
+  porque:
+    es: Habla de los lectores.
+    en: It is about the readers.
+pistas:
+- es: ¿Quién habla?
+  en: Who is speaking?
+explicacion:
+  es: También valdría "Se han comprobado los avisos". Lo importante es [[persona-del-texto|mantener]]
+    la forma elegida.
+  en: '"Se han comprobado los avisos" would also do. What matters is [[persona-del-texto|keeping]] the
+    chosen form.'

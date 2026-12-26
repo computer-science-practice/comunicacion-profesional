@@ -45,7 +45,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 5. [The paragraph](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/)
 6. [Introductions, conclusions and definitions](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/)
 7. [Summarising](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/)
-8. A formal, objective tone
+8. [A formal, objective tone](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/)
 9. Clear sentences
 10. Connectors
 11. Precise words, terms and foreign words

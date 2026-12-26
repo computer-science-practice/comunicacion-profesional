@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- falsa-formalidad
+- coloquialismos
+- persona-del-texto
+enunciado:
+  es: ¿Qué frase tiene a la vez falsa formalidad y un coloquialismo?
+  en: Which sentence has both false formality and a colloquialism?
+opciones:
+- texto:
+    es: Se llevó a cabo la verificación del correcto funcionamiento del servidor.
+    en: Se llevó a cabo la verificación del correcto funcionamiento del servidor.
+  porque:
+    es: Solo está hinchada.
+    en: It is only inflated.
+- texto:
+    es: Le echamos un ojo al servidor, que iba de pena.
+    en: Le echamos un ojo al servidor, que iba de pena.
+  porque:
+    es: Solo es coloquial.
+    en: It is only colloquial.
+- texto:
+    es: Se comprobó el servidor, que funcionaba con lentitud.
+    en: Se comprobó el servidor, que funcionaba con lentitud.
+  porque:
+    es: No tiene ninguna de las dos.
+    en: It has neither.
+- texto:
+    es: Se procedió a la comprobación del servidor, que iba de pena.
+    en: Se procedió a la comprobación del servidor, que iba de pena.
+  correcta: true
+  porque:
+    es: '"Se procedió a la comprobación" y "de pena".'
+    en: '"Se procedió a la comprobación" and "de pena".'
+pistas:
+- es: Busca un principio muy serio y un final muy de calle.
+  en: Look for a very serious beginning and a very casual ending.
+explicacion:
+  es: 'Es lo que pasa cuando se fuerza un tono que no es el propio: se escapa por algún lado.'
+  en: 'That is what happens when you force a tone that is not your own: it slips out somewhere.'

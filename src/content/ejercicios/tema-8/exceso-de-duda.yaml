@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- precision-y-prudencia
+enunciado:
+  es: ¿Qué versión expresa la duda sin pasarse?
+  en: Which version expresses doubt without overdoing it?
+figura:
+  texto: Quizá podría parecer que el fallo tal vez se deba, posiblemente, al servidor.
+opciones:
+- texto:
+    es: Quizá el fallo podría deberse, tal vez, al servidor.
+    en: Quizá el fallo podría deberse, tal vez, al servidor.
+  porque:
+    es: Siguen sobrando dos.
+    en: Two are still too many.
+- texto:
+    es: No se puede saber a qué se debe el fallo.
+    en: No se puede saber a qué se debe el fallo.
+  porque:
+    es: Hay una sospecha, y no la dice.
+    en: There is a suspicion, and it does not say so.
+- texto:
+    es: El fallo podría deberse al servidor.
+    en: El fallo podría deberse al servidor.
+  correcta: true
+  porque:
+    es: Una sola palabra de duda basta.
+    en: A single word of doubt is enough.
+- texto:
+    es: El fallo se debe al servidor.
+    en: El fallo se debe al servidor.
+  porque:
+    es: Ha perdido la duda.
+    en: It has lost the doubt.
+pistas:
+- es: Cuenta las palabras que expresan duda.
+  en: Count the words that express doubt.
+explicacion:
+  es: La [[precision-y-prudencia|prudencia]] se dice una vez. Repetida, parece miedo.
+  en: '[[precision-y-prudencia|Caution]] is stated once. Repeated, it looks like fear.'

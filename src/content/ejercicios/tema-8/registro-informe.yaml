@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro
+- coloquialismos
+enunciado:
+  es: ¿Qué frase es adecuada para un informe?
+  en: Which sentence is suitable for a report?
+opciones:
+- texto:
+    es: La página… bueno, digamos que no volaba.
+    en: La página… bueno, digamos que no volaba.
+  porque:
+    es: Es una ironía, con pausa y todo.
+    en: It is irony, pause included.
+- texto:
+    es: La página iba fatal, en plan súper lenta.
+    en: La página iba fatal, en plan súper lenta.
+  porque:
+    es: Tiene tres expresiones coloquiales.
+    en: It has three colloquial expressions.
+- texto:
+    es: La página se hizo eterna y casi nos dormimos.
+    en: La página se hizo eterna y casi nos dormimos.
+  porque:
+    es: Exagera y suena a conversación.
+    en: It exaggerates and sounds like conversation.
+- texto:
+    es: La página tardó mucho en cargarse durante la prueba.
+    en: La página tardó mucho en cargarse durante la prueba.
+  correcta: true
+  porque:
+    es: Es neutra y completa.
+    en: It is neutral and complete.
+pistas:
+- es: Imagina a la dirección leyéndola.
+  en: Imagine the management reading it.
+explicacion:
+  es: 'Un informe es siempre [[registro|formal]]. Mejor todavía con el dato: "tardó nueve segundos".'
+  en: 'A report is always [[registro|formal]]. Even better with the fact: "tardó nueve segundos".'

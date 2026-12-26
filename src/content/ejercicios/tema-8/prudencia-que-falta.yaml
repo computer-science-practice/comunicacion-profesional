@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precision-y-prudencia
+- hechos-y-opiniones
+enunciado:
+  es: Las quejas bajaron de 12 a 9 tras cambiar el aviso. ¿Qué afirmación está justificada?
+  en: Complaints fell from 12 to 9 after the notice was changed. Which claim is justified?
+opciones:
+- texto:
+    es: El nuevo aviso ha resuelto el problema de las quejas.
+    en: El nuevo aviso ha resuelto el problema de las quejas.
+  porque:
+    es: Quedan nueve.
+    en: There are nine left.
+- texto:
+    es: El nuevo aviso no ha servido para nada.
+    en: El nuevo aviso no ha servido para nada.
+  porque:
+    es: Tampoco se puede afirmar.
+    en: That cannot be claimed either.
+- texto:
+    es: Las quejas han bajado un 25 % gracias al nuevo aviso.
+    en: Las quejas han bajado un 25 % gracias al nuevo aviso.
+  porque:
+    es: La cuenta es exacta, pero la causa no se ha comprobado.
+    en: The sum is exact, but the cause has not been checked.
+- texto:
+    es: Tras el cambio hubo menos quejas; habrá que ver si se mantiene.
+    en: Tras el cambio hubo menos quejas; habrá que ver si se mantiene.
+  correcta: true
+  porque:
+    es: Cuenta el dato y no le hace decir más.
+    en: It tells the fact and does not make it say more.
+pistas:
+- es: '"Después de" no es "gracias a".'
+  en: '"After" is not "thanks to".'
+explicacion:
+  es: 'Es [[precision-y-prudencia|prudencia]] sin vaguedad: el dato es firme, y la duda, una sola.'
+  en: 'It is [[precision-y-prudencia|caution]] without vagueness: the fact is firm, and there is only
+    one doubt.'

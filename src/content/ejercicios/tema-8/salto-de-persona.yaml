@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- persona-del-texto
+enunciado:
+  es: ¿Qué hay que corregir en este párrafo de un informe?
+  en: What has to be corrected in this paragraph of a report?
+figura:
+  texto: Se han probado dos avisos. He enviado el primero a 200 personas y hemos esperado una semana.
+    Después se comparó el resultado con el del segundo.
+opciones:
+- texto:
+    es: Tiene un registro demasiado coloquial
+    en: It has too colloquial a register
+  porque:
+    es: El registro es neutro.
+    en: The register is neutral.
+- texto:
+    es: Usa "se", que es incorrecto en un informe
+    en: It uses "se", which is incorrect in a report
+  porque:
+    es: Es muy habitual.
+    en: It is very usual.
+- texto:
+    es: Mezcla hechos comprobados con opiniones
+    en: It mixes checked facts with opinions
+  porque:
+    es: Todo son hechos.
+    en: They are all facts.
+- texto:
+    es: Cambia tres veces de quién habla, sin motivo
+    en: It changes who is speaking three times, for no reason
+  correcta: true
+  porque:
+    es: Sin persona, yo, nosotros y otra vez sin persona.
+    en: Without a person, I, we and without a person again.
+pistas:
+- es: Pregunta "¿quién?" en cada verbo.
+  en: Ask "who?" at each verb.
+explicacion:
+  es: 'Vale cualquiera de las tres formas, pero [[persona-del-texto|una sola]]: "Se han probado…, se ha
+    enviado…, se ha esperado…".'
+  en: 'Any of the three forms is fine, but [[persona-del-texto|only one]]: "Se han probado…, se ha enviado…,
+    se ha esperado…".'

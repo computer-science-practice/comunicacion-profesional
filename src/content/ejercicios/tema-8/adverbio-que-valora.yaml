@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- palabras-que-valoran
+enunciado:
+  es: ¿Qué palabra mete una opinión en esta frase?
+  en: Which word slips an opinion into this sentence?
+figura:
+  texto: Afortunadamente, el lunes se cambió el servidor de la biblioteca de Montes.
+opciones:
+- texto:
+    es: lunes
+    en: lunes
+  porque:
+    es: Es una fecha.
+    en: It is a date.
+- texto:
+    es: servidor
+    en: servidor
+  porque:
+    es: Nombra una cosa.
+    en: It names a thing.
+- texto:
+    es: afortunadamente
+    en: afortunadamente
+  correcta: true
+  porque:
+    es: Dice que a quien escribe le parece bien.
+    en: It says that the writer thinks it is good.
+- texto:
+    es: cambió
+    en: cambió
+  porque:
+    es: Dice lo que pasó.
+    en: It says what happened.
+pistas:
+- es: Quita palabras hasta que quede solo el hecho.
+  en: Remove words until only the fact is left.
+explicacion:
+  es: Muchos adverbios que acaban en "-mente" y abren la frase [[palabras-que-valoran|valoran]] lo que
+    sigue.
+  en: Many adverbs ending in "-mente" that open the sentence [[palabras-que-valoran|judge]] what follows.

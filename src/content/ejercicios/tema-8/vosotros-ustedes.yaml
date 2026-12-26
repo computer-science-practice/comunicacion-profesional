@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tratamiento
+enunciado:
+  es: 'Un aviso para las bibliotecas de España y de México empieza: "Os recordamos que…". ¿Qué conviene
+    cambiar?'
+  en: 'A notice for libraries in Spain and Mexico starts: "Os recordamos que…". What should be changed?'
+opciones:
+- texto:
+    es: '"Os" por "te": así se habla a cada lector'
+    en: '"Os" to "te": that way you speak to each reader'
+  porque:
+    es: El aviso va a varias personas.
+    en: The notice goes to several people.
+- texto:
+    es: 'Nada: "os" se usa igual en los dos países'
+    en: 'Nothing: "os" is used in the same way in both countries'
+  porque:
+    es: En México suena ajeno.
+    en: In Mexico it sounds foreign.
+- texto:
+    es: '"Recordamos" por "recuerdo": lo escribe una persona'
+    en: '"Recordamos" to "recuerdo": one person writes it'
+  porque:
+    es: Eso no afecta al lector.
+    en: That does not affect the reader.
+- texto:
+    es: '"Os" por "les": "ustedes" vale en los dos países'
+    en: '"Os" to "les": "ustedes" works in both countries'
+  correcta: true
+  porque:
+    es: En América no se usa "vosotros".
+    en: '"Vosotros" is not used in the Americas.'
+pistas:
+- es: ¿Qué plural se entiende como propio en ambos sitios?
+  en: Which plural feels natural in both places?
+explicacion:
+  es: En España, "ustedes" suena formal; en América es el único plural. Para los dos públicos es la opción
+    segura.
+  en: In Spain, "ustedes" sounds formal; in the Americas it is the only plural. For both audiences it
+    is the safe option.

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro
+enunciado:
+  es: ¿Verdadero o falso? El registro formal es siempre mejor que el informal.
+  en: True or false? The formal register is always better than the informal one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Imagina que escribes a un amigo como a un juez.
+  en: Imagine writing to a friend as you would to a judge.
+explicacion:
+  es: 'No hay un registro mejor: hay registros que encajan con la situación.'
+  en: 'There is no better register: there are registers that fit the situation.'

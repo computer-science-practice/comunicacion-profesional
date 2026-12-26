@@ -1,0 +1,10 @@
+nombre: { es: "Registro", en: "Register" }
+tipo: definicion
+definicion:
+  es: "Nivel de formalidad con que se habla o se escribe. Se elige según la situación y se mantiene en todo el texto."
+  en: "Level of formality with which you speak or write. It is chosen according to the situation and kept up throughout the text."
+alias: { es: ["formal", "informal", "tono"], en: ["formal", "informal", "tone"] }
+relacionados: [coloquialismos, tratamiento, adecuacion]
+errores:
+  - es: "Meter una broma en mitad de un texto formal."
+    en: "Putting a joke in the middle of a formal text."

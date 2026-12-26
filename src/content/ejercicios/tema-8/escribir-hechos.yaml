@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- hechos-y-opiniones
+- palabras-que-valoran
+enunciado:
+  es: Reescribe este párrafo solo con hechos.
+  en: Rewrite this paragraph with facts only.
+partida: La formación del martes fue estupenda. Vino muchísima gente, nada menos que 19 personas de 24,
+  y todas estuvieron encantadas. Por desgracia, el pesado del proyector tardó 15 minutos en arrancar.
+extension:
+  min: 15
+  max: 40
+criterios:
+- es: No quedan palabras que valoren.
+  en: No judging words are left.
+- es: Se conservan las cifras.
+  en: The figures are kept.
+- es: No se afirma nada que no se pueda comprobar.
+  en: Nothing is claimed that cannot be checked.
+ejemplo: A la formación del martes asistieron 19 de las 24 personas convocadas. Empezó 15 minutos tarde,
+  porque el proyector tardó en encenderse.
+pistas:
+- es: '"Todas estuvieron encantadas": ¿cómo lo sabes?'
+  en: '"Todas estuvieron encantadas": how do you know?'
+explicacion:
+  es: Que la formación empezara tarde se deduce del texto; si no estás seguro, di solo que el proyector
+    tardó 15 minutos.
+  en: That the training started late is deduced from the text; if you are not sure, say only that the
+    projector took 15 minutes.

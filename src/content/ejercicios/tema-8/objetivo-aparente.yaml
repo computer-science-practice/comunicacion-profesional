@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hechos-y-opiniones
+- palabras-que-valoran
+enunciado:
+  es: Esta frase parece objetiva porque lleva cifras. ¿Qué tiene de opinión?
+  en: This sentence looks objective because it has figures. What is there of opinion in it?
+figura:
+  texto: El nuevo sistema gestiona ya nada menos que 40 reservas diarias, frente a las escasas 35 del
+    teléfono.
+opciones:
+- texto:
+    es: La palabra "nuevo", porque todo sistema envejece
+    en: The word "nuevo", because every system gets old
+  porque:
+    es: Aquí distingue el sistema del anterior.
+    en: Here it tells the system from the previous one.
+- texto:
+    es: Las cifras, porque son redondas y quizá inventadas
+    en: The figures, because they are round and perhaps made up
+  porque:
+    es: No hay razón para pensarlo.
+    en: There is no reason to think so.
+- texto:
+    es: 'Nada: con cifras, una frase es siempre objetiva'
+    en: 'Nothing: with figures, a sentence is always objective'
+  porque:
+    es: Lo que acompaña a la cifra también habla.
+    en: What goes with the figure speaks too.
+- texto:
+    es: '"Nada menos que" y "escasas" agrandan una diferencia pequeña'
+    en: '"Nada menos que" and "escasas" magnify a small difference'
+  correcta: true
+  porque:
+    es: De 35 a 40 hay cinco.
+    en: From 35 to 40 there are five.
+pistas:
+- es: Escribe la frase solo con los números.
+  en: Write the sentence with only the numbers.
+explicacion:
+  es: '"Gestiona 40 reservas diarias; por teléfono eran 35". Los mismos datos, y otra impresión.'
+  en: '"Gestiona 40 reservas diarias; por teléfono eran 35". The same facts, and another impression.'

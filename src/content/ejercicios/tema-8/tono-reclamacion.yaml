@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- registro
+- hechos-y-opiniones
+enunciado:
+  es: Hay que reclamar a un proveedor. ¿Qué frase tiene más fuerza y mantiene el tono?
+  en: You have to complain to a supplier. Which sentence is strongest while keeping the tone?
+opciones:
+- texto:
+    es: El contrato fijaba la entrega para el 2 de marzo y hoy, día 11, aún no hemos recibido los ordenadores.
+    en: El contrato fijaba la entrega para el 2 de marzo y hoy, día 11, aún no hemos recibido los ordenadores.
+  correcta: true
+  porque:
+    es: Los hechos hablan solos.
+    en: The facts speak for themselves.
+- texto:
+    es: Su falta de profesionalidad es intolerable y no pensamos seguir aguantándola.
+    en: Su falta de profesionalidad es intolerable y no pensamos seguir aguantándola.
+  porque:
+    es: Acusa y no da ningún dato.
+    en: It accuses and gives no facts.
+- texto:
+    es: ¿Se puede saber dónde están nuestros ordenadores? ¡Llevamos nueve días esperando!
+    en: ¿Se puede saber dónde están nuestros ordenadores? ¡Llevamos nueve días esperando!
+  porque:
+    es: Da un dato, pero pierde el tono.
+    en: It gives a fact, but loses the tone.
+- texto:
+    es: Quizá no se han dado cuenta, pero nos parece que los ordenadores podrían ir con un poco de retraso.
+    en: Quizá no se han dado cuenta, pero nos parece que los ordenadores podrían ir con un poco de retraso.
+  porque:
+    es: Tiene tantas dudas que no reclama.
+    en: It has so many doubts that it does not complain.
+pistas:
+- es: ¿Cuál no se puede discutir?
+  en: Which one cannot be argued with?
+explicacion:
+  es: 'Un texto [[hechos-y-opiniones|objetivo]] no es un texto débil: la fecha del contrato pesa más que
+    cualquier adjetivo.'
+  en: 'An [[hechos-y-opiniones|objective]] text is not a weak one: the contract date carries more weight
+    than any adjective.'
