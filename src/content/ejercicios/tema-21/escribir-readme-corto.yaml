@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- readme
+enunciado:
+  es: Escribe el README de un programa sencillo que hayas hecho o conozcas.
+  en: Write the README of a simple program you have made or know.
+extension:
+  min: 55
+  max: 130
+criterios:
+- es: La primera frase dice qué hace y para quién.
+  en: The first sentence says what it does and for whom.
+- es: Hay requisitos e instalación, con las órdenes exactas.
+  en: There are requirements and installation, with the exact commands.
+- es: Hay un ejemplo de uso con lo que se obtiene.
+  en: There is an example of use with what you get.
+- es: Se dice dónde preguntar o con qué licencia se publica.
+  en: It says where to ask or under which licence it is published.
+ejemplo: '# Turnos
+
+
+  Reparte los turnos de limpieza de un piso compartido entre quienes viven en él.
+
+
+  ## Requisitos
+
+  Python 3.12 o posterior. No hay que instalar nada más.
+
+
+  ## Uso
+
+  1. Escribe los nombres en el archivo personas.txt, uno en cada línea.
+
+  2. Ejecuta: python turnos.py marzo
+
+
+  El programa crea turnos-marzo.txt con una persona para cada semana:
+
+
+  Semana 1: Ana
+
+  Semana 2: Luis
+
+
+  ## Ayuda y licencia
+
+  Si algo falla, abre una incidencia en el repositorio. Licencia MIT.'
+pistas:
+- es: Escríbelo para alguien que lo descarga sin conocerte.
+  en: Write it for someone who downloads it without knowing you.
+explicacion:
+  es: 'El ejemplo enseña lo que sale: a menudo eso explica el programa mejor que un párrafo.'
+  en: 'The example shows the output: that often explains the program better than a paragraph.'

@@ -1,0 +1,64 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- readme
+- documentacion-al-dia
+enunciado:
+  es: Este README no sirve para poner nada en marcha. Reescríbelo con lo que se sabe y añade una lista
+    de lo que hay que preguntar a su autor.
+  en: This README is no use for starting anything. Rewrite it with what is known and add a list of what
+    has to be asked of its author.
+partida: '# proyecto_final_v2
+
+
+  Hecho por Pablo en 2024!!! Funciona casi siempre. Hace las copias de seguridad de las bibliotecas. Se
+  lanza con copia.py (ojo con la contraseña). Si falla volver a lanzarlo. Lo de Windows ya no va.'
+extension:
+  min: 55
+  max: 120
+criterios:
+- es: La primera frase dice qué hace el programa.
+  en: The first sentence says what the program does.
+- es: Lo que se sabe está ordenado en apartados.
+  en: What is known is arranged in sections.
+- es: No se ha inventado ninguna orden ni requisito.
+  en: No command or requirement has been made up.
+- es: Las preguntas son concretas.
+  en: The questions are specific.
+ejemplo: '# Copias de seguridad
+
+
+  Programa que hace las copias de seguridad de las bibliotecas.
+
+
+  ## Requisitos
+
+  - Python
+
+  - La contraseña del servidor de copias
+
+  - No funciona en Windows
+
+
+  ## Uso
+
+  Ejecuta copia.py. Si falla, vuelve a ejecutarlo.
+
+
+  ## Por preguntar a Pablo
+
+  1. ¿Qué versión de Python hace falta?
+
+  2. ¿Dónde se escribe la contraseña y quién la tiene?
+
+  3. ¿Dónde quedan las copias y cómo se recupera una?
+
+  4. ¿Cuándo falla y qué mensaje sale?'
+pistas:
+- es: ¿Qué te haría falta para usarlo mañana?
+  en: What would you need in order to use it tomorrow?
+explicacion:
+  es: 'La pregunta 3 es la más importante: nadie había escrito cómo se recupera una copia, que es para
+    lo que existe. "La contraseña del servidor de copias" es una suposición que Pablo tiene que confirmar.'
+  en: 'Question 3 is the most important: nobody had written how to recover a copy, which is what it exists
+    for. "La contraseña del servidor de copias" is an assumption that Pablo has to confirm.'

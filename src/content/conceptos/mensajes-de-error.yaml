@@ -1,0 +1,9 @@
+nombre: { es: "Mensajes de error", en: "Error messages" }
+tipo: metodo
+definicion:
+  es: "Dicen qué ha pasado y qué se puede hacer, con palabras de quien usa el programa y sin culparlo."
+  en: "They say what has happened and what can be done, in the user's words and without blaming them."
+ejemplo:
+  es: "\"El código tiene ocho cifras y has escrito siete\"."
+  en: "\"El código tiene ocho cifras y has escrito siete\"."
+relacionados: [malas-noticias]

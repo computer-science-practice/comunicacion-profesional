@@ -1,0 +1,7 @@
+nombre: { es: "Informe de error", en: "Bug report" }
+tipo: metodo
+definicion:
+  es: "Texto que permite a otra persona ver el mismo fallo: título, pasos, qué se esperaba, qué ocurrió, dónde y cuántas veces."
+  en: "Text that lets another person see the same fault: title, steps, what was expected, what happened, where and how often."
+alias: { es: ["bug", "incidencia"], en: ["bug", "issue"] }
+relacionados: [hechos-y-opiniones, narrar]

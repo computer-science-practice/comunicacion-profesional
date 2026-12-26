@@ -1,0 +1,6 @@
+nombre: { es: "Registro de cambios", en: "Changelog" }
+tipo: definicion
+definicion:
+  es: "Lista de lo que cambia en cada versión, de la más nueva a la más antigua, contado para quien la usa."
+  en: "List of what changes in each version, from newest to oldest, told for its users."
+relacionados: [documentacion-al-dia]

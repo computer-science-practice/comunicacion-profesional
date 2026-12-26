@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- instrucciones-paso-a-paso
+enunciado:
+  es: Convierte esta explicación en instrucciones numeradas.
+  en: Turn this explanation into numbered instructions.
+partida: Para cambiar la hora de una reserva tienes que ir a "Mis reservas", y allí le das al lápiz que
+  sale al lado, y ya puedes poner otra hora y guardar, aunque ojo, si la sala está ocupada a la hora nueva
+  pierdes la que tenías.
+extension:
+  min: 25
+  max: 60
+criterios:
+- es: Cada paso empieza por un verbo y tiene una sola acción.
+  en: Each step starts with a verb and has a single action.
+- es: El aviso va antes del paso peligroso.
+  en: The warning goes before the dangerous step.
+- es: Los botones se nombran como aparecen.
+  en: Buttons are named as they appear.
+- es: Se dice qué se verá al final.
+  en: It says what will be seen at the end.
+ejemplo: 'Cambiar la hora de una reserva
+
+
+  1. Comprueba en "Buscar sala" que la hora nueva está libre: si no lo está, perderás la reserva.
+
+  2. Abre "Mis reservas".
+
+  3. Pulsa el lápiz que hay junto a la reserva.
+
+  4. Elige la hora nueva.
+
+  5. Pulsa "Guardar". Verás la reserva con la hora cambiada.'
+pistas:
+- es: Empieza por lo que puede salir mal.
+  en: Start with what can go wrong.
+explicacion:
+  es: 'El "ojo" del final se ha convertido en el primer paso. El mensaje final está supuesto: habría que
+    mirarlo en la aplicación.'
+  en: 'The "ojo" at the end has become the first step. What is seen at the end is assumed: it should be
+    checked in the application.'

@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- tipos-de-documentacion
+- varios-lectores
+- registro-de-cambios
+enunciado:
+  es: 'La aplicación deja de funcionar en Android 9 desde el 1 de abril. Escribe dos textos: el aviso
+    para los usuarios y la línea para el registro de cambios técnico.'
+  en: 'The application stops working on Android 9 from 1 April. Write two texts: the notice for users
+    and the line for the technical changelog.'
+extension:
+  min: 50
+  max: 110
+criterios:
+- es: El aviso dice a quién afecta y cómo saberlo.
+  en: The notice says who is affected and how to tell.
+- es: El aviso ofrece una alternativa.
+  en: The notice offers an alternative.
+- es: La línea técnica es exacta y breve.
+  en: The technical line is exact and brief.
+- es: Cada texto usa las palabras de su lector.
+  en: Each text uses its reader's words.
+ejemplo: 'Aviso para los usuarios
+
+
+  Desde el 1 de abril, la aplicación no funcionará en algunos móviles Android antiguos. Para saber si
+  es tu caso, abre los ajustes del móvil y busca "Versión de Android": si pone 9 o menos, te afecta.
+
+
+  Podrás seguir reservando desde la web, con el mismo código, o en el mostrador. Tus reservas no se pierden.
+
+
+  Registro de cambios
+
+
+  2.6 (1 de abril de 2026): se retira la compatibilidad con Android 9 y anteriores. Versión mínima: Android
+  10.'
+pistas:
+- es: Uno pregunta "¿qué hago?" y el otro, "¿qué cambia?".
+  en: One asks "what do I do?" and the other, "what changes?".
+explicacion:
+  es: 'La misma noticia ocupa sesenta palabras para unos y veinte para otros, y ninguna de las dos sobra.
+    Es la primera pregunta del curso: [[lector|para quién se escribe]].'
+  en: 'The same news takes sixty words for some and twenty for others, and neither is too many. It is
+    the first question of the course: [[lector|who you are writing for]].'

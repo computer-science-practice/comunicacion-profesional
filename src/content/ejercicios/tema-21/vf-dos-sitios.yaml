@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- documentacion-al-dia
+enunciado:
+  es: ¿Verdadero o falso? Explicar lo mismo en tres documentos distintos ayuda a que la información esté
+    al día.
+  en: True or false? Explaining the same thing in three different documents helps to keep the information
+    up to date.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Cuando cambie, ¿cuántos habrá que corregir?
+  en: When it changes, how many will have to be corrected?
+explicacion:
+  es: Se corregirá uno y los otros dos mentirán. Mejor [[documentacion-al-dia|un solo sitio]] y enlaces.
+  en: One will be corrected and the other two will lie. Better [[documentacion-al-dia|one place only]]
+    and links.

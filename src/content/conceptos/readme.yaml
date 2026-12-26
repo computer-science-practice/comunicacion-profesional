@@ -1,0 +1,7 @@
+nombre: { es: "README", en: "README" }
+tipo: definicion
+definicion:
+  es: "Primer archivo de un proyecto: qué es, qué hace falta, cómo se instala y se usa, dónde preguntar y con qué licencia."
+  en: "First file of a project: what it is, what is needed, how to install and use it, where to ask and under which licence."
+alias: { es: ["léeme"], en: ["read me"] }
+relacionados: [documentacion-tecnica, instrucciones-paso-a-paso]

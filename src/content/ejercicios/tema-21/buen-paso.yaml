@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- instrucciones-paso-a-paso
+enunciado:
+  es: ¿Qué paso está mejor escrito?
+  en: Which step is best written?
+opciones:
+- texto:
+    es: Guarda, cierra, vuelve a entrar y comprueba.
+    en: Guarda, cierra, vuelve a entrar y comprueba.
+  porque:
+    es: Son cuatro pasos.
+    en: Those are four steps.
+- texto:
+    es: Se procede al guardado de los datos.
+    en: Se procede al guardado de los datos.
+  porque:
+    es: Rodeo y sin decir cómo.
+    en: Wordy, and it does not say how.
+- texto:
+    es: El botón de guardar puede pulsarse ahora.
+    en: El botón de guardar puede pulsarse ahora.
+  porque:
+    es: No manda hacer nada.
+    en: It does not tell you to do anything.
+- texto:
+    es: Pulsa "Guardar". Verás el mensaje "Reserva hecha".
+    en: Pulsa "Guardar". Verás el mensaje "Reserva hecha".
+  correcta: true
+  porque:
+    es: Un verbo, una acción y qué se verá.
+    en: A verb, an action and what will be seen.
+pistas:
+- es: Una acción cada vez.
+  en: One action at a time.
+explicacion:
+  es: 'Decir qué se verá evita la pregunta "¿lo he hecho bien?": ver [[instrucciones-paso-a-paso|instrucciones]].'
+  en: 'Saying what will be seen avoids the question "did I do it right?": see [[instrucciones-paso-a-paso|instructions]].'

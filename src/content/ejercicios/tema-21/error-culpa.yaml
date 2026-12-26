@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: ¿Cómo se mejora "Fecha incorrecta"?
+  en: How would you improve "Fecha incorrecta"?
+opciones:
+- texto:
+    es: 'Elige un día desde mañana: no se puede reservar para hoy.'
+    en: 'Elige un día desde mañana: no se puede reservar para hoy.'
+  correcta: true
+  porque:
+    es: Dice la causa y la solución.
+    en: It gives the cause and the solution.
+- texto:
+    es: La fecha no cumple el formato requerido por el sistema.
+    en: La fecha no cumple el formato requerido por el sistema.
+  porque:
+    es: No se sabe qué formato ni si es ese el problema.
+    en: It does not say which format or whether that is the problem.
+- texto:
+    es: 'Error: el usuario ha introducido una fecha no válida.'
+    en: 'Error: el usuario ha introducido una fecha no válida.'
+  porque:
+    es: Culpa y no dice cuál vale.
+    en: It blames and does not say which is valid.
+- texto:
+    es: Fecha incorrecta. Inténtelo de nuevo.
+    en: Fecha incorrecta. Inténtelo de nuevo.
+  porque:
+    es: Volverá a fallar igual.
+    en: It will fail again in the same way.
+pistas:
+- es: ¿Con cuál acertarás a la segunda?
+  en: Which one will let you get it right the second time?
+explicacion:
+  es: 'El [[mensajes-de-error|mensaje]] sabe por qué falla: que lo diga.'
+  en: 'The [[mensajes-de-error|message]] knows why it fails: let it say so.'

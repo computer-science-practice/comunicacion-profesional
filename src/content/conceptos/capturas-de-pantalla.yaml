@@ -1,0 +1,6 @@
+nombre: { es: "Capturas de pantalla", en: "Screenshots" }
+tipo: regla
+definicion:
+  es: "Recortadas, con una sola cosa señalada, sin datos personales y con una descripción en texto."
+  en: "Cropped, with one thing highlighted, no personal data and a description in text."
+relacionados: [figuras-y-tablas-en-el-texto]

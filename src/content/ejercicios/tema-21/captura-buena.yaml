@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- capturas-de-pantalla
+enunciado:
+  es: ¿Qué captura es mejor para enseñar dónde está el botón "Cancelar"?
+  en: Which screenshot is best for showing where the "Cancelar" button is?
+opciones:
+- texto:
+    es: Una foto de la pantalla hecha con el móvil
+    en: A photo of the screen taken with a phone
+  porque:
+    es: Se lee mal.
+    en: It is hard to read.
+- texto:
+    es: La ventana con la reserva real de un usuario
+    en: The window with a user's real booking
+  porque:
+    es: Enseña datos personales.
+    en: It shows personal data.
+- texto:
+    es: La pantalla completa del ordenador
+    en: The whole computer screen
+  porque:
+    es: Hay que buscar el botón.
+    en: You have to look for the button.
+- texto:
+    es: El trozo de la ventana con el botón señalado
+    en: The part of the window with the button marked
+  correcta: true
+  porque:
+    es: Se ve de un vistazo.
+    en: It can be seen at a glance.
+pistas:
+- es: Una sola cosa y nada privado.
+  en: One thing only and nothing private.
+explicacion:
+  es: 'Con un texto alternativo como "Botón Cancelar, abajo a la derecha": ver [[capturas-de-pantalla|capturas]].'
+  en: 'With alternative text such as "Botón Cancelar, abajo a la derecha": see [[capturas-de-pantalla|screenshots]].'

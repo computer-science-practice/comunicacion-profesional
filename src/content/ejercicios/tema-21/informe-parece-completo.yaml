@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- informe-de-error
+enunciado:
+  es: ¿Qué impide repetir este fallo?
+  en: What prevents this fault from being repeated?
+figura:
+  texto: 'Título: No se puede reservar en Montes
+
+    Esperaba: reservar la sala 3.
+
+    Ocurre: sale "No disponible", aunque está vacía.
+
+    Dónde: aplicación 2.4, iPhone, viernes 13 a las 9:10 h.'
+opciones:
+- texto:
+    es: 'Faltan los pasos: qué día y hora intentaba reservar'
+    en: 'The steps are missing: which day and time were being booked'
+  correcta: true
+  porque:
+    es: Sin eso no se puede probar lo mismo.
+    en: Without that the same thing cannot be tried.
+- texto:
+    es: Falta decir qué aparato se usaba
+    en: It does not say which device was used
+  porque:
+    es: Un iPhone.
+    en: An iPhone.
+- texto:
+    es: Falta el mensaje que aparece
+    en: The message that appears is missing
+  porque:
+    es: 'Está: "No disponible".'
+    en: 'It is there: "No disponible".'
+- texto:
+    es: El título no dice qué falla
+    en: The title does not say what fails
+  porque:
+    es: Lo dice, aunque podría ser más preciso.
+    en: It does, although it could be more precise.
+pistas:
+- es: Intenta hacerlo tú con estos datos.
+  en: Try to do it yourself with this information.
+explicacion:
+  es: 'Quizá no sea un fallo: la sala está vacía ahora, pero reservada para más tarde. Con los [[informe-de-error|pasos]]
+    se sabría.'
+  en: 'Perhaps it is not a fault: the room is empty now but booked for later. The [[informe-de-error|steps]]
+    would tell.'

@@ -39,4 +39,4 @@ Versión condensada de cada tema, pensada para repasar.
 18. [La convocatoria y el acta de reunión](tema-18/)
 19. [La propuesta de proyecto](tema-19/)
 20. [La memoria final](tema-20/)
-21. Documentación técnica
+21. [Documentación técnica](tema-21/)

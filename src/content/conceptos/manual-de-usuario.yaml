@@ -1,0 +1,6 @@
+nombre: { es: "Manual de usuario", en: "User manual" }
+tipo: definicion
+definicion:
+  es: "Texto que enseña a usar un producto, ordenado por lo que la persona quiere hacer."
+  en: "Text that teaches how to use a product, organised by what the person wants to do."
+relacionados: [instrucciones-paso-a-paso, lector]

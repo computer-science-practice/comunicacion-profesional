@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: ¿Qué mensaje ayuda más?
+  en: Which message helps most?
+opciones:
+- texto:
+    es: Has hecho algo mal.
+    en: Has hecho algo mal.
+  porque:
+    es: Culpa y no ayuda.
+    en: It blames and does not help.
+- texto:
+    es: No hay red. Tu reserva se guardará cuando vuelva.
+    en: No hay red. Tu reserva se guardará cuando vuelva.
+  correcta: true
+  porque:
+    es: Dice qué pasa y qué ocurrirá.
+    en: It says what is happening and what will happen.
+- texto:
+    es: ¡Ups! Algo ha salido mal.
+    en: ¡Ups! Algo ha salido mal.
+  porque:
+    es: Es amable, pero no informa.
+    en: It is friendly, but not informative.
+- texto:
+    es: Error de conexión 0x80.
+    en: Error de conexión 0x80.
+  porque:
+    es: No dice nada a quien lo lee.
+    en: It means nothing to the reader.
+pistas:
+- es: ¿Con cuál sabrías si tienes que hacer algo?
+  en: Which one tells you whether you have to do anything?
+explicacion:
+  es: 'Qué ha pasado y qué se puede hacer: ver [[mensajes-de-error|mensajes de error]].'
+  en: 'What has happened and what can be done: see [[mensajes-de-error|error messages]].'

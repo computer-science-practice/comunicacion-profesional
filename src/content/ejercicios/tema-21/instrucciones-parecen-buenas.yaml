@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- instrucciones-paso-a-paso
+enunciado:
+  es: Estas instrucciones parecen claras. ¿Dónde se quedará parado un usuario nuevo?
+  en: These instructions look clear. Where will a new user get stuck?
+figura:
+  texto: '1. Abre la aplicación.
+
+    2. Entra con tu código.
+
+    3. Elige la sala y la hora.
+
+    4. Pulsa "Reservar". Recibirás un correo.'
+opciones:
+- texto:
+    es: 'En el 4: no dice qué pasará después'
+    en: 'At step 4: it does not say what will happen next'
+  porque:
+    es: 'Sí: llegará un correo.'
+    en: 'It does: an email will arrive.'
+- texto:
+    es: 'En el 1: no dice cómo se abre una aplicación'
+    en: 'At step 1: it does not say how to open an application'
+  porque:
+    es: Eso se puede suponer.
+    en: That can be assumed.
+- texto:
+    es: 'En el 2: no dice qué código ni dónde está'
+    en: 'At step 2: it does not say which code or where it is'
+  correcta: true
+  porque:
+    es: Quien escribe lo sabe y no lo nota.
+    en: The writer knows and does not notice.
+- texto:
+    es: 'En el 3: son dos acciones distintas'
+    en: 'At step 3: there are two different actions'
+  porque:
+    es: Se hacen en la misma pantalla y no detienen a nadie.
+    en: They are done on the same screen and stop nobody.
+pistas:
+- es: Busca un dato que solo conoce quien ya usa la aplicación.
+  en: Look for a fact that only someone who already uses the application knows.
+explicacion:
+  es: '"Entra con el código de ocho cifras de tu carné". Por eso las [[instrucciones-paso-a-paso|instrucciones]]
+    las prueba otra persona.'
+  en: '"Entra con el código de ocho cifras de tu carné". That is why someone else tests the [[instrucciones-paso-a-paso|instructions]].'

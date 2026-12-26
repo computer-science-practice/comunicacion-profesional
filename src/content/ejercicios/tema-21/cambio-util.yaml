@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- registro-de-cambios
+enunciado:
+  es: ¿Qué línea sirve en un registro de cambios para los usuarios?
+  en: Which line is useful in a changelog for users?
+opciones:
+- texto:
+    es: Corrección de errores y mejoras.
+    en: Corrección de errores y mejoras.
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+- texto:
+    es: Ya se puede reservar con un mes de antelación.
+    en: Ya se puede reservar con un mes de antelación.
+  correcta: true
+  porque:
+    es: Dice qué notarán.
+    en: It says what they will notice.
+- texto:
+    es: Trabajo de la semana 12.
+    en: Trabajo de la semana 12.
+  porque:
+    es: No dice qué cambió.
+    en: It does not say what changed.
+- texto:
+    es: Reescrita la función calcular_fechas.
+    en: Reescrita la función calcular_fechas.
+  porque:
+    es: Solo le importa al equipo.
+    en: Only the team cares.
+pistas:
+- es: ¿Qué podrán hacer que antes no podían?
+  en: What can they do that they could not do before?
+explicacion:
+  es: Un [[registro-de-cambios]] habla de quien usa el programa, no de quien lo hace.
+  en: A [[registro-de-cambios|changelog]] is about whoever uses the program, not whoever makes it.

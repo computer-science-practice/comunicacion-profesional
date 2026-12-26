@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- mensajes-de-error
+enunciado:
+  es: Reescribe estos tres mensajes de error para un usuario de la biblioteca.
+  en: Rewrite these three error messages for a library user.
+partida: '1. Error 401: credenciales no válidas
+
+  2. Límite excedido
+
+  3. Operación no permitida'
+extension:
+  min: 25
+  max: 65
+criterios:
+- es: Cada uno dice qué ha pasado.
+  en: Each one says what has happened.
+- es: Cada uno dice qué se puede hacer.
+  en: Each one says what can be done.
+- es: No hay códigos ni términos técnicos.
+  en: There are no codes or technical terms.
+- es: Ninguno culpa al usuario.
+  en: None blames the user.
+ejemplo: '1. El código o la contraseña no coinciden. Revísalos o pide una contraseña nueva.
+
+  2. Ya tienes tres reservas esta semana, que es el máximo. Cancela una para hacer otra.
+
+  3. Solo el personal puede cambiar esta sala. Si la necesitas, pregunta en el mostrador.'
+pistas:
+- es: Imagina qué estaba haciendo la persona.
+  en: Imagine what the person was doing.
+explicacion:
+  es: 'Los dos últimos han obligado a inventar la causa: el mensaje original no la decía ni a quien lo
+    escribe.'
+  en: 'For the last two the cause had to be invented: the original message did not give it even to the
+    writer.'

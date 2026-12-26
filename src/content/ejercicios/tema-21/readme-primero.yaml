@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- readme
+enunciado:
+  es: ¿Qué va al comienzo de un README?
+  en: What goes at the beginning of a README?
+opciones:
+- texto:
+    es: Los nombres de todos los autores
+    en: The names of all the authors
+  porque:
+    es: Pueden ir al final.
+    en: They can go at the end.
+- texto:
+    es: El texto completo de la licencia
+    en: The full text of the licence
+  porque:
+    es: Basta nombrarla.
+    en: Naming it is enough.
+- texto:
+    es: La lista de cambios de cada versión
+    en: The list of changes in each version
+  porque:
+    es: Tiene su propio archivo.
+    en: It has its own file.
+- texto:
+    es: Qué es el proyecto y para quién
+    en: What the project is and for whom
+  correcta: true
+  porque:
+    es: Es lo primero que se pregunta.
+    en: It is the first thing people ask.
+pistas:
+- es: Alguien acaba de llegar y no sabe nada.
+  en: Someone has just arrived and knows nothing.
+explicacion:
+  es: Una o dos frases bastan para saber [[readme|si es lo que buscas]].
+  en: One or two sentences are enough to know [[readme|whether it is what you are looking for]].

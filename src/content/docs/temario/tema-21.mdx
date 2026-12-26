@@ -1,0 +1,145 @@
+---
+title: 'Tema 21. Documentación técnica'
+description: 'README, manuales de uso, instrucciones paso a paso, informes de error y registros de cambios: textos que se leen para poder hacer algo.'
+sidebar:
+  label: '21. Documentación técnica'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Pablo recibe un aviso de Montes: "La aplicación no va". Llama y pregunta durante veinte minutos: qué botón, qué mensaje, qué ordenador. El fallo se arregla en dos. Mientras tanto, Álvaro lleva una mañana
+intentando poner en marcha un programa cuyo README dice solo: "Proyecto de avisos". Los dos han perdido el tiempo por la misma razón: alguien sabía algo y no lo escribió.
+
+## Para quién y para qué
+
+<Explica concepto="documentacion-tecnica">
+
+La **documentación técnica** es el conjunto de textos que explican cómo es, cómo se usa o cómo se cambia un producto. Nadie la lee por gusto ni entera: se abre **en mitad de un problema**, se busca una respuesta y se cierra. Por eso
+necesita títulos claros, frases cortas y lo más buscado al comienzo.
+
+</Explica>
+
+<Explica concepto="tipos-de-documentacion">
+
+Hay cuatro necesidades distintas, y conviene no mezclarlas en el mismo texto:
+
+| Quien lee quiere | Se le da | Ejemplo |
+|---|---|---|
+| Aprender desde cero | Un **tutorial** | Tu primera reserva, paso a paso |
+| Resolver algo concreto | Una **guía** | Cómo cancelar una reserva |
+| Mirar un dato | Una **referencia** | Lista de permisos de cada usuario |
+| Entender por qué | Una **explicación** | Por qué los avisos salen a las 18:00 h |
+
+Un tutorial con todas las opciones posibles agota; una referencia contada como una historia no deja encontrar nada.
+
+</Explica>
+
+## El README
+
+<Explica concepto="readme">
+
+El **README** ("léeme") es el primer archivo que se abre en un proyecto de programación. En menos de un minuto tiene que contestar:
+
+1. **Qué es** y para quién, en una o dos frases.
+2. Qué hace falta para usarlo (**requisitos**).
+3. Cómo se **instala** y cómo se **pone en marcha**, con las órdenes exactas.
+4. Un **ejemplo** de uso.
+5. Dónde preguntar, cómo ayudar y con qué **licencia** se publica.
+
+<Texto titulo={"README"} texto={"# Avisos de reservas\n\nPrograma que avisa por mensaje o por correo, la víspera, a quien ha reservado una sala.\n\n## Requisitos\n- Python 3.12 o posterior\n- Una cuenta en el servicio de mensajes\n\n## Instalación\n1. Descarga el proyecto.\n2. Instala las dependencias: pip install -r requirements.txt\n3. Copia el archivo config.example.toml como config.toml y escribe en él tu clave.\n\n## Uso\npython avisos.py --fecha 2026-03-17\n\nEnvía los avisos de las reservas de ese día y muestra cuántos han salido.\n\n## Ayuda\n¿Algo no funciona? Escribe a soporte@brujula.example.\n\n## Licencia\nMIT"} />
+
+La mejor prueba: que alguien que no conoce el proyecto lo ponga en marcha **solo con el README**, mientras tú miras y callas.
+
+</Explica>
+
+## Instrucciones
+
+<Explica concepto="instrucciones-paso-a-paso">
+
+Unas buenas **instrucciones**:
+
+- van **numeradas**, con **una acción en cada paso**;
+- empiezan por un **verbo** (*Pulsa, Escribe, Elige*) y siguen el orden en que se hacen;
+- dicen **qué se verá** después, para saber si ha ido bien;
+- ponen los **avisos antes** del paso peligroso, no después;
+- nombran los botones **como aparecen** en la pantalla, entre comillas o en negrita.
+
+<Texto titulo={"Antes"} texto={"3. Pulsa \"Borrar todo\". Antes conviene haber hecho una copia, porque no se puede deshacer."} />
+
+<Texto titulo={"Después"} texto={"3. Haz una copia de los datos: lo que se borra no se puede recuperar.\n4. Pulsa \"Borrar todo\". Aparecerá el mensaje \"Lista vacía\"."} />
+
+</Explica>
+
+<Explica concepto="manual-de-usuario">
+
+Un **manual de usuario** se ordena por **lo que la persona quiere hacer**, no por los menús del programa: *Reservar una sala*, *Cambiar la hora*, *Cancelar*, y no *Menú Archivo*, *Menú Edición*. Al final, un apartado con los problemas más frecuentes
+y su solución.
+
+Una guía de una página que se lee vale más que un manual de cuarenta que nadie abre.
+
+</Explica>
+
+<Explica concepto="capturas-de-pantalla">
+
+Las **capturas de pantalla** ayudan si enseñan **una sola cosa**: recortadas, con una flecha o un recuadro en lo que hay que mirar, y sin datos personales. No sustituyen al texto: quien usa un lector de pantalla no las ve, y se quedan viejas en cuanto cambia un botón. Pon una
+**descripción** breve en el texto alternativo.
+
+</Explica>
+
+## Informar de un error
+
+<Explica concepto="informe-de-error">
+
+Un **informe de error** sirve para que otra persona **vea el mismo fallo** en su ordenador. Lleva:
+
+1. un **título** que diga qué falla y dónde;
+2. los **pasos** para que ocurra, desde el principio;
+3. qué **esperabas** y qué **ocurrió**, con el mensaje exacto copiado;
+4. **dónde**: aparato, sistema, versión, hora;
+5. **cuántas veces**: siempre, a veces, una sola.
+
+<Texto titulo={"Antes"} texto={"La aplicación no va. Es urgente!!"} />
+
+<Texto titulo={"Después"} texto={"Título: Al cancelar una reserva, la sala sigue ocupada\n\nPasos:\n1. Abrir \"Mis reservas\".\n2. Pulsar \"Cancelar\" en una reserva de hoy.\n3. Volver a \"Buscar sala\".\n\nEsperaba: ver la sala libre.\nOcurre: sigue como ocupada hasta que se cierra la aplicación.\n\nDónde: móvil Android 15, aplicación 2.4, biblioteca de Montes.\nFrecuencia: siempre (probado cinco veces)."} />
+
+Se cuentan **hechos**, no sospechas. Si crees saber la causa, dilo aparte: *Quizá la lista no se actualiza*. Y un fallo por informe.
+
+</Explica>
+
+## Que siga siendo verdad
+
+<Explica concepto="registro-de-cambios">
+
+Un **registro de cambios** (en inglés, *changelog*) dice qué ha cambiado en cada versión, de la más nueva a la más antigua, y **para quien lo usa**:
+
+| Mal | Bien |
+|---|---|
+| Arreglado el módulo 3 | Las reservas canceladas dejan libre la sala al momento |
+| Mejoras varias | La búsqueda tarda la mitad |
+
+</Explica>
+
+<Explica concepto="mensajes-de-error">
+
+Los **mensajes de error** de un programa también son documentación, y la más leída. Dicen **qué ha pasado** y **qué se puede hacer**, sin culpar: en vez de *Error 403: entrada no válida*, *El código tiene ocho cifras y has escrito siete. Míralo en la parte de atrás del
+carné*.
+
+</Explica>
+
+<Explica concepto="documentacion-al-dia">
+
+Una documentación **que miente** es peor que ninguna. Para que siga siendo verdad: se cambia **a la vez** que el programa, tiene la **fecha** o la versión a la vista, cada cosa se explica **en un solo sitio** y lo que ya no vale se borra.
+
+</Explica>
+
+En la página de [Plantillas](../../plantillas/) hay un README y un informe de error para copiar.
+
+## Para practicar
+
+1. Escribe las instrucciones de algo que haces cada día y pide a alguien que las siga al pie de la letra.
+2. Lee el README de un proyecto conocido y busca las cinco partes.
+3. Informa de un fallo real de una aplicación que uses.
+4. Reescribe tres mensajes de error que te hayan molestado.
+5. Vuelve a tu primer texto del curso y revísalo con lo que sabes ahora.

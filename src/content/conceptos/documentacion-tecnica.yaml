@@ -1,0 +1,6 @@
+nombre: { es: "Documentación técnica", en: "Technical documentation" }
+tipo: definicion
+definicion:
+  es: "Textos que explican cómo es, cómo se usa o cómo se cambia un producto. Se consultan en mitad de un problema."
+  en: "Texts that explain what a product is like, how it is used or how it is changed. They are looked up in the middle of a problem."
+relacionados: [tipos-de-documentacion, readme, manual-de-usuario]

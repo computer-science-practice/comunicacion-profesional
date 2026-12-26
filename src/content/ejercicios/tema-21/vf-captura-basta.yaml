@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capturas-de-pantalla
+enunciado:
+  es: ¿Verdadero o falso? Una captura de pantalla puede sustituir a la explicación escrita.
+  en: True or false? A screenshot can replace the written explanation.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién no podrá verla?
+  en: Who will not be able to see it?
+explicacion:
+  es: '[[capturas-de-pantalla|Acompaña]], no sustituye. Además, se queda vieja antes que el texto.'
+  en: It [[capturas-de-pantalla|goes with]] the text, it does not replace it. It also goes out of date
+    sooner.

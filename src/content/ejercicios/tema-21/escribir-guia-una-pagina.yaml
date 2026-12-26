@@ -1,0 +1,69 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- manual-de-usuario
+- instrucciones-paso-a-paso
+enunciado:
+  es: Escribe una guía de una página para que el personal de una biblioteca, sin conocimientos técnicos,
+    atienda a un usuario que ha olvidado su contraseña.
+  en: Write a one-page guide so that library staff, with no technical knowledge, can help a user who has
+    forgotten their password.
+partida: '- pantalla de personal: "Usuarios", buscar por número de carné
+
+  - pedir el carné SIEMPRE antes: no se puede dar acceso a otra persona
+
+  - botón "Nueva contraseña": llega un correo al usuario
+
+  - el enlace del correo dura 30 minutos
+
+  - si el correo guardado está mal: cambiarlo en "Datos"'
+extension:
+  min: 90
+  max: 160
+criterios:
+- es: El título dice lo que se va a conseguir.
+  en: The title says what will be achieved.
+- es: El aviso de pedir el carné va antes de todo.
+  en: The warning to ask for the card comes before everything.
+- es: Los pasos tienen una acción cada uno.
+  en: Each step has one action.
+- es: Está previsto qué hacer si el correo no llega.
+  en: It covers what to do if the email does not arrive.
+- es: Se puede seguir con un usuario delante.
+  en: It can be followed with a user standing there.
+ejemplo: 'Dar una contraseña nueva a un usuario
+
+
+  Pide siempre el carné antes de empezar. Si no lo tiene, no sigas: podríamos dar acceso a otra persona.
+
+
+  1. Abre "Usuarios" en la pantalla de personal.
+
+  2. Escribe el número del carné y pulsa "Buscar".
+
+  3. Comprueba que el nombre es el del carné.
+
+  4. Pregunta al usuario cuál es su correo y compáralo con el que aparece.
+
+  5. Pulsa "Nueva contraseña". El usuario recibirá un correo con un enlace.
+
+  6. Dile que el enlace dura 30 minutos.
+
+
+  Si el correo que aparece está mal
+
+  Abre "Datos", escribe el correcto y vuelve al paso 5.
+
+
+  Si el correo no llega
+
+  Pídele que mire en el correo no deseado. Si tampoco está, llama al 555 01 02.
+
+
+  Brújula, marzo de 2026, aplicación 2.5'
+pistas:
+- es: Imagina la cola delante del mostrador.
+  en: Imagine the queue at the counter.
+explicacion:
+  es: El paso 4 adelanta el problema más probable, y la última línea dice si la guía sigue valiendo.
+  en: Step 4 anticipates the most likely problem, and the last line tells whether the guide is still valid.

@@ -1,0 +1,36 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- registro-de-cambios
+enunciado:
+  es: Convierte estas notas del equipo en un registro de cambios para los usuarios.
+  en: Turn these team notes into a changelog for users.
+partida: 'versión 2.5, 20 de marzo de 2026
+
+  - refactorizado el módulo de búsqueda (ahora 3 s, antes 8)
+
+  - arreglado bug #212: la sala cancelada no se liberaba
+
+  - cambiado el nombre de dos funciones internas'
+extension:
+  min: 20
+  max: 50
+criterios:
+- es: Aparecen la versión y la fecha.
+  en: The version and the date appear.
+- es: Cada línea dice qué notará el usuario.
+  en: Each line says what the user will notice.
+- es: Lo que el usuario no nota ha desaparecido.
+  en: What the user does not notice has gone.
+ejemplo: 'Versión 2.5 (20 de marzo de 2026)
+
+
+  - La búsqueda de salas es más rápida: tarda unos 3 segundos, en vez de 8.
+
+  - Al cancelar una reserva, la sala queda libre al momento.'
+pistas:
+- es: 'Pregunta a cada nota: "¿Y a mí qué?".'
+  en: 'Ask each note: "So what?".'
+explicacion:
+  es: 'El cambio de nombres importa a quien programa: va en sus notas, no en estas.'
+  en: 'The change of names matters to programmers: it goes in their notes, not in these.'

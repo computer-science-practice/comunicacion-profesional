@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- informe-de-error
+enunciado:
+  es: ¿Verdadero o falso? Si has encontrado tres fallos distintos, es mejor enviarlos en un solo informe.
+  en: True or false? If you have found three different faults, it is better to send them in a single report.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuándo se podrá dar por cerrado?
+  en: When could it be considered closed?
+explicacion:
+  es: 'Cada uno puede arreglarlo una persona distinta y en otro momento: [[informe-de-error|un fallo,
+    un informe]].'
+  en: 'Each one may be fixed by a different person at a different time: [[informe-de-error|one fault,
+    one report]].'

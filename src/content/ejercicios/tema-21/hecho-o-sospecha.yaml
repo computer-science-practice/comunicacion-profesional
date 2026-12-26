@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- informe-de-error
+- hechos-y-opiniones
+enunciado:
+  es: ¿Qué frase es un hecho y puede ir en los pasos de un informe de error?
+  en: Which sentence is a fact and can go in the steps of a bug report?
+opciones:
+- texto:
+    es: La base de datos está saturada.
+    en: La base de datos está saturada.
+  porque:
+    es: Es una sospecha.
+    en: It is a suspicion.
+- texto:
+    es: La búsqueda es un desastre.
+    en: La búsqueda es un desastre.
+  porque:
+    es: Es una opinión.
+    en: It is an opinion.
+- texto:
+    es: Tras pulsar "Buscar", la lista tarda 40 segundos.
+    en: Tras pulsar "Buscar", la lista tarda 40 segundos.
+  correcta: true
+  porque:
+    es: Se ha medido.
+    en: It has been measured.
+- texto:
+    es: La última actualización lo ha estropeado todo.
+    en: La última actualización lo ha estropeado todo.
+  porque:
+    es: Es una sospecha exagerada.
+    en: It is an exaggerated suspicion.
+pistas:
+- es: ¿Cuál podría comprobar otra persona?
+  en: Which one could another person check?
+explicacion:
+  es: Las sospechas pueden ayudar, pero [[informe-de-error|aparte]] y dichas como tales.
+  en: Suspicions can help, but [[informe-de-error|separately]] and stated as such.

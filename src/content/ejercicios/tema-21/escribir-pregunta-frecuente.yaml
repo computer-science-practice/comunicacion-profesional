@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- manual-de-usuario
+enunciado:
+  es: Escribe el apartado "Problemas frecuentes" de la guía de la aplicación, con tres problemas y su
+    solución.
+  en: Write the "Problemas frecuentes" section of the application guide, with three problems and their
+    solution.
+extension:
+  min: 45
+  max: 110
+criterios:
+- es: Los problemas están escritos como los diría un usuario.
+  en: The problems are written as a user would say them.
+- es: Cada solución dice qué hacer.
+  en: Each solution says what to do.
+- es: Los tres siguen la misma forma.
+  en: All three follow the same form.
+- es: Se dice qué hacer si nada funciona.
+  en: It says what to do if nothing works.
+ejemplo: 'Problemas frecuentes
+
+
+  No me deja entrar.
+
+  Comprueba que has escrito las ocho cifras del carné, sin espacios.
+
+
+  La sala que quiero no aparece.
+
+  Está reservada a esa hora. Prueba con otra hora o con otra biblioteca.
+
+
+  No me ha llegado el correo de la reserva.
+
+  Mira en la carpeta de correo no deseado. Si tampoco está, abre "Mis reservas": si aparece allí, la reserva
+  está hecha.
+
+
+  ¿Sigues sin poder? Llama al 555 01 02, de 9:00 a 14:00 h.'
+pistas:
+- es: Piensa en qué diría alguien enfadado delante de la pantalla.
+  en: Think about what someone annoyed in front of the screen would say.
+explicacion:
+  es: '"Fallo de autenticación" no lo buscaría nadie; "No me deja entrar", sí.'
+  en: Nobody would look up "Fallo de autenticación"; "No me deja entrar", they would.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- readme
+enunciado:
+  es: ¿Cómo se comprueba mejor que un README está completo?
+  en: What is the best way to check that a README is complete?
+opciones:
+- texto:
+    es: Se pasa el corrector
+    en: The spellchecker is run
+  porque:
+    es: No nota que falta un paso.
+    en: It does not notice a missing step.
+- texto:
+    es: Alguien nuevo lo sigue sin ayuda
+    en: Someone new follows it without help
+  correcta: true
+  porque:
+    es: Se verá dónde se para.
+    en: You will see where they get stuck.
+- texto:
+    es: Lo relee quien lo escribió
+    en: The person who wrote it rereads it
+  porque:
+    es: Ya sabe lo que falta y no lo ve.
+    en: They already know what is missing and do not see it.
+- texto:
+    es: Se compara con otro más largo
+    en: It is compared with a longer one
+  porque:
+    es: Largo no es completo.
+    en: Long is not complete.
+pistas:
+- es: ¿Quién no puede rellenar los huecos?
+  en: Who cannot fill in the gaps?
+explicacion:
+  es: 'Y sin decirle nada mientras lo intenta: ver [[readme|README]].'
+  en: 'And without telling them anything while they try: see [[readme|README]].'

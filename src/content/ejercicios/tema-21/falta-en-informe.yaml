@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- informe-de-error
+enunciado:
+  es: '"Al pulsar Guardar sale un error. Uso la versión 2.4 en Android". ¿Qué falta sobre todo?'
+  en: '"Al pulsar Guardar sale un error. Uso la versión 2.4 en Android". What is missing above all?'
+opciones:
+- texto:
+    es: La versión de la aplicación
+    en: The version of the application
+  porque:
+    es: 'Está: 2.4.'
+    en: 'It is there: 2.4.'
+- texto:
+    es: Quién hizo la aplicación
+    en: Who made the application
+  porque:
+    es: Lo sabe quien lo lee.
+    en: The reader knows that.
+- texto:
+    es: Qué dice el mensaje de error
+    en: What the error message says
+  correcta: true
+  porque:
+    es: Suele señalar la causa.
+    en: It often points to the cause.
+- texto:
+    es: El sistema del móvil
+    en: The phone's system
+  porque:
+    es: 'Está: Android.'
+    en: 'It is there: Android.'
+pistas:
+- es: ¿Qué te preguntaría quien lo arregla?
+  en: What would the person fixing it ask you?
+explicacion:
+  es: El mensaje, [[informe-de-error|copiado tal cual]]. También faltan los pasos desde el principio.
+  en: The message, [[informe-de-error|copied word for word]]. The steps from the beginning are missing
+    too.

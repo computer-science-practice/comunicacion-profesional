@@ -1,0 +1,7 @@
+nombre: { es: "Tipos de documentación", en: "Types of documentation" }
+tipo: definicion
+definicion:
+  es: "Tutorial para aprender, guía para resolver, referencia para mirar un dato y explicación para entender."
+  en: "Tutorial to learn, guide to solve, reference to look up a fact and explanation to understand."
+alias: { es: ["tutorial", "guía", "referencia"], en: ["tutorial", "how-to guide", "reference"] }
+relacionados: [documentacion-tecnica, exponer, dar-instrucciones]

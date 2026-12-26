@@ -45,3 +45,4 @@ for the AI" copies the task, the criteria and what you have written, ready to pa
 18. [The meeting notice and the minutes](tema-18/)
 19. [The project proposal](tema-19/)
 20. [The final report](tema-20/)
+21. [Technical documentation](tema-21/)

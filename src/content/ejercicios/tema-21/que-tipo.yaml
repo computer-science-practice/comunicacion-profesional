@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-documentacion
+enunciado:
+  es: Marta quiere saber cuántos días se guarda una reserva cancelada. ¿Qué texto necesita?
+  en: Marta wants to know how many days a cancelled booking is kept. Which text does she need?
+opciones:
+- texto:
+    es: Una guía
+    en: A guide
+  porque:
+    es: Es para resolver una tarea.
+    en: That is for solving a task.
+- texto:
+    es: Una explicación
+    en: An explanation
+  porque:
+    es: Es para entender un porqué.
+    en: That is for understanding a reason.
+- texto:
+    es: Un tutorial
+    en: A tutorial
+  porque:
+    es: Es para aprender desde cero.
+    en: That is for learning from scratch.
+- texto:
+    es: Una referencia
+    en: A reference
+  correcta: true
+  porque:
+    es: Busca un dato.
+    en: She is looking up a fact.
+pistas:
+- es: No quiere hacer nada, solo mirar.
+  en: She does not want to do anything, just look something up.
+explicacion:
+  es: Cada [[tipos-de-documentacion|necesidad]] pide un texto distinto.
+  en: Each [[tipos-de-documentacion|need]] calls for a different text.

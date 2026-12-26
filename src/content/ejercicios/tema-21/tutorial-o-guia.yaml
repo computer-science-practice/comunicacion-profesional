@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-documentacion
+enunciado:
+  es: Un tutorial para principiantes explica en el paso 2 las once opciones de instalación. ¿Qué se hace
+    con ellas?
+  en: A tutorial for beginners explains the eleven installation options in step 2. What should be done
+    with them?
+opciones:
+- texto:
+    es: Ponerlas al comienzo, antes del paso 1
+    en: Put them at the beginning, before step 1
+  porque:
+    es: Asustan aún más.
+    en: They are even more daunting.
+- texto:
+    es: Dejar una en el tutorial y llevar las demás a la referencia
+    en: Leave one in the tutorial and move the rest to the reference
+  correcta: true
+  porque:
+    es: Quien empieza necesita un camino que funcione.
+    en: Beginners need one path that works.
+- texto:
+    es: Quitarlas de toda la documentación
+    en: Remove them from all the documentation
+  porque:
+    es: A otros les hacen falta.
+    en: Others need them.
+- texto:
+    es: Dejarlas, porque así está todo en el mismo sitio
+    en: Leave them, so that everything is in the same place
+  porque:
+    es: El principiante se irá.
+    en: The beginner will leave.
+pistas:
+- es: ¿Qué quiere quien hace un tutorial?
+  en: What does someone doing a tutorial want?
+explicacion:
+  es: Cada [[tipos-de-documentacion|tipo]] tiene su lector.
+  en: Each [[tipos-de-documentacion|type]] has its reader.

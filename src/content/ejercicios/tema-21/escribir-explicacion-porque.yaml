@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- tipos-de-documentacion
+enunciado:
+  es: 'Escribe una explicación breve, para la documentación del equipo, de por qué los avisos salen a
+    las 18:00 h. Datos: a las 9:00 h cancelaba el 5 % de los avisados; a las 18:00 h, el 24 %; de noche
+    hubo quejas.'
+  en: 'Write a short explanation, for the team''s documentation, of why reminders go out at 18:00. Facts:
+    at 9:00, 5% of those reminded cancelled; at 18:00, 24%; at night there were complaints.'
+extension:
+  min: 40
+  max: 85
+criterios:
+- es: Explica un porqué, no da instrucciones.
+  en: It explains a reason; it does not give instructions.
+- es: Usa los tres datos.
+  en: It uses the three facts.
+- es: Dice cuándo convendría cambiar la decisión.
+  en: It says when the decision should be reconsidered.
+ejemplo: 'Por qué los avisos salen a las 18:00 h
+
+
+  En la prueba se compararon tres momentos. A las 9:00 h canceló el 5 % de los avisados; a las 18:00 h,
+  el 24 %. Los avisos de noche se descartaron porque hubo quejas.
+
+
+  La hora se eligió con usuarios de Montes, casi todos adultos que trabajan. Si se amplía a bibliotecas
+  con otro público, conviene repetir la prueba.'
+pistas:
+- es: ¿Qué preguntará dentro de un año quien quiera cambiar la hora?
+  en: What will someone who wants to change the time ask in a year?
+explicacion:
+  es: 'Sin este texto, alguien pondría las 9:00 h "porque es más lógico" y nadie recordaría por qué no.
+    Lo del público de Montes está inventado: en un caso real habría que saberlo.'
+  en: 'Without this text, someone would put 9:00 "because it makes more sense" and nobody would remember
+    why not. The part about the users in Montes is made up: in a real case you would need to know it.'

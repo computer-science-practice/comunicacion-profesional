@@ -1,0 +1,9 @@
+nombre: { es: "Instrucciones paso a paso", en: "Step-by-step instructions" }
+tipo: metodo
+definicion:
+  es: "Pasos numerados que empiezan por un verbo, con una acción cada uno, los avisos antes y lo que se verá después."
+  en: "Numbered steps that start with a verb, with one action each, warnings before and what will be seen after."
+relacionados: [dar-instrucciones, elementos-paralelos, manual-de-usuario]
+errores:
+  - es: "Poner el aviso después del paso peligroso."
+    en: "Putting the warning after the dangerous step."

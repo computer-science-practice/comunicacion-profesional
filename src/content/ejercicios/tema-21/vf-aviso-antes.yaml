@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- instrucciones-paso-a-paso
+enunciado:
+  es: ¿Verdadero o falso? En unas instrucciones, el aviso de peligro va antes del paso peligroso.
+  en: True or false? In a set of instructions, the danger warning goes before the dangerous step.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuándo lees el paso 4?
+  en: When do you read step 4?
+explicacion:
+  es: Mucha gente hace cada [[instrucciones-paso-a-paso|paso]] según lo lee.
+  en: Many people carry out each [[instrucciones-paso-a-paso|step]] as they read it.

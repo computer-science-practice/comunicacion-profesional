@@ -1,0 +1,145 @@
+---
+title: 'Topic 21. Technical documentation'
+description: 'READMEs, user manuals, step-by-step instructions, bug reports and changelogs in Spanish: texts that people read in order to do something.'
+sidebar:
+  label: '21. Technical documentation'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Pablo gets a report from Montes: "La aplicación no va" (the application does not work). He calls and asks questions for twenty minutes: which button, which message, which computer. The fault is fixed in two. Meanwhile, Álvaro has spent a morning
+trying to start a program whose README says only: "Proyecto de avisos". Both have wasted time for the same reason: someone knew something and did not write it down.
+
+## For whom and what for
+
+<Explica concepto="documentacion-tecnica">
+
+**Technical documentation** is the set of texts that explain what a product is like, how it is used or how it is changed. Nobody reads it for pleasure or from cover to cover: it is opened **in the middle of a problem**, an answer is looked for and it is closed. That is why
+it needs clear headings, short sentences and the most searched-for things at the beginning.
+
+</Explica>
+
+<Explica concepto="tipos-de-documentacion">
+
+There are four different needs, and it is best not to mix them in the same text:
+
+| The reader wants to | They are given | Example |
+|---|---|---|
+| Learn from scratch | A **tutorial** | Your first booking, step by step |
+| Solve something specific | A **guide** (*guía*) | How to cancel a booking |
+| Look up a fact | A **reference** (*referencia*) | List of each user's permissions |
+| Understand why | An **explanation** (*explicación*) | Why reminders go out at 18:00 |
+
+A tutorial with every possible option is exhausting; a reference told as a story makes it impossible to find anything.
+
+</Explica>
+
+## The README
+
+<Explica concepto="readme">
+
+The **README** is the first file that is opened in a programming project. In less than a minute it has to answer:
+
+1. **What it is** and for whom, in one or two sentences.
+2. What is needed to use it (**requirements**).
+3. How to **install** it and how to **start** it, with the exact commands.
+4. An **example** of use.
+5. Where to ask, how to help and under which **licence** it is published.
+
+<Texto titulo={"README"} texto={"# Avisos de reservas\n\nPrograma que avisa por mensaje o por correo, la víspera, a quien ha reservado una sala.\n\n## Requisitos\n- Python 3.12 o posterior\n- Una cuenta en el servicio de mensajes\n\n## Instalación\n1. Descarga el proyecto.\n2. Instala las dependencias: pip install -r requirements.txt\n3. Copia el archivo config.example.toml como config.toml y escribe en él tu clave.\n\n## Uso\npython avisos.py --fecha 2026-03-17\n\nEnvía los avisos de las reservas de ese día y muestra cuántos han salido.\n\n## Ayuda\n¿Algo no funciona? Escribe a soporte@brujula.example.\n\n## Licencia\nMIT"} />
+
+The best test: have someone who does not know the project start it **with only the README**, while you watch and say nothing.
+
+</Explica>
+
+## Instructions
+
+<Explica concepto="instrucciones-paso-a-paso">
+
+Good **instructions**:
+
+- are **numbered**, with **one action in each step**;
+- start with a **verb** (*Pulsa, Escribe, Elige*) and follow the order in which things are done;
+- say **what will be seen** afterwards, so that you know if it went well;
+- put **warnings before** the dangerous step, not after it;
+- name buttons **as they appear** on the screen, in quotation marks or bold.
+
+<Texto titulo={"Before"} texto={"3. Pulsa \"Borrar todo\". Antes conviene haber hecho una copia, porque no se puede deshacer."} />
+
+<Texto titulo={"After"} texto={"3. Haz una copia de los datos: lo que se borra no se puede recuperar.\n4. Pulsa \"Borrar todo\". Aparecerá el mensaje \"Lista vacía\"."} />
+
+</Explica>
+
+<Explica concepto="manual-de-usuario">
+
+A **user manual** is organised by **what the person wants to do**, not by the program's menus: *Reservar una sala*, *Cambiar la hora*, *Cancelar*, and not *Menú Archivo*, *Menú Edición*. At the end, a section with the most frequent problems
+and their solution.
+
+A one-page guide that is read is worth more than a forty-page manual that nobody opens.
+
+</Explica>
+
+<Explica concepto="capturas-de-pantalla">
+
+**Screenshots** help if they show **one thing only**: cropped, with an arrow or a box on what to look at, and without personal data. They do not replace the text: people who use a screen reader do not see them, and they go out of date as soon as a button changes. Put a
+brief **description** in the alternative text.
+
+</Explica>
+
+## Reporting a bug
+
+<Explica concepto="informe-de-error">
+
+A **bug report** is meant to let another person **see the same fault** on their computer. It has:
+
+1. a **title** that says what fails and where;
+2. the **steps** to make it happen, from the beginning;
+3. what you **expected** and what **happened**, with the exact message copied;
+4. **where**: device, system, version, time;
+5. **how often**: always, sometimes, only once.
+
+<Texto titulo={"Before"} texto={"La aplicación no va. Es urgente!!"} />
+
+<Texto titulo={"After"} texto={"Título: Al cancelar una reserva, la sala sigue ocupada\n\nPasos:\n1. Abrir \"Mis reservas\".\n2. Pulsar \"Cancelar\" en una reserva de hoy.\n3. Volver a \"Buscar sala\".\n\nEsperaba: ver la sala libre.\nOcurre: sigue como ocupada hasta que se cierra la aplicación.\n\nDónde: móvil Android 15, aplicación 2.4, biblioteca de Montes.\nFrecuencia: siempre (probado cinco veces)."} />
+
+Tell **facts**, not suspicions. If you think you know the cause, say so separately: *Quizá la lista no se actualiza* (perhaps the list is not updated). And one fault per report.
+
+</Explica>
+
+## Keeping it true
+
+<Explica concepto="registro-de-cambios">
+
+A **changelog** (*registro de cambios*) says what has changed in each version, from newest to oldest, and **for the person who uses it**:
+
+| Bad | Good |
+|---|---|
+| Arreglado el módulo 3 | Las reservas canceladas dejan libre la sala al momento |
+| Mejoras varias | La búsqueda tarda la mitad |
+
+</Explica>
+
+<Explica concepto="mensajes-de-error">
+
+A program's **error messages** are documentation too, and the most read. They say **what has happened** and **what can be done**, without blaming: instead of *Error 403: entrada no válida*, *El código tiene ocho cifras y has escrito siete. Míralo en la parte de atrás del
+carné*.
+
+</Explica>
+
+<Explica concepto="documentacion-al-dia">
+
+Documentation **that lies** is worse than none. To keep it true: it is changed **at the same time** as the program, it has the **date** or the version in plain sight, each thing is explained **in one place only** and whatever no longer applies is deleted.
+
+</Explica>
+
+On the [Templates](../../plantillas/) page there is a README and a bug report to copy.
+
+## To practise
+
+1. Write in Spanish the instructions for something you do every day and ask someone to follow them to the letter.
+2. Read the README of a well-known project and look for the five parts.
+3. Report a real fault in an application you use.
+4. Rewrite in Spanish three error messages that have annoyed you.
+5. Go back to your first text of the course and revise it with what you know now.

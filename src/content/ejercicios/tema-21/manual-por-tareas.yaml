@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- manual-de-usuario
+enunciado:
+  es: ¿Qué título encaja en un manual de usuario?
+  en: Which heading fits a user manual?
+opciones:
+- texto:
+    es: Otras funciones
+    en: Otras funciones
+  porque:
+    es: No dice cuáles.
+    en: It does not say which.
+- texto:
+    es: Módulo de gestión horaria
+    en: Módulo de gestión horaria
+  porque:
+    es: Es el nombre que le da el equipo.
+    en: That is what the team calls it.
+- texto:
+    es: Cambiar la hora de una reserva
+    en: Cambiar la hora de una reserva
+  correcta: true
+  porque:
+    es: Es algo que alguien quiere hacer.
+    en: It is something someone wants to do.
+- texto:
+    es: El menú Edición
+    en: El menú Edición
+  porque:
+    es: Describe el programa.
+    en: It describes the program.
+pistas:
+- es: ¿Qué buscaría Marta en el índice?
+  en: What would Marta look for in the contents?
+explicacion:
+  es: El [[manual-de-usuario|manual]] se ordena por tareas.
+  en: The [[manual-de-usuario|manual]] is organised by tasks.

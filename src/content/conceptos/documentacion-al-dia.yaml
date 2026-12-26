@@ -1,0 +1,6 @@
+nombre: { es: "Documentación al día", en: "Up-to-date documentation" }
+tipo: regla
+definicion:
+  es: "Se cambia a la vez que el programa, lleva fecha o versión y explica cada cosa en un solo sitio."
+  en: "It is changed at the same time as the program, has a date or version and explains each thing in one place only."
+relacionados: [comprobar-los-datos, registro-de-cambios]

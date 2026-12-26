@@ -1,0 +1,53 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- informe-de-error
+enunciado:
+  es: Un usuario te cuenta un fallo por teléfono. Escribe el informe de error.
+  en: A user tells you about a fault by phone. Write the bug report.
+partida: '"A ver, yo entro, ¿no?, le doy a buscar sala, pongo mañana a las diez, y sale la lista. Hasta
+  ahí bien. Pero si le doy al mapa se queda todo en blanco y tengo que cerrarla. Me pasa siempre, desde
+  ayer, que la actualicé. Tengo un Samsung. Pone versión 2.5 abajo."'
+extension:
+  min: 50
+  max: 100
+criterios:
+- es: El título dice qué falla y dónde.
+  en: The title says what fails and where.
+- es: Los pasos permiten repetirlo.
+  en: The steps make it possible to repeat it.
+- es: Se separa lo esperado de lo ocurrido.
+  en: What was expected is separated from what happened.
+- es: Están el aparato, la versión y la frecuencia.
+  en: Device, version and frequency are there.
+- es: La sospecha de la actualización va aparte.
+  en: The suspicion about the update is separate.
+ejemplo: 'Título: Al abrir el mapa desde "Buscar sala", la pantalla se queda en blanco
+
+
+  Pasos:
+
+  1. Abrir la aplicación y entrar en "Buscar sala".
+
+  2. Elegir mañana a las 10:00 h. Aparece la lista.
+
+  3. Pulsar "Mapa".
+
+
+  Esperaba: ver las salas en el mapa.
+
+  Ocurre: la pantalla se queda en blanco y hay que cerrar la aplicación.
+
+
+  Dónde: móvil Samsung, aplicación 2.5.
+
+  Frecuencia: siempre.
+
+
+  Nota: el usuario dice que empezó ayer, al actualizar.'
+pistas:
+- es: Ordena lo que dice en los cinco apartados.
+  en: Sort what he says into the five sections.
+explicacion:
+  es: 'El tema da un dato más que convendría pedir: la versión de Android.'
+  en: 'There is one more fact worth asking for: the Android version.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- documentacion-al-dia
+enunciado:
+  es: El manual dice "Pulsa el botón verde", pero el botón ahora es azul y se llama "Reservar". ¿Qué cambio
+    evita que vuelva a pasar?
+  en: The manual says "Pulsa el botón verde", but the button is now blue and is called "Reservar". Which
+    change prevents it from happening again?
+opciones:
+- texto:
+    es: Quitar ese paso del manual
+    en: Remove that step from the manual
+  porque:
+    es: Entonces falta un paso.
+    en: Then a step is missing.
+- texto:
+    es: Escribir "Pulsa Reservar" y revisar el manual en cada versión
+    en: Write "Pulsa Reservar" and check the manual with every version
+  correcta: true
+  porque:
+    es: El nombre cambia menos que el color.
+    en: The name changes less than the colour.
+- texto:
+    es: Escribir "Pulsa el botón azul" y poner la fecha de hoy
+    en: Write "Pulsa el botón azul" and put today's date
+  porque:
+    es: Mañana puede ser rojo.
+    en: Tomorrow it may be red.
+- texto:
+    es: 'Añadir una nota: "Los colores pueden cambiar"'
+    en: 'Add a note: "Los colores pueden cambiar"'
+  porque:
+    es: No ayuda a encontrarlo.
+    en: It does not help to find it.
+pistas:
+- es: Además, no todo el mundo distingue los colores.
+  en: Besides, not everyone can tell colours apart.
+explicacion:
+  es: 'Dos cosas: nombrar por lo que menos cambia y [[documentacion-al-dia|revisar a la vez]] que el programa.'
+  en: 'Two things: name things by what changes least and [[documentacion-al-dia|check at the same time]]
+    as the program.'
