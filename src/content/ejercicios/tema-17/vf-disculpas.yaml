@@ -1,0 +1,27 @@
+tipo: test
+dificultad: alta
+conceptos:
+- malas-noticias
+enunciado:
+  es: ¿Verdadero o falso? Cuantas más veces se pida perdón en un correo, mejor se recibe una mala noticia.
+  en: True or false? The more times you apologise in an email, the better bad news is received.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué quiere saber el lector?
+  en: What does the reader want to know?
+explicacion:
+  es: Una disculpa, una vez, y la solución. Lo que tranquiliza es [[malas-noticias|saber qué va a pasar]].
+  en: One apology, once, and the solution. What reassures is [[malas-noticias|knowing what will happen]].

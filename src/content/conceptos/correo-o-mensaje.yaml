@@ -1,0 +1,6 @@
+nombre: { es: "Correo o mensaje", en: "Email or message" }
+tipo: definicion
+definicion:
+  es: "El correo, para lo que habrá que buscar después; el mensaje, para lo rápido que caduca hoy."
+  en: "Email for what will have to be found later; a message for quick things that expire today."
+relacionados: [canal]

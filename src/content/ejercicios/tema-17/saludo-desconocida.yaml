@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- saludo-del-correo
+enunciado:
+  es: Primer correo a Marta Soler, directora de una biblioteca. ¿Qué saludo eliges?
+  en: First email to Marta Soler, director of a library. Which greeting do you choose?
+opciones:
+- texto:
+    es: Hola Marta,
+    en: Hola Marta,
+  porque:
+    es: Falta una coma y acaba en coma.
+    en: A comma is missing and it ends in a comma.
+- texto:
+    es: A la atención de la Directora.
+    en: A la atención de la Directora.
+  porque:
+    es: Es frío y no saluda.
+    en: It is cold and does not greet.
+- texto:
+    es: 'Estimada señora Soler:'
+    en: 'Estimada señora Soler:'
+  correcta: true
+  porque:
+    es: Es formal y está bien puntuado.
+    en: It is formal and correctly punctuated.
+- texto:
+    es: 'Muy buenas, Marta:'
+    en: 'Muy buenas, Marta:'
+  porque:
+    es: Demasiado familiar para el primero.
+    en: Too familiar for a first one.
+pistas:
+- es: Aún no hay trato.
+  en: You do not know each other yet.
+explicacion:
+  es: 'Si ella firma "Marta", el siguiente puede empezar con "Hola, Marta:": ver [[saludo-del-correo|saludo]].'
+  en: 'If she signs "Marta", the next one can start with "Hola, Marta:": see [[saludo-del-correo|greeting]].'

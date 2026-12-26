@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asunto-del-correo
+enunciado:
+  es: ¿Qué asunto se entiende mejor dentro de seis meses?
+  en: Which subject will be best understood in six months?
+opciones:
+- texto:
+    es: Lo que hablamos ayer
+    en: Lo que hablamos ayer
+  porque:
+    es: Nadie recordará qué fue ayer.
+    en: Nobody will remember what yesterday was.
+- texto:
+    es: IMPORTANTE, LEER HOY
+    en: IMPORTANTE, LEER HOY
+  porque:
+    es: No dice de qué trata.
+    en: It does not say what it is about.
+- texto:
+    es: Presupuesto de las pantallas de Montes
+    en: Presupuesto de las pantallas de Montes
+  correcta: true
+  porque:
+    es: Dice de qué trata.
+    en: It says what it is about.
+- texto:
+    es: Una duda rápida
+    en: Una duda rápida
+  porque:
+    es: Podría ser cualquiera.
+    en: It could be anything.
+pistas:
+- es: Imagina que lo buscas en el buzón.
+  en: Imagine searching for it in your inbox.
+explicacion:
+  es: El [[asunto-del-correo|asunto]] también sirve para encontrar el correo.
+  en: The [[asunto-del-correo|subject]] also serves to find the email.

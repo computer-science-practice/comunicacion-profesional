@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pedir-por-correo
+enunciado:
+  es: ¿Qué petición es más fácil de contestar?
+  en: Which request is easiest to answer?
+opciones:
+- texto:
+    es: ¿Cuándo te vendría bien que nos viéramos?
+    en: ¿Cuándo te vendría bien que nos viéramos?
+  porque:
+    es: Hay que mirar toda la agenda.
+    en: They have to look at their whole diary.
+- texto:
+    es: ¿Quedamos el lunes a las 10 o el martes a las 12?
+    en: ¿Quedamos el lunes a las 10 o el martes a las 12?
+  correcta: true
+  porque:
+    es: Basta una palabra.
+    en: One word is enough.
+- texto:
+    es: Ya me dirás algo sobre lo de vernos.
+    en: Ya me dirás algo sobre lo de vernos.
+  porque:
+    es: No pregunta nada concreto.
+    en: It asks nothing specific.
+- texto:
+    es: Habría que buscar un hueco un día de estos.
+    en: Habría que buscar un hueco un día de estos.
+  porque:
+    es: No se sabe quién tiene que hacerlo.
+    en: It is not clear who has to do it.
+pistas:
+- es: ¿Con cuál escribirías menos?
+  en: Which one would make you write least?
+explicacion:
+  es: 'Ofrecer opciones ahorra correos: ver [[pedir-por-correo|pedir algo]].'
+  en: 'Offering options saves emails: see [[pedir-por-correo|asking for something]].'

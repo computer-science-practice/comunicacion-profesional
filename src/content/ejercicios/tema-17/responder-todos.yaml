@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- para-copia-y-copia-oculta
+enunciado:
+  es: Marta pregunta a veinte personas si asistirán a la formación. ¿Qué haces?
+  en: Marta asks twenty people whether they will attend the training. What do you do?
+opciones:
+- texto:
+    es: Contestarle solo a ella
+    en: Reply only to her
+  correcta: true
+  porque:
+    es: Los demás no necesitan tu respuesta.
+    en: The others do not need your reply.
+- texto:
+    es: Pulsar "Responder a todos"
+    en: Press "Responder a todos"
+  porque:
+    es: Serían veinte correos por persona.
+    en: That would be twenty emails each.
+- texto:
+    es: Escribir un correo nuevo con otro asunto
+    en: Write a new email with another subject
+  porque:
+    es: Rompe la conversación.
+    en: It breaks up the conversation.
+- texto:
+    es: Ponerla en copia oculta
+    en: Put her in blind copy
+  porque:
+    es: Es quien espera la respuesta.
+    en: She is the one waiting for the reply.
+pistas:
+- es: ¿Quién lleva la lista?
+  en: Who is keeping the list?
+explicacion:
+  es: '"Responder a todos" solo si [[para-copia-y-copia-oculta|todos lo necesitan]].'
+  en: '"Responder a todos" only if [[para-copia-y-copia-oculta|everyone needs it]].'

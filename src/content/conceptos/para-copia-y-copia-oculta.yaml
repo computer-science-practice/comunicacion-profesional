@@ -1,0 +1,6 @@
+nombre: { es: "Para, CC y CCO", en: "To, CC and BCC" }
+tipo: definicion
+definicion:
+  es: "En \"Para\" va quien tiene que actuar; en \"CC\", quien debe estar al tanto; en \"CCO\", quien no debe mostrar su dirección a los demás."
+  en: "\"Para\" is for whoever has to act; \"CC\", for whoever should be informed; \"CCO\", for those whose addresses should not be shown to the others."
+alias: { es: ["copia oculta", "responder a todos"], en: ["blind copy", "reply all"] }

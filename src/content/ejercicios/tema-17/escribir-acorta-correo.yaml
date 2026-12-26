@@ -1,0 +1,49 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- cuerpo-del-correo
+- rodeos
+enunciado:
+  es: Reescribe este correo para que se entienda en diez segundos.
+  en: Rewrite this email so that it is understood in ten seconds.
+partida: 'Asunto: Reunión
+
+
+  Estimada Nuria:
+
+
+  Espero que hayas pasado un buen fin de semana. Te escribo en relación con el tema de la reunión que
+  teníamos pensado tener el miércoles. Resulta que Pablo me ha dicho que ese día está en Montes todo el
+  día, y claro, sin él no tiene mucho sentido, porque es quien sabe lo de los servidores. He pensado que
+  quizá podríamos moverla al jueves a la misma hora, si a ti te parece bien. Ya me dices.'
+extension:
+  min: 25
+  max: 50
+criterios:
+- es: El asunto dice qué se propone.
+  en: The subject says what is proposed.
+- es: La primera frase es la pregunta.
+  en: The first sentence is the question.
+- es: El motivo cabe en una frase.
+  en: The reason fits in one sentence.
+- es: El tono sigue siendo cordial.
+  en: The tone is still friendly.
+ejemplo: 'Asunto: ¿Pasamos la reunión del miércoles al jueves?
+
+
+  Hola, Nuria:
+
+
+  ¿Podemos pasar la reunión del miércoles al jueves, a la misma hora? Pablo estará en Montes el miércoles
+  y lo necesitamos para hablar de los servidores.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Busca qué tiene que contestar Nuria.
+  en: Look for what Nuria has to answer.
+explicacion:
+  es: Nuria puede responder "sí" desde la pantalla de bloqueo del móvil.
+  en: Nuria can answer "sí" from the lock screen of her phone.

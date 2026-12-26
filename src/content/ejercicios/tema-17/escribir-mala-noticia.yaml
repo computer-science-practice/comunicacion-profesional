@@ -1,0 +1,61 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- malas-noticias
+- asunto-del-correo
+enunciado:
+  es: 'Escribe a Marta: la web de la biblioteca del Puerto costará 600 € más de lo previsto, porque los
+    datos antiguos tienen errores y hay que revisarlos a mano. Puede elegir entre pagarlo o revisarlos
+    con su personal, con una guía vuestra. Tiene que decidir antes del viernes 20.'
+  en: 'Write to Marta: the Puerto library website will cost €600 more than planned, because the old data
+    has errors and has to be checked by hand. She can choose between paying for it or having her staff
+    check it, with a guide from you. She has to decide before Friday 20.'
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: La mala noticia está en las dos primeras frases, con la cifra.
+  en: The bad news is in the first two sentences, with the figure.
+- es: El motivo se entiende sin saber de informática.
+  en: The reason can be understood without knowing about computers.
+- es: Las dos opciones se pueden comparar.
+  en: The two options can be compared.
+- es: Está claro qué tiene que decidir y para cuándo.
+  en: It is clear what she has to decide and by when.
+- es: No promete nada que no esté en el encargo.
+  en: It promises nothing that is not in the task.
+ejemplo: 'Asunto: Web del Puerto: 600 € más, y una decisión antes del viernes 20
+
+
+  Estimada Marta:
+
+
+  La web costará 600 € más de lo previsto, salvo que su equipo pueda hacer una parte del trabajo.
+
+
+  Al pasar los datos antiguos hemos visto que muchos tienen errores: usuarios repetidos, fechas imposibles,
+  libros sin autor. Un programa no puede decidir cuál es el dato bueno, así que hay que revisarlos a mano.
+
+
+  Hay dos opciones:
+
+
+  1. Los revisamos nosotros, por 600 €.
+
+  2. Los revisa su personal con una guía que le preparamos, sin coste.
+
+
+  ¿Puede decirme cuál prefiere antes del viernes 20? Si quiere verlo con ejemplos, la llamo mañana.
+
+
+  Un saludo,
+
+  Nuria'
+pistas:
+- es: Da la cifra pronto; tardar en decirla la hace parecer peor.
+  en: Give the figure early; taking time to say it makes it look worse.
+explicacion:
+  es: El asunto ya contiene la noticia y el plazo. Las opciones van numeradas para que Marta conteste
+    "la 2".
+  en: The subject already contains the news and the deadline. The options are numbered so that Marta can
+    answer "la 2".

@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- asunto-del-correo
+enunciado:
+  es: 'Escribe el asunto de estos tres correos: 1) pides a Pablo que cambie un disco antes del viernes;
+    2) avisas a todos de que la sala 2 cierra el lunes; 3) envías a Marta el acta de la reunión del día
+    12.'
+  en: 'Write the subject of these three emails: 1) you ask Pablo to change a disk before Friday; 2) you
+    tell everyone that room 2 is closed on Monday; 3) you send Marta the minutes of the meeting on the
+    12th.'
+extension:
+  min: 15
+  max: 35
+criterios:
+- es: Cada asunto se entiende sin abrir el correo.
+  en: Each subject is understood without opening the email.
+- es: Los que piden algo dicen el plazo.
+  en: Those that ask for something give the deadline.
+- es: No llevan punto final ni mayúsculas de más.
+  en: They have no final full stop or extra capitals.
+ejemplo: '1. Cambiar el disco del servidor antes del viernes
+
+  2. La sala 2 estará cerrada el lunes 16
+
+  3. Acta de la reunión del 12 de marzo'
+pistas:
+- es: Unas ocho palabras cada uno.
+  en: About eight words each.
+explicacion:
+  es: 'El primero pide, el segundo avisa y el tercero entrega: el [[asunto-del-correo|asunto]] ya lo dice.'
+  en: 'The first asks, the second warns and the third delivers: the [[asunto-del-correo|subject]] already
+    says so.'

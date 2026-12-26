@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- correo-o-mensaje
+enunciado:
+  es: ¿Qué conviene enviar por correo y no por mensaje?
+  en: What is better sent by email than by message?
+opciones:
+- texto:
+    es: Que llegas cinco minutos tarde
+    en: That you are five minutes late
+  porque:
+    es: Caduca enseguida.
+    en: It expires at once.
+- texto:
+    es: Que hay café recién hecho
+    en: That there is fresh coffee
+  porque:
+    es: Caduca enseguida.
+    en: It expires at once.
+- texto:
+    es: Que la sala 2 está ocupada ahora
+    en: That room 2 is taken right now
+  porque:
+    es: Es solo para ahora.
+    en: It is only for now.
+- texto:
+    es: Las tres fechas de entrega acordadas
+    en: The three agreed delivery dates
+  correcta: true
+  porque:
+    es: Habrá que buscarlas después.
+    en: They will have to be found later.
+pistas:
+- es: ¿Qué te preguntarán dentro de un mes?
+  en: What will you be asked about in a month?
+explicacion:
+  es: Los acuerdos, donde [[correo-o-mensaje|se puedan encontrar]].
+  en: Agreements go where [[correo-o-mensaje|they can be found]].

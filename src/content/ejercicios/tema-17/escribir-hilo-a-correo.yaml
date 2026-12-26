@@ -1,0 +1,57 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- cuerpo-del-correo
+- resumen-de-un-hilo
+enunciado:
+  es: 'Tras veinte mensajes de chat, el equipo ha decidido: la formación será el martes 24 a las 10:00
+    h en Montes; Pablo lleva los cables; Álvaro prepara la guía para el lunes; falta saber cuántas personas
+    irán. Escribe el correo que lo deja por escrito.'
+  en: 'After twenty chat messages, the team has decided: the training will be on Tuesday 24 at 10:00 in
+    Montes; Pablo brings the cables; Álvaro prepares the guide by Monday; it is still unknown how many
+    people will come. Write the email that puts it in writing.'
+extension:
+  min: 55
+  max: 110
+criterios:
+- es: Se ve de un vistazo qué hace cada uno y para cuándo.
+  en: You can see at a glance what each person does and by when.
+- es: Lo que falta por saber está separado de lo decidido.
+  en: What is still unknown is separated from what is decided.
+- es: Se dice quién averiguará lo que falta.
+  en: It says who will find out what is missing.
+- es: El asunto permite encontrarlo después.
+  en: The subject makes it possible to find it later.
+- es: Los elementos de la lista empiezan igual.
+  en: The items in the list start in the same way.
+ejemplo: 'Asunto: Formación del 24 de marzo en Montes: quién hace qué
+
+
+  Hola a todos:
+
+
+  Dejo por escrito lo que hemos decidido hoy en el chat. La formación será el martes 24 de marzo, a las
+  10:00 h, en Montes.
+
+
+  - Pablo lleva los cables el mismo martes.
+
+  - Álvaro prepara la guía para el lunes 23.
+
+  - Irene pregunta a Marta cuántas personas irán y nos lo dice el jueves.
+
+
+  Si algo no es como lo recordáis, contestad hoy a este correo.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Nadie va a releer los veinte mensajes.
+  en: Nobody is going to reread the twenty messages.
+explicacion:
+  es: Lo que faltaba se ha convertido en una tarea con nombre y fecha; si no, nadie la haría. Es el paso
+    anterior a un acta, que se ve en el tema siguiente.
+  en: What was missing has become a task with a name and a date; otherwise nobody would do it. It is the
+    step before the minutes, covered in the next topic.

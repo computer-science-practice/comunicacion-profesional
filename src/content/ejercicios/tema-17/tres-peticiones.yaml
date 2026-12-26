@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuerpo-del-correo
+enunciado:
+  es: Necesitas de Marta tres respuestas para el mismo asunto. ¿Qué haces?
+  en: You need three answers from Marta about the same matter. What do you do?
+opciones:
+- texto:
+    es: Tres correos seguidos con el mismo asunto
+    en: Three emails in a row with the same subject
+  porque:
+    es: Se mezclarán.
+    en: They will get mixed up.
+- texto:
+    es: Un correo con las tres preguntas numeradas
+    en: One email with the three questions numbered
+  correcta: true
+  porque:
+    es: Podrá contestar 1, 2 y 3.
+    en: She can answer 1, 2 and 3.
+- texto:
+    es: Un correo con las preguntas repartidas en el texto
+    en: One email with the questions spread through the text
+  porque:
+    es: Se saltará alguna.
+    en: She will skip one.
+- texto:
+    es: Un correo con la primera, y las otras según responda
+    en: One email with the first, and the others as she replies
+  porque:
+    es: Alarga la conversación.
+    en: It drags out the conversation.
+pistas:
+- es: Son del mismo asunto.
+  en: They are about the same matter.
+explicacion:
+  es: Un [[cuerpo-del-correo|asunto por correo]]; las preguntas, a la vista.
+  en: One [[cuerpo-del-correo|matter per email]]; the questions, in plain sight.

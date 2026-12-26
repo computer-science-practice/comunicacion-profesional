@@ -1,0 +1,6 @@
+nombre: { es: "Cuerpo del correo", en: "Email body" }
+tipo: definicion
+definicion:
+  es: "Primero lo que se quiere, luego lo necesario para entenderlo y al final qué hay que hacer y para cuándo."
+  en: "First what is wanted, then what is needed to understand it and last what has to be done and by when."
+relacionados: [lo-principal-primero, pedir-por-correo]

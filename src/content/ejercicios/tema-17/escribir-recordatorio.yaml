@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- recordar-un-correo
+enunciado:
+  es: Hace diez días pediste a un proveedor un presupuesto de ocho pantallas y no ha contestado. Lo necesitas
+    el viernes.
+  en: Ten days ago you asked a supplier for a quotation for eight screens and they have not replied. You
+    need it on Friday.
+extension:
+  min: 35
+  max: 75
+criterios:
+- es: Se repite la petición completa.
+  en: The whole request is repeated.
+- es: Se da un plazo y un motivo.
+  en: A deadline and a reason are given.
+- es: No hay ningún reproche.
+  en: There is no reproach.
+- es: Hay una salida si no pueden.
+  en: There is a way out if they cannot do it.
+ejemplo: 'Asunto: Presupuesto de ocho pantallas, antes del viernes
+
+
+  Estimado equipo de ventas:
+
+
+  El 5 de marzo les pedí un presupuesto de ocho pantallas de 24 pulgadas para una biblioteca. ¿Podrían
+  enviármelo antes del viernes? Ese día decidimos la compra.
+
+
+  Si no pueden prepararlo a tiempo, díganmelo y lo entenderé.
+
+
+  Un saludo,
+
+  Irene Lagos
+
+  Brújula · 555 01 02'
+pistas:
+- es: Escríbelo como si no hubieran recibido el primero.
+  en: Write it as if they had never received the first one.
+explicacion:
+  es: Quien lo lea no necesita buscar nada, y sabe que el viernes se decide sin él si no contesta.
+  en: Whoever reads it does not need to look anything up, and knows that the decision will be made on
+    Friday without them if they do not reply.

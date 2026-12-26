@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- asunto-del-correo
+- para-copia-y-copia-oculta
+enunciado:
+  es: Avisa por correo a los usuarios de que la aplicación no funcionará el domingo 22 de marzo de 8:00
+    a 12:00 h. Escribe el asunto, a quién va en cada campo y el texto.
+  en: Tell the users by email that the application will not work on Sunday 22 March from 8:00 to 12:00.
+    Write the subject, who goes in each field and the text.
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: Las direcciones de los usuarios van en CCO.
+  en: The users' addresses are in CCO.
+- es: El asunto dice qué y cuándo.
+  en: The subject says what and when.
+- es: El texto dice qué pueden hacer mientras tanto.
+  en: The text says what they can do in the meantime.
+- es: Fecha y horas siguen la norma.
+  en: Date and times follow the norm.
+ejemplo: 'Para: reservas@brujula.example
+
+  CCO: lista de usuarios
+
+  Asunto: La aplicación no funcionará el domingo 22 por la mañana
+
+
+  Hola a todos:
+
+
+  El domingo 22 de marzo, de 8:00 a 12:00 h, no se podrá reservar desde la aplicación, porque vamos a
+  actualizarla.
+
+
+  Las reservas ya hechas no cambian. Si necesitáis una sala para ese día, reservadla antes del sábado.
+
+
+  Un saludo,
+
+  El equipo de Brújula'
+pistas:
+- es: ¿Qué les va a preocupar?
+  en: What will worry them?
+explicacion:
+  es: 'En "Para" va la dirección propia: así nadie ve las de los demás. El texto contesta a la pregunta
+    que todos se harán: qué pasa con mi reserva.'
+  en: 'Your own address goes in "Para": that way nobody sees the others''. The text answers the question
+    everyone will ask: what about my reservation.'

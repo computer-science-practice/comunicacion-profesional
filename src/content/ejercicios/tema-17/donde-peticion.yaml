@@ -1,0 +1,53 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuerpo-del-correo
+- lo-principal-primero
+enunciado:
+  es: ¿Cuál es el fallo principal de este correo?
+  en: What is the main fault of this email?
+figura:
+  texto: 'Hola, Pablo:
+
+
+    La semana pasada estuvimos en Montes. La sala es luminosa y tiene dos enchufes por mesa. Marta nos
+    enseñó también el almacén. ¿Puedes llevar el lunes cuatro alargadores?
+
+
+    Un saludo,
+
+    Irene'
+opciones:
+- texto:
+    es: El saludo es demasiado familiar
+    en: The greeting is too familiar
+  porque:
+    es: Son compañeros.
+    en: They are colleagues.
+- texto:
+    es: Faltan los datos de la sala
+    en: The facts about the room are missing
+  porque:
+    es: Más bien sobran.
+    en: If anything, there are too many.
+- texto:
+    es: La petición está al final y casi escondida
+    en: The request is at the end and almost hidden
+  correcta: true
+  porque:
+    es: Es lo único que Pablo necesita.
+    en: It is the only thing Pablo needs.
+- texto:
+    es: La despedida no lleva punto
+    en: The sign-off has no full stop
+  porque:
+    es: Lleva coma, y está bien.
+    en: It has a comma, and that is right.
+pistas:
+- es: ¿Qué frase borrarías la última?
+  en: Which sentence would you delete last?
+explicacion:
+  es: '"¿Puedes llevar el lunes cuatro alargadores a Montes? Solo hay dos enchufes por mesa": ver [[cuerpo-del-correo|cuerpo
+    del correo]].'
+  en: '"¿Puedes llevar el lunes cuatro alargadores a Montes? Solo hay dos enchufes por mesa": see [[cuerpo-del-correo|email
+    body]].'

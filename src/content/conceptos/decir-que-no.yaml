@@ -1,0 +1,6 @@
+nombre: { es: "Decir que no", en: "Saying no" }
+tipo: metodo
+definicion:
+  es: "Un no que se entienda, un motivo breve y verdadero y, si se puede, una alternativa."
+  en: "A no that is understood, a brief, true reason and, if possible, an alternative."
+relacionados: [malas-noticias]

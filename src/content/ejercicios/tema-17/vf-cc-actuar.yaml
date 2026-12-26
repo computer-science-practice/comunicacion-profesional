@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- para-copia-y-copia-oculta
+enunciado:
+  es: ¿Verdadero o falso? Quien va en CC tiene que contestar o hacer algo.
+  en: True or false? Whoever is in CC has to reply or do something.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién tiene la tarea?
+  en: Who has the task?
+explicacion:
+  es: En [[para-copia-y-copia-oculta|CC]] solo se informa. Quien debe actuar va en "Para".
+  en: '[[para-copia-y-copia-oculta|CC]] only informs. Whoever has to act goes in "Para".'

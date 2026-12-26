@@ -1,0 +1,39 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- decir-que-no
+enunciado:
+  es: Un cliente te pide un cambio que no entra en lo acordado y no podéis hacer este mes. Contéstale.
+  en: A client asks you for a change that is not part of what was agreed and that you cannot do this month.
+    Reply.
+extension:
+  min: 45
+  max: 90
+criterios:
+- es: El no se entiende en el primer párrafo.
+  en: The no is understood in the first paragraph.
+- es: Hay un motivo verdadero y breve.
+  en: There is a true, brief reason.
+- es: Hay una alternativa.
+  en: There is an alternative.
+- es: No hay reproches ni excusas de más.
+  en: There are no reproaches or unnecessary excuses.
+ejemplo: 'Estimado señor Vidal:
+
+
+  Este mes no podemos añadir los pagos con tarjeta. No estaban en lo acordado y necesitan unas tres semanas
+  de trabajo, que ahora tenemos reservadas para abrir la web a tiempo.
+
+
+  Le propongo hacerlo en mayo. Si le interesa, esta semana le envío un presupuesto.
+
+
+  Un saludo,
+
+  Nuria'
+pistas:
+- es: ¿Qué podrías ofrecerle?
+  en: What could you offer?
+explicacion:
+  es: '"No podemos" está en la primera frase y la alternativa tiene fecha: el cliente ya puede decidir.'
+  en: '"No podemos" is in the first sentence and the alternative has a date: the client can decide.'

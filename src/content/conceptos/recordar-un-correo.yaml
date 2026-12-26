@@ -1,0 +1,6 @@
+nombre: { es: "Recordar un correo", en: "Sending a reminder" }
+tipo: metodo
+definicion:
+  es: "Repetir la petición completa, sin reproches, y ofrecer una salida."
+  en: "Repeating the whole request, without reproach, and offering a way out."
+relacionados: [pedir-por-correo]

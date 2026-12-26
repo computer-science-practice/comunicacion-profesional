@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- para-copia-y-copia-oculta
+enunciado:
+  es: Vas a avisar a 300 usuarios que no se conocen. ¿Dónde pones sus direcciones?
+  en: You are going to notify 300 users who do not know one another. Where do you put their addresses?
+opciones:
+- texto:
+    es: En CCO
+    en: In CCO (BCC)
+  correcta: true
+  porque:
+    es: Nadie ve las de los demás.
+    en: Nobody sees the others'.
+- texto:
+    es: En CC
+    en: In CC
+  porque:
+    es: Todos verían todas.
+    en: Everyone would see all of them.
+- texto:
+    es: En el asunto
+    en: In the subject
+  porque:
+    es: No se enviaría a nadie.
+    en: It would not be sent to anyone.
+- texto:
+    es: En Para
+    en: In Para (To)
+  porque:
+    es: Todos verían todas.
+    en: Everyone would see all of them.
+pistas:
+- es: Una dirección es un dato personal.
+  en: An address is personal data.
+explicacion:
+  es: La [[para-copia-y-copia-oculta|copia oculta]] protege las direcciones.
+  en: A [[para-copia-y-copia-oculta|blind copy]] protects the addresses.

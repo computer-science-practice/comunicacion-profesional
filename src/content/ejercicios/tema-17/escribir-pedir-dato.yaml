@@ -1,0 +1,45 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- pedir-por-correo
+- cuerpo-del-correo
+- despedida-y-firma
+enunciado:
+  es: Pide por correo a una compañera de otro departamento, con la que no has hablado nunca, un dato que
+    necesitas para un informe.
+  en: Ask by email a colleague from another department, whom you have never spoken to, for a fact you
+    need for a report.
+extension:
+  min: 40
+  max: 80
+criterios:
+- es: La petición está en las dos primeras frases.
+  en: The request is in the first two sentences.
+- es: Se dice para cuándo y para qué.
+  en: It says by when and what for.
+- es: Se sabe quién escribe.
+  en: It is clear who is writing.
+- es: Saludo y despedida están bien puntuados.
+  en: Greeting and sign-off are correctly punctuated.
+ejemplo: 'Asunto: Número de equipos de la sede, para el informe de marzo
+
+
+  Hola, Carmen:
+
+
+  Soy Irene Lagos, de Proyectos. ¿Puedes decirme cuántos ordenadores hay ahora en la sede? Lo necesito
+  antes del jueves para el informe de marzo.
+
+
+  Con el número total me basta.
+
+
+  Gracias y un saludo,
+
+  Irene'
+pistas:
+- es: Preséntate en una frase.
+  en: Introduce yourself in one sentence.
+explicacion:
+  es: '"Con el número total me basta" ahorra trabajo a quien contesta.'
+  en: '"Con el número total me basta" saves the person replying some work.'

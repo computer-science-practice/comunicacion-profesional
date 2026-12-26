@@ -1,0 +1,9 @@
+nombre: { es: "Saludo del correo", en: "Email greeting" }
+tipo: definicion
+definicion:
+  es: "Fórmula de apertura, ajustada a la relación y cerrada con dos puntos."
+  en: "Opening formula, suited to the relationship and closed with a colon."
+ejemplo:
+  es: "\"Estimada Marta:\", \"Hola, Marta:\"."
+  en: "\"Estimada Marta:\", \"Hola, Marta:\"."
+relacionados: [coma-del-vocativo, dos-puntos, tratamiento]

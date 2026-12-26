@@ -1,0 +1,9 @@
+nombre: { es: "Asunto del correo", en: "Email subject" }
+tipo: definicion
+definicion:
+  es: "Línea que dice de qué trata el correo y, si hace falta, qué se pide y para cuándo."
+  en: "Line that says what the email is about and, if necessary, what is being asked and by when."
+ejemplo:
+  es: "\"¿Abrimos el 23 o el 30 de marzo?\""
+  en: "\"¿Abrimos el 23 o el 30 de marzo?\""
+relacionados: [titulos-informativos, titulos-sin-punto]

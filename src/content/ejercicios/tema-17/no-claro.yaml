@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- decir-que-no
+enunciado:
+  es: ¿Qué respuesta dice que no de manera útil?
+  en: Which reply says no in a useful way?
+opciones:
+- texto:
+    es: No.
+    en: No.
+  porque:
+    es: Se entiende, pero no ayuda.
+    en: It is clear, but it does not help.
+- texto:
+    es: Uf, el lunes lo veo complicado.
+    en: Uf, el lunes lo veo complicado.
+  porque:
+    es: No se sabe si es un no.
+    en: It is not clear whether it is a no.
+- texto:
+    es: 'El lunes no puedo ir: tengo formación. ¿Te sirve el martes?'
+    en: 'El lunes no puedo ir: tengo formación. ¿Te sirve el martes?'
+  correcta: true
+  porque:
+    es: No, motivo y alternativa.
+    en: A no, a reason and an alternative.
+- texto:
+    es: Intentaré ir, pero no prometo nada.
+    en: Intentaré ir, pero no prometo nada.
+  porque:
+    es: El otro seguirá esperando.
+    en: The other person will go on waiting.
+pistas:
+- es: Tiene tres partes.
+  en: It has three parts.
+explicacion:
+  es: Un [[decir-que-no|no]] claro deja al otro buscar otra solución.
+  en: A clear [[decir-que-no|no]] lets the other person look for another solution.

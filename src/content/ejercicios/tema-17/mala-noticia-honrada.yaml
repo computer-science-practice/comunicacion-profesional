@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- malas-noticias
+enunciado:
+  es: ¿Qué comienzo da mejor la noticia de un retraso?
+  en: Which opening best gives the news of a delay?
+opciones:
+- texto:
+    es: Como sabe, en todo proyecto pueden surgir imprevistos.
+    en: Como sabe, en todo proyecto pueden surgir imprevistos.
+  porque:
+    es: Todavía no ha dicho nada.
+    en: It has said nothing yet.
+- texto:
+    es: La entrega pasa del 16 al 23 de marzo.
+    en: La entrega pasa del 16 al 23 de marzo.
+  correcta: true
+  porque:
+    es: Dice qué cambia y cuánto.
+    en: It says what changes and by how much.
+- texto:
+    es: Sentimos muchísimo tener que escribirle este correo.
+    en: Sentimos muchísimo tener que escribirle este correo.
+  porque:
+    es: Asusta y no informa.
+    en: It alarms and does not inform.
+- texto:
+    es: Estamos ajustando el calendario para darle un mejor servicio.
+    en: Estamos ajustando el calendario para darle un mejor servicio.
+  porque:
+    es: Disfraza el retraso.
+    en: It disguises the delay.
+pistas:
+- es: ¿Con cuál podría Marta cambiar ya su agenda?
+  en: Which one would let Marta change her diary at once?
+explicacion:
+  es: La [[malas-noticias|mala noticia]], primero; luego el motivo y lo que se hará.
+  en: The [[malas-noticias|bad news]] first; then the reason and what will be done.

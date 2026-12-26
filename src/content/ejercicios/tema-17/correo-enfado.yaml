@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- no-enviar-en-caliente
+enunciado:
+  es: Un cliente te culpa de un error que no es tuyo. Ya has escrito una respuesta dura. ¿Qué haces?
+  en: A client blames you for a mistake that is not yours. You have already written a harsh reply. What
+    do you do?
+opciones:
+- texto:
+    es: Guardarla y revisarla mañana, o llamar
+    en: Save it and review it tomorrow, or call
+  correcta: true
+  porque:
+    es: Mañana cambiarás la mitad.
+    en: Tomorrow you will change half of it.
+- texto:
+    es: 'Enviarla: tienes razón'
+    en: 'Send it: you are right'
+  porque:
+    es: Tenerla no evita el daño.
+    en: Being right does not avoid the damage.
+- texto:
+    es: Suavizarla con un emoji y enviarla
+    en: Soften it with an emoji and send it
+  porque:
+    es: El texto sigue siendo duro.
+    en: The text is still harsh.
+- texto:
+    es: Enviarla con copia a tu jefa
+    en: Send it with a copy to your boss
+  porque:
+    es: Ahora son dos lectores.
+    en: Now there are two readers.
+pistas:
+- es: Un correo se puede reenviar.
+  en: An email can be forwarded.
+explicacion:
+  es: '[[no-enviar-en-caliente|Esperar]] no es callarse: es contestar mejor.'
+  en: '[[no-enviar-en-caliente|Waiting]] is not keeping quiet: it is answering better.'

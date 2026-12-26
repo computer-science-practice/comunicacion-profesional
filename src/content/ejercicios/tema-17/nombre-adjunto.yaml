@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- adjuntos-y-enlaces
+enunciado:
+  es: Envías un presupuesto a una clienta. ¿Cómo llamas al archivo?
+  en: You send a budget to a client. What do you call the file?
+opciones:
+- texto:
+    es: final-bueno-2.pdf
+    en: final-bueno-2.pdf
+  porque:
+    es: ¿Final de qué?
+    en: Final what?
+- texto:
+    es: para-marta.pdf
+    en: para-marta.pdf
+  porque:
+    es: Para ella no significa nada.
+    en: It means nothing to her.
+- texto:
+    es: presupuesto-web-puerto.pdf
+    en: presupuesto-web-puerto.pdf
+  correcta: true
+  porque:
+    es: Se entiende en cualquier carpeta.
+    en: It makes sense in any folder.
+- texto:
+    es: documento.pdf
+    en: documento.pdf
+  porque:
+    es: Tendrá cien con ese nombre.
+    en: She will have a hundred with that name.
+pistas:
+- es: Lo guardará en su carpeta, no en la tuya.
+  en: She will save it in her folder, not yours.
+explicacion:
+  es: El nombre del [[adjuntos-y-enlaces|archivo]] es para quien lo recibe.
+  en: The [[adjuntos-y-enlaces|file]] name is for the person receiving it.

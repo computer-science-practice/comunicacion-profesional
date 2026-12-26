@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- malas-noticias
+enunciado:
+  es: 'Una usuaria escribe enfadada: su reserva del sábado desapareció y se quedó sin sala. Fue un fallo
+    de la aplicación, ya corregido. Contéstale.'
+  en: 'A user writes angrily: her Saturday reservation disappeared and she was left without a room. It
+    was a fault in the application, now fixed. Reply.'
+extension:
+  min: 50
+  max: 100
+criterios:
+- es: Reconoce el fallo sin rodeos y sin echar la culpa a nadie.
+  en: It admits the fault plainly without blaming anyone.
+- es: Se disculpa una vez.
+  en: It apologises once.
+- es: Dice qué se ha hecho y qué se le ofrece.
+  en: It says what has been done and what she is offered.
+- es: No discute cómo se siente.
+  en: It does not argue with how she feels.
+ejemplo: 'Estimada señora Rey:
+
+
+  Tiene razón: su reserva del sábado estaba hecha y la aplicación la borró por un fallo nuestro. Lo sentimos.
+
+
+  El fallo se corrigió ayer y hemos comprobado que no hay más reservas perdidas. Le hemos guardado la
+  sala 4 el sábado que viene a la misma hora. Si prefiere otro día, conteste a este correo y la cambiamos.
+
+
+  Un saludo,
+
+  Irene Lagos'
+pistas:
+- es: ¿Qué quiere saber primero una persona enfadada?
+  en: What does an angry person want to know first?
+explicacion:
+  es: '"Tiene razón" al comienzo quita casi todo el enfado, y la sala guardada demuestra que alguien se
+    ha ocupado.'
+  en: '"Tiene razón" at the beginning removes most of the anger, and the reserved room shows that someone
+    has taken care of it.'

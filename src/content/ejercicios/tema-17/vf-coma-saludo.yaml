@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- saludo-del-correo
+enunciado:
+  es: ¿Verdadero o falso? En español, el saludo de un correo que va solo en su línea se cierra con dos
+    puntos.
+  en: True or false? In Spanish, the greeting of an email that stands alone on its line is closed with
+    a colon.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es distinto del inglés.
+  en: It is different from English.
+explicacion:
+  es: '"Estimada Marta:", y el [[saludo-del-correo|texto]] sigue en otra línea con mayúscula.'
+  en: '"Estimada Marta:", and the [[saludo-del-correo|text]] goes on in another line with a capital.'

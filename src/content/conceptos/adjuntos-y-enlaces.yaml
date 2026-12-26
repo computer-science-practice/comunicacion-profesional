@@ -1,0 +1,6 @@
+nombre: { es: "Archivos adjuntos", en: "Attachments" }
+tipo: definicion
+definicion:
+  es: "Se anuncian en el texto, se dice qué hay que mirar y llevan un nombre que se entiende fuera de contexto."
+  en: "They are announced in the text, saying what to look at, and have a name that makes sense out of context."
+relacionados: [cuerpo-del-correo]

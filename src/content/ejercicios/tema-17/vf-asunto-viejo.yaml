@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asunto-del-correo
+enunciado:
+  es: ¿Verdadero o falso? Si quieres hablar de otra cosa con la misma persona, es mejor responder a su
+    último correo sin cambiar el asunto.
+  en: True or false? If you want to talk about something else with the same person, it is best to reply
+    to their last email without changing the subject.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cómo encontrará nadie ese correo?
+  en: How will anyone find that email?
+explicacion:
+  es: Otro tema, otro correo y otro [[asunto-del-correo|asunto]].
+  en: Another topic, another email and another [[asunto-del-correo|subject]].

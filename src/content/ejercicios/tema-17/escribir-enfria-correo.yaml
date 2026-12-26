@@ -1,0 +1,50 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- no-enviar-en-caliente
+- hechos-y-opiniones
+enunciado:
+  es: Álvaro ha escrito este correo enfadado y te lo enseña antes de enviarlo. Reescríbelo para que consiga
+    lo que quiere.
+  en: Álvaro has written this email in anger and shows it to you before sending it. Rewrite it so that
+    it gets what he wants.
+partida: Pablo, es la tercera vez que cambias el servidor sin avisar y nos dejas a todos tirados. Ayer
+  perdí toda la mañana por tu culpa. Si vas a seguir trabajando así, dímelo, que hablo con Nuria.
+extension:
+  min: 50
+  max: 100
+criterios:
+- es: Los hechos sustituyen a las acusaciones.
+  en: Facts replace accusations.
+- es: Pide algo concreto para el futuro.
+  en: It asks for something specific for the future.
+- es: No hay amenazas.
+  en: There are no threats.
+- es: Sigue dejando claro que hay un problema.
+  en: It still makes clear that there is a problem.
+ejemplo: 'Asunto: Avisar antes de cambiar el servidor
+
+
+  Hola, Pablo:
+
+
+  Ayer el servidor de pruebas estuvo parado de 9:00 a 13:00 h y no pude trabajar, porque no sabía que
+  había un cambio. Ha pasado tres veces este mes.
+
+
+  ¿Puedes avisarnos el día antes, aunque sea con un mensaje? Con eso me organizo.
+
+
+  Si hay algo que te lo ponga difícil, dímelo y buscamos otra manera.
+
+
+  Un saludo,
+
+  Álvaro'
+pistas:
+- es: '¿Qué quiere Álvaro de verdad: castigar a Pablo o que le avisen?'
+  en: 'What does Álvaro really want: to punish Pablo or to be told in advance?'
+explicacion:
+  es: Las horas y las tres veces pesan más que "nos dejas tirados", y la petición cabe en una frase.
+  en: The hours and the three times carry more weight than "nos dejas tirados", and the request fits in
+    one sentence.

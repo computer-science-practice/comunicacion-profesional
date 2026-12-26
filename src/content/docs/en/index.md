@@ -60,7 +60,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Texts at work
 
-17. The professional email
+17. [The professional email](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/)
 18. The meeting notice and the minutes
 19. The project proposal
 20. The final report

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- recordar-un-correo
+enunciado:
+  es: Pablo no contesta desde hace una semana. ¿Qué recordatorio funciona mejor?
+  en: Pablo has not replied for a week. Which reminder works best?
+opciones:
+- texto:
+    es: ¿Has visto mi correo?
+    en: ¿Has visto mi correo?
+  porque:
+    es: Tendrá que buscarlo.
+    en: He will have to look for it.
+- texto:
+    es: Necesito el listado de equipos el viernes. ¿Llegas, o lo pido a otra persona?
+    en: Necesito el listado de equipos el viernes. ¿Llegas, o lo pido a otra persona?
+  correcta: true
+  porque:
+    es: Repite la petición y da una salida.
+    en: It repeats the request and offers a way out.
+- texto:
+    es: 'Segundo aviso: urgente.'
+    en: 'Segundo aviso: urgente.'
+  porque:
+    es: No dice de qué.
+    en: It does not say about what.
+- texto:
+    es: Te escribí hace una semana y sigo esperando.
+    en: Te escribí hace una semana y sigo esperando.
+  porque:
+    es: Reprocha y no dice qué falta.
+    en: It reproaches and does not say what is missing.
+pistas:
+- es: ¿Con cuál no tiene que abrir otro correo?
+  en: Which one does not make him open another email?
+explicacion:
+  es: 'Ver [[recordar-un-correo|recordar un correo]]: la petición, completa.'
+  en: 'See [[recordar-un-correo|sending a reminder]]: the whole request.'

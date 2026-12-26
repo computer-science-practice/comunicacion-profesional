@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pedir-por-correo
+- rodeos
+enunciado:
+  es: Este correo parece muy educado. ¿Qué problema tiene?
+  en: This email looks very polite. What is the problem with it?
+figura:
+  texto: 'Estimado Pablo:
+
+
+    Espero que estés bien. No querría molestarte, porque sé que estás muy ocupado, pero me preguntaba
+    si quizá en algún momento podrías echarle un vistazo a lo que te comenté.
+
+
+    Muchas gracias de antemano y perdona la molestia.'
+opciones:
+- texto:
+    es: El saludo está mal puntuado
+    en: The greeting is wrongly punctuated
+  porque:
+    es: Está bien.
+    en: It is right.
+- texto:
+    es: No dice qué pide ni para cuándo
+    en: It does not say what it asks for or by when
+  correcta: true
+  porque:
+    es: Pablo tendrá que preguntar.
+    en: Pablo will have to ask.
+- texto:
+    es: Es demasiado directo
+    en: It is too direct
+  porque:
+    es: Al contrario.
+    en: On the contrary.
+- texto:
+    es: Da las gracias, y eso no se hace
+    en: It says thank you, and that is not done
+  porque:
+    es: Dar las gracias está bien.
+    en: Saying thank you is fine.
+pistas:
+- es: Busca el qué, el cuándo y el para qué.
+  en: Look for the what, the when and the what for.
+explicacion:
+  es: Los rodeos cansan más que una [[pedir-por-correo|petición clara]].
+  en: Beating about the bush is more tiring than a [[pedir-por-correo|clear request]].

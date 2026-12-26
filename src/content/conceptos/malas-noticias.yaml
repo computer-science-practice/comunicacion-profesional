@@ -1,0 +1,6 @@
+nombre: { es: "Dar una mala noticia", en: "Giving bad news" }
+tipo: metodo
+definicion:
+  es: "Decir pronto y claro qué pasa, cómo afecta al lector y qué se va a hacer."
+  en: "Saying early and clearly what is happening, how it affects the reader and what will be done."
+relacionados: [lo-principal-primero, decir-que-no]

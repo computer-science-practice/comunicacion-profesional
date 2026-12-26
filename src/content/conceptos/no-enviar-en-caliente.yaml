@@ -1,0 +1,6 @@
+nombre: { es: "No enviar con enfado", en: "Not sending when angry" }
+tipo: teorema
+definicion:
+  es: "Escribir el correo sin destinatario y esperar al día siguiente, o llamar."
+  en: "Writing the email with no recipient and waiting until the next day, or calling."
+relacionados: [cuando-parar]

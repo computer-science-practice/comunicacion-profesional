@@ -1,0 +1,9 @@
+nombre: { es: "Despedida y firma", en: "Sign-off and signature" }
+tipo: definicion
+definicion:
+  es: "Fórmula de cierre seguida de coma, y los datos de quien escribe."
+  en: "Closing formula followed by a comma, and the writer's details."
+ejemplo:
+  es: "\"Un saludo,\" y, debajo, el nombre."
+  en: "\"Un saludo,\" and, below, the name."
+relacionados: [saludo-del-correo]

@@ -1,0 +1,9 @@
+nombre: { es: "Pedir algo por correo", en: "Asking for something by email" }
+tipo: metodo
+definicion:
+  es: "Decir qué se necesita, para cuándo y para qué, de forma que se pueda contestar con pocas palabras."
+  en: "Saying what is needed, by when and what for, so that it can be answered in a few words."
+ejemplo:
+  es: "\"¿Puedes enviarme el listado antes del viernes?\""
+  en: "\"¿Puedes enviarme el listado antes del viernes?\""
+relacionados: [cuerpo-del-correo, recordar-un-correo]
