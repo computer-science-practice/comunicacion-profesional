@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desarrollo-del-parrafo
+enunciado:
+  es: '¿Qué ejemplo desarrolla bien esta frase temática: "Los nombres de los botones confunden"?'
+  en: 'Which example properly develops this topic sentence: "Los nombres de los botones confunden"?'
+opciones:
+- texto:
+    es: En la pantalla principal hay siete botones, y todos se usan.
+    en: En la pantalla principal hay siete botones, y todos se usan.
+  porque:
+    es: Habla de cuántos hay.
+    en: It is about how many there are.
+- texto:
+    es: El botón "Cancelar" es tan pequeño que cuesta acertar con el dedo.
+    en: El botón "Cancelar" es tan pequeño que cuesta acertar con el dedo.
+  porque:
+    es: Habla del tamaño, no del nombre.
+    en: It is about the size, not the name.
+- texto:
+    es: El botón "Confirmar" tarda unos segundos en responder.
+    en: El botón "Confirmar" tarda unos segundos en responder.
+  porque:
+    es: Habla de la rapidez.
+    en: It is about the speed.
+- texto:
+    es: '"Cancelar" anula la reserva, cuando en otros programas solo cierra la ventana.'
+    en: '"Cancelar" anula la reserva, cuando en otros programas solo cierra la ventana.'
+  correcta: true
+  porque:
+    es: Es un nombre que se entiende de otra manera.
+    en: It is a name understood in another way.
+pistas:
+- es: Los cuatro son problemas de botones. ¿Cuál es de nombres?
+  en: All four are button problems. Which one is about names?
+explicacion:
+  es: El ejemplo tiene que mostrar justo lo que afirma la frase, no algo cercano.
+  en: The example has to show exactly what the sentence claims, not something close.

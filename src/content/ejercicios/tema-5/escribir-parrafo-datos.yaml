@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- frase-tematica
+- desarrollo-del-parrafo
+enunciado:
+  es: Escribe un párrafo para Nuria con estos datos. Empieza por la idea que se saca de ellos.
+  en: Write a paragraph for Nuria with these facts. Start with the idea that can be drawn from them.
+partida: 'reservas por la mañana: 40 · reservas por la tarde: 210 · la biblioteca abre de 9 a 20 · por
+  la tarde hay dos personas en recepción · por la mañana hay cuatro'
+extension:
+  min: 35
+  max: 70
+criterios:
+- es: La primera frase es una idea, no un dato.
+  en: The first sentence is an idea, not a fact.
+- es: Los datos elegidos demuestran esa idea.
+  en: The facts chosen prove that idea.
+- es: No se saca una conclusión que los datos no permitan.
+  en: No conclusion is drawn that the facts do not allow.
+ejemplo: El personal de recepción está repartido al revés de como se necesita. Por la tarde se hacen 210
+  reservas y solo hay dos personas para atender; por la mañana se hacen 40 y hay cuatro. Quizá convendría
+  pasar a una de ellas al turno de tarde.
+pistas:
+- es: Compara dónde hay más trabajo y dónde hay más gente.
+  en: Compare where there is more work and where there are more people.
+explicacion:
+  es: 'El horario se ha quedado fuera porque no demuestra nada. La propuesta va con "quizá": los datos
+    apuntan a ella, pero no la prueban.'
+  en: 'The opening hours are left out because they prove nothing. The proposal goes with "quizá": the
+    facts point to it, but do not prove it.'

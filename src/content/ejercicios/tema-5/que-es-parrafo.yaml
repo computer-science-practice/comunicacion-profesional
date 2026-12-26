@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- parrafo
+enunciado:
+  es: ¿Cuándo hay que empezar un párrafo nuevo?
+  en: When should you start a new paragraph?
+opciones:
+- texto:
+    es: Cada vez que se termina una frase
+    en: Every time a sentence ends
+  porque:
+    es: Un párrafo suele tener varias frases.
+    en: A paragraph usually has several sentences.
+- texto:
+    es: Cuando se pasa a otra idea
+    en: When you move on to another idea
+  correcta: true
+  porque:
+    es: El punto y aparte marca el cambio de idea.
+    en: The new line marks the change of idea.
+- texto:
+    es: Cuando el anterior llega a cinco líneas
+    en: When the previous one reaches five lines
+  porque:
+    es: La longitud no decide.
+    en: Length does not decide.
+- texto:
+    es: Cuando se usa un conector
+    en: When a connector is used
+  porque:
+    es: Muchos conectores unen frases del mismo párrafo.
+    en: Many connectors join sentences in the same paragraph.
+pistas:
+- es: ¿Qué le dice al lector el punto y aparte?
+  en: What does a new line tell the reader?
+explicacion:
+  es: 'Un [[parrafo|párrafo]] es una idea: se cierra cuando la idea termina.'
+  en: 'A [[parrafo|paragraph]] is an idea: it closes when the idea ends.'

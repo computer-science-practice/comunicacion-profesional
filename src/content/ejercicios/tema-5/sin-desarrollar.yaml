@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desarrollo-del-parrafo
+enunciado:
+  es: ¿Qué le falta a este párrafo?
+  en: What does this paragraph lack?
+figura:
+  texto: El nuevo buscador es mucho mejor. Es una mejora muy importante para todos. Sin duda, es un gran
+    avance.
+opciones:
+- texto:
+    es: Un conector entre la primera y la segunda frase
+    en: A connector between the first and second sentences
+  porque:
+    es: Uniría mejor dos frases que no dicen nada nuevo.
+    en: It would join better two sentences that say nothing new.
+- texto:
+    es: Decir en qué es mejor o cómo se sabe
+    en: Saying how it is better or how we know
+  correcta: true
+  porque:
+    es: Repite la misma afirmación tres veces.
+    en: It repeats the same claim three times.
+- texto:
+    es: Una frase final que resuma las tres anteriores
+    en: A final sentence summing up the previous three
+  porque:
+    es: Ya dicen todas lo mismo.
+    en: They all say the same already.
+- texto:
+    es: Más adjetivos que muestren lo bueno que es
+    en: More adjectives showing how good it is
+  porque:
+    es: Los adjetivos no lo demuestran.
+    en: Adjectives do not prove it.
+pistas:
+- es: Pregunta "¿por qué?" después de la primera frase.
+  en: Ask "why?" after the first sentence.
+explicacion:
+  es: Repetir no es [[desarrollo-del-parrafo|desarrollar]]. Bastaría con "encuentra la sala en tres segundos;
+    antes tardaba quince".
+  en: Repeating is not [[desarrollo-del-parrafo|developing]]. "Encuentra la sala en tres segundos; antes
+    tardaba quince" would be enough.

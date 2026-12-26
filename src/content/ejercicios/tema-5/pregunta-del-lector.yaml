@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desarrollo-del-parrafo
+enunciado:
+  es: 'Un párrafo empieza así: "La mayoría de las cancelaciones llegan demasiado tarde". ¿Qué frase lo
+    desarrolla con un dato?'
+  en: 'A paragraph starts like this: "La mayoría de las cancelaciones llegan demasiado tarde". Which sentence
+    develops it with a fact?'
+opciones:
+- texto:
+    es: Es un problema muy grave que hay que resolver.
+    en: Es un problema muy grave que hay que resolver.
+  porque:
+    es: Es una valoración.
+    en: It is an opinion.
+- texto:
+    es: En marzo, 31 de las 45 llegaron en la última hora.
+    en: En marzo, 31 de las 45 llegaron en la última hora.
+  correcta: true
+  porque:
+    es: Es una cifra que lo demuestra.
+    en: It is a figure that proves it.
+- texto:
+    es: Es decir, casi todas las cancelaciones son tardías.
+    en: Es decir, casi todas las cancelaciones son tardías.
+  porque:
+    es: Repite la idea.
+    en: It repeats the idea.
+- texto:
+    es: Las reservas se hacen con el número de carné.
+    en: Las reservas se hacen con el número de carné.
+  porque:
+    es: No habla de las cancelaciones.
+    en: It is not about cancellations.
+pistas:
+- es: Busca números.
+  en: Look for numbers.
+explicacion:
+  es: Contesta a "¿cómo lo sabes?", una de las preguntas con las que se [[desarrollo-del-parrafo|desarrolla]]
+    un párrafo.
+  en: It answers "how do you know?", one of the questions used to [[desarrollo-del-parrafo|develop]] a
+    paragraph.

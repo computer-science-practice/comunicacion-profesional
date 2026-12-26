@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- progresion-de-la-informacion
+- unidad-del-parrafo
+enunciado:
+  es: ¿Cuál es la mejor versión del párrafo?
+  en: Which is the best version of the paragraph?
+opciones:
+- texto:
+    es: El aviso no llega a todo el mundo. En marzo hubo 38 devueltos. Los avisos son importantes. Muchos
+      correos ya no se usan. Hay que revisarlo.
+    en: El aviso no llega a todo el mundo. En marzo hubo 38 devueltos. Los avisos son importantes. Muchos
+      correos ya no se usan. Hay que revisarlo.
+  porque:
+    es: Las frases quedan sueltas y una sobra.
+    en: The sentences are loose and one is unnecessary.
+- texto:
+    es: El aviso no llega a todo el mundo. Se envía al correo que cada persona dio al registrarse, y muchos
+      de esos correos ya no se usan. En marzo se devolvieron 38.
+    en: El aviso no llega a todo el mundo. Se envía al correo que cada persona dio al registrarse, y muchos
+      de esos correos ya no se usan. En marzo se devolvieron 38.
+  correcta: true
+  porque:
+    es: Idea, causa y dato, cada uno apoyado en el anterior.
+    en: Idea, cause and figure, each resting on the previous one.
+- texto:
+    es: En marzo se devolvieron 38. Muchos correos ya no se usan. El aviso se envía al correo que cada
+      persona dio al registrarse y no llega a todo el mundo.
+    en: En marzo se devolvieron 38. Muchos correos ya no se usan. El aviso se envía al correo que cada
+      persona dio al registrarse y no llega a todo el mundo.
+  porque:
+    es: Empieza por "38" sin decir de qué.
+    en: It starts with "38" without saying of what.
+- texto:
+    es: Muchas personas cambian de correo a lo largo de su vida. Por eso, el aviso, que se envía al correo
+      que se dio al registrarse, a veces no llega.
+    en: Muchas personas cambian de correo a lo largo de su vida. Por eso, el aviso, que se envía al correo
+      que se dio al registrarse, a veces no llega.
+  porque:
+    es: Empieza lejos de la idea y pierde el dato.
+    en: It starts far from the idea and loses the figure.
+pistas:
+- es: Busca primero la idea, y comprueba que no se ha perdido ningún dato.
+  en: Look first for the idea, and check that no fact has been lost.
+explicacion:
+  es: Las cuatro tienen casi la misma información. Lo que cambia es el orden y cómo se enlaza.
+  en: All four have almost the same information. What changes is the order and how it is linked.

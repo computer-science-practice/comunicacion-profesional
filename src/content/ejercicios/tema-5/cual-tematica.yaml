@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frase-tematica
+enunciado:
+  es: ¿Cuál de estas frases debería abrir el párrafo?
+  en: Which of these sentences should open the paragraph?
+opciones:
+- texto:
+    es: La mitad de las reservas son de una o dos personas.
+    en: La mitad de las reservas son de una o dos personas.
+  porque:
+    es: Es un dato que la demuestra.
+    en: It is a fact that proves it.
+- texto:
+    es: La sala grande está mal aprovechada.
+    en: La sala grande está mal aprovechada.
+  correcta: true
+  porque:
+    es: Es la idea que las otras demuestran.
+    en: It is the idea that the others prove.
+- texto:
+    es: El martes la usó una sola persona.
+    en: El martes la usó una sola persona.
+  porque:
+    es: Es un ejemplo.
+    en: It is an example.
+- texto:
+    es: Caben veinte personas.
+    en: Caben veinte personas.
+  porque:
+    es: Es un dato que apoya la idea.
+    en: It is a fact that supports the idea.
+pistas:
+- es: ¿Cuál resume a las demás?
+  en: Which one sums up the rest?
+explicacion:
+  es: La [[frase-tematica|frase temática]] es la más general; los datos y los ejemplos la siguen.
+  en: The [[frase-tematica|topic sentence]] is the most general; facts and examples follow it.

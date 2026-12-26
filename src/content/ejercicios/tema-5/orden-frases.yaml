@@ -1,0 +1,50 @@
+tipo: test
+dificultad: media
+conceptos:
+- progresion-de-la-informacion
+- frase-tematica
+enunciado:
+  es: ¿En qué orden forman un buen párrafo?
+  en: In which order do they form a good paragraph?
+figura:
+  texto: '(A) Ese correo lleva un enlace para cancelar.
+
+    (B) Cancelar es ahora más fácil.
+
+    (C) El día anterior, la aplicación envía un correo de recordatorio.
+
+    (D) El enlace libera la sala al momento.'
+opciones:
+- texto:
+    es: B, A, C, D
+    en: B, A, C, D
+  porque:
+    es: '"Ese correo" sale antes de hablar de ningún correo.'
+    en: '"Ese correo" comes up before any email is mentioned.'
+- texto:
+    es: D, C, A, B
+    en: D, C, A, B
+  porque:
+    es: '"El enlace" aparece antes de presentarlo.'
+    en: '"El enlace" appears before being introduced.'
+- texto:
+    es: C, A, D, B
+    en: C, A, D, B
+  porque:
+    es: Está bien enlazado, pero la idea queda para el final.
+    en: It is well linked, but the idea is left for the end.
+- texto:
+    es: B, C, A, D
+    en: B, C, A, D
+  correcta: true
+  porque:
+    es: 'Idea, correo, enlace, sala: cada frase retoma la anterior.'
+    en: 'Idea, email, link, room: each sentence takes up the previous one.'
+pistas:
+- es: Primero, la idea. Después, sigue "correo" y "enlace".
+  en: First, the idea. Then follow "correo" and "enlace".
+explicacion:
+  es: En el trabajo se prefiere la idea delante. El orden C, A, D, B valdría en un relato, pero obliga
+    a esperar.
+  en: At work the idea is preferred at the front. The order C, A, D, B would work in a story, but it makes
+    you wait.

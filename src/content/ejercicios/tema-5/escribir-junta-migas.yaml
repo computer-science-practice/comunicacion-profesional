@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- extension-del-parrafo
+- progresion-de-la-informacion
+enunciado:
+  es: Convierte estas frases sueltas en un solo párrafo.
+  en: Turn these loose sentences into a single paragraph.
+partida: 'La biblioteca de Montes tiene un ascensor.
+
+
+  El ascensor está estropeado.
+
+
+  Lo arreglan el jueves.
+
+
+  La sala grande está en la segunda planta.
+
+
+  La reunión será en la sala 1.
+
+
+  La sala 1 está en la planta baja.'
+extension:
+  min: 25
+  max: 55
+criterios:
+- es: Es un solo párrafo de dos a cuatro frases.
+  en: It is a single paragraph of two to four sentences.
+- es: Se entiende por qué la reunión es en la sala 1.
+  en: It is clear why the meeting is in room 1.
+- es: No falta ningún dato importante.
+  en: No important fact is missing.
+ejemplo: La reunión será en la sala 1, en la planta baja. La sala grande está en la segunda planta y el
+  ascensor de la biblioteca de Montes está estropeado hasta el jueves, cuando vienen a arreglarlo.
+pistas:
+- es: ¿Cuál es la idea? Ponla la primera.
+  en: What is the idea? Put it first.
+explicacion:
+  es: La idea, dónde es la reunión, pasa al principio, y el resto se convierte en la razón.
+  en: The idea, where the meeting is, moves to the beginning, and the rest becomes the reason.

@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- enlazar-parrafos
+- frase-tematica
+enunciado:
+  es: 'Escribe tres párrafos enlazados sobre un problema de tu instituto, tu universidad o tu barrio:
+    el problema, su causa y una solución.'
+  en: 'Write three linked paragraphs about a problem in your school, your university or your neighbourhood:
+    the problem, its cause and a solution.'
+extension:
+  min: 100
+  max: 170
+criterios:
+- es: Cada párrafo tiene una sola idea y la dice en la primera frase.
+  en: Each paragraph has a single idea and states it in the first sentence.
+- es: El segundo y el tercero retoman algo del anterior.
+  en: The second and third take up something from the previous one.
+- es: Las ideas están desarrolladas con datos, razones o ejemplos.
+  en: The ideas are developed with facts, reasons or examples.
+- es: Leyendo solo las tres primeras frases se entiende el texto.
+  en: Reading only the three first sentences, the text makes sense.
+ejemplo: 'En mi facultad es casi imposible encontrar un enchufe libre. A las diez de la mañana ya no queda
+  ninguno en la biblioteca, y hay quien se sienta en el suelo del pasillo para cargar el portátil.
+
+
+  Esta falta de enchufes se debe a que el edificio es de 1975. Entonces nadie llevaba un ordenador a clase,
+  así que se puso uno por aula, detrás de la mesa del profesor. Desde entonces, la instalación no se ha
+  cambiado.
+
+
+  Cambiarla entera sería caro, pero hay una solución más sencilla: poner regletas fijas en las mesas de
+  la biblioteca. Con diez regletas habría sitio para sesenta personas, y la obra se podría hacer en agosto,
+  cuando el edificio está cerrado.'
+pistas:
+- es: Escribe primero las tres primeras frases, una detrás de otra.
+  en: Write first the three first sentences, one after another.
+explicacion:
+  es: Los enlaces son "Esta falta de enchufes" y "Cambiarla", que retoman el párrafo anterior. Las tres
+    primeras frases, juntas, son el resumen del texto.
+  en: The links are "Esta falta de enchufes" and "Cambiarla", which take up the previous paragraph. The
+    three first sentences, together, are the summary of the text.

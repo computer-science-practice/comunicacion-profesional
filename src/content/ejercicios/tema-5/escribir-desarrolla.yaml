@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- desarrollo-del-parrafo
+enunciado:
+  es: 'Desarrolla esta frase en un párrafo con al menos una razón y un ejemplo: "Trabajar con dos pantallas
+    ahorra tiempo".'
+  en: 'Develop this sentence into a paragraph with at least one reason and one example: "Trabajar con
+    dos pantallas ahorra tiempo".'
+extension:
+  min: 35
+  max: 70
+criterios:
+- es: Empieza por la frase dada, o por otra que diga lo mismo.
+  en: It starts with the given sentence, or with another that says the same.
+- es: Hay una razón que explica por qué.
+  en: There is a reason explaining why.
+- es: Hay un ejemplo concreto.
+  en: There is a specific example.
+- es: Ninguna frase repite la idea sin añadir nada.
+  en: No sentence repeats the idea without adding anything.
+ejemplo: Trabajar con dos pantallas ahorra tiempo. Con una sola, hay que cambiar de ventana cada vez que
+  se consulta algo, y en cada cambio se pierde el hilo. Quien escribe un informe, por ejemplo, puede tener
+  los datos en una pantalla y el texto en la otra, y copiar las cifras sin dejar de verlas.
+pistas:
+- es: Contesta a "¿por qué?" y después a "¿por ejemplo?".
+  en: Answer "why?" and then "for example?".
+explicacion:
+  es: 'Tres frases, tres funciones: idea, razón y ejemplo. El ejemplo es de alguien concreto haciendo
+    algo concreto.'
+  en: 'Three sentences, three jobs: idea, reason and example. The example is of a specific person doing
+    a specific thing.'

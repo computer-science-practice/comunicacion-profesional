@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- desarrollo-del-parrafo
+enunciado:
+  es: ¿Con qué se desarrolla la primera frase de este párrafo?
+  en: How is the first sentence of this paragraph developed?
+figura:
+  texto: No conviene abrir en agosto. Tres de las ocho bibliotecas cierran, casi todo el personal está
+    de vacaciones y la imprenta no trabaja hasta el día 25.
+opciones:
+- texto:
+    es: Con razones
+    en: With reasons
+  correcta: true
+  porque:
+    es: Dice por qué no conviene.
+    en: It says why it is not a good idea.
+- texto:
+    es: Con las consecuencias
+    en: With consequences
+  porque:
+    es: Serían los efectos de abrir, no las causas.
+    en: Those would be the effects of opening, not the causes.
+- texto:
+    es: Con un ejemplo
+    en: With an example
+  porque:
+    es: No cuenta un caso concreto.
+    en: It does not tell a specific case.
+- texto:
+    es: Con una definición
+    en: With a definition
+  porque:
+    es: No aclara qué significa ninguna palabra.
+    en: It does not clarify the meaning of any word.
+pistas:
+- es: ¿A qué pregunta contesta la segunda frase?
+  en: Which question does the second sentence answer?
+explicacion:
+  es: Contesta a "¿por qué?". Tres razones concretas hacen que la primera frase no haya que creérsela.
+  en: It answers "why?". Three specific reasons mean you do not just have to believe the first sentence.

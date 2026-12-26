@@ -20,3 +20,7 @@ IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarl
 2. [Qué hace bueno un texto](tema-2/)
 3. [Narrar, describir, exponer y argumentar](tema-3/)
 4. [Planificar un texto](tema-4/)
+
+## Escribirlo
+
+5. [El párrafo](tema-5/)

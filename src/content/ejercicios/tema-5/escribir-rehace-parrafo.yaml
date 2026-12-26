@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- progresion-de-la-informacion
+- unidad-del-parrafo
+enunciado:
+  es: 'Este párrafo tiene la información, pero cuesta leerlo: la idea está al final, hay una frase que
+    sobra y cada frase empieza por algo nuevo. Reescríbelo.'
+  en: 'This paragraph has the information, but it is hard to read: the idea is at the end, one sentence
+    does not belong and each sentence starts with something new. Rewrite it.'
+partida: Un correo de confirmación se envía al reservar. Diez minutos es lo que dura el código que lleva.
+  El logotipo se cambió en enero. Antes de que llegue el correo, a veces ya ha caducado, porque el servidor
+  de correo va lento por las tardes. Repetir la reserva es lo que tienen que hacer entonces los usuarios.
+  Es necesario que el código dure más.
+extension:
+  min: 45
+  max: 85
+criterios:
+- es: La primera frase dice la idea o la propuesta.
+  en: The first sentence states the idea or the proposal.
+- es: Se ha quitado la frase que no tiene que ver.
+  en: The unrelated sentence has been removed.
+- es: Cada frase empieza por algo que ya se conoce.
+  en: Each sentence starts with something already known.
+- es: 'Se entiende la cadena de causas: correo lento, código caducado, repetir la reserva.'
+  en: 'The chain of causes is clear: slow email, expired code, repeating the booking.'
+ejemplo: El código de confirmación tiene que durar más de diez minutos. Ese código llega por correo al
+  hacer la reserva, pero por las tardes el servidor de correo va lento y, a veces, cuando el mensaje llega,
+  el código ya ha caducado. Entonces hay que repetir la reserva desde el principio.
+pistas:
+- es: 'Ordena los hechos como ocurren: se reserva, se envía, llega tarde, caduca, se repite.'
+  en: 'Put the events in the order they happen: book, send, arrive late, expire, repeat.'
+explicacion:
+  es: '"Ese código" y "Entonces" llevan de una frase a la siguiente. El logotipo se ha ido, y la frase
+    final del original es ahora la primera.'
+  en: '"Ese código" and "Entonces" lead from one sentence to the next. The logo has gone, and the last
+    sentence of the original is now the first.'

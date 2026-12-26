@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extension-del-parrafo
+- partir-un-parrafo
+enunciado:
+  es: Un párrafo ocupa una página entera. ¿Qué es lo primero que conviene mirar?
+  en: A paragraph takes up a whole page. What should you look at first?
+opciones:
+- texto:
+    es: Si la página siguiente es igual de larga
+    en: Whether the next page is just as long
+  porque:
+    es: No hay que igualar los párrafos.
+    en: Paragraphs do not have to be equal.
+- texto:
+    es: Si dentro hay más de una idea
+    en: Whether there is more than one idea inside
+  correcta: true
+  porque:
+    es: Lo habitual es que haya varias, y se parte por ahí.
+    en: There are usually several, and you split there.
+- texto:
+    es: Si cabe una coma más en cada frase
+    en: Whether one more comma fits in each sentence
+  porque:
+    es: Las comas no separan ideas.
+    en: Commas do not separate ideas.
+- texto:
+    es: Si se puede hacer más pequeña la letra
+    en: Whether the font can be made smaller
+  porque:
+    es: Seguiría siendo un ladrillo, y peor de leer.
+    en: It would still be a brick, and harder to read.
+pistas:
+- es: ¿Qué indica el punto y aparte?
+  en: What does a new line mean?
+explicacion:
+  es: 'Un párrafo ladrillo casi siempre esconde varias ideas: se busca dónde cambia el asunto.'
+  en: 'A brick paragraph almost always hides several ideas: look for where the subject changes.'

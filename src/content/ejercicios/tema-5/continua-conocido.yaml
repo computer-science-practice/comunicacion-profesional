@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- progresion-de-la-informacion
+enunciado:
+  es: ¿Qué frase continúa mejor esta?
+  en: Which sentence best follows this one?
+figura:
+  texto: Las reservas se guardan en un servidor.
+opciones:
+- texto:
+    es: Una copia, cada noche, la hace el servidor.
+    en: Una copia, cada noche, la hace el servidor.
+  porque:
+    es: Empieza por algo que aún no ha salido.
+    en: It starts with something that has not come up yet.
+- texto:
+    es: Cada noche se hace una copia en él, el servidor.
+    en: Cada noche se hace una copia en él, el servidor.
+  porque:
+    es: Deja para el final lo que ya se conoce.
+    en: It leaves what is already known for the end.
+- texto:
+    es: El técnico viene los jueves.
+    en: El técnico viene los jueves.
+  porque:
+    es: No se sabe qué tiene que ver.
+    en: It is not clear what it has to do with it.
+- texto:
+    es: Ese servidor hace una copia cada noche.
+    en: Ese servidor hace una copia cada noche.
+  correcta: true
+  porque:
+    es: Empieza por lo último que se ha nombrado.
+    en: It starts with the last thing mentioned.
+pistas:
+- es: ¿Cuál empieza por algo que ya conoces?
+  en: Which one starts with something you already know?
+explicacion:
+  es: 'Va [[progresion-de-la-informacion|de lo conocido a lo nuevo]]: el servidor ya ha salido; la copia
+    es la novedad.'
+  en: 'It goes [[progresion-de-la-informacion|from the known to the new]]: the server has already come
+    up; the copy is what is new.'

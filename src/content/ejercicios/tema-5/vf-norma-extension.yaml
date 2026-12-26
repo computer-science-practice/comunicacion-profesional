@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extension-del-parrafo
+enunciado:
+  es: ¿Verdadero o falso? Que un párrafo tenga de tres a seis frases es una orientación, no una norma.
+  en: True or false? That a paragraph should have three to six sentences is a guide, not a rule.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Lo exige la gramática?
+  en: Does grammar require it?
+explicacion:
+  es: Lo que cuenta es que tenga una idea y que esté desarrollada.
+  en: What counts is that it has one idea and that it is developed.

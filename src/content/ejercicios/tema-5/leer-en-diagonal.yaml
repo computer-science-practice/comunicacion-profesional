@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frase-tematica
+enunciado:
+  es: ¿Por qué conviene poner la idea en la primera frase de cada párrafo?
+  en: Why is it a good idea to put the idea in the first sentence of each paragraph?
+opciones:
+- texto:
+    es: Porque lo exige la ortografía del español
+    en: Because Spanish spelling rules require it
+  porque:
+    es: Es un consejo, no una norma.
+    en: It is advice, not a rule.
+- texto:
+    es: Porque así el párrafo tiene menos palabras
+    en: Because that way the paragraph has fewer words
+  porque:
+    es: El orden no cambia la longitud.
+    en: The order does not change the length.
+- texto:
+    es: Porque basta leer los comienzos para enterarse
+    en: Because reading the beginnings is enough to follow it
+  correcta: true
+  porque:
+    es: Con las primeras frases se tiene el resumen.
+    en: The first sentences give the summary.
+- texto:
+    es: Porque las frases siguientes ya no hacen falta
+    en: Because the following sentences are no longer needed
+  porque:
+    es: Hacen falta para explicarla y demostrarla.
+    en: They are needed to explain it and prove it.
+pistas:
+- es: ¿Qué lee alguien que tiene un minuto?
+  en: What does someone with one minute read?
+explicacion:
+  es: La [[frase-tematica|frase temática]] al principio permite leer en diagonal.
+  en: Having the [[frase-tematica|topic sentence]] first allows skimming.

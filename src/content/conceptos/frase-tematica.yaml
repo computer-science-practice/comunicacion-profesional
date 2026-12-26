@@ -1,0 +1,13 @@
+nombre: { es: "Frase temática", en: "Topic sentence" }
+tipo: definicion
+definicion:
+  es: "La que dice la idea del párrafo. En un texto de trabajo suele ser la primera."
+  en: "The one that states the idea of the paragraph. In a text at work it is usually the first."
+ejemplo:
+  es: "\"El botón Confirmar pasa desapercibido\"."
+  en: "\"El botón Confirmar pasa desapercibido\"."
+alias: { es: ["oración temática", "idea del párrafo"], en: ["idea of the paragraph"] }
+relacionados: [parrafo, desarrollo-del-parrafo, idea-principal-y-secundaria]
+errores:
+  - es: "Empezar con una frase que no se puede desarrollar: \"Hay un botón Confirmar\"."
+    en: "Starting with a sentence that cannot be developed: \"Hay un botón Confirmar\"."

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- frase-tematica
+enunciado:
+  es: ¿Qué frase temática se ajusta exactamente a este párrafo?
+  en: Which topic sentence fits this paragraph exactly?
+figura:
+  texto: (…) La del Puerto tiene la conexión más rápida, pero sus ordenadores son de 2015. La de Montes
+    los cambió el año pasado, y en cambio la conexión se corta casi a diario.
+opciones:
+- texto:
+    es: Ninguna de las dos bibliotecas está lista del todo.
+    en: Ninguna de las dos bibliotecas está lista del todo.
+  correcta: true
+  porque:
+    es: 'A cada una le falta algo: cubre las dos partes.'
+    en: 'Each one lacks something: it covers both parts.'
+- texto:
+    es: La biblioteca del Puerto necesita ordenadores nuevos.
+    en: La biblioteca del Puerto necesita ordenadores nuevos.
+  porque:
+    es: Solo cubre la primera mitad.
+    en: It covers only the first half.
+- texto:
+    es: Las bibliotecas de la red tienen problemas técnicos.
+    en: Las bibliotecas de la red tienen problemas técnicos.
+  porque:
+    es: 'Va más allá: el párrafo solo habla de dos.'
+    en: 'It goes too far: the paragraph is about only two.'
+- texto:
+    es: La biblioteca de Montes está mejor preparada que la del Puerto.
+    en: La biblioteca de Montes está mejor preparada que la del Puerto.
+  porque:
+    es: 'El párrafo no lo dice: cada una falla en una cosa.'
+    en: 'The paragraph does not say so: each one fails in one thing.'
+pistas:
+- es: Ni más ni menos de lo que dice el párrafo.
+  en: No more and no less than what the paragraph says.
+explicacion:
+  es: Una [[frase-tematica|frase temática]] demasiado amplia promete lo que no se da; una estrecha deja
+    fuera la mitad.
+  en: A [[frase-tematica|topic sentence]] that is too broad promises what is not delivered; one that is
+    too narrow leaves out half.

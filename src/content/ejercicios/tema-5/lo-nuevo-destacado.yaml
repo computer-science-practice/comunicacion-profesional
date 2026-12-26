@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- progresion-de-la-informacion
+enunciado:
+  es: Se ha hablado ya de la reunión del martes, y ahora hay que decir que se cambia al jueves. ¿Qué frase
+    destaca mejor la novedad?
+  en: Tuesday's meeting has already been mentioned, and now you have to say that it is moved to Thursday.
+    Which sentence best highlights the news?
+opciones:
+- texto:
+    es: Es la reunión lo que pasa al jueves.
+    en: Es la reunión lo que pasa al jueves.
+  porque:
+    es: Destaca la reunión, que ya se conocía.
+    en: It highlights the meeting, which was already known.
+- texto:
+    es: Se ha producido un cambio en relación con la reunión.
+    en: Se ha producido un cambio en relación con la reunión.
+  porque:
+    es: No dice cuál.
+    en: It does not say which.
+- texto:
+    es: Al jueves es a cuando pasa la reunión.
+    en: Al jueves es a cuando pasa la reunión.
+  porque:
+    es: Empieza por lo nuevo y la frase se retuerce.
+    en: It starts with the new and the sentence gets twisted.
+- texto:
+    es: La reunión pasa al jueves.
+    en: La reunión pasa al jueves.
+  correcta: true
+  porque:
+    es: Empieza por lo conocido y deja lo nuevo al final.
+    en: It starts with the known and leaves the new for the end.
+pistas:
+- es: El final de la frase es lo que mejor se recuerda.
+  en: The end of the sentence is what is best remembered.
+explicacion:
+  es: 'En español, lo más importante suele ir al final de la frase: es el sitio de lo [[progresion-de-la-informacion|nuevo]].'
+  en: 'In Spanish, what matters most usually goes at the end of the sentence: it is the place for what
+    is [[progresion-de-la-informacion|new]].'

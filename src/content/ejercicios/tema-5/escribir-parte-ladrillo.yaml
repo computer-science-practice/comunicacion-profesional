@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- partir-un-parrafo
+- frase-tematica
+enunciado:
+  es: Este párrafo tiene tres ideas. Divídelo en tres y haz que cada uno empiece por su frase temática.
+    Puedes cambiar el orden de las frases y corregir los enlaces.
+  en: This paragraph has three ideas. Split it into three and make each one start with its topic sentence.
+    You can change the order of the sentences and correct the links.
+partida: En la prueba participaron tres personas y dos acabaron sin ayuda. La tercera no vio el botón
+  Confirmar, porque es del mismo color que el fondo. Este se puede cambiar en una mañana y Álvaro propone
+  que sea naranja. También haría falta probar con más gente. Tres personas son pocas y ninguna usaba el
+  móvil. Habíamos pensado en doce personas, seis con el móvil, para el jueves 19.
+extension:
+  min: 60
+  max: 110
+criterios:
+- es: Hay tres párrafos y cada uno tiene una sola idea.
+  en: There are three paragraphs and each one has a single idea.
+- es: La primera frase de cada párrafo dice de qué trata.
+  en: The first sentence of each paragraph says what it is about.
+- es: Ninguna palabra como "este" se queda sin saber a qué se refiere.
+  en: No word such as "este" is left without a clear referent.
+- es: Se conservan todos los datos.
+  en: All the facts are kept.
+ejemplo: 'Dos de las tres personas que participaron en la prueba reservaron sin ayuda. La tercera no vio
+  el botón Confirmar, porque es del mismo color que el fondo.
+
+
+  Proponemos cambiar el color de ese botón. Álvaro sugiere el naranja, y el cambio se hace en una mañana.
+
+
+  También hace falta probar con más gente: tres personas son pocas y ninguna usaba el móvil. Podríamos
+  repetir la prueba el jueves 19 con doce personas, seis de ellas con el móvil.'
+pistas:
+- es: Las tres ideas son lo que se vio, lo que se cambia y lo que falta por probar.
+  en: The three ideas are what was seen, what is changed and what is left to try.
+explicacion:
+  es: Cada párrafo se entiende solo. "Este" se ha convertido en "ese botón", porque ahora está en otro
+    párrafo.
+  en: Each paragraph makes sense on its own. "Este" has become "ese botón", because it is now in another
+    paragraph.

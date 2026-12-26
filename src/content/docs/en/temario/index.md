@@ -17,7 +17,7 @@ A full explanation of each topic in the subject.
 
 ## Writing it
 
-5. The paragraph
+5. [The paragraph](tema-5/)
 6. Introductions, conclusions and definitions
 7. Summarising
 8. A formal, objective tone

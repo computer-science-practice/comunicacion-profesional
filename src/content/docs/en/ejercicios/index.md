@@ -20,3 +20,7 @@ for the AI" copies the task, the criteria and what you have written, ready to pa
 2. [What makes a text good](tema-2/)
 3. [Narrating, describing, explaining and arguing](tema-3/)
 4. [Planning a text](tema-4/)
+
+## Writing it
+
+5. [The paragraph](tema-5/)

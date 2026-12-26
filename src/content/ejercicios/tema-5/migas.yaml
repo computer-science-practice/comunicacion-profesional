@@ -1,0 +1,55 @@
+tipo: test
+dificultad: media
+conceptos:
+- extension-del-parrafo
+enunciado:
+  es: ¿Qué conviene hacer con este texto?
+  en: What should be done with this text?
+figura:
+  texto: 'La sala 2 está reservada.
+
+
+    Es la única con pantalla.
+
+
+    La reunión tendrá que ser en la 5.
+
+
+    Allí no hay pantalla.
+
+
+    Llevaremos un portátil.'
+opciones:
+- texto:
+    es: Juntar las cinco frases en un solo párrafo
+    en: Join the five sentences into a single paragraph
+  correcta: true
+  porque:
+    es: Hablan todas de dónde será la reunión.
+    en: They are all about where the meeting will be.
+- texto:
+    es: Quitar las tres últimas, que son un detalle
+    en: Remove the last three, which are a detail
+  porque:
+    es: Explican cómo se resuelve.
+    en: They explain how it is solved.
+- texto:
+    es: Dejarlo así, porque las frases cortas se leen mejor
+    en: Leave it as it is, because short sentences read better
+  porque:
+    es: El problema no es la frase, sino el párrafo por frase.
+    en: The problem is not the sentence, but one paragraph per sentence.
+- texto:
+    es: Numerar las frases del uno al cinco
+    en: Number the sentences from one to five
+  porque:
+    es: No son pasos ni una lista.
+    en: They are neither steps nor a list.
+pistas:
+- es: ¿Cuántas ideas hay?
+  en: How many ideas are there?
+explicacion:
+  es: 'Al juntarlas se ve la relación: "La sala 2, la única con pantalla, está reservada, así que la reunión
+    será en la 5 y llevaremos un portátil".'
+  en: 'Joining them shows the relationship: "La sala 2, la única con pantalla, está reservada, así que
+    la reunión será en la 5 y llevaremos un portátil".'

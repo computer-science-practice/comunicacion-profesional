@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- partir-un-parrafo
+- unidad-del-parrafo
+enunciado:
+  es: Un párrafo de siete frases explica paso a paso por qué falló un aviso, sin cambiar de asunto. ¿Hay
+    que partirlo?
+  en: A seven-sentence paragraph explains step by step why a notice failed, without changing subject.
+    Does it have to be split?
+opciones:
+- texto:
+    es: Sí, por la mitad, para que las dos partes queden iguales
+    en: Yes, in half, so that both parts are equal
+  porque:
+    es: Se parte por las ideas, no por la mitad.
+    en: You split by ideas, not in half.
+- texto:
+    es: Sí, porque ningún párrafo puede pasar de seis frases
+    en: Yes, because no paragraph can go over six sentences
+  porque:
+    es: No existe esa norma.
+    en: There is no such rule.
+- texto:
+    es: 'No hace falta: es una sola idea, aunque sea larga'
+    en: 'There is no need: it is a single idea, even if it is long'
+  correcta: true
+  porque:
+    es: La orientación de tres a seis frases no es una norma.
+    en: The guide of three to six sentences is not a rule.
+- texto:
+    es: No, porque partir un párrafo siempre rompe la explicación
+    en: No, because splitting a paragraph always breaks the explanation
+  porque:
+    es: Partir bien ayuda cuando hay dos ideas.
+    en: Splitting well helps when there are two ideas.
+pistas:
+- es: Primero cuenta las ideas; después, las frases.
+  en: First count the ideas; then the sentences.
+explicacion:
+  es: Lo que manda es la [[unidad-del-parrafo|unidad]]. Si aun así cansa a la vista, quizá sea mejor una
+    lista de pasos.
+  en: What rules is [[unidad-del-parrafo|unity]]. If it is still tiring to look at, a list of steps may
+    be better.

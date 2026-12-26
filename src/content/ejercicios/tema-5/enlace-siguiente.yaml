@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- enlazar-parrafos
+enunciado:
+  es: 'Un párrafo termina así: "En total, la aplicación estuvo parada 35 minutos". ¿Qué comienzo enlaza
+    mejor el siguiente?'
+  en: 'A paragraph ends like this: "En total, la aplicación estuvo parada 35 minutos". Which beginning
+    best links the next one?'
+opciones:
+- texto:
+    es: Además, el lunes hizo mal tiempo en toda la zona.
+    en: Además, el lunes hizo mal tiempo en toda la zona.
+  porque:
+    es: '"Además" une dos cosas que no tienen relación.'
+    en: '"Además" joins two things that are unrelated.'
+- texto:
+    es: Como se ha dicho en el párrafo anterior, hubo una parada.
+    en: Como se ha dicho en el párrafo anterior, hubo una parada.
+  porque:
+    es: Solo repite.
+    en: It just repeats.
+- texto:
+    es: El disco es una pieza que guarda la información.
+    en: El disco es una pieza que guarda la información.
+  porque:
+    es: No se sabe por qué aparece.
+    en: It is not clear why it appears.
+- texto:
+    es: Esta parada se debió a que el disco se había llenado.
+    en: Esta parada se debió a que el disco se había llenado.
+  correcta: true
+  porque:
+    es: Retoma "parada" y anuncia la causa.
+    en: It takes up "parada" and announces the cause.
+pistas:
+- es: Busca una palabra del final del párrafo anterior.
+  en: Look for a word from the end of the previous paragraph.
+explicacion:
+  es: Retomar una palabra es una de las maneras de [[enlazar-parrafos|enlazar]] sin conector.
+  en: Taking up a word is one of the ways of [[enlazar-parrafos|linking]] without a connector.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- partir-un-parrafo
+enunciado:
+  es: Irene parte un párrafo en dos y el segundo empieza por "Este lo resuelve en dos días". ¿Qué hay
+    que revisar?
+  en: Irene splits a paragraph in two and the second starts with "Este lo resuelve en dos días". What
+    has to be checked?
+opciones:
+- texto:
+    es: A quién se refiere "Este", que se ha quedado lejos
+    en: Who "Este" refers to, now that it is far away
+  correcta: true
+  porque:
+    es: Un párrafo nuevo debe entenderse desde su primera frase.
+    en: A new paragraph has to be understood from its first sentence.
+- texto:
+    es: Si dos días es un plazo razonable
+    en: Whether two days is a reasonable time
+  porque:
+    es: Es otra cuestión.
+    en: That is another matter.
+- texto:
+    es: Si el segundo se puede quitar entero
+    en: Whether the second can be removed altogether
+  porque:
+    es: Partir no es quitar.
+    en: Splitting is not removing.
+- texto:
+    es: Si los dos párrafos tienen el mismo número de frases
+    en: Whether both paragraphs have the same number of sentences
+  porque:
+    es: No hace falta que sean iguales.
+    en: They need not be equal.
+pistas:
+- es: La palabra que señala necesita algo cerca.
+  en: The pointing word needs something nearby.
+explicacion:
+  es: '"Pablo lo resuelve en dos días" ya funciona solo. Es parte de [[partir-un-parrafo|partir]] bien.'
+  en: '"Pablo lo resuelve en dos días" already works on its own. It is part of [[partir-un-parrafo|splitting]]
+    properly.'

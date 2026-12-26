@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- partir-un-parrafo
+enunciado:
+  es: ¿Después de qué frase conviene partir este párrafo?
+  en: After which sentence should this paragraph be split?
+figura:
+  texto: (1) Las llamadas para reservar han bajado mucho. (2) En febrero hubo 200 y en marzo, 90. (3)
+    Marta calcula que gana una hora al día. (4) Queda un problema por resolver. (5) Algunas personas mayores
+    siguen prefiriendo el teléfono. (6) Para ellas se mantendrá un número de atención.
+opciones:
+- texto:
+    es: Después de la 5
+    en: After sentence 5
+  porque:
+    es: La 6 responde a la 5.
+    en: Sentence 6 answers sentence 5.
+- texto:
+    es: Después de la 1
+    en: After sentence 1
+  porque:
+    es: 'La 2 la demuestra: van juntas.'
+    en: 'Sentence 2 proves it: they go together.'
+- texto:
+    es: Después de la 3
+    en: After sentence 3
+  correcta: true
+  porque:
+    es: Ahí se pasa de lo que va bien a lo que falta.
+    en: That is where it moves from what is going well to what is missing.
+- texto:
+    es: Después de la 2
+    en: After sentence 2
+  porque:
+    es: La 3 es la consecuencia de la bajada.
+    en: Sentence 3 is the consequence of the drop.
+pistas:
+- es: Busca la frase que abre un asunto nuevo.
+  en: Look for the sentence that opens a new matter.
+explicacion:
+  es: '"Queda un problema por resolver" es ya la [[frase-tematica|frase temática]] del segundo párrafo.'
+  en: '"Queda un problema por resolver" is already the [[frase-tematica|topic sentence]] of the second
+    paragraph.'

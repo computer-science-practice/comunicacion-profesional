@@ -1,0 +1,10 @@
+nombre: { es: "Párrafo", en: "Paragraph" }
+tipo: definicion
+definicion:
+  es: "Grupo de frases que desarrollan una sola idea. Empieza en línea nueva y termina en punto y aparte."
+  en: "Group of sentences that develop a single idea. It starts on a new line and ends with a full stop followed by a new line."
+alias: { es: ["punto y aparte"], en: ["new line"] }
+relacionados: [frase-tematica, unidad-del-parrafo, extension-del-parrafo]
+errores:
+  - es: "Poner el punto y aparte por la longitud y no porque la idea haya terminado."
+    en: "Starting a new paragraph because of the length and not because the idea has ended."

@@ -1,0 +1,13 @@
+nombre: { es: "De lo conocido a lo nuevo", en: "From the known to the new" }
+tipo: regla
+definicion:
+  es: "Cada frase empieza por algo que el lector ya conoce y termina con algo nuevo."
+  en: "Each sentence starts with something the reader already knows and ends with something new."
+ejemplo:
+  es: "\"La aplicación guarda cada reserva en un servidor. Ese servidor hace una copia cada noche\"."
+  en: "\"La aplicación guarda cada reserva en un servidor. Ese servidor hace una copia cada noche\"."
+alias: { es: ["progresión temática", "tema y rema"], en: ["thematic progression", "theme and rheme"] }
+relacionados: [cohesion, referencia-en-el-texto]
+errores:
+  - es: "Empezar cada frase por algo que aún no ha salido."
+    en: "Starting each sentence with something that has not come up yet."

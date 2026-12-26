@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- progresion-de-la-informacion
+enunciado:
+  es: ¿Por qué cuesta leer este párrafo?
+  en: Why is this paragraph hard to read?
+figura:
+  texto: La lista de salas se ha acortado. Tres segundos tarda ahora en cargarse la página. Los filtros
+    por tamaño y por planta los pidió Marta. Ordenar por hora es otra novedad.
+opciones:
+- texto:
+    es: Las frases son demasiado largas para un informe
+    en: The sentences are too long for a report
+  porque:
+    es: Son cortas.
+    en: They are short.
+- texto:
+    es: Tiene información que se contradice
+    en: It has information that contradicts itself
+  porque:
+    es: Todo puede ser verdad a la vez.
+    en: Everything can be true at the same time.
+- texto:
+    es: Usa palabras técnicas que no se explican
+    en: It uses technical words that are not explained
+  porque:
+    es: No hay palabras difíciles.
+    en: There are no difficult words.
+- texto:
+    es: Cada frase empieza por algo que aún no había salido
+    en: Each sentence starts with something that had not come up yet
+  correcta: true
+  porque:
+    es: Hay que adivinar qué une cada una con la anterior.
+    en: You have to guess what links each one to the previous one.
+pistas:
+- es: Mira solo el comienzo de cada frase.
+  en: Look only at the beginning of each sentence.
+explicacion:
+  es: 'Se lee mejor si todas parten de la lista: "Se ha acortado, tarda tres segundos en cargarse y se
+    puede filtrar…". Va [[progresion-de-la-informacion|de lo conocido a lo nuevo]].'
+  en: 'It reads better if they all start from the list: "Se ha acortado, tarda tres segundos en cargarse
+    y se puede filtrar…". It goes [[progresion-de-la-informacion|from the known to the new]].'

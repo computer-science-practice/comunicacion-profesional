@@ -1,0 +1,10 @@
+nombre: { es: "Partir un párrafo", en: "Splitting a paragraph" }
+tipo: metodo
+definicion:
+  es: "Dividirlo por donde cambia algo: el tema, el momento, el lugar o el paso del problema a la solución. Después se revisa cómo empieza el nuevo."
+  en: "Dividing it where something changes: the subject, the time, the place or the move from problem to solution. Then you check how the new one starts."
+alias: { es: ["dividir un párrafo"], en: ["divide a paragraph"] }
+relacionados: [extension-del-parrafo, unidad-del-parrafo]
+errores:
+  - es: "Cortar por la mitad y dejar un \"Este\" sin nada a lo que referirse."
+    en: "Cutting it in half and leaving an \"Este\" with nothing to refer to."

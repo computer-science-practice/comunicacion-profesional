@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- frase-tematica
+enunciado:
+  es: ¿Verdadero o falso? La frase temática puede ir en otro lugar del párrafo, aunque en un texto de
+    trabajo lo más útil suele ser ponerla la primera.
+  en: True or false? The topic sentence can go elsewhere in the paragraph, although in a text at work
+    it is usually most useful to put it first.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es un consejo ligado a cómo se lee en el trabajo.
+  en: It is advice linked to how people read at work.
+explicacion:
+  es: En un relato o un artículo de opinión puede cerrar el párrafo. En el trabajo se lee con prisa.
+  en: In a story or an opinion article it can close the paragraph. At work people read in a hurry.

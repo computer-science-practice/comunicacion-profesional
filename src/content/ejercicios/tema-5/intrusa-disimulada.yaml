@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- unidad-del-parrafo
+enunciado:
+  es: Todas las frases hablan de la formación, pero una rompe la unidad del párrafo. ¿Cuál?
+  en: All the sentences are about the training, but one breaks the unity of the paragraph. Which?
+figura:
+  texto: (1) La formación tiene que ser práctica. (2) Quien solo escucha olvida casi todo en una semana.
+    (3) En cambio, quien hace tres reservas seguidas ya no necesita la guía. (4) La formación se dará
+    en marzo y en abril. (5) Por eso proponemos un ordenador por persona.
+opciones:
+- texto:
+    es: La 3
+    en: Sentence 3
+  porque:
+    es: Es la otra cara de la razón.
+    en: It is the other side of the reason.
+- texto:
+    es: La 5
+    en: Sentence 5
+  porque:
+    es: Es la consecuencia de lo anterior.
+    en: It is the consequence of what came before.
+- texto:
+    es: La 4
+    en: Sentence 4
+  correcta: true
+  porque:
+    es: Dice cuándo, y el párrafo explica por qué ha de ser práctica.
+    en: It says when, and the paragraph explains why it has to be practical.
+- texto:
+    es: La 2
+    en: Sentence 2
+  porque:
+    es: Es una razón.
+    en: It is a reason.
+pistas:
+- es: 'No basta con el mismo tema: tiene que ser la misma idea.'
+  en: 'The same subject is not enough: it has to be the same idea.'
+explicacion:
+  es: La idea no es "la formación", sino "tiene que ser práctica". Además, la 4 separa la 5 de las razones
+    de las que sale.
+  en: The idea is not "training" but "it has to be practical". Besides, sentence 4 separates sentence
+    5 from the reasons it comes from.

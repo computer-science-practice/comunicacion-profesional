@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- frase-tematica
+enunciado:
+  es: Estas son las primeras frases de los párrafos de un informe. ¿Qué se deduce de ellas?
+  en: These are the first sentences of the paragraphs in a report. What can you deduce from them?
+figura:
+  texto: 'La prueba se hizo el martes.
+
+    Había tres personas.
+
+    En primer lugar, queremos agradecer a Marta su ayuda.
+
+    Como ya se ha dicho, la prueba fue el martes.'
+opciones:
+- texto:
+    es: Que no dicen qué se vio en la prueba
+    en: That they do not say what was seen in the trial
+  correcta: true
+  porque:
+    es: Quien lea en diagonal no se entera de nada.
+    en: Whoever skims will find out nothing.
+- texto:
+    es: Que el informe es breve y va a lo importante
+    en: That the report is short and gets to the point
+  porque:
+    es: No aparece ningún resultado.
+    en: No result appears.
+- texto:
+    es: Que sigue un orden por importancia
+    en: That it follows an order of importance
+  porque:
+    es: Empieza por detalles.
+    en: It starts with details.
+- texto:
+    es: Que los párrafos están bien enlazados
+    en: That the paragraphs are well linked
+  porque:
+    es: No se ve relación entre ellos.
+    en: No relationship between them can be seen.
+pistas:
+- es: Haz la prueba de leer solo los comienzos.
+  en: Try reading only the beginnings.
+explicacion:
+  es: Las [[frase-tematica|frases temáticas]] serían, por ejemplo, "Dos de tres personas reservaron sin
+    ayuda" o "El botón Confirmar no se ve".
+  en: The [[frase-tematica|topic sentences]] would be, for example, "Dos de tres personas reservaron sin
+    ayuda" or "El botón Confirmar no se ve".

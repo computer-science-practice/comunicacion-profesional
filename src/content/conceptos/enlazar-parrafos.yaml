@@ -1,0 +1,9 @@
+nombre: { es: "Enlazar párrafos", en: "Linking paragraphs" }
+tipo: metodo
+definicion:
+  es: "Unir un párrafo con el anterior: con el orden anunciado, retomando una palabra o con un conector."
+  en: "Joining a paragraph to the previous one: with the announced order, by taking up a word or with a connector."
+ejemplo:
+  es: "\"Este retraso tiene una causa sencilla\"."
+  en: "\"Este retraso tiene una causa sencilla\"."
+relacionados: [cohesion, parrafo]

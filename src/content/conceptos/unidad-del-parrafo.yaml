@@ -1,0 +1,7 @@
+nombre: { es: "Unidad del párrafo", en: "Unity of the paragraph" }
+tipo: regla
+definicion:
+  es: "Todas las frases hablan de la idea que anuncia la primera. La que no, se quita o se lleva a otro párrafo."
+  en: "All the sentences are about the idea announced by the first. The one that is not is removed or moved to another paragraph."
+alias: { es: ["una idea por párrafo"], en: ["one idea per paragraph"] }
+relacionados: [parrafo, frase-tematica, coherencia]

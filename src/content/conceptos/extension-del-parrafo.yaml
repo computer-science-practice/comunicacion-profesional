@@ -1,0 +1,10 @@
+nombre: { es: "Extensión del párrafo", en: "Length of the paragraph" }
+tipo: regla
+definicion:
+  es: "No hay norma. Como orientación, de tres a seis frases en un informe, y algo menos en pantalla o en un correo."
+  en: "There is no rule. As a guide, three to six sentences in a report, and somewhat fewer on screen or in an email."
+alias: { es: ["párrafo largo", "párrafo de una frase"], en: ["long paragraph", "one-sentence paragraph"] }
+relacionados: [parrafo, partir-un-parrafo]
+errores:
+  - es: "Escribir un párrafo por frase, uno detrás de otro."
+    en: "Writing one paragraph per sentence, one after another."

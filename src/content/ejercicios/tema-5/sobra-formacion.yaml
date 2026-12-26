@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- unidad-del-parrafo
+enunciado:
+  es: ¿Qué frase sobra en este párrafo?
+  en: Which sentence does not belong in this paragraph?
+figura:
+  texto: (1) La biblioteca de Montes ha cambiado de horario. (2) Ahora abre a las 8.30, media hora antes.
+    (3) Por la tarde cierra a las 20.00, como hasta ahora. (4) La sala 1 tiene sillas nuevas.
+opciones:
+- texto:
+    es: La 4
+    en: Sentence 4
+  correcta: true
+  porque:
+    es: No habla del horario.
+    en: It is not about the opening hours.
+- texto:
+    es: La 2
+    en: Sentence 2
+  porque:
+    es: Explica el cambio.
+    en: It explains the change.
+- texto:
+    es: La 1
+    en: Sentence 1
+  porque:
+    es: Es la que dice la idea.
+    en: It is the one that states the idea.
+- texto:
+    es: La 3
+    en: Sentence 3
+  porque:
+    es: Completa el horario.
+    en: It completes the hours.
+pistas:
+- es: Léelas una a una detrás de la primera.
+  en: Read them one by one after the first.
+explicacion:
+  es: 'Rompe la [[unidad-del-parrafo|unidad]]: iría en otro párrafo o en otro aviso.'
+  en: 'It breaks the [[unidad-del-parrafo|unity]]: it would go in another paragraph or another notice.'

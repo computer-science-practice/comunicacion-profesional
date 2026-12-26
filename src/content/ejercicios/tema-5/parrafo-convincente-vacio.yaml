@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desarrollo-del-parrafo
+enunciado:
+  es: Este párrafo suena bien. ¿Qué le pasa?
+  en: This paragraph sounds good. What is wrong with it?
+figura:
+  texto: La seguridad es una prioridad absoluta en este proyecto. Desde el primer día, hemos trabajado
+    para ofrecer una solución segura. Creemos firmemente que los datos de los usuarios merecen la máxima
+    protección, y por eso la seguridad está presente en todas nuestras decisiones.
+opciones:
+- texto:
+    es: Ninguna frase dice qué se ha hecho para proteger los datos
+    en: No sentence says what has been done to protect the data
+  correcta: true
+  porque:
+    es: Quita las repeticiones y no queda nada.
+    en: Take out the repetitions and nothing is left.
+- texto:
+    es: Mezcla dos ideas, la seguridad y los datos de los usuarios
+    en: It mixes two ideas, security and users' data
+  porque:
+    es: Es la misma idea.
+    en: It is the same idea.
+- texto:
+    es: Le falta una frase temática clara al principio
+    en: It lacks a clear topic sentence at the beginning
+  porque:
+    es: La tiene; lo que falta es lo de después.
+    en: It has one; what is missing is what comes after.
+- texto:
+    es: Las frases no están unidas entre sí
+    en: The sentences are not linked to each other
+  porque:
+    es: Están bien unidas.
+    en: They are well linked.
+pistas:
+- es: 'Intenta contestar: ¿qué hacen, en concreto?'
+  en: 'Try to answer: what do they do, exactly?'
+explicacion:
+  es: 'Una sola frase con hechos vale más: "Las contraseñas se guardan cifradas y nadie del equipo puede
+    leerlas". Eso es [[desarrollo-del-parrafo|desarrollar]].'
+  en: 'A single sentence with facts is worth more: "Las contraseñas se guardan cifradas y nadie del equipo
+    puede leerlas". That is [[desarrollo-del-parrafo|developing]].'

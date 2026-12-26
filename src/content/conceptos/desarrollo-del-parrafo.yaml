@@ -1,0 +1,9 @@
+nombre: { es: "Desarrollar un párrafo", en: "Developing a paragraph" }
+tipo: metodo
+definicion:
+  es: "Contestar a lo que el lector se pregunta después de la frase temática: con causas, datos, ejemplos, consecuencias o aclaraciones."
+  en: "Answering what the reader wonders after the topic sentence: with causes, facts, examples, consequences or clarifications."
+relacionados: [frase-tematica, tipos-de-argumento]
+errores:
+  - es: "Repetir la idea con otras palabras en vez de desarrollarla."
+    en: "Repeating the idea in other words instead of developing it."

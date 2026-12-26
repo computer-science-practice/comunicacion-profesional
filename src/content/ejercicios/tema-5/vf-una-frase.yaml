@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extension-del-parrafo
+enunciado:
+  es: ¿Verdadero o falso? Un párrafo de una sola frase es siempre un error.
+  en: True or false? A one-sentence paragraph is always a mistake.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en una frase que quieras destacar.
+  en: Think of a sentence you want to highlight.
+explicacion:
+  es: Uno suelto puede servir para destacar algo. El problema es que lo sean todos.
+  en: A single one can serve to highlight something. The problem is when they all are.

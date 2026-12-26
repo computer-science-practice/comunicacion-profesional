@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- enlazar-parrafos
+- frase-tematica
+enunciado:
+  es: Un texto dice "El retraso tiene tres causas". Sigue un párrafo que empieza por "La primera es la
+    impresora", otro por "También influyó el correo" y otro por "Proponemos cambiar de imprenta". ¿Qué
+    falla?
+  en: A text says "El retraso tiene tres causas". It is followed by a paragraph starting "La primera es
+    la impresora", another starting "También influyó el correo" and another starting "Proponemos cambiar
+    de imprenta". What is wrong?
+opciones:
+- texto:
+    es: Falta la tercera causa que se había anunciado
+    en: The third cause that was announced is missing
+  correcta: true
+  porque:
+    es: El lector la busca y se encuentra con una propuesta.
+    en: The reader looks for it and finds a proposal.
+- texto:
+    es: La propuesta debería ir antes que las causas
+    en: The proposal should come before the causes
+  porque:
+    es: Es una opción de orden, no un fallo.
+    en: That is an option for the order, not a fault.
+- texto:
+    es: Las causas no se pueden contar en párrafos distintos
+    en: Causes cannot be told in separate paragraphs
+  porque:
+    es: 'Sí se puede: una idea, un párrafo.'
+    en: 'They can: one idea, one paragraph.'
+- texto:
+    es: El segundo tendría que empezar por "La segunda es"
+    en: The second should start with "La segunda es"
+  porque:
+    es: Ayudaría, pero no es el fallo principal.
+    en: It would help, but it is not the main fault.
+pistas:
+- es: Cuenta con los dedos.
+  en: Count on your fingers.
+explicacion:
+  es: 'Anunciar un número [[enlazar-parrafos|enlaza]] los párrafos, pero obliga a cumplirlo: o aparece
+    la tercera o se dice "dos causas".'
+  en: 'Announcing a number [[enlazar-parrafos|links]] the paragraphs, but you have to keep to it: either
+    the third appears or you say "dos causas".'

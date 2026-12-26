@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- frase-tematica
+enunciado:
+  es: ¿Qué frase es mejor para abrir un párrafo?
+  en: Which sentence is best for opening a paragraph?
+opciones:
+- texto:
+    es: Existen errores.
+    en: Existen errores.
+  porque:
+    es: No lleva a ninguna parte.
+    en: It leads nowhere.
+- texto:
+    es: Las reservas de última hora causan casi todos los errores.
+    en: Las reservas de última hora causan casi todos los errores.
+  correcta: true
+  porque:
+    es: Dice algo que se puede explicar y demostrar.
+    en: It says something that can be explained and proved.
+- texto:
+    es: Los errores son un tema muy interesante hoy en día.
+    en: Los errores son un tema muy interesante hoy en día.
+  porque:
+    es: Es una frase de relleno.
+    en: It is a filler sentence.
+- texto:
+    es: En este párrafo se van a comentar los errores.
+    en: En este párrafo se van a comentar los errores.
+  porque:
+    es: Anuncia y no dice nada.
+    en: It announces and says nothing.
+pistas:
+- es: ¿Con cuál te preguntas "¿y eso por qué?"?
+  en: Which one makes you ask "and why is that?"
+explicacion:
+  es: La [[frase-tematica|frase temática]] tiene que decir algo sobre el tema, no solo nombrarlo.
+  en: The [[frase-tematica|topic sentence]] has to say something about the subject, not just name it.

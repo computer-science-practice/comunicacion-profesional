@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- unidad-del-parrafo
+- parrafo
+enunciado:
+  es: Un informe tiene un párrafo sobre "Problemas de la prueba" y, dos más abajo, otro que vuelve a hablar
+    de uno de ellos. ¿Qué conviene hacer?
+  en: A report has a paragraph on "Problemas de la prueba" and, two further down, another that talks again
+    about one of them. What should be done?
+opciones:
+- texto:
+    es: Llevar lo del segundo al primero, si trata de lo mismo
+    en: Move what is in the second to the first, if it is about the same thing
+  correcta: true
+  porque:
+    es: Cada idea en un solo sitio.
+    en: Each idea in only one place.
+- texto:
+    es: Dejar los dos, porque repetir ayuda a recordar
+    en: Leave both, because repeating helps to remember
+  porque:
+    es: Obliga a juntar datos de dos lugares.
+    en: It forces the reader to put together facts from two places.
+- texto:
+    es: Quitar el segundo entero, para no repetir
+    en: Remove the whole second one, so as not to repeat
+  porque:
+    es: Puede tener datos que no estén en el primero.
+    en: It may have facts that are not in the first.
+- texto:
+    es: Escribir en el segundo "como se ha dicho antes"
+    en: Write "como se ha dicho antes" in the second
+  porque:
+    es: Avisa de la repetición, pero no la arregla.
+    en: It warns about the repetition, but does not fix it.
+pistas:
+- es: Un párrafo, una idea; y al revés.
+  en: One paragraph, one idea; and the other way round.
+explicacion:
+  es: 'La regla vale en los dos sentidos: cada [[parrafo|párrafo]] tiene una idea y cada idea, un sitio.'
+  en: 'The rule works both ways: each [[parrafo|paragraph]] has one idea and each idea, one place.'

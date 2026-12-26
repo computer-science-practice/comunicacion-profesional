@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- frase-tematica
+enunciado:
+  es: ¿Qué frase falta al principio de este párrafo?
+  en: Which sentence is missing at the beginning of this paragraph?
+figura:
+  texto: (…) Al reservar, llega un correo con el código. El día anterior llega otro de recordatorio. Y
+    si la sala se cierra por una avería, un tercero avisa y propone otra.
+opciones:
+- texto:
+    es: La aplicación envía tres correos a quien reserva.
+    en: La aplicación envía tres correos a quien reserva.
+  correcta: true
+  porque:
+    es: Anuncia justo lo que viene después.
+    en: It announces exactly what comes next.
+- texto:
+    es: La aplicación tiene muchas funciones útiles.
+    en: La aplicación tiene muchas funciones útiles.
+  porque:
+    es: Es demasiado general.
+    en: It is too general.
+- texto:
+    es: El correo con el código es muy importante.
+    en: El correo con el código es muy importante.
+  porque:
+    es: Solo cubre uno de los tres.
+    en: It covers only one of the three.
+- texto:
+    es: Las averías de las salas son poco frecuentes.
+    en: Las averías de las salas son poco frecuentes.
+  porque:
+    es: Solo tiene que ver con el final.
+    en: It has to do only with the end.
+pistas:
+- es: Cuenta los correos.
+  en: Count the emails.
+explicacion:
+  es: Una buena [[frase-tematica|frase temática]] cubre todo el párrafo y nada más.
+  en: A good [[frase-tematica|topic sentence]] covers the whole paragraph and nothing else.
