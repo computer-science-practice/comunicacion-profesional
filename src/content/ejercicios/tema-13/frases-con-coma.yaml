@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-y-seguido-y-aparte
+enunciado:
+  es: ¿Qué le pasa a este mensaje?
+  en: What is wrong with this message?
+figura:
+  texto: El pedido ha llegado, faltan dos cables, los he reclamado, vendrán el martes.
+opciones:
+- texto:
+    es: Une con comas frases que ya están completas
+    en: It joins with commas sentences that are already complete
+  correcta: true
+  porque:
+    es: Cada una pide su punto.
+    en: Each one calls for its full stop.
+- texto:
+    es: Falta un signo de exclamación al final
+    en: An exclamation mark is missing at the end
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: Faltan los dos puntos después de "llegado"
+    en: The colon after "llegado" is missing
+  porque:
+    es: Quedaría una serie igual de encadenada.
+    en: It would still be a chain.
+- texto:
+    es: Las comas separan el sujeto del verbo
+    en: The commas separate the subject from the verb
+  porque:
+    es: No ocurre en ninguna.
+    en: That does not happen in any.
+pistas:
+- es: ¿Cuántos verbos principales hay?
+  en: How many main verbs are there?
+explicacion:
+  es: '"El pedido ha llegado, pero faltan dos cables. Los he reclamado y vendrán el martes". Ante la duda,
+    el [[punto-y-seguido-y-aparte|punto]].'
+  en: '"El pedido ha llegado, pero faltan dos cables. Los he reclamado y vendrán el martes". When in doubt,
+    use the [[punto-y-seguido-y-aparte|full stop]].'

@@ -1,0 +1,10 @@
+nombre: { es: "Punto y seguido, punto y aparte", en: "Full stop within and between paragraphs" }
+tipo: definicion
+definicion:
+  es: "El punto y seguido separa frases del mismo asunto; el punto y aparte, párrafos."
+  en: "The first separates sentences on the same matter; the second, paragraphs."
+alias: { es: ["punto final", "encadenar frases con comas"], en: ["run-on sentences", "period"] }
+relacionados: [parrafo, longitud-de-la-frase]
+errores:
+  - es: "Unir con una coma dos frases completas."
+    en: "Joining two complete sentences with a comma."

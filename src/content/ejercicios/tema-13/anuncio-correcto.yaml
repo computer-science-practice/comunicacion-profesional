@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- dos-puntos
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Necesitamos dos cosas; tiempo y paciencia.
+    en: Necesitamos dos cosas; tiempo y paciencia.
+  porque:
+    es: El punto y coma no presenta una lista.
+    en: A semicolon does not present a list.
+- texto:
+    es: 'Necesitamos: tiempo y paciencia.'
+    en: 'Necesitamos: tiempo y paciencia.'
+  porque:
+    es: Nada la anuncia.
+    en: Nothing announces it.
+- texto:
+    es: 'Necesitamos, dos cosas: tiempo y paciencia.'
+    en: 'Necesitamos, dos cosas: tiempo y paciencia.'
+  porque:
+    es: Una coma separa el verbo de lo que lo completa.
+    en: A comma separates the verb from what completes it.
+- texto:
+    es: 'Necesitamos dos cosas: tiempo y paciencia.'
+    en: 'Necesitamos dos cosas: tiempo y paciencia.'
+  correcta: true
+  porque:
+    es: '"Dos cosas" anuncia la lista.'
+    en: '"Dos cosas" announces the list.'
+pistas:
+- es: Hace falta un anuncio y, después, dos puntos.
+  en: You need an announcement and then a colon.
+explicacion:
+  es: Los [[dos-puntos|dos puntos]] cumplen lo que la frase ha prometido.
+  en: The [[dos-puntos|colon]] delivers what the sentence has promised.

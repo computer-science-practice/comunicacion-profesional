@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- punto-y-seguido-y-aparte
+- punto-y-coma
+enunciado:
+  es: Este texto encadena frases con comas. Puntúalo bien y añade como mucho dos conectores.
+  en: This text strings sentences together with commas. Punctuate it properly and add at most two connectors.
+partida: Ayer probamos la aplicación en Montes, vinieron doce personas, nueve reservaron sin ayuda, tres
+  no encontraron el botón, es demasiado pequeño, lo cambiaremos esta semana, luego haremos otra prueba,
+  será el 24.
+extension:
+  min: 30
+  max: 45
+criterios:
+- es: Ninguna coma une dos frases completas sin un conector.
+  en: No comma joins two complete sentences without a connector.
+- es: Están los mismos datos.
+  en: The same facts are there.
+- es: Hay como mucho dos conectores nuevos.
+  en: There are at most two new connectors.
+- es: El resultado no parece una lista de telegramas.
+  en: The result does not read like a list of telegrams.
+ejemplo: 'Ayer probamos la aplicación en Montes. Vinieron doce personas: nueve reservaron sin ayuda y
+  tres no encontraron el botón, porque es demasiado pequeño. Lo cambiaremos esta semana. Luego haremos
+  otra prueba, que será el 24.'
+pistas:
+- es: Busca qué frase explica a cuál.
+  en: Look for which sentence explains which.
+explicacion:
+  es: Los dos puntos y "porque" sustituyen a dos de las comas y dicen qué relación hay. El resto se arregla
+    con [[punto-y-seguido-y-aparte|puntos]].
+  en: The colon and "porque" replace two of the commas and say what the relationship is. The rest is fixed
+    with [[punto-y-seguido-y-aparte|full stops]].

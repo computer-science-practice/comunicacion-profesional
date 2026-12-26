@@ -1,0 +1,9 @@
+nombre: { es: "Puntos suspensivos", en: "Ellipsis" }
+tipo: definicion
+definicion:
+  es: "Tres puntos que dejan algo sin acabar. No acompañan a \"etc.\"."
+  en: "Three dots that leave something unfinished. They do not accompany \"etc.\"."
+ejemplo:
+  es: "\"Carteles, folletos...\" o \"carteles, folletos, etc.\"."
+  en: "\"Carteles, folletos...\" or \"carteles, folletos, etc.\"."
+relacionados: [coma-de-enumeracion]

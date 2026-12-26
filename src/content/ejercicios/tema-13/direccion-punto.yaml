@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- titulos-sin-punto
+enunciado:
+  es: ¿Por qué conviene dejar una dirección web sola en su línea y sin punto final?
+  en: Why is it better to leave a web address alone on its line with no final full stop?
+opciones:
+- texto:
+    es: Porque una dirección ya lleva muchos puntos
+    en: Because an address already has many dots
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+- texto:
+    es: Porque el punto se puede copiar con ella
+    en: Because the full stop can be copied with it
+  correcta: true
+  porque:
+    es: Y entonces el enlace falla.
+    en: And then the link fails.
+- texto:
+    es: Porque ninguna línea corta lleva punto
+    en: Because no short line takes a full stop
+  porque:
+    es: Muchas frases cortas lo llevan.
+    en: Many short sentences do.
+- texto:
+    es: Porque los enlaces son nombres propios
+    en: Because links are proper names
+  porque:
+    es: Eso no quita el punto.
+    en: That does not remove the full stop.
+pistas:
+- es: Piensa en quien la selecciona con el ratón.
+  en: Think of someone selecting it with the mouse.
+explicacion:
+  es: Es un caso práctico de [[titulos-sin-punto|línea sin punto]].
+  en: It is a practical case of a [[titulos-sin-punto|line with no full stop]].

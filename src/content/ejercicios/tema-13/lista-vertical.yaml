@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- dos-puntos-que-sobran
+enunciado:
+  es: ¿Por qué se admiten los dos puntos en esta lista?
+  en: Why is the colon accepted in this list?
+figura:
+  texto: 'Los pasos son:
+
+    1. Abrir la aplicación.
+
+    2. Escribir el código.'
+opciones:
+- texto:
+    es: Porque es una lista vertical
+    en: Because it is a vertical list
+  correcta: true
+  porque:
+    es: Es la excepción a la regla.
+    en: It is the exception to the rule.
+- texto:
+    es: Porque "pasos" va en plural
+    en: Because "pasos" is plural
+  porque:
+    es: También lo es "Las salas son", y ahí sobran.
+    en: So is "Las salas son", and there it is not needed.
+- texto:
+    es: Porque la lista solo tiene dos elementos
+    en: Because the list has only two items
+  porque:
+    es: El número no importa.
+    en: The number does not matter.
+- texto:
+    es: 'No se admiten: siempre sobran tras "son"'
+    en: 'It is not accepted: it is always wrong after "son"'
+  porque:
+    es: En una lista vertical, sí.
+    en: In a vertical list, it is accepted.
+pistas:
+- es: Compara con "Los pasos son abrir y escribir".
+  en: Compare with "Los pasos son abrir y escribir".
+explicacion:
+  es: En una frase seguida [[dos-puntos-que-sobran|sobrarían]].
+  en: In running text it [[dos-puntos-que-sobran|would be wrong]].

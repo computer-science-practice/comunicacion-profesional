@@ -1,0 +1,9 @@
+nombre: { es: "Paréntesis y rayas", en: "Brackets and dashes" }
+tipo: definicion
+definicion:
+  es: "Encierran incisos más apartados de la frase que los que van entre comas."
+  en: "They enclose asides that are more detached from the sentence than those between commas."
+ejemplo:
+  es: "\"La sala 2 (planta baja) está libre\"."
+  en: "\"La sala 2 (planta baja) está libre\"."
+relacionados: [incisos, coma-de-inciso, guion-o-raya]

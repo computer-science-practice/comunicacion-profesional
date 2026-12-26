@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- guion-o-raya
+enunciado:
+  es: ¿Verdadero o falso? Un inciso se puede encerrar entre guiones cortos, porque son lo mismo que las
+    rayas.
+  en: True or false? An aside can be enclosed in short hyphens, because they are the same as dashes.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Uno une y otro aparta.
+  en: One joins and the other sets apart.
+explicacion:
+  es: El [[guion-o-raya|guion]] une; la raya es más larga y encierra incisos.
+  en: The [[guion-o-raya|hyphen]] joins; the dash is longer and encloses asides.

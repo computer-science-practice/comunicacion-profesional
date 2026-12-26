@@ -28,7 +28,7 @@ Explicación completa de cada tema de la asignatura.
 ## Corregirlo
 
 12. [La coma](tema-12/)
-13. Los demás signos de puntuación
+13. [Los demás signos de puntuación](tema-13/)
 14. Dudas de ortografía y gramática
 15. Mayúsculas, cursiva, números y listas
 16. Revisar un texto

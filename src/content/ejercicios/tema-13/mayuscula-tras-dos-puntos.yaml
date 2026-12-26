@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- dos-puntos
+enunciado:
+  es: ¿En qué caso se escribe mayúscula después de los dos puntos?
+  en: In which case is there a capital after the colon?
+opciones:
+- texto:
+    es: Al empezar una enumeración
+    en: At the start of a list
+  porque:
+    es: Va con minúscula.
+    en: It takes a small letter.
+- texto:
+    es: Al dar una explicación
+    en: When giving an explanation
+  porque:
+    es: Va con minúscula.
+    en: It takes a small letter.
+- texto:
+    es: Siempre que siga un verbo
+    en: Whenever a verb follows
+  porque:
+    es: La clase de palabra no cuenta.
+    en: The type of word does not matter.
+- texto:
+    es: Al empezar una cita entre comillas
+    en: At the start of a quotation in quotation marks
+  correcta: true
+  porque:
+    es: 'Marta contestó: "Me parece bien".'
+    en: 'Marta contestó: "Me parece bien".'
+pistas:
+- es: Comienzan las palabras de otra persona.
+  en: Someone else's words are starting.
+explicacion:
+  es: 'También en el texto que sigue al saludo de un correo: ver [[dos-puntos|dos puntos]].'
+  en: 'Also in the text after an email greeting: see [[dos-puntos|colon]].'

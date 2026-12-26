@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comillas
+enunciado:
+  es: 'Un cartel dice: Pan "casero" recién hecho. ¿Cuál es el problema?'
+  en: 'A sign says: Pan "casero" recién hecho. What is the problem?'
+opciones:
+- texto:
+    es: Las comillas hacen dudar de que sea casero
+    en: The quotation marks make you doubt that it is home-made
+  correcta: true
+  porque:
+    es: Parece dicho con ironía.
+    en: It sounds ironic.
+- texto:
+    es: Falta un punto al final del cartel
+    en: A full stop is missing at the end of the sign
+  porque:
+    es: Un cartel puede no llevarlo.
+    en: A sign may have none.
+- texto:
+    es: '"Casero" debería ir con mayúscula'
+    en: '"Casero" should have a capital'
+  porque:
+    es: No es un nombre propio.
+    en: It is not a proper name.
+- texto:
+    es: Hacen falta dos puntos tras "pan"
+    en: A colon is needed after "pan"
+  porque:
+    es: Nada se anuncia.
+    en: Nothing is announced.
+pistas:
+- es: ¿Qué pasa cuando se dicen unas comillas con los dedos?
+  en: What does it mean to make air quotes with your fingers?
+explicacion:
+  es: Las [[comillas]] no destacan. Para eso están la negrita o el tamaño.
+  en: '[[comillas|Quotation marks]] do not highlight. Bold or size are for that.'

@@ -1,0 +1,9 @@
+nombre: { es: "Orden de los signos", en: "Order of the signs" }
+tipo: regla
+definicion:
+  es: "El punto, la coma y los dos puntos van detrás de las comillas, los paréntesis y las rayas de cierre."
+  en: "The full stop, the comma and the colon go after closing quotation marks, brackets and dashes."
+ejemplo:
+  es: "Marta dijo: \"Me parece bien\"."
+  en: "Marta dijo: \"Me parece bien\"."
+relacionados: [comillas, parentesis-y-rayas]

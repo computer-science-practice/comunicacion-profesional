@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dos-puntos-que-sobran
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Los idiomas de la web, son español, gallego e inglés.
+    en: Los idiomas de la web, son español, gallego e inglés.
+  porque:
+    es: Separa el sujeto del verbo.
+    en: It separates the subject from the verb.
+- texto:
+    es: 'Los idiomas de la web son: español, gallego e inglés.'
+    en: 'Los idiomas de la web son: español, gallego e inglés.'
+  porque:
+    es: Los dos puntos separan el verbo de lo que lo completa.
+    en: The colon separates the verb from what completes it.
+- texto:
+    es: Los idiomas de la web son; español, gallego e inglés.
+    en: Los idiomas de la web son; español, gallego e inglés.
+  porque:
+    es: El punto y coma no introduce nada.
+    en: A semicolon introduces nothing.
+- texto:
+    es: Los idiomas de la web son español, gallego e inglés.
+    en: Los idiomas de la web son español, gallego e inglés.
+  correcta: true
+  porque:
+    es: Nada separa "son" de lo que lo completa.
+    en: Nothing separates "son" from what completes it.
+pistas:
+- es: ¿Hay una palabra que anuncie la lista?
+  en: Is there a word announcing the list?
+explicacion:
+  es: 'Con "son estos:" sí harían falta: ver [[dos-puntos-que-sobran|dos puntos que sobran]].'
+  en: 'With "son estos:" it would be needed: see [[dos-puntos-que-sobran|unnecessary colon]].'

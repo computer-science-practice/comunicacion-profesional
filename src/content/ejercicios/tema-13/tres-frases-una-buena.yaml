@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-y-coma
+- conector
+enunciado:
+  es: ¿Qué se puede poner entre "La app es rápida" y "sin embargo, falla los lunes"?
+  en: What can go between "La app es rápida" and "sin embargo, falla los lunes"?
+opciones:
+- texto:
+    es: Un punto y coma, o un punto
+    en: A semicolon, or a full stop
+  correcta: true
+  porque:
+    es: Las dos partes son frases completas.
+    en: Both parts are complete sentences.
+- texto:
+    es: 'Nada: el conector ya separa'
+    en: 'Nothing: the connector already separates'
+  porque:
+    es: Hay que cerrar la primera frase.
+    en: The first sentence has to be closed.
+- texto:
+    es: Solo una coma
+    en: Only a comma
+  porque:
+    es: Separa demasiado poco dos frases completas.
+    en: It separates two complete sentences too little.
+- texto:
+    es: Dos puntos
+    en: A colon
+  porque:
+    es: La segunda parte no explica la primera.
+    en: The second part does not explain the first.
+pistas:
+- es: '"Sin embargo" no funciona como "pero".'
+  en: '"Sin embargo" does not work like "pero".'
+explicacion:
+  es: '"La app es rápida; sin embargo, falla los lunes". Con "pero" bastaría una coma. Ver [[punto-y-coma|punto
+    y coma]].'
+  en: '"La app es rápida; sin embargo, falla los lunes". With "pero" a comma would be enough. See [[punto-y-coma|semicolon]].'

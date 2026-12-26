@@ -34,3 +34,4 @@ IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarl
 ## Corregirlo
 
 12. [La coma](tema-12/)
+13. [Los demás signos de puntuación](tema-13/)

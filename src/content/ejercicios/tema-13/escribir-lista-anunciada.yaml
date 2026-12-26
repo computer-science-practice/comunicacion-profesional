@@ -1,0 +1,29 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- dos-puntos
+- punto-y-coma
+enunciado:
+  es: Escribe una frase que presente a tres compañeros o compañeras, reales o inventados, con lo que hace
+    cada uno.
+  en: Write a sentence that introduces three colleagues, real or invented, with what each one does.
+extension:
+  min: 15
+  max: 40
+criterios:
+- es: Algo anuncia la lista antes de los dos puntos.
+  en: Something announces the list before the colon.
+- es: Se distingue bien a cada persona de su cargo.
+  en: Each person is clearly told apart from their position.
+- es: Tras los dos puntos hay minúscula, salvo en un nombre propio.
+  en: There is a small letter after the colon, except in a proper name.
+ejemplo: 'Del proyecto se encargan tres personas: Nuria, que lo coordina; Álvaro, que diseña las pantallas,
+  e Irene, que prueba la aplicación.'
+pistas:
+- es: Usa punto y coma entre persona y persona.
+  en: Use a semicolon between one person and the next.
+explicacion:
+  es: Los [[dos-puntos|dos puntos]] presentan, el [[punto-y-coma|punto y coma]] separa personas y la coma
+    separa a cada una de su tarea. Son tres niveles.
+  en: The [[dos-puntos|colon]] introduces, the [[punto-y-coma|semicolon]] separates people and the comma
+    separates each one from their task. These are three levels.

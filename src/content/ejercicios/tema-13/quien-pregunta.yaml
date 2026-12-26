@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-los-signos
+- interrogacion-y-exclamacion
+enunciado:
+  es: Irene pregunta si Pablo pronunció las palabras "está roto". ¿Cómo se escribe?
+  en: Irene asks whether Pablo said the words "está roto". How is it written?
+opciones:
+- texto:
+    es: ¿Pablo dijo "está roto"?
+    en: ¿Pablo dijo "está roto"?
+  correcta: true
+  porque:
+    es: La pregunta es de Irene y encierra toda la frase.
+    en: The question is Irene's and encloses the whole sentence.
+- texto:
+    es: Pablo dijo ¿"está roto"?
+    en: Pablo dijo ¿"está roto"?
+  porque:
+    es: La pregunta empieza antes.
+    en: The question begins earlier.
+- texto:
+    es: ¿Pablo dijo "está roto?"
+    en: ¿Pablo dijo "está roto?"
+  porque:
+    es: Las comillas y la pregunta se cruzan.
+    en: The quotation marks and the question cross over.
+- texto:
+    es: 'Pablo dijo: "¿Está roto?".'
+    en: 'Pablo dijo: "¿Está roto?".'
+  porque:
+    es: Aquí quien pregunta es Pablo.
+    en: Here Pablo is the one asking.
+pistas:
+- es: ¿De quién es la duda?
+  en: Whose doubt is it?
+explicacion:
+  es: La interrogación va [[orden-de-los-signos|dentro o fuera]] según de quién sea.
+  en: The question marks go [[orden-de-los-signos|inside or outside]] depending on whose they are.

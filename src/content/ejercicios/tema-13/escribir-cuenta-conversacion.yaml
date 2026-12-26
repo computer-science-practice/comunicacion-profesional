@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- comillas
+- orden-de-los-signos
+enunciado:
+  es: Cuenta en un párrafo una conversación breve de trabajo o de clase con dos citas textuales, una de
+    ellas una pregunta.
+  en: Tell in one paragraph a short work or class conversation with two exact quotations, one of them
+    a question.
+extension:
+  min: 40
+  max: 85
+criterios:
+- es: Las dos citas van entre comillas y presentadas con dos puntos o dentro de la frase.
+  en: Both quotations are in quotation marks and introduced by a colon or inside the sentence.
+- es: La pregunta tiene los dos signos.
+  en: The question has both signs.
+- es: Ningún punto queda dentro de las comillas al final.
+  en: No full stop is left inside the quotation marks at the end.
+- es: Se sabe siempre quién habla.
+  en: It is always clear who is speaking.
+ejemplo: 'El lunes le enseñé a Marta la pantalla nueva. La miró un rato y preguntó: "¿Dónde se cancela?".
+  Yo creía que se veía muy bien. Le señalé el botón y me dijo: "Si tienes que señalarlo, no se ve". Esa
+  tarde lo cambiamos de sitio.'
+pistas:
+- es: Elige una conversación en la que alguien te hiciera cambiar de idea.
+  en: Choose a conversation in which someone made you change your mind.
+explicacion:
+  es: 'Tras *¿Dónde se cancela?* va el punto, pero [[orden-de-los-signos|fuera de las comillas]]: ahí
+    sí se escribe, porque cierra la frase entera y no la pregunta.'
+  en: 'After *¿Dónde se cancela?* there is a full stop, but [[orden-de-los-signos|outside the quotation
+    marks]]: there it is written, because it closes the whole sentence and not the question.'

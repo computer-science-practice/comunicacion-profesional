@@ -1,0 +1,9 @@
+nombre: { es: "Interrogación y exclamación", en: "Question and exclamation marks" }
+tipo: regla
+definicion:
+  es: "Son dos signos: el de apertura va donde empieza la pregunta y tras el de cierre no se escribe punto."
+  en: "There are two signs: the opening one goes where the question begins and no full stop follows the closing one."
+ejemplo:
+  es: "\"Si no hay sitio, ¿a quién llamo?\""
+  en: "\"Si no hay sitio, ¿a quién llamo?\""
+relacionados: [orden-de-los-signos]

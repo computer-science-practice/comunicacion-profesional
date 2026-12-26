@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dos-puntos
+enunciado:
+  es: ¿Qué signo cierra el saludo de un correo en español?
+  en: Which sign closes the greeting of an email in Spanish?
+opciones:
+- texto:
+    es: El punto y coma
+    en: The semicolon
+  porque:
+    es: No introduce nada.
+    en: It introduces nothing.
+- texto:
+    es: Los dos puntos
+    en: The colon
+  correcta: true
+  porque:
+    es: '"Hola, Marta:".'
+    en: '"Hola, Marta:".'
+- texto:
+    es: La coma
+    en: The comma
+  porque:
+    es: Es el uso del inglés.
+    en: That is English usage.
+- texto:
+    es: Los puntos suspensivos
+    en: The ellipsis
+  porque:
+    es: Dejarían el saludo sin acabar.
+    en: It would leave the greeting unfinished.
+pistas:
+- es: Anuncia lo que viene después.
+  en: It announces what comes next.
+explicacion:
+  es: Tras los [[dos-puntos|dos puntos]] del saludo se cambia de línea y se empieza con mayúscula.
+  en: After the [[dos-puntos|colon]] of the greeting you start a new line with a capital.

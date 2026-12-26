@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-puntos
+enunciado:
+  es: '"No vino Pablo: se estropeó la red". ¿Qué relación marcan los dos puntos?'
+  en: '"No vino Pablo: se estropeó la red". What relationship does the colon mark?'
+opciones:
+- texto:
+    es: La segunda parte explica la primera
+    en: The second part explains the first
+  correcta: true
+  porque:
+    es: No vino porque se estropeó la red.
+    en: He did not come because the network broke down.
+- texto:
+    es: Son dos hechos sin relación
+    en: They are two unrelated facts
+  porque:
+    es: Entonces iría un punto.
+    en: Then there would be a full stop.
+- texto:
+    es: La segunda parte repite lo que dijo Pablo
+    en: The second part repeats what Pablo said
+  porque:
+    es: No hay comillas.
+    en: There are no quotation marks.
+- texto:
+    es: La segunda parte es una excepción
+    en: The second part is an exception
+  porque:
+    es: No limita la primera.
+    en: It does not limit the first.
+pistas:
+- es: Prueba a cambiar los dos puntos por "porque".
+  en: Try replacing the colon with "porque".
+explicacion:
+  es: Los [[dos-puntos|dos puntos]] pueden sustituir a un conector de causa o de consecuencia.
+  en: The [[dos-puntos|colon]] can replace a connector of cause or consequence.

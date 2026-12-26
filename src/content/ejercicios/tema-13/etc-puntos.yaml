@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puntos-suspensivos
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Hay mesas, sillas, lámparas, etc.
+    en: Hay mesas, sillas, lámparas, etc.
+  correcta: true
+  porque:
+    es: '"Etc." basta.'
+    en: '"Etc." is enough.'
+- texto:
+    es: Hay mesas, sillas, lámparas, etc...
+    en: Hay mesas, sillas, lámparas, etc...
+  porque:
+    es: Dice dos veces lo mismo.
+    en: It says the same thing twice.
+- texto:
+    es: Hay mesas, sillas, lámparas..
+    en: Hay mesas, sillas, lámparas..
+  porque:
+    es: Dos puntos seguidos no son ningún signo.
+    en: Two dots in a row are not a sign.
+- texto:
+    es: Hay mesas, sillas, lámparas....
+    en: Hay mesas, sillas, lámparas....
+  porque:
+    es: Los puntos suspensivos son tres.
+    en: The ellipsis has three dots.
+pistas:
+- es: O "etc." o puntos suspensivos.
+  en: Either "etc." or an ellipsis.
+explicacion:
+  es: Los [[puntos-suspensivos|puntos suspensivos]] y "etc." dicen lo mismo. El punto de la abreviatura
+    cierra también la frase.
+  en: The [[puntos-suspensivos|ellipsis]] and "etc." say the same thing. The full stop of the abbreviation
+    also closes the sentence.

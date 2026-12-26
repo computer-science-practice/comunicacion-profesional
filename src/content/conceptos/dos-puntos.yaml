@@ -1,0 +1,10 @@
+nombre: { es: "Dos puntos", en: "Colon" }
+tipo: definicion
+definicion:
+  es: "Anuncian una enumeración, una explicación o una cita, y siguen al saludo de una carta o un correo."
+  en: "It announces a list, an explanation or a quotation, and follows the greeting of a letter or an email."
+ejemplo:
+  es: "\"Hay tres salas libres: la 2, la 4 y la 5\"."
+  en: "\"Hay tres salas libres: la 2, la 4 y la 5\"."
+alias: { es: ["mayúscula después de dos puntos"], en: ["capital after colon"] }
+relacionados: [dos-puntos-que-sobran, coma-del-vocativo]

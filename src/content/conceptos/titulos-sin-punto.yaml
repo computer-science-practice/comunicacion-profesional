@@ -1,0 +1,9 @@
+nombre: { es: "Títulos sin punto", en: "Titles without a full stop" }
+tipo: regla
+definicion:
+  es: "Los títulos solos en su línea y los asuntos de los correos no llevan punto final."
+  en: "Titles alone on their line and email subjects have no final full stop."
+ejemplo:
+  es: "\"Cambio de horario en marzo\""
+  en: "\"Cambio de horario en marzo\""
+relacionados: [titulos-informativos]

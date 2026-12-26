@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comillas
+enunciado:
+  es: ¿Verdadero o falso? En "Marta dijo que vendría el lunes" hay que poner "vendría el lunes" entre
+    comillas.
+  en: True or false? In "Marta dijo que vendría el lunes", "vendría el lunes" has to go in quotation marks.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Son las palabras exactas de Marta?
+  en: Are they Marta's exact words?
+explicacion:
+  es: Marta diría "Iré el lunes". Aquí se cuenta con palabras propias, así que no hay [[comillas]].
+  en: Marta would say "Iré el lunes". Here it is told in the writer's own words, so there are no [[comillas|quotation
+    marks]].

@@ -1,0 +1,9 @@
+nombre: { es: "Guion y raya", en: "Hyphen and dash" }
+tipo: definicion
+definicion:
+  es: "El guion (-) une palabras o cifras; la raya (—) encierra incisos o abre los diálogos."
+  en: "The hyphen (-) joins words or figures; the dash (—) encloses asides or opens dialogue."
+ejemplo:
+  es: "\"Teórico-práctico\", \"páginas 12-15\"."
+  en: "\"Teórico-práctico\", \"páginas 12-15\"."
+relacionados: [parentesis-y-rayas]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-de-los-signos
+- dos-puntos
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: 'El aviso termina así: "¿tiene dudas?. Llámenos".'
+    en: 'El aviso termina así: "¿tiene dudas?. Llámenos".'
+  porque:
+    es: Falta la mayúscula y sobra el punto de la pregunta.
+    en: The capital is missing and the full stop after the question is not needed.
+- texto:
+    es: 'El aviso termina así: "¿Tiene dudas? Llámenos."'
+    en: 'El aviso termina así: "¿Tiene dudas? Llámenos."'
+  porque:
+    es: El punto queda dentro de las comillas.
+    en: The full stop is left inside the quotation marks.
+- texto:
+    es: El aviso termina así; "¿Tiene dudas? Llámenos".
+    en: El aviso termina así; "¿Tiene dudas? Llámenos".
+  porque:
+    es: Una cita se presenta con dos puntos.
+    en: A quotation is introduced with a colon.
+- texto:
+    es: 'El aviso termina así: "¿Tiene dudas? Llámenos".'
+    en: 'El aviso termina así: "¿Tiene dudas? Llámenos".'
+  correcta: true
+  porque:
+    es: Dos puntos, mayúscula, pregunta completa y punto al final de todo.
+    en: Colon, capital, complete question and full stop at the very end.
+pistas:
+- es: Comprueba uno a uno el signo de antes, la pregunta y el final.
+  en: Check one by one the sign before, the question and the ending.
+explicacion:
+  es: 'Reúne tres reglas: [[dos-puntos|presentar la cita]], no poner punto tras la pregunta y [[orden-de-los-signos|cerrar
+    fuera]].'
+  en: 'It brings together three rules: [[dos-puntos|introducing the quotation]], no full stop after the
+    question and [[orden-de-los-signos|closing outside]].'

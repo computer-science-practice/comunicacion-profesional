@@ -1,0 +1,9 @@
+nombre: { es: "Dos puntos que sobran", en: "Unnecessary colon" }
+tipo: regla
+definicion:
+  es: "No se ponen entre el verbo o la preposición y lo que los completa, salvo en una lista vertical."
+  en: "It is not used between the verb or the preposition and what completes it, except in a vertical list."
+ejemplo:
+  es: "No: \"Las salas son: la 2 y la 4\". Sí: \"Las salas son la 2 y la 4\"."
+  en: "No: \"Las salas son: la 2 y la 4\". Yes: \"Las salas son la 2 y la 4\"."
+relacionados: [dos-puntos, coma-entre-sujeto-y-verbo]

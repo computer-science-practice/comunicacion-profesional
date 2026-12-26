@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- punto-y-coma
+- coma-de-enumeracion
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: 'Hablaron: Marta, la directora; Álvaro, el diseñador, e Irene.'
+    en: 'Hablaron: Marta, la directora; Álvaro, el diseñador, e Irene.'
+  porque:
+    es: Los dos puntos separan el verbo de su sujeto.
+    en: The colon separates the verb from its subject.
+- texto:
+    es: Hablaron Marta, la directora, Álvaro, el diseñador, e Irene.
+    en: Hablaron Marta, la directora, Álvaro, el diseñador, e Irene.
+  porque:
+    es: Podrían ser cinco personas.
+    en: They could be five people.
+- texto:
+    es: Hablaron Marta; la directora, Álvaro; el diseñador, e Irene.
+    en: Hablaron Marta; la directora, Álvaro; el diseñador, e Irene.
+  porque:
+    es: Separa a cada persona de su cargo.
+    en: It separates each person from their position.
+- texto:
+    es: Hablaron Marta, la directora; Álvaro, el diseñador, e Irene.
+    en: Hablaron Marta, la directora; Álvaro, el diseñador, e Irene.
+  correcta: true
+  porque:
+    es: Se ve que son tres personas.
+    en: It is clear that they are three people.
+pistas:
+- es: ¿Cuántas personas hablaron?
+  en: How many people spoke?
+explicacion:
+  es: El [[punto-y-coma|punto y coma]] ordena una lista que ya lleva comas.
+  en: The [[punto-y-coma|semicolon]] orders a list that already has commas.

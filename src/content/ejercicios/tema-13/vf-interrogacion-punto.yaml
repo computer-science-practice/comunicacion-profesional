@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interrogacion-y-exclamacion
+enunciado:
+  es: ¿Verdadero o falso? Detrás de un signo de interrogación de cierre se puede escribir una coma, pero
+    no un punto.
+  en: True or false? After a closing question mark you can write a comma, but not a full stop.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: El signo de cierre ya lleva un punto dibujado.
+  en: The closing mark already has a dot drawn in it.
+explicacion:
+  es: '"¿Vienes?, me preguntó" es correcto; "¿Vienes?." no: ver [[interrogacion-y-exclamacion|interrogación]].'
+  en: '"¿Vienes?, me preguntó" is correct; "¿Vienes?." is not: see [[interrogacion-y-exclamacion|question
+    marks]].'

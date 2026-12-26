@@ -1,0 +1,9 @@
+nombre: { es: "Punto y coma", en: "Semicolon" }
+tipo: definicion
+definicion:
+  es: "Separa los elementos de una enumeración que ya llevan comas y une frases completas muy relacionadas."
+  en: "It separates the items of a list that already have commas and joins closely related complete sentences."
+ejemplo:
+  es: "\"Vendrán Marta, la directora; Pablo, de sistemas, y Nuria\"."
+  en: "\"Vendrán Marta, la directora; Pablo, de sistemas, y Nuria\"."
+relacionados: [coma-de-enumeracion, conector]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- parentesis-y-rayas
+- incisos
+enunciado:
+  es: 'Un informe dice: "El servidor (que se cayó dos días y perdió datos) ya funciona". ¿Qué falla?'
+  en: 'A report says: "El servidor (que se cayó dos días y perdió datos) ya funciona". What is wrong?'
+opciones:
+- texto:
+    es: Lo más importante está donde se puede saltar
+    en: The most important thing is where it can be skipped
+  correcta: true
+  porque:
+    es: Que se perdieran datos merece su frase.
+    en: The loss of data deserves its own sentence.
+- texto:
+    es: Los paréntesis deberían ser guiones cortos
+    en: The brackets should be short hyphens
+  porque:
+    es: El guion no encierra incisos.
+    en: The hyphen does not enclose asides.
+- texto:
+    es: Falta una coma delante de "ya"
+    en: A comma is missing before "ya"
+  porque:
+    es: Separaría el sujeto del verbo.
+    en: It would separate the subject from the verb.
+- texto:
+    es: Falta un punto dentro del paréntesis
+    en: A full stop is missing inside the bracket
+  porque:
+    es: No va ahí.
+    en: It does not go there.
+pistas:
+- es: ¿Qué querría saber quien lee el informe?
+  en: What would the reader of the report want to know?
+explicacion:
+  es: El [[parentesis-y-rayas|paréntesis]] dice "esto es secundario". Aquí no lo es, y parece que se esconde.
+  en: The [[parentesis-y-rayas|bracket]] says "this is secondary". Here it is not, and it looks hidden.

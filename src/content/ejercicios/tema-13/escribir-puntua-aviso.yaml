@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- interrogacion-y-exclamacion
+- dos-puntos-que-sobran
+enunciado:
+  es: Corrige la puntuación de este aviso sin cambiar más palabras de las necesarias.
+  en: Correct the punctuation of this notice without changing more words than necessary.
+partida: 'Atención!!!
+
+
+  Las salas cerradas son: la 1 y la 3... Necesitas otra?? Pregunta en el "mostrador".'
+extension:
+  min: 12
+  max: 25
+criterios:
+- es: Las preguntas y las exclamaciones que queden tienen los dos signos.
+  en: Any questions and exclamations left have both signs.
+- es: No hay dos puntos entre "son" y las salas.
+  en: There is no colon between "son" and the rooms.
+- es: No quedan puntos suspensivos ni comillas sin motivo.
+  en: No unjustified ellipsis or quotation marks are left.
+ejemplo: 'Atención
+
+
+  Las salas cerradas son la 1 y la 3. ¿Necesitas otra? Pregunta en el mostrador.'
+pistas:
+- es: Hay cinco cosas que tocar.
+  en: There are five things to touch.
+explicacion:
+  es: Exclamaciones, dos puntos, puntos suspensivos, interrogación y comillas. Con "¡Atención!" también
+    estaría bien.
+  en: Exclamation marks, colon, ellipsis, question marks and quotation marks. "¡Atención!" would also
+    be fine.

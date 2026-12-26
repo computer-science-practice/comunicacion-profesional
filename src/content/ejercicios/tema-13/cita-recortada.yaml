@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puntos-suspensivos
+- comillas
+enunciado:
+  es: 'Marta escribió: "La formación fue útil, aunque demasiado larga, y la repetiremos". ¿Qué cita es
+    fiel?'
+  en: 'Marta wrote: "La formación fue útil, aunque demasiado larga, y la repetiremos". Which quotation
+    is faithful?'
+opciones:
+- texto:
+    es: '"La formación fue útil y la repetiremos".'
+    en: '"La formación fue útil y la repetiremos".'
+  porque:
+    es: No avisa de que falta algo.
+    en: It does not say that something is missing.
+- texto:
+    es: '"La formación fue útil [...] y la repetiremos", aunque también la encontró larga.'
+    en: '"La formación fue útil [...] y la repetiremos", aunque también la encontró larga.'
+  correcta: true
+  porque:
+    es: Marca el corte y no esconde la pega.
+    en: It marks the cut and does not hide the drawback.
+- texto:
+    es: '"La formación fue [...] demasiado larga", y no gustó.'
+    en: '"La formación fue [...] demasiado larga", y no gustó.'
+  porque:
+    es: El corte cambia lo que quería decir.
+    en: The cut changes what she meant.
+- texto:
+    es: '"La formación fue muy útil [...] y la repetiremos".'
+    en: '"La formación fue muy útil [...] y la repetiremos".'
+  porque:
+    es: '"Muy" no está en el original.'
+    en: '"Muy" is not in the original.'
+pistas:
+- es: Mira las palabras y también el sentido.
+  en: Look at the words and also at the meaning.
+explicacion:
+  es: Los [[puntos-suspensivos|puntos suspensivos]] entre corchetes avisan del corte, pero no dan permiso
+    para cambiar el sentido.
+  en: An [[puntos-suspensivos|ellipsis]] in square brackets signals the cut, but does not allow you to
+    change the meaning.

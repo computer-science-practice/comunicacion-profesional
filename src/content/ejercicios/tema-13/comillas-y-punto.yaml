@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-de-los-signos
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: 'Nuria respondió: "De acuerdo.".'
+    en: 'Nuria respondió: "De acuerdo.".'
+  porque:
+    es: Hay dos puntos y basta uno.
+    en: There are two full stops and one is enough.
+- texto:
+    es: Nuria respondió, "De acuerdo".
+    en: Nuria respondió, "De acuerdo".
+  porque:
+    es: Ante una cita van dos puntos.
+    en: A quotation is introduced by a colon.
+- texto:
+    es: 'Nuria respondió: "De acuerdo."'
+    en: 'Nuria respondió: "De acuerdo."'
+  porque:
+    es: El punto no va dentro.
+    en: The full stop does not go inside.
+- texto:
+    es: 'Nuria respondió: "De acuerdo".'
+    en: 'Nuria respondió: "De acuerdo".'
+  correcta: true
+  porque:
+    es: El punto va detrás de las comillas.
+    en: The full stop goes after the quotation marks.
+pistas:
+- es: Es al contrario que en Estados Unidos.
+  en: It is the opposite of usage in the United States.
+explicacion:
+  es: En español el [[orden-de-los-signos|punto]] cierra la frase entera y va el último.
+  en: In Spanish the [[orden-de-los-signos|full stop]] closes the whole sentence and comes last.

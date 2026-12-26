@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- parentesis-y-rayas
+enunciado:
+  es: Quieres añadir a una frase el significado de unas siglas. ¿Qué signo conviene?
+  en: You want to add the meaning of an acronym to a sentence. Which sign is best?
+opciones:
+- texto:
+    es: Paréntesis
+    en: Brackets
+  correcta: true
+  porque:
+    es: Es un dato añadido que se puede saltar.
+    en: It is an extra fact that can be skipped.
+- texto:
+    es: Puntos suspensivos
+    en: Ellipsis
+  porque:
+    es: No queda nada sin acabar.
+    en: Nothing is left unfinished.
+- texto:
+    es: Guiones cortos
+    en: Short hyphens
+  porque:
+    es: El guion une palabras.
+    en: The hyphen joins words.
+- texto:
+    es: Comillas
+    en: Quotation marks
+  porque:
+    es: No es una cita.
+    en: It is not a quotation.
+pistas:
+- es: '"PDF (formato de documento portátil)".'
+  en: '"PDF (formato de documento portátil)".'
+explicacion:
+  es: Fechas, siglas y aclaraciones sueltas van bien entre [[parentesis-y-rayas|paréntesis]].
+  en: Dates, acronyms and loose clarifications work well in [[parentesis-y-rayas|brackets]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- parentesis-y-rayas
+- dos-puntos
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: 'Hay dos opciones: (ninguna es cara) alquilar o comprar.'
+    en: 'Hay dos opciones: (ninguna es cara) alquilar o comprar.'
+  porque:
+    es: La aclaración corta la lista.
+    en: The clarification interrupts the list.
+- texto:
+    es: 'Hay dos opciones (ninguna es cara): alquilar o comprar.'
+    en: 'Hay dos opciones (ninguna es cara): alquilar o comprar.'
+  correcta: true
+  porque:
+    es: Los dos puntos van detrás del paréntesis.
+    en: The colon goes after the bracket.
+- texto:
+    es: Hay dos opciones (ninguna es cara:) alquilar o comprar.
+    en: Hay dos opciones (ninguna es cara:) alquilar o comprar.
+  porque:
+    es: Los dos puntos quedan dentro.
+    en: The colon is left inside.
+- texto:
+    es: Hay dos opciones (ninguna es cara), alquilar o comprar.
+    en: Hay dos opciones (ninguna es cara), alquilar o comprar.
+  porque:
+    es: La lista anunciada pide dos puntos.
+    en: The announced list calls for a colon.
+pistas:
+- es: Quita el paréntesis y puntúa lo que queda.
+  en: Remove the bracket and punctuate what is left.
+explicacion:
+  es: El [[parentesis-y-rayas|paréntesis]] se pega a "opciones", que es lo que aclara, y luego sigue la
+    puntuación normal.
+  en: The [[parentesis-y-rayas|bracket]] is attached to "opciones", which it clarifies, and then the normal
+    punctuation goes on.

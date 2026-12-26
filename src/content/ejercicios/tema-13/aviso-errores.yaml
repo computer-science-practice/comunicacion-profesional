@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dos-puntos-que-sobran
+- orden-de-los-signos
+- interrogacion-y-exclamacion
+enunciado:
+  es: ¿Cuántos errores de puntuación hay en este aviso?
+  en: How many punctuation mistakes are there in this notice?
+figura:
+  texto: 'Los nuevos horarios son: de 9 a 14 y de 16 a 20. Dudas? Escríbenos.'
+opciones:
+- texto:
+    es: Tres
+    en: Three
+  porque:
+    es: '"Escríbenos." está bien.'
+    en: '"Escríbenos." is fine.'
+- texto:
+    es: Uno
+    en: One
+  porque:
+    es: Repasa también la pregunta.
+    en: Check the question too.
+- texto:
+    es: Dos
+    en: Two
+  correcta: true
+  porque:
+    es: Los dos puntos tras "son" y la falta de la interrogación de apertura.
+    en: The colon after "son" and the missing opening question mark.
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Lee el comienzo de la pregunta.
+    en: Read the start of the question.
+pistas:
+- es: Mira el verbo "son" y la palabra "Dudas".
+  en: Look at the verb "son" and the word "Dudas".
+explicacion:
+  es: '"Los nuevos horarios son de 9 a 14 y de 16 a 20. ¿Dudas? Escríbenos".'
+  en: '"Los nuevos horarios son de 9 a 14 y de 16 a 20. ¿Dudas? Escríbenos".'

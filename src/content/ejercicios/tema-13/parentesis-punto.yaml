@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-de-los-signos
+- parentesis-y-rayas
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: El acto será en Montes ( segunda planta ).
+    en: El acto será en Montes ( segunda planta ).
+  porque:
+    es: Los paréntesis van pegados a lo que encierran.
+    en: Brackets are attached to what they enclose.
+- texto:
+    es: El acto será en Montes. (segunda planta)
+    en: El acto será en Montes. (segunda planta)
+  porque:
+    es: La aclaración se queda fuera de la frase.
+    en: The clarification is left outside the sentence.
+- texto:
+    es: El acto será en Montes (segunda planta).
+    en: El acto será en Montes (segunda planta).
+  correcta: true
+  porque:
+    es: El punto cierra toda la frase.
+    en: The full stop closes the whole sentence.
+- texto:
+    es: El acto será en Montes (segunda planta.)
+    en: El acto será en Montes (segunda planta.)
+  porque:
+    es: El punto queda dentro.
+    en: The full stop is left inside.
+pistas:
+- es: 'Quita el paréntesis: ¿dónde estaría el punto?'
+  en: 'Remove the bracket: where would the full stop be?'
+explicacion:
+  es: Punto [[orden-de-los-signos|detrás]] y sin espacios por dentro.
+  en: Full stop [[orden-de-los-signos|after]] and no spaces inside.

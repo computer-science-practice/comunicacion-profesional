@@ -53,7 +53,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Correcting it
 
 12. [The comma](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/)
-13. The other punctuation marks
+13. [The other punctuation marks](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/)
 14. Spelling and grammar doubts
 15. Capitals, italics, numbers and lists
 16. Revising a text

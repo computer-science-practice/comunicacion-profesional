@@ -1,0 +1,37 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- parentesis-y-rayas
+- punto-y-coma
+- comillas
+enunciado:
+  es: Corrige la puntuación de este párrafo y saca de los paréntesis lo que sea importante.
+  en: Correct the punctuation in this paragraph and take out of the brackets whatever is important.
+partida: 'La prueba del día 17 fue "muy bien" (aunque dos personas perdieron su reserva). Vinieron: Nuria,
+  la coordinadora, Pablo, de sistemas, y ocho usuarios... Un usuario preguntó "Se puede cancelar desde
+  el móvil?." Habrá otra prueba (el 24).'
+extension:
+  min: 40
+  max: 65
+criterios:
+- es: Lo de las reservas perdidas está en una frase propia.
+  en: The lost reservations have a sentence of their own.
+- es: Las comillas solo encierran la cita.
+  en: The quotation marks enclose only the quotation.
+- es: La pregunta está bien abierta, cerrada y presentada.
+  en: The question is correctly opened, closed and introduced.
+- es: En la lista se distingue a cada persona de su cargo.
+  en: In the list each person is told apart from their position.
+- es: No sobran dos puntos ni puntos suspensivos.
+  en: There are no unnecessary colons or ellipses.
+ejemplo: 'La prueba del día 17 fue bien en general, pero dos personas perdieron su reserva. Vinieron Nuria,
+  la coordinadora; Pablo, de sistemas, y ocho usuarios. Uno de ellos preguntó: "¿Se puede cancelar desde
+  el móvil?". Habrá otra prueba el 24.'
+pistas:
+- es: Pregúntate si alguien podría saltarse el paréntesis.
+  en: Ask yourself whether anyone could skip the bracket.
+explicacion:
+  es: El [[parentesis-y-rayas|paréntesis]] escondía el único problema de la prueba. Las comillas de "muy
+    bien" sugerían justo lo contrario de lo que se quería decir.
+  en: The [[parentesis-y-rayas|bracket]] was hiding the only problem in the test. The quotation marks
+    around "muy bien" suggested the very opposite of what was meant.

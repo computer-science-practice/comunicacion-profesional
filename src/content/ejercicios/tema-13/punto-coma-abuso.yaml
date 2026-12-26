@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- punto-y-coma
+- dos-puntos
+enunciado:
+  es: ¿En qué frase está mal usado el punto y coma?
+  en: In which sentence is the semicolon misused?
+opciones:
+- texto:
+    es: Trae lo siguiente; carné, código y bolígrafo.
+    en: Trae lo siguiente; carné, código y bolígrafo.
+  correcta: true
+  porque:
+    es: Una enumeración anunciada pide dos puntos.
+    en: An announced list calls for a colon.
+- texto:
+    es: Llovía mucho; por tanto, volvimos.
+    en: Llovía mucho; por tanto, volvimos.
+  porque:
+    es: Va bien ante el conector.
+    en: It works well before the connector.
+- texto:
+    es: El martes no hay clase; el jueves, sí.
+    en: El martes no hay clase; el jueves, sí.
+  porque:
+    es: Une dos frases opuestas.
+    en: It joins two opposite sentences.
+- texto:
+    es: Hay salas en Montes, que son dos; en el Puerto, y en la sede.
+    en: Hay salas en Montes, que son dos; en el Puerto, y en la sede.
+  porque:
+    es: Ordena una lista con comas dentro.
+    en: It orders a list with commas inside.
+pistas:
+- es: ¿Cuál promete algo que viene después?
+  en: Which one promises something that comes next?
+explicacion:
+  es: El [[punto-y-coma|punto y coma]] separa; los [[dos-puntos|dos puntos]] presentan.
+  en: The [[punto-y-coma|semicolon]] separates; the [[dos-puntos|colon]] presents.

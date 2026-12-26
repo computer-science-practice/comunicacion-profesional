@@ -1,0 +1,10 @@
+nombre: { es: "Comillas", en: "Quotation marks" }
+tipo: definicion
+definicion:
+  es: "Encierran palabras ajenas citadas tal cual y títulos de partes de una obra. No sirven para destacar."
+  en: "They enclose someone else's exact words and titles of parts of a work. They are not for highlighting."
+alias: { es: ["comillas angulares", "comillas inglesas", "comillas simples"], en: ["angular quotation marks", "double quotes", "single quotes"] }
+relacionados: [orden-de-los-signos, escritura-de-extranjerismos]
+errores:
+  - es: "\"Oferta 'gratis'\": parece que no lo es."
+    en: "\"Oferta 'gratis'\": it looks as if it were not free."

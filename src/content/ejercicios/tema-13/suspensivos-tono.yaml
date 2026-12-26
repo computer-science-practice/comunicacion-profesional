@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- puntos-suspensivos
+- adecuacion
+enunciado:
+  es: 'Álvaro contesta a un cliente: "Hemos visto su petición..." ¿Qué efecto hace?'
+  en: 'Álvaro answers a client: "Hemos visto su petición..." What effect does it have?'
+opciones:
+- texto:
+    es: El cliente entiende que ya está resuelto
+    en: The client understands that it is already solved
+  porque:
+    es: Justo eso queda en duda.
+    en: That is exactly what is left in doubt.
+- texto:
+    es: El cliente se pregunta qué ha querido callar
+    en: The client wonders what he has left unsaid
+  correcta: true
+  porque:
+    es: Dejan algo en el aire.
+    en: They leave something hanging.
+- texto:
+    es: Ninguno, porque son solo un adorno
+    en: None, because they are just decoration
+  porque:
+    es: Tienen significado.
+    en: They have a meaning.
+- texto:
+    es: El correo parece más formal y cuidado
+    en: The email looks more formal and careful
+  porque:
+    es: Más bien al contrario.
+    en: Rather the opposite.
+pistas:
+- es: ¿Qué se deja sin acabar?
+  en: What is left unfinished?
+explicacion:
+  es: Los [[puntos-suspensivos|puntos suspensivos]] sugieren. En una respuesta profesional interesa afirmar.
+  en: An [[puntos-suspensivos|ellipsis]] suggests. A professional reply should state.

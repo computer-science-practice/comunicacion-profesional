@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-y-coma
+enunciado:
+  es: ¿Verdadero o falso? Después de un punto y coma se escribe mayúscula.
+  en: True or false? A semicolon is followed by a capital letter.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: No cierra la frase del todo.
+  en: It does not close the sentence completely.
+explicacion:
+  es: Tras el [[punto-y-coma|punto y coma]] va minúscula, salvo que la palabra la lleve por otro motivo.
+  en: A [[punto-y-coma|semicolon]] is followed by a small letter, unless the word has a capital for another
+    reason.

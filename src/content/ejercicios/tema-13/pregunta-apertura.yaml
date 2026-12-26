@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interrogacion-y-exclamacion
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Si llueve, dónde lo hacemos?
+    en: Si llueve, dónde lo hacemos?
+  porque:
+    es: Falta el signo de apertura.
+    en: The opening mark is missing.
+- texto:
+    es: Si llueve, ¿dónde lo hacemos?
+    en: Si llueve, ¿dónde lo hacemos?
+  correcta: true
+  porque:
+    es: La pregunta empieza en "dónde".
+    en: The question begins at "dónde".
+- texto:
+    es: Si llueve, ¿dónde lo hacemos?.
+    en: Si llueve, ¿dónde lo hacemos?.
+  porque:
+    es: Sobra el punto.
+    en: The full stop is not needed.
+- texto:
+    es: Si llueve ¿Dónde lo hacemos?
+    en: Si llueve ¿Dónde lo hacemos?
+  porque:
+    es: Falta la coma y sobra la mayúscula.
+    en: The comma is missing and the capital is wrong.
+pistas:
+- es: Busca dónde empieza de verdad la pregunta.
+  en: Look for where the question really begins.
+explicacion:
+  es: Son [[interrogacion-y-exclamacion|dos signos]], y el de cierre hace de punto.
+  en: There are [[interrogacion-y-exclamacion|two signs]], and the closing one works as a full stop.

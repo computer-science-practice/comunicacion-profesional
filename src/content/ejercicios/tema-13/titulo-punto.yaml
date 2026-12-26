@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- titulos-sin-punto
+enunciado:
+  es: ¿Qué asunto de correo está bien escrito?
+  en: Which email subject is correctly written?
+opciones:
+- texto:
+    es: Cambio de sala para la reunión del jueves
+    en: Cambio de sala para la reunión del jueves
+  correcta: true
+  porque:
+    es: Un asunto no lleva punto final.
+    en: A subject has no final full stop.
+- texto:
+    es: Cambio de sala para la reunión del jueves!!!
+    en: Cambio de sala para la reunión del jueves!!!
+  porque:
+    es: Falta la apertura y sobran signos.
+    en: The opening mark is missing and there are too many signs.
+- texto:
+    es: '"Cambio de sala para la reunión del jueves"'
+    en: '"Cambio de sala para la reunión del jueves"'
+  porque:
+    es: No es una cita.
+    en: It is not a quotation.
+- texto:
+    es: Cambio de sala para la reunión del jueves.
+    en: Cambio de sala para la reunión del jueves.
+  porque:
+    es: Sobra el punto.
+    en: The full stop is not needed.
+pistas:
+- es: Funciona como un título.
+  en: It works like a title.
+explicacion:
+  es: Los [[titulos-sin-punto|títulos y asuntos]] van sin punto.
+  en: '[[titulos-sin-punto|Titles and subjects]] have no full stop.'

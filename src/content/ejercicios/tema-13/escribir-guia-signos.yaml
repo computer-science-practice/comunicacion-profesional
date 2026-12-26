@@ -1,0 +1,54 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- punto-y-coma
+- dos-puntos
+- interrogacion-y-exclamacion
+enunciado:
+  es: Escribe para tus compañeros una nota con tres consejos de puntuación para los correos. La nota tiene
+    que cumplir los tres.
+  en: Write a note for your colleagues with three punctuation tips for emails. The note has to follow
+    all three.
+extension:
+  min: 60
+  max: 130
+criterios:
+- es: Hay tres consejos y cada uno se entiende sin saber gramática.
+  en: There are three tips and each can be understood without knowing grammar.
+- es: Al menos uno lleva un ejemplo.
+  en: At least one has an example.
+- es: La nota cumple lo que aconseja.
+  en: The note follows its own advice.
+- es: Se distingue lo que es norma de lo que es consejo.
+  en: It tells apart what is a rule from what is advice.
+- es: El tono no riñe a nadie.
+  en: The tone does not scold anyone.
+ejemplo: 'Hola a todos:
+
+
+  Estamos preparando la guía de correos y hay tres detalles que se repiten mucho:
+
+
+  1. El saludo acaba en dos puntos: "Hola, Marta:". Es la norma en español, aunque el corrector no lo
+  señale.
+
+  2. Las preguntas llevan dos signos. Sin el primero, quien lee no sabe que es una pregunta hasta el final.
+
+  3. Las exclamaciones, de una en una y pocas. Esto no es una norma, pero una petición normal parece una
+  urgencia si lleva tres.
+
+
+  ¿Añadiríais algún otro?
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Elige los tres errores que más veas.
+  en: Choose the three mistakes you see most.
+explicacion:
+  es: 'La nota usa dos puntos en el saludo, abre su pregunta y no tiene ninguna exclamación: da ejemplo
+    de lo que pide.'
+  en: 'The note uses a colon in the greeting, opens its question and has no exclamation marks: it practises
+    what it preaches.'

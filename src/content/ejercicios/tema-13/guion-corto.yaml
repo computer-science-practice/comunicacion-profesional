@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- guion-o-raya
+enunciado:
+  es: ¿Dónde es correcto el guion corto?
+  en: Where is the short hyphen correct?
+opciones:
+- texto:
+    es: '- Hola -dijo Marta'
+    en: '- Hola -dijo Marta'
+  porque:
+    es: Los diálogos llevan raya.
+    en: Dialogue takes dashes.
+- texto:
+    es: Marta-la directora
+    en: Marta-la directora
+  porque:
+    es: 'Es una aclaración: comas, raya o paréntesis.'
+    en: 'It is a clarification: commas, dashes or brackets.'
+- texto:
+    es: Un curso teórico-práctico
+    en: Un curso teórico-práctico
+  correcta: true
+  porque:
+    es: Une dos adjetivos.
+    en: It joins two adjectives.
+- texto:
+    es: La sala 2 -la grande- está libre
+    en: La sala 2 -la grande- está libre
+  porque:
+    es: Para un inciso se usa la raya.
+    en: An aside takes a dash.
+pistas:
+- es: El guion une; la raya separa.
+  en: The hyphen joins; the dash separates.
+explicacion:
+  es: Son [[guion-o-raya|dos signos distintos]], aunque el teclado solo muestre uno.
+  en: They are [[guion-o-raya|two different signs]], although the keyboard shows only one.
