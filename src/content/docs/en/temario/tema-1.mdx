@@ -1,0 +1,180 @@
+---
+title: 'Topic 1. Who you write for and why'
+description: 'Before you write: who will read the text, what you want to achieve, through which channel it goes and what the reader already knows.'
+sidebar:
+  label: '1. Who you write for and why'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Texto from '@computer-science-practice/toolkit/writing/Texto.astro';
+
+Irene is three days into her internship at Brújula, a small company that makes software. Her supervisor, Nuria, asks her to let the
+Puerto library know that the trial of the booking application is delayed. Irene writes this:
+
+<Texto titulo={"Before"} texto={"Hola, ha petado el pipeline de staging y no llegamos al deploy de mañana. En cuanto esté os digo algo."} />
+
+There is not a single spelling mistake, and everything it says is true. But the person receiving it is the director of a library: she does not know
+what a *pipeline* is, she does not know whether she has to do anything and she does not know when the trial will be. The text is well written for
+somebody else.
+
+This topic is about what you need to know **before** the first sentence.
+
+## The situation you write in
+
+<Explica concepto="situacion-comunicativa">
+
+Every text comes from a **communicative situation**: someone writes to someone, for a purpose, through a medium. It comes down to five questions:
+
+| Question | In Irene's message |
+|---|---|
+| Who is writing? | Irene, on behalf of Brújula |
+| Who is reading? | The director of the library |
+| What for? | So that she knows the trial is postponed and does not call anyone in |
+| Through what? | By email |
+| What kind of text is it? | A short notice |
+
+If a single answer changes, the text changes. The same delay, told to the colleague who is fixing the server, would be a chat message with all the technical
+details that the director has no use for.
+
+</Explica>
+
+## Who is reading
+
+<Explica concepto="lector">
+
+The **reader** is the person you write for, and they decide almost everything else. You should be clear about three things:
+
+- **What they know.** What they already know needs no explanation; what they do not know does.
+- **What they need.** Not everything you know is of use to them.
+- **What they will do with the text.** Decide, follow some steps, file it, forward it.
+
+The most frequent mistake is writing for yourself: telling things in the order in which you lived them and with the words you use every day.
+
+</Explica>
+
+With the director in mind, the notice changes completely:
+
+<Texto titulo={"After"} texto={"Buenos días, Marta:\n\nLa prueba de la aplicación de reservas, prevista para mañana jueves 12, se aplaza al martes 17 a la misma hora, las 10.00. Hemos encontrado un fallo que preferimos corregir antes de que la uséis.\n\nSi ya habías avisado a alguien de tu equipo, ¿puedes comunicarle la nueva fecha?\n\nUn saludo,\nIrene Lagos\nBrújula"} />
+
+The technical cause, which is of no use to Marta, has gone, and what she needs has come in: the new date and what she has to do.
+
+### When there are several readers
+
+<Explica concepto="varios-lectores">
+
+Many texts have **several readers** who are different: a report is read by the management, who want the conclusion, and by the technical team, who want the
+data. There is no need to write two reports. You write for whoever has to decide or act, and arrange it so that everyone finds their part: first
+what matters to all and then, in sections with a heading or in an appendix, the detail for those who look for it.
+
+</Explica>
+
+## What you write for
+
+<Explica concepto="finalidad">
+
+The **purpose** is what you want to achieve with the text. At work, it is almost always one of these:
+
+- **Informing**: the reader should know something. *La prueba se aplaza al martes.*
+- **Requesting**: they should do something. *Necesitamos el plano de las salas antes del viernes.*
+- **Persuading**: they should accept an idea or make a decision. *Proponemos empezar por dos bibliotecas.*
+- **Giving instructions**: they should know how to do something. *Pulsa "Nueva reserva" y elige la sala.*
+- **Keeping a record**: what was agreed or what happened should be in writing. *Se acuerda cerrar la lista de salas el día 20.*
+
+A text can have more than one, but there is a main one, and it has to be obvious which. An email that informs of six things and asks for one in the
+second-to-last line will not get what it asks for.
+
+</Explica>
+
+<Explica concepto="objetivo-de-un-texto">
+
+To pin it down, complete this sentence before writing. It is the **goal of the text**:
+
+> When they finish reading, *[who]* has to *[know, decide or do what]*.
+
+In Irene's notice: "When she finishes reading, Marta has to know that the trial is on Tuesday the 17th and tell her team". With the goal in front of you it is
+easy to decide what goes in and what is not needed: whatever does not help to meet it is removed. If you cannot complete the sentence, it is not time
+to write yet.
+
+</Explica>
+
+## How it travels
+
+<Explica concepto="canal">
+
+The **channel** is the medium through which the text arrives, and each one is good for something:
+
+| Channel | Good for | Bad for |
+|---|---|---|
+| Chat | Quick questions between people who work together | Decisions that will have to be found in a month |
+| Email | Notices and requests to specific people, also outside the company | Long discussions among many people |
+| Document | What will be consulted several times: a report, a guide | Urgent matters |
+| Meeting or call | Disagreements, delicate matters, questions that lead to more questions | Giving information that can be read |
+
+The practical rule is to think about **tomorrow**: if someone will need to find it later on, it has to be in writing and in a place that can be searched.
+
+</Explica>
+
+## What kind of text it is
+
+<Explica concepto="genero-textual">
+
+An email, a set of minutes, a report or a manual are **genres**: kinds of text with a form that readers already know. Minutes start with the date and the
+people present; a manual, with what you need in order to begin. Following that form is not a lack of imagination. The reader knows where to look for each
+thing without thinking, and the writer does not leave out anything important.
+
+</Explica>
+
+In topics 17 to 21 you will see the most common genres in a software company. Until then, when you meet a genre you do not know, look for two or three good
+examples and notice which parts they have and in what order.
+
+## The reader cannot ask you
+
+When you are talking, if something is not understood, the other person frowns and you say it again. In writing you are not there, so the text has to stand on its own.
+
+<Explica concepto="contexto-compartido">
+
+The **shared context** is what both writer and reader know without anyone having to say it. Nuria and Irene share a lot: "lo del martes" is enough for them.
+With someone from outside very little is shared, and what is not shared has to be written. We almost always believe we share more than we do: it is hard
+to remember what it was like not to know something.
+
+</Explica>
+
+<Explica concepto="deicticos">
+
+Some words are only understood if you know who is speaking, when and where: *hoy*, *mañana*, *aquí*, *ese archivo*, *la semana que viene*, *nosotros*. They are
+called **deictic words** (in Spanish, *deícticos*), and in writing they are a trap: whoever reads "mañana" may be reading it tomorrow. Replace them with the fact:
+
+- "Mañana" becomes "el jueves 12 de marzo".
+- "Aquí" becomes "en la oficina de Brújula".
+- "Ese error" becomes "el error al cancelar una reserva".
+
+In an email you can write "mañana, jueves 12": it reads naturally and leaves no doubt.
+
+</Explica>
+
+## Writing is a process
+
+<Explica concepto="proceso-de-escritura">
+
+A text does not come out in one go. The **writing process** has three steps:
+
+1. **Planning**: thinking about the reader and the goal, gathering the information and putting it in order.
+2. **Drafting**: turning that order into sentences, without stopping at every comma.
+3. **Revising**: reading it as if you were the other person and correcting it.
+
+How the time is shared out surprises beginners: in an important text, drafting is the shortest part. Those who skip the first step end up planning while they
+write, and it shows: the text goes round in circles until it finds what it wanted to say. For a three-line email, planning takes ten seconds, but
+they are the ten seconds in which it is decided whether it will be understood.
+
+</Explica>
+
+The first four topics of the subject are the first step; topics 5 to 11, the second, and 12 to 16, the third.
+
+## To practise
+
+1. Find the last email you sent asking for something. Complete the goal sentence. Is it clear in the first two lines?
+2. Explain what a backup is to someone in your family, in two sentences, and then to someone who studies with you. What has changed?
+3. Choose a channel for each case: warning that you will be late today, explaining how to install a program, announcing that someone is leaving the project.
+4. Remove the deictic words from this sentence, inventing whatever facts you need: "Os espero ahí mañana para ver lo de ayer".
+5. Write the list of readers that the README of a project may have. What is each one looking for?

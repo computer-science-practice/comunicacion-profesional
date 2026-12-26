@@ -1,0 +1,32 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- deicticos
+enunciado:
+  es: Reescribe este mensaje para que lo entienda alguien de otra empresa que lo lea dentro de una semana.
+    Inventa los datos que falten.
+  en: Rewrite this message so that someone from another company can understand it a week from now. Make
+    up any missing facts.
+partida: Mañana nos vemos allí para ver lo de ayer. Traed eso que os dije.
+extension:
+  min: 20
+  max: 45
+criterios:
+- es: Hay una fecha concreta, no "mañana" ni "ayer".
+  en: There is a specific date, not "mañana" or "ayer".
+- es: Se dice el lugar con su nombre.
+  en: The place is named.
+- es: Se sabe de qué asunto se va a hablar.
+  en: It is clear what will be discussed.
+- es: Se dice qué hay que llevar.
+  en: It says what has to be brought.
+ejemplo: El jueves 12 de marzo, a las 10.00, nos reunimos en la biblioteca del Puerto para revisar los
+  fallos que salieron en la prueba del martes 10. Traed la lista de salas con sus horarios.
+pistas:
+- es: Cada palabra que señala algo ("allí", "eso") esconde un dato.
+  en: Every word that points to something ("allí", "eso") hides a fact.
+explicacion:
+  es: 'Cada [[deicticos|deíctico]] se ha cambiado por su dato: la fecha y la hora, el lugar, el asunto
+    y el documento. El mensaje es más largo, pero no obliga a preguntar nada.'
+  en: 'Each [[deicticos|deictic word]] has been replaced with its fact: date and time, place, subject
+    and document. The message is longer, but nobody has to ask anything.'

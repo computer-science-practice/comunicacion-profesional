@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- situacion-comunicativa
+enunciado:
+  es: Irene escribe a la directora de una biblioteca para decirle que una prueba se aplaza. ¿Qué parte
+    de la situación comunicativa es "que la directora sepa la nueva fecha"?
+  en: Irene writes to the director of a library to tell her that a trial is postponed. Which part of the
+    communicative situation is "that the director knows the new date"?
+opciones:
+- texto:
+    es: El lector
+    en: The reader
+  porque:
+    es: El lector es la directora, no lo que tiene que saber.
+    en: The reader is the director, not what she has to know.
+- texto:
+    es: El canal
+    en: The channel
+  porque:
+    es: 'El canal es el medio: un correo, un chat, un documento.'
+    en: 'The channel is the medium: an email, a chat, a document.'
+- texto:
+    es: La finalidad
+    en: The purpose
+  correcta: true
+  porque:
+    es: Es lo que se quiere conseguir con el texto.
+    en: It is what you want to achieve with the text.
+- texto:
+    es: El género
+    en: The genre
+  porque:
+    es: 'El género es la clase de texto: aquí, un aviso breve.'
+    en: 'The genre is the kind of text: here, a short notice.'
+pistas:
+- es: Es la respuesta a la pregunta "¿para qué?".
+  en: It is the answer to the question "what for?".
+explicacion:
+  es: Lo que se quiere conseguir es la [[finalidad|finalidad]]. En este caso, informar.
+  en: What you want to achieve is the [[finalidad|purpose]]. In this case, informing.

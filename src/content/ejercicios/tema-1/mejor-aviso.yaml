@@ -1,0 +1,50 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivo-de-un-texto
+- deicticos
+enunciado:
+  es: Hay que avisar a una biblioteca de que el curso para su personal cambia de día. ¿Qué texto es el
+    mejor?
+  en: A library has to be told that the course for its staff is changing day. Which text is best?
+opciones:
+- texto:
+    es: El curso cambia al lunes. Será a la hora de siempre y en el sitio de siempre. ¡Os esperamos a
+      todos con muchas ganas!
+    en: El curso cambia al lunes. Será a la hora de siempre y en el sitio de siempre. ¡Os esperamos a
+      todos con muchas ganas!
+  porque:
+    es: '"De siempre" y "el lunes" cuentan con que se sabe demasiado.'
+    en: '"De siempre" and "el lunes" rely on too much being known.'
+- texto:
+    es: Lamentamos comunicaros que, por motivos ajenos a nuestra voluntad, el curso no podrá celebrarse
+      en la fecha prevista. Disculpad las molestias.
+    en: Lamentamos comunicaros que, por motivos ajenos a nuestra voluntad, el curso no podrá celebrarse
+      en la fecha prevista. Disculpad las molestias.
+  porque:
+    es: No dice la fecha nueva.
+    en: It does not give the new date.
+- texto:
+    es: El curso del jueves 12 pasa al lunes 16, a la misma hora (9.00). Si alguien no puede ese día,
+      dínoslo antes del viernes 13.
+    en: El curso del jueves 12 pasa al lunes 16, a la misma hora (9.00). Si alguien no puede ese día,
+      dínoslo antes del viernes 13.
+  correcta: true
+  porque:
+    es: Qué cambia, qué no y qué se espera del lector.
+    en: What changes, what does not and what is expected of the reader.
+- texto:
+    es: Hemos tenido que cambiar el curso porque la persona que lo da tiene ese día una reunión con otro
+      cliente. Será el lunes 16 a las 9.00.
+    en: Hemos tenido que cambiar el curso porque la persona que lo da tiene ese día una reunión con otro
+      cliente. Será el lunes 16 a las 9.00.
+  porque:
+    es: Da una explicación que sobra y no deja claro qué día se cancela.
+    en: It gives an unnecessary explanation and does not make clear which day is cancelled.
+pistas:
+- es: 'Comprueba en cada uno: ¿qué día era?, ¿qué día es?, ¿tengo que hacer algo?'
+  en: 'Check in each: which day was it?, which day is it?, do I have to do anything?'
+explicacion:
+  es: El primero responde a las tres preguntas en dos líneas. Los demás suenan bien, pero obligan a preguntar.
+  en: The first answers the three questions in two lines. The others sound fine, but force the reader
+    to ask.

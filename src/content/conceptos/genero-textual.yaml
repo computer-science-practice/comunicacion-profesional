@@ -1,0 +1,10 @@
+nombre: { es: "Género textual", en: "Genre" }
+tipo: definicion
+definicion:
+  es: "Clase de texto con una forma que los lectores ya conocen, como un correo, un acta, un informe o un manual."
+  en: "A kind of text with a form that readers already know, such as an email, minutes, a report or a manual."
+ejemplo:
+  es: "En un acta se espera encontrar la fecha, los asistentes y los acuerdos, y en ese orden."
+  en: "In minutes you expect to find the date, the people present and what was agreed, in that order."
+alias: { es: ["tipo de documento", "clase de texto"], en: ["type of document", "text type"] }
+relacionados: [canal, situacion-comunicativa]

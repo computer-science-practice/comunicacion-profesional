@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lector
+enunciado:
+  es: Este mensaje informa a Nuria de un problema. ¿Cuál es su fallo principal?
+  en: This message tells Nuria about a problem. What is its main fault?
+figura:
+  texto: Esta mañana he llegado a las nueve y he abierto el programa. Primero he probado a crear una reserva
+    y ha ido bien. Luego he probado a cambiarla y también. Después he mirado los avisos. Al final he intentado
+    cancelar una reserva y la aplicación se ha cerrado. Pasa siempre.
+opciones:
+- texto:
+    es: No propone una solución al problema que ha encontrado
+    en: It does not propose a solution to the problem found
+  porque:
+    es: Informar bien del fallo ya es útil; la solución puede venir después.
+    en: Reporting the fault well is already useful; the solution can come later.
+- texto:
+    es: Cuenta las cosas en el orden en que pasaron, no en el que importan
+    en: It tells things in the order they happened, not in order of importance
+  correcta: true
+  porque:
+    es: Lo que Nuria necesita está en las dos últimas frases.
+    en: What Nuria needs is in the last two sentences.
+- texto:
+    es: Le falta un saludo formal para dirigirse a su tutora
+    en: It lacks a formal greeting for addressing her supervisor
+  porque:
+    es: Un saludo no haría que se encontrara antes el problema.
+    en: A greeting would not make the problem easier to find.
+- texto:
+    es: Da pocos detalles de lo que se probó antes
+    en: It gives few details of what was tested before
+  porque:
+    es: 'Da demasiados: lo que fue bien casi no importa.'
+    en: 'It gives too many: what went well hardly matters.'
+pistas:
+- es: ¿En qué frase se entera Nuria de lo que pasa?
+  en: In which sentence does Nuria find out what is going on?
+explicacion:
+  es: 'Es escribir para uno mismo. Para el [[lector|lector]]: "La aplicación se cierra siempre que se
+    cancela una reserva. Crearlas y cambiarlas funciona".'
+  en: 'It is writing for yourself. For the [[lector|reader]]: "La aplicación se cierra siempre que se
+    cancela una reserva. Crearlas y cambiarlas funciona".'

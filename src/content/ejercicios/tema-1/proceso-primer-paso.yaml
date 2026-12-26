@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proceso-de-escritura
+enunciado:
+  es: Nuria encarga a Irene un informe. ¿Qué debería hacer Irene primero?
+  en: Nuria asks Irene for a report. What should Irene do first?
+opciones:
+- texto:
+    es: Escribir la introducción completa
+    en: Write the complete introduction
+  porque:
+    es: Sin saber qué se va a contar, habrá que rehacerla.
+    en: Without knowing what will be said, it will have to be redone.
+- texto:
+    es: Corregir la ortografía de cada frase
+    en: Correct the spelling of each sentence
+  porque:
+    es: Todavía no hay frases; eso es revisar, el último paso.
+    en: There are no sentences yet; that is revising, the last step.
+- texto:
+    es: Elegir el tipo de letra y los colores
+    en: Choose the font and the colours
+  porque:
+    es: El aspecto no ayuda a decidir qué se dice.
+    en: The look does not help to decide what to say.
+- texto:
+    es: Pensar quién lo leerá y para qué
+    en: Think about who will read it and why
+  correcta: true
+  porque:
+    es: Es la planificación, el primer paso.
+    en: That is planning, the first step.
+pistas:
+- es: Los tres pasos son planificar, redactar y revisar.
+  en: The three steps are planning, drafting and revising.
+explicacion:
+  es: 'Primero se planifica: el [[lector|lector]] y el [[objetivo-de-un-texto|objetivo]] deciden qué entra
+    en el informe.'
+  en: 'Planning comes first: the [[lector|reader]] and the [[objetivo-de-un-texto|goal]] decide what goes
+    into the report.'

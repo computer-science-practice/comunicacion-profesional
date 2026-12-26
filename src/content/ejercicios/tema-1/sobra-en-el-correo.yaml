@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivo-de-un-texto
+enunciado:
+  es: El objetivo de un correo es que Marta confirme si la sala grande está libre el martes 17. ¿Qué frase
+    sobra?
+  en: The goal of an email is for Marta to confirm whether the large room is free on Tuesday the 17th.
+    Which sentence is not needed?
+opciones:
+- texto:
+    es: Necesitamos la sala de 10.00 a 12.00.
+    en: Necesitamos la sala de 10.00 a 12.00.
+  porque:
+    es: Sin la hora no puede contestar.
+    en: Without the time she cannot answer.
+- texto:
+    es: Seremos ocho personas, así que hacen falta ocho sillas.
+    en: Seremos ocho personas, así que hacen falta ocho sillas.
+  porque:
+    es: Le sirve para saber si la sala es adecuada.
+    en: It helps her to know whether the room is suitable.
+- texto:
+    es: La aplicación está hecha con tres programas que se comunican entre sí.
+    en: La aplicación está hecha con tres programas que se comunican entre sí.
+  correcta: true
+  porque:
+    es: No ayuda a Marta a confirmar la sala.
+    en: It does not help Marta to confirm the room.
+- texto:
+    es: ¿Puedes confirmármelo antes del jueves 12?
+    en: ¿Puedes confirmármelo antes del jueves 12?
+  porque:
+    es: Es la petición, con su plazo.
+    en: It is the request, with its deadline.
+pistas:
+- es: Pregúntate con cuál podría contestar igual si no estuviera.
+  en: Ask yourself which one could go without changing her answer.
+explicacion:
+  es: Lo que no ayuda a cumplir el [[objetivo-de-un-texto|objetivo]] distrae de lo que sí.
+  en: What does not help to meet the [[objetivo-de-un-texto|goal]] distracts from what does.

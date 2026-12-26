@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- proceso-de-escritura
+enunciado:
+  es: ¿Qué planificación necesita un correo de tres líneas?
+  en: What planning does a three-line email need?
+opciones:
+- texto:
+    es: Unos segundos para pensar quién lee y qué tiene que hacer
+    en: A few seconds to think about who reads and what they have to do
+  correcta: true
+  porque:
+    es: Es poca, pero es la que decide si se va a entender.
+    en: It is little, but it decides whether it will be understood.
+- texto:
+    es: Un esquema con apartados y subapartados
+    en: An outline with sections and subsections
+  porque:
+    es: Es más largo que el propio correo.
+    en: It is longer than the email itself.
+- texto:
+    es: Un borrador completo que después se tira
+    en: A complete draft that is then thrown away
+  porque:
+    es: Escribir sin pensar para luego pensar cuesta más.
+    en: Writing without thinking in order to think later costs more.
+- texto:
+    es: 'Ninguna: la planificación es para los informes'
+    en: 'None: planning is for reports'
+  porque:
+    es: Los correos confusos salen de no pensar esos segundos.
+    en: Confusing emails come from not thinking for those seconds.
+pistas:
+- es: El proceso es el mismo; el tiempo, no.
+  en: The process is the same; the time is not.
+explicacion:
+  es: El [[proceso-de-escritura|proceso]] siempre empieza por planificar; lo que cambia es cuánto dura.
+  en: The [[proceso-de-escritura|process]] always starts with planning; what changes is how long it takes.

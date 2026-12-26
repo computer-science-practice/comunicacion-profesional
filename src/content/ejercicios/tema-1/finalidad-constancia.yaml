@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- finalidad
+enunciado:
+  es: ¿Qué finalidad tiene esta frase?
+  en: What is the purpose of this sentence?
+figura:
+  texto: Se acuerda que Nuria enviará la lista definitiva de salas el día 20 de marzo.
+opciones:
+- texto:
+    es: Convencer
+    en: Persuading
+  porque:
+    es: 'No da razones para aceptar nada: la decisión ya está tomada.'
+    en: 'It gives no reasons to accept anything: the decision has been made.'
+- texto:
+    es: Dejar constancia
+    en: Keeping a record
+  correcta: true
+  porque:
+    es: Recoge un acuerdo para que quede por escrito.
+    en: It records an agreement so that it is in writing.
+- texto:
+    es: Pedir
+    en: Requesting
+  porque:
+    es: Nuria ya se ha comprometido; la frase no se lo pide.
+    en: Nuria has already committed to it; the sentence does not ask her.
+- texto:
+    es: Dar instrucciones
+    en: Giving instructions
+  porque:
+    es: No dice cómo hacer la lista.
+    en: It does not say how to make the list.
+pistas:
+- es: ¿En qué clase de texto encontrarías una frase que empieza por "Se acuerda que…"?
+  en: In what kind of text would you find a sentence starting with "Se acuerda que…"?
+explicacion:
+  es: 'Es una frase típica de un acta: deja escrito lo que se decidió.'
+  en: 'It is a typical sentence from minutes: it puts in writing what was decided.'

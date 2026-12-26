@@ -10,7 +10,7 @@ A condensed version of each topic, for revision.
 
 ## Thinking the text through
 
-1. Who you write for and why
+1. [Who you write for and why](tema-1/)
 2. What makes a text good
 3. Narrating, describing, explaining and arguing
 4. Planning a text

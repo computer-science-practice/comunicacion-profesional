@@ -10,7 +10,7 @@ A full explanation of each topic in the subject.
 
 ## Thinking the text through
 
-1. Who you write for and why
+1. [Who you write for and why](tema-1/)
 2. What makes a text good
 3. Narrating, describing, explaining and arguing
 4. Planning a text

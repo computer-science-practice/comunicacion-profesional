@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- deicticos
+enunciado:
+  es: ¿Cuántos datos hay que concretar en este mensaje para que lo entienda alguien de otra empresa?
+  en: How many facts have to be spelt out in this message for someone from another company to understand
+    it?
+figura:
+  texto: Ayer probamos la nueva versión allí y ese fallo sigue saliendo.
+opciones:
+- texto:
+    es: 'Ninguno: el mensaje está completo y es breve'
+    en: 'None: the message is complete and short'
+  porque:
+    es: Es breve porque cuenta con lo que sabe quien lo recibe.
+    en: It is short because it relies on what the recipient knows.
+- texto:
+    es: 'Dos: el día y el sitio, que son los deícticos'
+    en: 'Two: the day and the place, which are the deictic words'
+  porque:
+    es: '"Ese fallo" también señala algo, y "nueva" depende del momento.'
+    en: '"Ese fallo" also points to something, and "nueva" depends on the moment.'
+- texto:
+    es: 'Cuatro: qué día, qué versión, qué sitio y qué fallo'
+    en: 'Four: which day, which version, which place and which fault'
+  correcta: true
+  porque:
+    es: '"Ayer", "la nueva versión", "allí" y "ese fallo" dependen de lo que ya se sabe.'
+    en: '"Ayer", "la nueva versión", "allí" and "ese fallo" depend on what is already known.'
+- texto:
+    es: 'Uno: solo el día, porque lo demás se sobrentiende'
+    en: 'One: only the day, because the rest is understood'
+  porque:
+    es: '"Allí" y "ese fallo" tampoco se entienden desde fuera.'
+    en: '"Allí" and "ese fallo" are not understood from outside either.'
+pistas:
+- es: Pregunta "¿cuál?" o "¿cuándo?" a cada parte de la frase.
+  en: Ask "which?" or "when?" of each part of the sentence.
+explicacion:
+  es: 'Con los datos: "El lunes 9 probamos la versión 2 en la biblioteca del Puerto, y el fallo al cancelar
+    una reserva sigue saliendo".'
+  en: 'With the facts: "El lunes 9 probamos la versión 2 en la biblioteca del Puerto, y el fallo al cancelar
+    una reserva sigue saliendo".'

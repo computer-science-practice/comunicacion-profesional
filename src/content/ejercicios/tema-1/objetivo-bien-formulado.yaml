@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivo-de-un-texto
+enunciado:
+  es: Irene va a pedir a Marta que elija a tres personas para la prueba. ¿Cuál es un buen objetivo para
+    el correo?
+  en: Irene is going to ask Marta to choose three people for the trial. Which one is a good goal for the
+    email?
+opciones:
+- texto:
+    es: Que Marta esté informada de todo lo que se ha hecho en el proyecto durante las últimas semanas.
+    en: That Marta is informed of everything done in the project over the last few weeks.
+  porque:
+    es: 'No es lo que se busca: se le pide algo.'
+    en: 'That is not the aim: she is being asked for something.'
+- texto:
+    es: Escribir un correo claro, breve, educado y sin faltas de ortografía a la directora de la biblioteca.
+    en: To write a clear, short, polite email without spelling mistakes to the director of the library.
+  porque:
+    es: Describe cómo será el correo, no para qué sirve.
+    en: It describes what the email will be like, not what it is for.
+- texto:
+    es: Hablar de la prueba y de lo importante que es para el proyecto que salga bien desde el primer
+      día.
+    en: To talk about the trial and how important it is for the project that it goes well from day one.
+  porque:
+    es: Es un tema, no lo que tiene que pasar después de leer.
+    en: It is a subject, not what has to happen after reading.
+- texto:
+    es: Cuando termine de leer, Marta tiene que elegir a tres personas y enviar sus nombres antes del
+      lunes.
+    en: When she finishes reading, Marta has to choose three people and send their names before Monday.
+  correcta: true
+  porque:
+    es: Dice quién y qué tiene que hacer.
+    en: It says who and what she has to do.
+pistas:
+- es: Un buen objetivo dice quién y qué tiene que saber, decidir o hacer.
+  en: A good goal says who and what they have to know, decide or do.
+explicacion:
+  es: 'Con el [[objetivo-de-un-texto|objetivo]] delante es fácil ver qué entra: cuántas personas, para
+    cuándo y cómo se envían los nombres.'
+  en: 'With the [[objetivo-de-un-texto|goal]] in front of you it is easy to see what goes in: how many
+    people, by when and how the names are sent.'

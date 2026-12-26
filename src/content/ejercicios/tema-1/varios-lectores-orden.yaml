@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- varios-lectores
+enunciado:
+  es: Un informe sobre un fallo lo leerán la dirección, que decide si se compra otro servidor, y el equipo
+    técnico. ¿Qué debe ir primero?
+  en: A report about a failure will be read by the management, who decide whether to buy another server,
+    and by the technical team. What should come first?
+opciones:
+- texto:
+    es: La lista de herramientas usadas para medir
+    en: The list of tools used to measure
+  porque:
+    es: Solo la buscará quien quiera repetir las medidas.
+    en: Only those who want to repeat the measurements will look for it.
+- texto:
+    es: Las tablas con todas las mediciones de la semana
+    en: The tables with all the week's measurements
+  porque:
+    es: 'Es el detalle: va después, en un anexo.'
+    en: 'That is the detail: it goes later, in an appendix.'
+- texto:
+    es: La historia del servidor desde que se compró
+    en: The history of the server since it was bought
+  porque:
+    es: Retrasa lo que hace falta para decidir.
+    en: It delays what is needed in order to decide.
+- texto:
+    es: La causa en una frase y la decisión que se propone
+    en: The cause in one sentence and the decision proposed
+  correcta: true
+  porque:
+    es: Es lo que necesita quien decide, y también le interesa al resto.
+    en: It is what whoever decides needs, and it also matters to the rest.
+pistas:
+- es: ¿Quién tiene que hacer algo después de leer?
+  en: Who has to do something after reading?
+explicacion:
+  es: Se escribe para quien decide y se ordena para que los demás encuentren lo suyo.
+  en: You write for whoever decides and arrange it so that the others find their part.

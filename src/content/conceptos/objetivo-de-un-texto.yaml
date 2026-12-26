@@ -1,0 +1,13 @@
+nombre: { es: "Objetivo de un texto", en: "Goal of a text" }
+tipo: metodo
+definicion:
+  es: "La finalidad concretada en una frase que se completa antes de escribir: \"Cuando termine de leer, alguien tiene que saber, decidir o hacer algo\"."
+  en: "The purpose pinned down in a sentence that you complete before writing: \"When they finish reading, someone has to know, decide or do something\"."
+ejemplo:
+  es: "\"Cuando termine de leer, Marta tiene que saber que la prueba es el martes 17 y avisar a su equipo\"."
+  en: "\"When she finishes reading, Marta has to know that the trial is on Tuesday the 17th and tell her team\"."
+alias: { es: ["qué quiero conseguir"], en: ["what I want to achieve"] }
+relacionados: [finalidad, lector]
+errores:
+  - es: "Dar por objetivo el tema (\"hablar del retraso\") en vez de lo que tiene que pasar después de leer."
+    en: "Taking the subject matter as the goal (\"talking about the delay\") instead of what has to happen after reading."

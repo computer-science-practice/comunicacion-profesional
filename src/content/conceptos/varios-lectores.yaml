@@ -1,0 +1,9 @@
+nombre: { es: "Escribir para varios lectores", en: "Writing for several readers" }
+tipo: metodo
+definicion:
+  es: "Se escribe para quien tiene que decidir o actuar y se ordena para que cada cual encuentre lo suyo: primero lo que interesa a todos y después el detalle, en apartados o anexos."
+  en: "Write for whoever has to decide or act, and arrange it so that everyone finds their part: first what matters to all and then the detail, in sections or appendices."
+ejemplo:
+  es: "Un informe empieza por la conclusión, para la dirección, y deja las tablas de datos en un anexo, para el equipo técnico."
+  en: "A report starts with the conclusion, for the management, and leaves the data tables in an appendix, for the technical team."
+relacionados: [lector, objetivo-de-un-texto]

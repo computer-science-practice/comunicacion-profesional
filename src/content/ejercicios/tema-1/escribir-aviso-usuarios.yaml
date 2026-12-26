@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- objetivo-de-un-texto
+- lector
+enunciado:
+  es: El miércoles 18 de marzo, de 8.00 a 10.00, no se podrán reservar salas con la aplicación, porque
+    se va a instalar una versión nueva. Durante ese rato se puede reservar por teléfono, en el 555 01
+    02. Las reservas ya hechas siguen valiendo. Escribe el aviso para quienes usan la biblioteca.
+  en: On Wednesday 18 March, from 8.00 to 10.00, rooms cannot be booked with the application, because
+    a new version is being installed. During that time bookings can be made by phone, on 555 01 02. Existing
+    bookings are still valid. Write the notice for the library's users.
+extension:
+  min: 40
+  max: 80
+criterios:
+- es: La primera frase dice qué no se podrá hacer y cuándo.
+  en: The first sentence says what cannot be done and when.
+- es: Se explica cómo reservar mientras tanto.
+  en: It explains how to book in the meantime.
+- es: Se tranquiliza a quien ya tenía una reserva.
+  en: It reassures those who already had a booking.
+- es: No hay palabras técnicas ni explicaciones que sobren.
+  en: There are no technical words or unnecessary explanations.
+ejemplo: 'El miércoles 18 de marzo, de 8.00 a 10.00, no se podrán reservar salas con la aplicación.
+
+
+  Durante esas dos horas puedes reservar por teléfono, en el 555 01 02. Si ya tienes una reserva, no tienes
+  que hacer nada: sigue siendo válida.
+
+
+  A partir de las 10.00, la aplicación funcionará como siempre.'
+pistas:
+- es: ¿Qué tres preguntas se hará quien lea el cartel?
+  en: Which three questions will someone reading the notice ask?
+explicacion:
+  es: 'El aviso responde, en este orden, a lo que se pregunta quien lee: qué pasa, qué hago mientras tanto
+    y qué ocurre con lo que ya tenía. El motivo (la versión nueva) se puede omitir sin que nadie lo eche
+    en falta.'
+  en: 'The notice answers, in this order, what the reader wonders: what is happening, what do I do in
+    the meantime and what about the booking I had. The reason (the new version) can be left out and nobody
+    will miss it.'

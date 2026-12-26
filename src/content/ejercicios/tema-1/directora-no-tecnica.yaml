@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- lector
+enunciado:
+  es: La directora de una biblioteca tiene que saber que la aplicación no funcionará el lunes. ¿Qué frase
+    es la mejor para ella?
+  en: The director of a library has to know that the application will not work on Monday. Which sentence
+    is best for her?
+opciones:
+- texto:
+    es: El lunes 16, de 9.00 a 11.00, no se podrán reservar salas desde la aplicación.
+    en: El lunes 16, de 9.00 a 11.00, no se podrán reservar salas desde la aplicación.
+  correcta: true
+  porque:
+    es: Dice qué deja de funcionar y cuándo, con sus palabras.
+    en: It says what will stop working and when, in her words.
+- texto:
+    es: El lunes 16 haremos unas tareas técnicas necesarias en el sistema.
+    en: El lunes 16 haremos unas tareas técnicas necesarias en el sistema.
+  porque:
+    es: No se entera de que no podrá reservar.
+    en: She does not find out that she will not be able to book.
+- texto:
+    es: El lunes 16 el servicio estará caído por un cambio de infraestructura.
+    en: El lunes 16 el servicio estará caído por un cambio de infraestructura.
+  porque:
+    es: No dice qué servicio ni hasta qué hora.
+    en: It does not say which service or until what time.
+- texto:
+    es: El lunes 16 migramos la base de datos y habrá una ventana de mantenimiento.
+    en: El lunes 16 migramos la base de datos y habrá una ventana de mantenimiento.
+  porque:
+    es: Cuenta lo que hace el equipo, no lo que le pasa a ella.
+    en: It tells what the team does, not how it affects her.
+pistas:
+- es: 'Ponte en su lugar: ¿qué hará distinto el lunes?'
+  en: 'Put yourself in her place: what will she do differently on Monday?'
+explicacion:
+  es: A quien usa la aplicación le importa lo que no podrá hacer y durante cuánto tiempo. La causa técnica
+    le sobra.
+  en: Someone who uses the application cares about what they will not be able to do and for how long.
+    The technical cause is of no use to them.

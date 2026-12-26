@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contexto-compartido
+- lector
+enunciado:
+  es: Irene explica el mismo fallo a tres lectores. ¿Qué frase es para una persona de la biblioteca que
+    atiende al público?
+  en: Irene explains the same fault to three readers. Which sentence is for a member of the library staff
+    who serves the public?
+opciones:
+- texto:
+    es: Hemos detectado un problema menor que se corregirá en la próxima versión.
+    en: Hemos detectado un problema menor que se corregirá en la próxima versión.
+  porque:
+    es: No le ayuda a atender a quien tiene delante.
+    en: It does not help them with the person in front of them.
+- texto:
+    es: Si una reserva no aparece, pide a la persona que vuelva a entrar en la aplicación.
+    en: Si una reserva no aparece, pide a la persona que vuelva a entrar en la aplicación.
+  correcta: true
+  porque:
+    es: Dice qué hacer cuando pasa, que es lo que necesita.
+    en: It says what to do when it happens, which is what they need.
+- texto:
+    es: El 4 % de las reservas de marzo no se mostró en pantalla a la primera.
+    en: El 4 % de las reservas de marzo no se mostró en pantalla a la primera.
+  porque:
+    es: Es el dato que pide quien decide si es grave.
+    en: It is the figure needed by whoever decides whether it is serious.
+- texto:
+    es: La lista de reservas no se actualiza si la sesión ha caducado.
+    en: La lista de reservas no se actualiza si la sesión ha caducado.
+  porque:
+    es: Es la causa, para quien va a arreglarlo.
+    en: It is the cause, for whoever is going to fix it.
+pistas:
+- es: Está en el mostrador y alguien se queja. ¿Qué frase le sirve?
+  en: They are at the desk and someone complains. Which sentence helps?
+explicacion:
+  es: Las cuatro son verdad. Lo que cambia es qué va a hacer cada [[lector|lector]] con la información.
+  en: All four are true. What changes is what each [[lector|reader]] will do with the information.

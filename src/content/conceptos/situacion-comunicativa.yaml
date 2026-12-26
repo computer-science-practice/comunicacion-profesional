@@ -1,0 +1,13 @@
+nombre: { es: "Situación comunicativa", en: "Communicative situation" }
+tipo: definicion
+definicion:
+  es: "Las circunstancias en que se escribe un texto: quién lo escribe, quién lo lee, para qué, por qué canal y qué clase de texto es."
+  en: "The circumstances in which a text is written: who writes it, who reads it, what for, through which channel and what kind of text it is."
+ejemplo:
+  es: "El mismo retraso se cuenta de una forma a la directora de una biblioteca y de otra a la compañera que arregla el servidor."
+  en: "The same delay is told in one way to the director of a library and in another to the colleague fixing the server."
+alias: { es: ["contexto comunicativo", "situación de comunicación"], en: ["context", "rhetorical situation"] }
+relacionados: [lector, finalidad, canal, genero-textual]
+errores:
+  - es: "Empezar a escribir sin pensar en quién lee: el texto acaba siendo para uno mismo."
+    en: "Starting to write without thinking about who reads: the text ends up being for yourself."

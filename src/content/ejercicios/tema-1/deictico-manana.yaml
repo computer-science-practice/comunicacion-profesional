@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- deicticos
+enunciado:
+  es: ¿Qué palabra de esta frase deja de entenderse si se lee dos días después?
+  en: Which word in this sentence can no longer be understood if it is read two days later?
+figura:
+  texto: La prueba con los usuarios empieza mañana en la biblioteca del Puerto.
+opciones:
+- texto:
+    es: usuarios
+    en: usuarios
+  porque:
+    es: Significa lo mismo cualquier día.
+    en: It means the same on any day.
+- texto:
+    es: prueba
+    en: prueba
+  porque:
+    es: No depende del momento en que se lee.
+    en: It does not depend on when it is read.
+- texto:
+    es: biblioteca
+    en: biblioteca
+  porque:
+    es: 'Se dice cuál es: la del Puerto.'
+    en: 'It says which one: the Puerto library.'
+- texto:
+    es: mañana
+    en: mañana
+  correcta: true
+  porque:
+    es: Depende del día en que se escribió, que el lector puede no saber.
+    en: It depends on the day it was written, which the reader may not know.
+pistas:
+- es: Busca la que depende de cuándo se escribió la frase.
+  en: Look for the one that depends on when the sentence was written.
+explicacion:
+  es: '"Mañana" es un [[deicticos|deíctico]]. Se arregla con la fecha: "el jueves 12 de marzo".'
+  en: '"Mañana" is a [[deicticos|deictic word]]. It is fixed with the date: "el jueves 12 de marzo".'

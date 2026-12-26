@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lector
+enunciado:
+  es: ¿Verdadero o falso? Un texto sin faltas de ortografía y con todos los datos correctos siempre funciona.
+  en: True or false? A text with no spelling mistakes and with all the facts right always works.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en un aviso técnico enviado a alguien que no es del oficio.
+  en: Think of a technical notice sent to someone outside the trade.
+explicacion:
+  es: 'Puede ser correcto y no servir: si el lector no lo entiende o no sabe qué tiene que hacer, el texto
+    ha fallado.'
+  en: 'It can be correct and useless: if the reader does not understand it or does not know what to do,
+    the text has failed.'

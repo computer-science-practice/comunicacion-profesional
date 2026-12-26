@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivo-de-un-texto
+- proceso-de-escritura
+enunciado:
+  es: Irene va a escribir a un cliente y no consigue completar la frase "Cuando termine de leer, tiene
+    que…". ¿Qué significa?
+  en: Irene is about to write to a client and cannot complete the sentence "When they finish reading,
+    they have to…". What does it mean?
+opciones:
+- texto:
+    es: Que el cliente es quien tiene que decir qué necesita
+    en: That the client is the one who has to say what they need
+  porque:
+    es: El cliente no ha pedido el correo; quien escribe es Irene.
+    en: The client has not asked for the email; Irene is the one writing.
+- texto:
+    es: Que conviene empezar a escribir y la idea irá saliendo
+    en: That she had better start writing and the idea will come out
+  porque:
+    es: 'Es planificar mientras se escribe: el texto da vueltas.'
+    en: 'That is planning while writing: the text goes round in circles.'
+- texto:
+    es: Que aún no sabe para qué escribe, y debe aclararlo antes
+    en: That she does not yet know why she is writing, and has to clear it up first
+  correcta: true
+  porque:
+    es: Sin objetivo, el texto no podrá tenerlo.
+    en: Without a goal, the text cannot have one.
+- texto:
+    es: Que el texto es informativo y no necesita objetivo
+    en: That the text is informative and needs no goal
+  porque:
+    es: 'Informar también tiene objetivo: que el lector sepa algo concreto.'
+    en: 'Informing also has a goal: the reader should know something specific.'
+pistas:
+- es: Piensa qué le pasará al lector si quien escribe tampoco lo sabe.
+  en: Think about what will happen to the reader if the writer does not know either.
+explicacion:
+  es: Si no sale la frase, falta [[proceso-de-escritura|planificar]]. A veces se descubre incluso que
+    no hacía falta escribir.
+  en: If the sentence does not come out, [[proceso-de-escritura|planning]] is missing. Sometimes you even
+    discover there was no need to write.

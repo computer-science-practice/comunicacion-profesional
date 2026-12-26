@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- objetivo-de-un-texto
+enunciado:
+  es: Irene tiene que pedir a Marta, la directora de la biblioteca del Puerto, el horario de apertura
+    de cada sala, que hace falta para la aplicación antes del 20 de marzo. Escribe el objetivo del correo
+    con la frase "Cuando termine de leer, …", y otra frase que diga qué dato no hace falta contar.
+  en: Irene has to ask Marta, the director of the Puerto library, for the opening hours of each room,
+    which are needed for the application before 20 March. Write the goal of the email with the sentence
+    "Cuando termine de leer, …", and another sentence saying which fact need not be mentioned.
+extension:
+  min: 20
+  max: 50
+criterios:
+- es: La primera frase dice quién tiene que hacer algo y qué.
+  en: The first sentence says who has to do something and what.
+- es: Aparece el plazo.
+  en: The deadline appears.
+- es: La segunda frase nombra algo que no ayuda a conseguir el objetivo.
+  en: The second sentence names something that does not help to achieve the goal.
+ejemplo: Cuando termine de leer, Marta tiene que saber que necesitamos el horario de cada sala y enviárnoslo
+  antes del 20 de marzo. No hace falta contarle cómo se guardan los horarios en la aplicación.
+pistas:
+- es: Empieza por lo que Marta hará después de leer.
+  en: Start with what Marta will do after reading.
+explicacion:
+  es: 'La primera frase concreta quién, qué y para cuándo: con eso ya se sabe qué tiene que llevar el
+    correo. La segunda deja fuera un detalle técnico que a Marta no le sirve para enviar el horario.'
+  en: 'The first sentence pins down who, what and by when: that already tells you what the email must
+    contain. The second leaves out a technical detail that does not help Marta to send the hours.'

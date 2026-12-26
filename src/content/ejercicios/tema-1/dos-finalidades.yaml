@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- finalidad
+- varios-lectores
+enunciado:
+  es: Nuria escribe a todo el equipo para contar los cambios de la semana y pedir a Irene que pruebe el
+    programa antes del jueves. ¿Qué es lo mejor?
+  en: Nuria writes to the whole team to report the week's changes and to ask Irene to test the program
+    before Thursday. What is best?
+opciones:
+- texto:
+    es: Un mensaje con la petición a Irene en la última línea
+    en: One message with the request to Irene in the last line
+  porque:
+    es: Irene puede no llegar a leerla, y a los demás no les toca.
+    en: Irene may not get to read it, and it does not concern the others.
+- texto:
+    es: 'Dos mensajes: el resumen para el equipo y la petición para Irene'
+    en: 'Two messages: the summary for the team and the request for Irene'
+  correcta: true
+  porque:
+    es: Son dos lectores y dos finalidades; así ninguna se pierde.
+    en: They are two readers and two purposes; this way neither gets lost.
+- texto:
+    es: 'Un mensaje solo con el resumen: Irene ya preguntará'
+    en: 'One message with just the summary: Irene will ask'
+  porque:
+    es: Irene no puede preguntar por algo que no sabe.
+    en: Irene cannot ask about something she does not know.
+- texto:
+    es: Un mensaje al equipo que diga que alguien tiene que probarlo
+    en: One message to the team saying that someone has to test it
+  porque:
+    es: Si es de "alguien", no es de nadie.
+    en: If it is "someone's" job, it is nobody's.
+pistas:
+- es: Cuenta cuántos lectores tienen que hacer algo y cuántos solo enterarse.
+  en: Count how many readers have to do something and how many only need to know.
+explicacion:
+  es: Cuando un texto tiene dos [[finalidad|finalidades]] para lectores distintos, separarlo suele ser
+    lo más claro.
+  en: When a text has two [[finalidad|purposes]] for different readers, splitting it is usually clearest.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- canal
+enunciado:
+  es: En el chat del equipo se decidió hace un mes que las reservas duran dos horas. Hoy nadie recuerda
+    si eran dos o tres. ¿Qué se hizo mal?
+  en: A month ago the team chat decided that bookings last two hours. Today nobody remembers whether it
+    was two or three. What was done wrong?
+opciones:
+- texto:
+    es: No convocar a toda la empresa para decidirlo
+    en: Not calling the whole company together to decide it
+  porque:
+    es: No hacía falta más gente, sino dejarlo escrito.
+    en: More people were not needed; writing it down was.
+- texto:
+    es: No pasar la decisión a un sitio donde se pueda buscar
+    en: Not moving the decision to a place where it can be searched for
+  correcta: true
+  porque:
+    es: El chat vale para hablarlo, pero no para guardarlo.
+    en: The chat is fine for discussing it, but not for keeping it.
+- texto:
+    es: Usar el chat para hablar de un asunto de trabajo
+    en: Using the chat to talk about work
+  porque:
+    es: Hablarlo en el chat estaba bien.
+    en: Discussing it in the chat was fine.
+- texto:
+    es: Decidirlo demasiado pronto, sin preguntar al cliente
+    en: Deciding it too soon, without asking the client
+  porque:
+    es: El caso no dice nada de eso; el problema es que no se encuentra.
+    en: The case says nothing about that; the problem is that it cannot be found.
+pistas:
+- es: 'Piensa en mañana: quién lo necesitará y dónde lo buscará.'
+  en: 'Think about tomorrow: who will need it and where they will look.'
+explicacion:
+  es: 'La regla del [[canal|canal]]: si alguien va a tener que encontrarlo más adelante, tiene que quedar
+    donde se pueda buscar.'
+  en: 'The [[canal|channel]] rule: if someone will have to find it later on, it has to be where it can
+    be searched.'

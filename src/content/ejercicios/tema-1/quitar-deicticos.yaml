@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- deicticos
+enunciado:
+  es: ¿Qué versión se entiende igual una semana después y desde fuera de la empresa?
+  en: Which version is understood just as well a week later and from outside the company?
+opciones:
+- texto:
+    es: El martes 17 de marzo enviaremos a la biblioteca del Puerto esa versión del manual.
+    en: El martes 17 de marzo enviaremos a la biblioteca del Puerto esa versión del manual.
+  porque:
+    es: No se sabe qué versión es "esa".
+    en: We do not know which version "esa" is.
+- texto:
+    es: El martes 17 de marzo enviaremos a la biblioteca del Puerto la versión 2 del manual.
+    en: El martes 17 de marzo enviaremos a la biblioteca del Puerto la versión 2 del manual.
+  correcta: true
+  porque:
+    es: Fecha, destino y documento, con su nombre.
+    en: Date, destination and document, all named.
+- texto:
+    es: El martes 17 de marzo os enviaremos allí la versión 2 del manual.
+    en: El martes 17 de marzo os enviaremos allí la versión 2 del manual.
+  porque:
+    es: '"Os" y "allí" dependen de a quién se escribe.'
+    en: '"Os" and "allí" depend on who it was written to.'
+- texto:
+    es: El próximo martes enviaremos a la biblioteca del Puerto la versión 2 del manual.
+    en: El próximo martes enviaremos a la biblioteca del Puerto la versión 2 del manual.
+  porque:
+    es: '"El próximo martes" depende del día en que se lea.'
+    en: '"El próximo martes" depends on the day it is read.'
+pistas:
+- es: Busca palabras que necesiten saber quién, cuándo o dónde.
+  en: Look for words that need to know who, when or where.
+explicacion:
+  es: Los [[deicticos|deícticos]] se cambian por el dato que esconden.
+  en: '[[deicticos|Deictic words]] are replaced with the fact they hide.'

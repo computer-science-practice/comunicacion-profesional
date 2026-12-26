@@ -1,0 +1,19 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Comunicación Profesional.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Cada tema tiene dos clases de ejercicios. Unos se corrigen al momento: qué frase es más clara, qué coma falta, qué falla en un texto que a
+primera vista parece bien escrito. Los otros son para escribir. La web no puede corregir un texto, así que te lo prepara: al pulsar "Copiar para la
+IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarlos en la IA que uses. Antes de hacerlo:
+
+- La IA se puede equivocar. Comprueba lo que te diga, sobre todo si habla de una norma.
+- No escribas datos personales reales, ni tuyos ni de nadie.
+- Si el texto es para una entrega, mira antes qué permite tu universidad.
+
+## Pensar el texto
+
+1. [Para quién y para qué se escribe](tema-1/)

@@ -1,0 +1,10 @@
+nombre: { es: "Canal", en: "Channel" }
+tipo: definicion
+definicion:
+  es: "El medio por el que llega un texto: chat, correo, documento, reunión. Cada uno sirve para una cosa; si alguien va a tener que encontrarlo, va por escrito y donde se pueda buscar."
+  en: "The medium through which a text arrives: chat, email, document, meeting. Each is good for something; if someone will have to find it, it goes in writing and where it can be searched."
+alias: { es: ["medio de comunicación"], en: ["medium"] }
+relacionados: [situacion-comunicativa, genero-textual]
+errores:
+  - es: "Tomar una decisión importante en un chat y no dejarla escrita en ningún otro sitio."
+    en: "Making an important decision in a chat and not writing it down anywhere else."

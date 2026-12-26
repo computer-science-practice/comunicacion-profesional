@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- contexto-compartido
+enunciado:
+  es: Un mensaje de Irene a la empresa que imprime los carteles dice esto. ¿Por qué no lo entenderán?
+  en: A message from Irene to the company that prints the posters says this. Why will they not understand
+    it?
+figura:
+  texto: 'Hola: ya está decidido lo del color. Al final, el que dijo Nuria. ¿Lo cambiáis?'
+opciones:
+- texto:
+    es: La pregunta está al final y no al principio
+    en: The question is at the end and not at the beginning
+  porque:
+    es: Eso no impide entenderlo; lo impide no saber el color.
+    en: That does not prevent understanding; not knowing the colour does.
+- texto:
+    es: Se refiere a una conversación en la que no estuvieron
+    en: It refers to a conversation they were not in
+  correcta: true
+  porque:
+    es: No saben qué color dijo Nuria ni quién es.
+    en: They do not know which colour Nuria said, or who she is.
+- texto:
+    es: Usa palabras técnicas que una imprenta no conoce
+    en: It uses technical words a printer does not know
+  porque:
+    es: No hay ninguna palabra técnica.
+    en: There are no technical words.
+- texto:
+    es: Es demasiado breve para ser un mensaje de trabajo
+    en: It is too short for a work message
+  porque:
+    es: 'La brevedad no es el problema: "El fondo será azul" es aún más breve y se entiende.'
+    en: 'Being short is not the problem: "El fondo será azul" is even shorter and is understood.'
+pistas:
+- es: ¿Qué sabe Irene que la imprenta no sabe?
+  en: What does Irene know that the printer does not?
+explicacion:
+  es: 'Irene da por [[contexto-compartido|compartido]] algo que solo saben en su empresa. Falta el dato:
+    qué color y de qué cartel.'
+  en: 'Irene takes as [[contexto-compartido|shared]] something only her company knows. The fact is missing:
+    which colour and for which poster.'

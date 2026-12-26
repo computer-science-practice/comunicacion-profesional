@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- canal
+enunciado:
+  es: Cada persona que entra en Brújula pregunta cómo se prepara el ordenador. ¿Qué canal conviene para
+    explicarlo?
+  en: Everyone who joins Brújula asks how to set up their computer. Which channel should be used to explain
+    it?
+opciones:
+- texto:
+    es: Un correo cada vez que lo pregunten
+    en: An email each time they ask
+  porque:
+    es: Es escribir lo mismo muchas veces, y las versiones acaban siendo distintas.
+    en: It means writing the same thing many times, and the versions end up being different.
+- texto:
+    es: Una llamada a cada persona nueva
+    en: A call to each new person
+  porque:
+    es: Hay que repetirla cada vez, y nadie recuerda todos los pasos.
+    en: It has to be repeated each time, and nobody remembers all the steps.
+- texto:
+    es: Un mensaje en el chat general
+    en: A message in the general chat
+  porque:
+    es: En una semana estará enterrado bajo otros mensajes.
+    en: In a week it will be buried under other messages.
+- texto:
+    es: Un documento que se pueda consultar
+    en: A document that can be consulted
+  correcta: true
+  porque:
+    es: Se va a necesitar muchas veces, y hay que poder encontrarlo.
+    en: It will be needed many times, and people must be able to find it.
+pistas:
+- es: ¿Cuántas veces se va a leer?
+  en: How many times will it be read?
+explicacion:
+  es: Lo que se consulta varias veces va en un documento, en un sitio conocido.
+  en: What is consulted several times goes in a document, in a known place.

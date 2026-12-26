@@ -1,0 +1,10 @@
+nombre: { es: "Proceso de escritura", en: "Writing process" }
+tipo: metodo
+definicion:
+  es: "Los tres pasos para escribir un texto: planificar (lector, objetivo, información y orden), redactar y revisar."
+  en: "The three steps for writing a text: planning (reader, goal, information and order), drafting and revising."
+alias: { es: ["fases de la escritura", "planificar, redactar, revisar"], en: ["stages of writing", "plan, draft, revise"] }
+relacionados: [objetivo-de-un-texto]
+errores:
+  - es: "Planificar mientras se escribe: el texto da vueltas hasta que encuentra lo que quería decir."
+    en: "Planning while you write: the text goes round in circles until it finds what it wanted to say."

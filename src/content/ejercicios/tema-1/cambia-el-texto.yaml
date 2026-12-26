@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- situacion-comunicativa
+enunciado:
+  es: Irene tiene escrito un aviso para el equipo técnico y ahora debe enviarlo también a los usuarios.
+    ¿Qué es lo primero que cambia?
+  en: Irene has written a notice for the technical team and now has to send it to the users too. What
+    changes first?
+opciones:
+- texto:
+    es: Lo que se cuenta, porque necesitan saber otras cosas
+    en: What is said, because they need to know other things
+  correcta: true
+  porque:
+    es: 'Otro lector, otras necesidades: a los usuarios les importa qué podrán hacer.'
+    en: 'Another reader, other needs: the users care about what they will be able to do.'
+- texto:
+    es: Solo el saludo, porque los datos son los mismos
+    en: Only the greeting, because the facts are the same
+  porque:
+    es: Los datos son los mismos, pero no todos les sirven.
+    en: The facts are the same, but not all of them are useful to them.
+- texto:
+    es: La longitud, porque a los usuarios hay que contarles más
+    en: The length, because users have to be told more
+  porque:
+    es: Más texto no es lo que falta; suele sobrar.
+    en: More text is not what is missing; usually there is too much.
+- texto:
+    es: Nada, porque el aviso ya era correcto
+    en: Nothing, because the notice was already right
+  porque:
+    es: Era correcto para otro lector.
+    en: It was right for another reader.
+pistas:
+- es: Si cambia una respuesta de las cinco preguntas, ¿qué cambia?
+  en: If one of the answers to the five questions changes, what changes?
+explicacion:
+  es: Al cambiar el [[lector|lector]] cambia qué sabe y qué necesita, y con eso, el contenido.
+  en: When the [[lector|reader]] changes, what they know and need changes, and with it the content.

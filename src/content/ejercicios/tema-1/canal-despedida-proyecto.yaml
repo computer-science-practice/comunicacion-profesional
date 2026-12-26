@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- canal
+enunciado:
+  es: Dos personas del equipo llevan una semana discutiendo por correo sobre cómo repartirse el trabajo,
+    cada vez en peor tono. ¿Qué conviene hacer?
+  en: Two people on the team have been arguing by email for a week about how to share out the work, and
+    the tone is getting worse. What should be done?
+opciones:
+- texto:
+    es: Escribir un correo más largo que responda a todo punto por punto
+    en: Write a longer email answering everything point by point
+  porque:
+    es: Alarga la discusión por el canal que la está empeorando.
+    en: It prolongs the argument through the channel that is making it worse.
+- texto:
+    es: Seguir por el chat, que es un canal mucho más rápido e informal
+    en: Go on in the chat, which is a much faster and more informal channel
+  porque:
+    es: Más rápido no es mejor cuando el tono ya es malo.
+    en: Faster is not better when the tone is already bad.
+- texto:
+    es: Poner en copia a toda la empresa para que alguien decida
+    en: Copy in the whole company so that someone decides
+  porque:
+    es: Añade público a un problema de dos personas.
+    en: It adds an audience to a problem between two people.
+- texto:
+    es: Hablarlo en persona y enviar después el acuerdo por escrito
+    en: Talk it over in person and then send the agreement in writing
+  correcta: true
+  porque:
+    es: Un desacuerdo se resuelve mejor hablando, y lo acordado tiene que quedar escrito.
+    en: A disagreement is better solved by talking, and what is agreed has to be in writing.
+pistas:
+- es: Piensa para qué va mal el correo.
+  en: Think about what email is bad for.
+explicacion:
+  es: Los desacuerdos y los temas delicados piden hablar. Después, un correo breve deja constancia.
+  en: Disagreements and delicate matters call for talking. Afterwards, a short email keeps a record.

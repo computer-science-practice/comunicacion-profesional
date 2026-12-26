@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- lector
+- contexto-compartido
+enunciado:
+  es: 'El programa de reservas borra a veces la reserva anterior de una persona cuando hace una nueva.
+    Escribe dos mensajes de dos o tres frases: uno para Nuria, que dirige el equipo técnico, y otro para
+    el personal del mostrador de la biblioteca.'
+  en: 'The booking program sometimes deletes a person''s earlier booking when they make a new one. Write
+    two messages of two or three sentences: one for Nuria, who leads the technical team, and another for
+    the staff at the library desk.'
+extension:
+  min: 60
+  max: 110
+criterios:
+- es: El mensaje a Nuria dice cuándo ocurre el fallo y qué se pierde.
+  en: The message to Nuria says when the fault happens and what is lost.
+- es: El mensaje al personal dice qué hacer si alguien lo sufre.
+  en: The message to the staff says what to do if someone is affected.
+- es: El mensaje al personal no lleva detalles técnicos.
+  en: The message to the staff has no technical details.
+- es: Cada mensaje se entiende sin haber leído el otro.
+  en: Each message can be understood without reading the other.
+ejemplo: 'Para Nuria: Cuando una persona que ya tiene una reserva hace otra, a veces se borra la primera.
+  Lo he visto tres veces en veinte pruebas, siempre con dos reservas del mismo día. La nueva se guarda
+  bien.
+
+
+  Para el personal: Estos días, al hacer una segunda reserva para el mismo día, puede desaparecer la primera.
+  Si alguien os dice que ha perdido la suya, comprobad en la hoja de salas si sigue libre y volved a reservarla.
+  Os avisaremos cuando esté arreglado.'
+pistas:
+- es: Pregúntate qué hará cada uno justo después de leer.
+  en: Ask yourself what each of them will do right after reading.
+explicacion:
+  es: 'A Nuria le sirve saber cuándo pasa y con qué frecuencia, porque tiene que encontrar la causa. Al
+    personal le sirve reconocer el problema y saber qué hacer. Ninguno de los dos mensajes está incompleto:
+    cada uno lleva lo que su [[lector|lector]] necesita.'
+  en: 'Nuria needs to know when it happens and how often, because she has to find the cause. The staff
+    need to recognise the problem and know what to do. Neither message is incomplete: each carries what
+    its [[lector|reader]] needs.'

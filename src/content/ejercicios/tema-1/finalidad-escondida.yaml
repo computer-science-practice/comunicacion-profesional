@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- finalidad
+enunciado:
+  es: ¿Qué problema tiene este correo?
+  en: What is wrong with this email?
+figura:
+  texto: 'Hola, Marta:
+
+
+    El proyecto avanza bien. La semana pasada terminamos la pantalla de reservas y hemos empezado con
+    los avisos. El equipo está contento con el diseño. También hemos cambiado el color de los botones.
+    Por cierto, sin la lista de salas no podemos seguir. ¡Que tengas buena semana!'
+opciones:
+- texto:
+    es: Le falta explicar cómo se ha hecho la pantalla
+    en: It fails to explain how the screen was made
+  porque:
+    es: Añadiría más texto alrededor de lo que importa.
+    en: It would add more text around what matters.
+- texto:
+    es: Da información que Marta no debería conocer
+    en: It gives information Marta should not know
+  porque:
+    es: No hay nada confidencial.
+    en: There is nothing confidential.
+- texto:
+    es: Es un correo de trabajo y tiene un tono demasiado frío
+    en: It is a work email and its tone is too cold
+  porque:
+    es: El tono es cordial; no es ese el problema.
+    en: The tone is friendly; that is not the problem.
+- texto:
+    es: Parece que solo informa, y lo que pide pasa inadvertido
+    en: It seems only to inform, and what it asks for goes unnoticed
+  correcta: true
+  porque:
+    es: La lista de salas detiene el proyecto y está escondida tras un "por cierto".
+    en: The list of rooms is holding up the project and is hidden behind a "por cierto".
+pistas:
+- es: ¿Qué tiene que hacer Marta? ¿Cuánto has tardado en encontrarlo?
+  en: What does Marta have to do? How long did it take you to find it?
+explicacion:
+  es: La [[finalidad|finalidad]] principal es pedir la lista. Debería estar al principio, con un plazo.
+  en: The main [[finalidad|purpose]] is to request the list. It should be at the beginning, with a deadline.

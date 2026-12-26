@@ -1,0 +1,13 @@
+nombre: { es: "Contexto compartido", en: "Shared context" }
+tipo: definicion
+definicion:
+  es: "Lo que quien escribe y quien lee saben los dos sin que haga falta decirlo. Lo que no se comparte hay que escribirlo."
+  en: "What both writer and reader know without anyone having to say it. What is not shared has to be written."
+ejemplo:
+  es: "\"Lo del martes\" basta entre dos compañeras de proyecto; a un cliente hay que decirle de qué reunión se habla."
+  en: "\"Lo del martes\" is enough between two project colleagues; a client has to be told which meeting it is."
+alias: { es: ["información compartida", "conocimientos previos"], en: ["shared knowledge", "common ground"] }
+relacionados: [lector, deicticos]
+errores:
+  - es: "Creer que el lector sabe lo mismo que nosotros porque a nosotros nos parece evidente."
+    en: "Believing the reader knows what we know because it seems obvious to us."

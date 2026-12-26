@@ -35,7 +35,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Thinking the text through
 
-1. Who you write for and why
+1. [Who you write for and why](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/)
 2. What makes a text good
 3. Narrating, describing, explaining and arguing
 4. Planning a text

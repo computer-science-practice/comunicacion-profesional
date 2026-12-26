@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- genero-textual
+enunciado:
+  es: Un lector abre un texto y espera encontrar, en este orden, la fecha, los asistentes y los acuerdos.
+    ¿Qué género es?
+  en: A reader opens a text and expects to find, in this order, the date, the people present and what
+    was agreed. Which genre is it?
+opciones:
+- texto:
+    es: Un manual de uso
+    en: A user manual
+  porque:
+    es: Un manual empieza por lo que hace falta para usar el programa.
+    en: A manual starts with what you need in order to use the program.
+- texto:
+    es: Una propuesta de proyecto
+    en: A project proposal
+  porque:
+    es: Una propuesta plantea algo que aún no se ha decidido.
+    en: A proposal puts forward something not yet decided.
+- texto:
+    es: Un correo de aviso
+    en: An email notice
+  porque:
+    es: Un aviso va directo a la noticia y no lleva lista de asistentes.
+    en: A notice goes straight to the news and has no list of people present.
+- texto:
+    es: Un acta de reunión
+    en: The minutes of a meeting
+  correcta: true
+  porque:
+    es: Esa es la forma que los lectores conocen de un acta.
+    en: That is the form readers know for minutes.
+pistas:
+- es: Los "asistentes" han estado en algún sitio.
+  en: The "people present" were somewhere.
+explicacion:
+  es: Un [[genero-textual|género]] tiene una forma conocida, y el lector busca cada cosa en su sitio.
+  en: A [[genero-textual|genre]] has a known form, and the reader looks for each thing in its place.

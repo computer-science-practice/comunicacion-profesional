@@ -1,0 +1,10 @@
+nombre: { es: "Finalidad de un texto", en: "Purpose of a text" }
+tipo: definicion
+definicion:
+  es: "Lo que se quiere conseguir con un texto: informar, pedir, convencer, dar instrucciones o dejar constancia. Hay una principal, y tiene que notarse cuál es."
+  en: "What you want to achieve with a text: informing, requesting, persuading, giving instructions or keeping a record. There is a main one, and it has to be obvious which."
+alias: { es: ["propósito", "intención comunicativa"], en: ["aim", "communicative intention"] }
+relacionados: [objetivo-de-un-texto, situacion-comunicativa]
+errores:
+  - es: "Esconder lo que se pide al final de un correo que parece solo informativo."
+    en: "Hiding what you are asking for at the end of an email that looks purely informative."

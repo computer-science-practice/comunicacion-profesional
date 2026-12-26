@@ -1,0 +1,10 @@
+nombre: { es: "Deícticos", en: "Deictic words" }
+tipo: definicion
+definicion:
+  es: "Palabras que solo se entienden sabiendo quién habla, cuándo y dónde, como \"hoy\", \"aquí\" o \"ese archivo\". Por escrito se cambian por el dato."
+  en: "Words that are only understood if you know who is speaking, when and where, such as \"hoy\", \"aquí\" or \"ese archivo\". In writing they are replaced with the fact."
+ejemplo:
+  es: "\"Mañana\" pasa a ser \"el jueves 12 de marzo\"."
+  en: "\"Mañana\" becomes \"el jueves 12 de marzo\"."
+alias: { es: ["deíxis", "mañana", "aquí"], en: ["deixis", "pointing words"] }
+relacionados: [contexto-compartido]

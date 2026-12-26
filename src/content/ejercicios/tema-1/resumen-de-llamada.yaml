@@ -1,0 +1,57 @@
+tipo: test
+dificultad: alta
+conceptos:
+- canal
+- finalidad
+enunciado:
+  es: Tras una llamada con Marta, Irene le envía este correo. ¿Para qué sirve sobre todo?
+  en: After a call with Marta, Irene sends her this email. What is it mainly for?
+figura:
+  texto: 'Hola, Marta:
+
+
+    Resumo lo que hemos acordado en la llamada de hoy, 9 de marzo:
+
+
+    - La prueba será el martes 17, de 10.00 a 12.00.
+
+    - Participarán tres personas de tu equipo.
+
+    - Brújula llevará los ordenadores.
+
+
+    Si algo no es como lo recuerdas, dímelo antes del miércoles 11.'
+opciones:
+- texto:
+    es: Convencer a Marta de que la prueba es una buena idea
+    en: Persuading Marta that the trial is a good idea
+  porque:
+    es: 'Ya está de acuerdo: son acuerdos tomados.'
+    en: 'She already agrees: these are agreements made.'
+- texto:
+    es: Pedirle que elija la fecha y el número de personas
+    en: Asking her to choose the date and the number of people
+  porque:
+    es: Los dos datos ya están cerrados.
+    en: Both facts are already settled.
+- texto:
+    es: Informarla de decisiones que ha tomado Brújula
+    en: Informing her of decisions Brújula has made
+  porque:
+    es: Las decisiones se tomaron entre las dos.
+    en: The decisions were made by both of them.
+- texto:
+    es: Dejar constancia de lo hablado y dar ocasión de corregirlo
+    en: Keeping a record of what was said and giving a chance to correct it
+  correcta: true
+  porque:
+    es: Una llamada no deja rastro; el correo, sí.
+    en: A call leaves no trace; the email does.
+pistas:
+- es: Todo lo que dice el correo ya lo sabe Marta. Entonces, ¿por qué se escribe?
+  en: Marta already knows everything the email says. So why write it?
+explicacion:
+  es: Hablar resuelve y escribir [[finalidad|deja constancia]]. Combinar los dos [[canal|canales]] es
+    muy habitual en el trabajo.
+  en: Talking solves and writing [[finalidad|keeps a record]]. Combining both [[canal|channels]] is very
+    common at work.

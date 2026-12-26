@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lector
+- objetivo-de-un-texto
+enunciado:
+  es: Este aviso va a los usuarios de la biblioteca. Está bien escrito, pero falla. ¿Qué le falta?
+  en: This notice is for the library's users. It is well written, but it fails. What is missing?
+figura:
+  texto: 'Estimados usuarios:
+
+
+    Nos complace comunicarles que la biblioteca estrena un nuevo sistema de reservas de salas, más moderno,
+    rápido y cómodo. Con él, damos un paso más en nuestro compromiso con la calidad del servicio. Esperamos
+    que lo disfruten.'
+opciones:
+- texto:
+    es: Cómo se reserva a partir de ahora y desde qué día
+    en: How to book from now on and from which day
+  correcta: true
+  porque:
+    es: Es lo único que cambia lo que hará quien lee, y no está.
+    en: It is the only thing that changes what the reader will do, and it is not there.
+- texto:
+    es: El nombre de la empresa que ha hecho la aplicación
+    en: The name of the company that made the application
+  porque:
+    es: A quien quiere reservar una sala no le sirve.
+    en: It is of no use to someone who wants to book a room.
+- texto:
+    es: Más razones para convencer de que el sistema es bueno
+    en: More reasons to convince them that the system is good
+  porque:
+    es: Ya hay demasiadas alabanzas y ningún dato.
+    en: There is already too much praise and no facts.
+- texto:
+    es: Un tono más formal, porque se dirige al público
+    en: A more formal tone, because it is addressed to the public
+  porque:
+    es: El tono ya es formal.
+    en: The tone is already formal.
+pistas:
+- es: Imagina que quieres reservar una sala mañana y acabas de leerlo.
+  en: Imagine you want to book a room tomorrow and you have just read it.
+explicacion:
+  es: 'Suena bien, pero no cumple ningún [[objetivo-de-un-texto|objetivo]]: tras leerlo, nadie sabe qué
+    hacer. Faltan la fecha y el modo de reservar.'
+  en: 'It sounds good, but it meets no [[objetivo-de-un-texto|goal]]: after reading it, nobody knows what
+    to do. The date and the way to book are missing.'

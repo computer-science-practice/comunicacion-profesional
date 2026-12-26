@@ -1,0 +1,19 @@
+---
+title: Exercises
+description: Interactive exercises for Professional Communication.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Each topic has two kinds of exercises. Some are checked instantly: which sentence is clearer, which comma is missing, what is wrong with a
+text that looks well written at first sight. The others are for writing, in Spanish. The site cannot mark a text, so it prepares it for you: "Copy
+for the AI" copies the task, the criteria and what you have written, ready to paste into the AI you use. Before you do:
+
+- The AI can be wrong. Check what it tells you, especially if it mentions a rule.
+- Do not write real personal data, yours or anyone else's.
+- If the text is for an assignment, check first what your university allows.
+
+## Thinking the text through
+
+1. [Who you write for and why](tema-1/)

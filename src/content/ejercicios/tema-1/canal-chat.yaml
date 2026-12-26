@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- canal
+enunciado:
+  es: Irene no encuentra la contraseña de la red de invitados y Nuria está en la misma sala, trabajando.
+    ¿Qué canal encaja mejor?
+  en: Irene cannot find the password for the guest network and Nuria is in the same room, working. Which
+    channel fits best?
+opciones:
+- texto:
+    es: Un correo a toda la empresa
+    en: An email to the whole company
+  porque:
+    es: Molesta a muchas personas por algo que resuelve una.
+    en: It bothers many people about something one person can solve.
+- texto:
+    es: Una reunión de media hora
+    en: A half-hour meeting
+  porque:
+    es: Es demasiado para una pregunta de una línea.
+    en: It is too much for a one-line question.
+- texto:
+    es: Un informe breve
+    en: A short report
+  porque:
+    es: Nadie va a consultar esa pregunta más adelante.
+    en: Nobody is going to look that question up later.
+- texto:
+    es: Un mensaje de chat
+    en: A chat message
+  correcta: true
+  porque:
+    es: Es una pregunta rápida entre personas que trabajan juntas.
+    en: It is a quick question between people who work together.
+pistas:
+- es: Piensa en lo que dura la respuesta y en cuántas personas hacen falta.
+  en: Think about how long the answer is and how many people are needed.
+explicacion:
+  es: El chat va bien para preguntas cortas entre quienes trabajan juntos.
+  en: Chat is good for short questions between people who work together.

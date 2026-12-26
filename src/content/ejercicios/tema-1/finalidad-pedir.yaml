@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- finalidad
+enunciado:
+  es: ¿Qué finalidad tiene esta frase?
+  en: What is the purpose of this sentence?
+figura:
+  texto: Necesitamos el plano de las salas antes del viernes 20.
+opciones:
+- texto:
+    es: Dejar constancia
+    en: Keeping a record
+  porque:
+    es: No recoge algo que ya se ha acordado o ha pasado.
+    en: It does not record something already agreed or that has happened.
+- texto:
+    es: Dar instrucciones
+    en: Giving instructions
+  porque:
+    es: No explica cómo se hace nada.
+    en: It does not explain how to do anything.
+- texto:
+    es: Pedir
+    en: Requesting
+  correcta: true
+  porque:
+    es: 'Quiere que el lector haga algo: enviar el plano.'
+    en: 'It wants the reader to do something: send the plan.'
+- texto:
+    es: Informar
+    en: Informing
+  porque:
+    es: Aunque parece un dato, lo que se espera es que el lector actúe.
+    en: It looks like a fact, but what is expected is that the reader acts.
+pistas:
+- es: Piensa qué tiene que pasar después de leerla.
+  en: Think about what has to happen after reading it.
+explicacion:
+  es: '"Necesitamos…" es una petición con forma de afirmación. Quien la lee tiene que hacer algo.'
+  en: '"Necesitamos…" is a request in the form of a statement. Whoever reads it has to do something.'

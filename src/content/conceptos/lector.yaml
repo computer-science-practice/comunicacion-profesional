@@ -1,0 +1,13 @@
+nombre: { es: "Lector", en: "Reader" }
+tipo: definicion
+definicion:
+  es: "La persona para la que se escribe. De ella interesa qué sabe, qué necesita y qué va a hacer con el texto."
+  en: "The person you write for. What matters is what they know, what they need and what they will do with the text."
+ejemplo:
+  es: "Marta dirige una biblioteca: no sabe qué es un servidor de pruebas, pero necesita saber qué día viene su equipo."
+  en: "Marta runs a library: she does not know what a test server is, but she needs to know which day her team is coming."
+alias: { es: ["destinatario", "receptor", "audiencia", "público"], en: ["audience", "recipient", "addressee"] }
+relacionados: [varios-lectores, contexto-compartido]
+errores:
+  - es: "Contar las cosas en el orden en que las hemos vivido, en vez de empezar por lo que el lector necesita."
+    en: "Telling things in the order in which we lived them, instead of starting with what the reader needs."

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- varios-lectores
+enunciado:
+  es: ¿Verdadero o falso? Si un informe lo van a leer la dirección y el equipo técnico, hay que escribir
+    dos informes distintos.
+  en: True or false? If a report will be read by both the management and the technical team, two different
+    reports have to be written.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: El orden puede hacer que cada cual encuentre lo suyo.
+  en: The order can let everyone find their part.
+explicacion:
+  es: 'Basta uno bien ordenado: primero lo que interesa a todos y después el detalle, en apartados o en
+    un anexo.'
+  en: 'One well-arranged report is enough: first what matters to all and then the detail, in sections
+    or in an appendix.'

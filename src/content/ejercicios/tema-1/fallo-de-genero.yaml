@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- genero-textual
+enunciado:
+  es: Un manual de instalación empieza así. ¿Qué falla?
+  en: An installation manual starts like this. What is wrong?
+figura:
+  texto: Todo empezó en enero, cuando la biblioteca nos llamó. Al principio pensábamos hacer solo una
+    página web, pero después de varias reuniones vimos que hacía falta una aplicación. La instalación
+    es sencilla y se explica en las páginas siguientes.
+opciones:
+- texto:
+    es: Es demasiado corto para dar toda la información
+    en: It is too short to give all the information
+  porque:
+    es: Es la introducción, y ya sobra casi entera.
+    en: It is the introduction, and almost all of it is unnecessary.
+- texto:
+    es: Usa la primera persona, que está prohibida en el trabajo
+    en: It uses the first person, which is forbidden at work
+  porque:
+    es: No está prohibida; el problema es lo que se cuenta.
+    en: It is not forbidden; the problem is what is being told.
+- texto:
+    es: Está escrito en pasado, y los manuales van en futuro
+    en: It is written in the past, and manuals go in the future
+  porque:
+    es: Los manuales no van en futuro, y el tiempo verbal no es lo que falla.
+    en: Manuals are not written in the future, and the tense is not the problem.
+- texto:
+    es: No tiene la forma que busca quien abre un manual
+    en: It does not have the form that someone opening a manual looks for
+  correcta: true
+  porque:
+    es: Quien instala quiere saber qué necesita y qué hace primero.
+    en: Someone installing wants to know what they need and what to do first.
+pistas:
+- es: ¿Con qué intención se abre un manual?
+  en: Why do people open a manual?
+explicacion:
+  es: Cada [[genero-textual|género]] crea una expectativa. La historia del proyecto puede interesar en
+    otro sitio, no aquí.
+  en: Each [[genero-textual|genre]] creates an expectation. The history of the project may be of interest
+    elsewhere, not here.

@@ -1,0 +1,42 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- lector
+- objetivo-de-un-texto
+enunciado:
+  es: Reescribe este mensaje de Irene a Nuria para que lo importante se encuentre en la primera frase.
+    Quita lo que sobre.
+  en: Rewrite this message from Irene to Nuria so that what matters is found in the first sentence. Remove
+    what is not needed.
+partida: Hola, Nuria. Ayer por la tarde estuve en la biblioteca del Puerto porque tenía que recoger unos
+  papeles, y aproveché para hablar con Marta, que estaba en su despacho. Me enseñó las salas, que son
+  muy bonitas. Hablamos un buen rato. Me contó que la semana que viene cierran por obras del lunes 16
+  al miércoles 18. Entonces pensé que la prueba era el martes 17. Marta dice que el jueves 19 les va bien.
+  No le he dicho nada todavía porque no sé si tú puedes.
+extension:
+  min: 30
+  max: 65
+criterios:
+- es: 'La primera frase dice el problema: la prueba no se puede hacer el martes 17.'
+  en: 'The first sentence states the problem: the trial cannot be held on Tuesday the 17th.'
+- es: Se da la causa en pocas palabras.
+  en: The cause is given in a few words.
+- es: Se propone la nueva fecha y se pide a Nuria que la confirme.
+  en: The new date is proposed and Nuria is asked to confirm it.
+- es: No queda nada de la visita que no sirva para decidir.
+  en: Nothing about the visit remains that does not help to decide.
+ejemplo: 'Hola, Nuria:
+
+
+  La prueba no se puede hacer el martes 17: la biblioteca del Puerto cierra por obras del lunes 16 al
+  miércoles 18. Marta propone el jueves 19. ¿Te va bien? Si me lo confirmas hoy, se lo digo a ella y aviso
+  al equipo.'
+pistas:
+- es: ¿Qué tiene que contestar Nuria? Empieza por ahí.
+  en: What does Nuria have to answer? Start there.
+explicacion:
+  es: 'El original cuenta la tarde en el orden en que ocurrió. El nuevo va en el orden que necesita quien
+    lee: qué pasa, por qué, qué se propone y qué se le pide. De siete frases han quedado cuatro.'
+  en: 'The original tells the afternoon in the order it happened. The new one follows the order the reader
+    needs: what is wrong, why, what is proposed and what is asked of her. Seven sentences have become
+    four.'

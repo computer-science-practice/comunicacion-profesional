@@ -1,0 +1,55 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- varios-lectores
+- finalidad
+enunciado:
+  es: 'Escribe un mensaje que leerán Marta, que tiene que decidir si la prueba sigue adelante el martes
+    17, y su equipo, que asistirá. Los datos: hay un fallo que impide cancelar reservas; crear y consultar
+    funciona; el fallo tardará una semana en arreglarse; la prueba se puede hacer sin esa parte o aplazarse
+    al martes 24.'
+  en: 'Write a message that will be read by Marta, who has to decide whether the trial goes ahead on Tuesday
+    the 17th, and by her team, who will attend. The facts: there is a fault that prevents bookings from
+    being cancelled; creating and viewing them works; the fault will take a week to fix; the trial can
+    be done without that part or postponed to Tuesday the 24th.'
+extension:
+  min: 70
+  max: 120
+criterios:
+- es: Desde el principio se sabe qué hay que decidir y quién decide.
+  en: It is clear from the beginning what has to be decided and who decides.
+- es: Están las dos opciones, con lo que supone cada una.
+  en: Both options are there, with what each involves.
+- es: Hay un plazo para contestar.
+  en: There is a deadline for replying.
+- es: El equipo sabe qué tiene que hacer mientras tanto.
+  en: The team knows what to do in the meantime.
+- es: No hay detalles que no ayuden a decidir.
+  en: There are no details that do not help to decide.
+ejemplo: 'Marta, necesitamos que decidas si la prueba se hace el martes 17, como estaba previsto, o se
+  aplaza al martes 24.
+
+
+  La aplicación permite crear y consultar reservas, pero todavía no cancelarlas. Arreglarlo llevará una
+  semana. Las opciones son estas:
+
+
+  - Martes 17: se prueba todo menos las cancelaciones, que habría que probar otro día.
+
+  - Martes 24: se prueba todo de una vez.
+
+
+  ¿Puedes decirnos cuál prefieres antes del jueves 12 a las 14.00?
+
+
+  Para el resto del equipo: de momento, reservad los dos días. Os confirmaremos la fecha el mismo jueves.'
+pistas:
+- es: Primero, lo que necesita quien decide; después, lo que afecta al resto.
+  en: First, what the person who decides needs; then, what affects the rest.
+explicacion:
+  es: La decisión está en la primera línea, con el nombre de quien decide. Las opciones se comparan en
+    dos renglones, y el equipo tiene su parte aparte, al final. Cada [[varios-lectores|lector]] encuentra
+    lo suyo sin leer dos veces.
+  en: The decision is in the first line, with the name of the person who decides. The options are compared
+    in two lines, and the team has its own part at the end. Each [[varios-lectores|reader]] finds their
+    part without reading twice.
