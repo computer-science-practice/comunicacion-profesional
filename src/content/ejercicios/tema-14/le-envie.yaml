@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- le-lo-la
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: A Nuria la mandé el informe y a Irene, el acta.
+    en: A Nuria la mandé el informe y a Irene, el acta.
+  porque:
+    es: Es laísmo.
+    en: It is laísmo.
+- texto:
+    es: El informe le mandé a Nuria ayer.
+    en: El informe le mandé a Nuria ayer.
+  porque:
+    es: 'El informe es lo mandado: "lo mandé".'
+    en: 'The report is what is sent: "lo mandé".'
+- texto:
+    es: El acta le mandé a Irene ayer.
+    en: El acta le mandé a Irene ayer.
+  porque:
+    es: 'El acta es lo mandado: "la mandé".'
+    en: 'The minutes are what is sent: "la mandé".'
+- texto:
+    es: A Nuria le mandé el informe y a Irene, el acta.
+    en: A Nuria le mandé el informe y a Irene, el acta.
+  correcta: true
+  porque:
+    es: A Nuria se le manda algo.
+    en: Something is sent to Nuria.
+pistas:
+- es: ¿Quién lo recibe y qué es lo que se manda?
+  en: Who receives it and what is sent?
+explicacion:
+  es: '[[le-lo-la|Le]] vale para hombres y mujeres.'
+  en: '[[le-lo-la|Le]] is used for men and women.'

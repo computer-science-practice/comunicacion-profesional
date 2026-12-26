@@ -1,0 +1,26 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- porque-y-por-que
+- si-no-y-sino
+enunciado:
+  es: Escribe un texto breve que use bien "por qué", "porque", "si no" y "sino".
+  en: Write a short text that correctly uses "por qué", "porque", "si no" and "sino".
+extension:
+  min: 25
+  max: 65
+criterios:
+- es: Aparecen las cuatro formas.
+  en: All four forms appear.
+- es: Cada una supera su prueba rápida.
+  en: Each one passes its quick test.
+- es: Las frases forman un texto, no una lista suelta.
+  en: The sentences form a text, not a loose list.
+ejemplo: Me preguntas por qué cambiamos la fecha. No fue por la sala, sino por el técnico, porque ese
+  día trabaja en Montes. Si no te viene bien el jueves, dímelo.
+pistas:
+- es: Cuenta un cambio de planes.
+  en: Tell about a change of plans.
+explicacion:
+  es: Un cambio de planes pide de forma natural una pregunta, una causa, una corrección y una condición.
+  en: A change of plans naturally calls for a question, a cause, a correction and a condition.

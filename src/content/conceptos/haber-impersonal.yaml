@@ -1,0 +1,10 @@
+nombre: { es: "Había dos, no habían dos", en: "Había dos, not habían dos" }
+tipo: regla
+definicion:
+  es: "Cuando \"haber\" indica que algo existe, va siempre en singular."
+  en: "When \"haber\" says that something exists, it is always singular."
+ejemplo:
+  es: "\"Hubo quejas\", \"había dos errores\"."
+  en: "\"Hubo quejas\", \"había dos errores\"."
+alias: { es: ["habían", "hubieron"], en: ["there was, there were"] }
+relacionados: [concordancia]

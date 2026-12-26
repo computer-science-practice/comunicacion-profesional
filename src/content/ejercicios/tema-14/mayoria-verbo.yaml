@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- concordancia
+enunciado:
+  es: '"La mayoría de los usuarios ___ el móvil". ¿Qué forma es correcta?'
+  en: '"La mayoría de los usuarios ___ el móvil". Which form is correct?'
+opciones:
+- texto:
+    es: 'Ninguna de las dos: hay que cambiar la frase'
+    en: 'Neither: the sentence has to be changed'
+  porque:
+    es: No hace falta.
+    en: There is no need.
+- texto:
+    es: Solo "prefieren", porque son varios usuarios
+    en: Only "prefieren", because there are several users
+  porque:
+    es: El singular también vale.
+    en: The singular is also valid.
+- texto:
+    es: Tanto "prefiere" como "prefieren"
+    en: Both "prefiere" and "prefieren"
+  correcta: true
+  porque:
+    es: La norma admite las dos.
+    en: The norm accepts both.
+- texto:
+    es: Solo "prefiere", porque "mayoría" es singular
+    en: Only "prefiere", because "mayoría" is singular
+  porque:
+    es: El plural es incluso más frecuente.
+    en: The plural is even more frequent.
+pistas:
+- es: Es una de las dudas con dos respuestas buenas.
+  en: It is one of the doubts with two good answers.
+explicacion:
+  es: 'Se elige una y se mantiene en todo el texto: ver [[concordancia]].'
+  en: 'Choose one and keep to it throughout the text: see [[concordancia|agreement]].'

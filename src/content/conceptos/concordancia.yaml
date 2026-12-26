@@ -1,0 +1,10 @@
+nombre: { es: "Concordancia", en: "Agreement" }
+tipo: regla
+definicion:
+  es: "El verbo va en el número de su sujeto, no en el de la palabra más cercana."
+  en: "The verb takes the number of its subject, not that of the nearest word."
+ejemplo:
+  es: "\"La lista de los usuarios está lista\"."
+  en: "\"La lista de los usuarios está lista\"."
+alias: { es: ["la mayoría de", "singular y plural"], en: ["subject-verb agreement"] }
+relacionados: [haber-impersonal]

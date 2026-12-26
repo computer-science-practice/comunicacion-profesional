@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- concordancia
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: Los listados de los usuarios nuevos está en la carpeta.
+    en: Los listados de los usuarios nuevos está en la carpeta.
+  porque:
+    es: '"Listados" es plural.'
+    en: '"Listados" is plural.'
+- texto:
+    es: El listado de los usuarios nuevo está en la carpeta.
+    en: El listado de los usuarios nuevo está en la carpeta.
+  porque:
+    es: '"Nuevo" va con "usuarios".'
+    en: '"Nuevo" goes with "usuarios".'
+- texto:
+    es: El listado de los usuarios nuevos está en la carpeta.
+    en: El listado de los usuarios nuevos está en la carpeta.
+  correcta: true
+  porque:
+    es: Lo que está en la carpeta es el listado.
+    en: What is in the folder is the list.
+- texto:
+    es: El listado de los usuarios nuevos están en la carpeta.
+    en: El listado de los usuarios nuevos están en la carpeta.
+  porque:
+    es: Concuerda con "usuarios", que solo está más cerca.
+    en: It agrees with "usuarios", which is only nearer.
+pistas:
+- es: ¿Qué hay en la carpeta?
+  en: What is in the folder?
+explicacion:
+  es: La [[concordancia]] es con el sujeto, aunque haya un plural en medio.
+  en: '[[concordancia|Agreement]] is with the subject, even if there is a plural in between.'

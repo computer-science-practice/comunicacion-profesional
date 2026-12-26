@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reglas-de-la-tilde
+enunciado:
+  es: ¿Qué palabra lleva tilde?
+  en: Which word has an accent?
+opciones:
+- texto:
+    es: sesión
+    en: sesión
+  correcta: true
+  porque:
+    es: La última sílaba es fuerte y acaba en "n".
+    en: The last syllable is strong and it ends in "n".
+- texto:
+    es: sesiones
+    en: sesiones
+  porque:
+    es: La penúltima es fuerte y acaba en "s". Sin tilde, como aquí.
+    en: The second last is strong and it ends in "s". No accent, as here.
+- texto:
+    es: examen
+    en: examen
+  porque:
+    es: La penúltima es fuerte y acaba en "n".
+    en: The second last is strong and it ends in "n".
+- texto:
+    es: guion
+    en: guion
+  porque:
+    es: Tiene una sola sílaba para la ortografía.
+    en: It has a single syllable as far as spelling goes.
+pistas:
+- es: Tres están bien escritas sin ella.
+  en: Three are correctly written without it.
+explicacion:
+  es: 'Al pasar a plural, "sesión" la pierde y "examen" la gana ("exámenes"): ver [[reglas-de-la-tilde|reglas
+    de la tilde]].'
+  en: 'In the plural, "sesión" loses it and "examen" gains it ("exámenes"): see [[reglas-de-la-tilde|rules
+    for the accent]].'

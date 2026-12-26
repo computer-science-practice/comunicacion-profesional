@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- le-lo-la
+enunciado:
+  es: ¿Verdadero o falso? "A Pablo le vi ayer" es una frase que la norma admite.
+  en: True or false? "A Pablo le vi ayer" is a sentence the norm accepts.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es un hombre y es uno solo.
+  en: He is a man and only one.
+explicacion:
+  es: Lo más extendido es "lo vi", pero con un hombre en singular se admite [[le-lo-la|"le vi"]]. No con
+    mujeres ni con cosas.
+  en: '"Lo vi" is the most widespread, but with one man [[le-lo-la|"le vi"]] is accepted. Not with women
+    or things.'

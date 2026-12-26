@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- haber-impersonal
+enunciado:
+  es: ¿Por qué es correcto "habían" en "Los usuarios habían llamado"?
+  en: Why is "habían" correct in "Los usuarios habían llamado"?
+opciones:
+- texto:
+    es: 'No es correcto: debería ser "había"'
+    en: 'It is not correct: it should be "había"'
+  porque:
+    es: '"Los usuarios había llamado" no concuerda.'
+    en: '"Los usuarios había llamado" does not agree.'
+- texto:
+    es: Porque acompaña a otro verbo, "llamado"
+    en: Because it goes with another verb, "llamado"
+  correcta: true
+  porque:
+    es: Ahí sí concuerda con "usuarios".
+    en: There it does agree with "usuarios".
+- texto:
+    es: Porque la frase está en pasado
+    en: Because the sentence is in the past
+  porque:
+    es: '"Había dos errores" también.'
+    en: So is "Había dos errores".
+- texto:
+    es: Porque los usuarios son más de dos
+    en: Because there are more than two users
+  porque:
+    es: El número no cambia la regla.
+    en: The number does not change the rule.
+pistas:
+- es: ¿Dice que existen o que hicieron algo?
+  en: Does it say they exist or that they did something?
+explicacion:
+  es: Solo va siempre en singular cuando indica que algo [[haber-impersonal|existe]].
+  en: It is always singular only when it says that something [[haber-impersonal|exists]].

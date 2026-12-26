@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tilde-diacritica
+- tilde-en-las-preguntas
+- reglas-de-la-tilde
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: Él dio su opinión, pero a mí no me dijo como lo haría.
+    en: Él dio su opinión, pero a mí no me dijo como lo haría.
+  porque:
+    es: '"Cómo" es aquí una pregunta.'
+    en: '"Cómo" is a question here.'
+- texto:
+    es: Él dió su opinión, pero a mí no me dijo cómo lo haría.
+    en: Él dió su opinión, pero a mí no me dijo cómo lo haría.
+  porque:
+    es: '"Dio" tiene una sílaba.'
+    en: '"Dio" has one syllable.'
+- texto:
+    es: Él dio su opinión, pero a mí no me dijo cómo lo haría.
+    en: Él dio su opinión, pero a mí no me dijo cómo lo haría.
+  correcta: true
+  porque:
+    es: Cuatro tildes bien puestas y ninguna en "dio".
+    en: Four accents in the right place and none on "dio".
+- texto:
+    es: El dio su opinión, pero a mi no me dijo cómo lo haría.
+    en: El dio su opinión, pero a mi no me dijo cómo lo haría.
+  porque:
+    es: Faltan las de "él" y "mí".
+    en: Those on "él" and "mí" are missing.
+pistas:
+- es: Revisa "él", "dio", "mí" y "cómo".
+  en: Check "él", "dio", "mí" and "cómo".
+explicacion:
+  es: '"Mí" la lleva, pero "ti" no: no hay otro "ti" con el que confundirlo. Ver [[tilde-diacritica|tilde
+    diacrítica]].'
+  en: '"Mí" has one, but "ti" does not: there is no other "ti" to confuse it with. See [[tilde-diacritica|distinguishing
+    accent]].'

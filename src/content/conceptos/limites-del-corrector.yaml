@@ -1,0 +1,9 @@
+nombre: { es: "Límites del corrector", en: "Limits of the spellchecker" }
+tipo: definicion
+definicion:
+  es: "El corrector encuentra palabras que no existen, no palabras equivocadas que sí existen."
+  en: "The spellchecker finds words that do not exist, not wrong words that do."
+ejemplo:
+  es: "No marca \"A haber si viene\"."
+  en: "It does not mark \"A haber si viene\"."
+relacionados: [palabras-que-suenan-igual]

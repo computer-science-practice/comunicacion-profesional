@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- deber-y-deber-de
+enunciado:
+  es: ¿Qué quiere decir "Pablo debe de estar en Montes"?
+  en: What does "Pablo debe de estar en Montes" mean?
+opciones:
+- texto:
+    es: Tiene que ir allí
+    en: He has to go there
+  porque:
+    es: Eso es "debe estar" o "tiene que".
+    en: That is "debe estar" or "tiene que".
+- texto:
+    es: Supongo que está allí
+    en: I suppose he is there
+  correcta: true
+  porque:
+    es: '"Deber de" indica suposición.'
+    en: '"Deber de" indicates supposition.'
+- texto:
+    es: Está allí seguro
+    en: He is definitely there
+  porque:
+    es: No es seguro.
+    en: It is not certain.
+- texto:
+    es: Ya ha vuelto de allí
+    en: He has already come back
+  porque:
+    es: No habla de volver.
+    en: It says nothing about coming back.
+pistas:
+- es: Quien habla no lo ha comprobado.
+  en: The speaker has not checked.
+explicacion:
+  es: Para una obligación se escribe [[deber-y-deber-de|"deber"]], sin "de".
+  en: For an obligation you write [[deber-y-deber-de|"deber"]], without "de".

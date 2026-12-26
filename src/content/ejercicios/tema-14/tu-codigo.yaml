@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tilde-diacritica
+enunciado:
+  es: ¿Qué frase lleva bien las tildes?
+  en: Which sentence has the right accents?
+opciones:
+- texto:
+    es: Si tú quieres, uso tú mesa.
+    en: Si tú quieres, uso tú mesa.
+  porque:
+    es: El segundo sobra.
+    en: The second is not needed.
+- texto:
+    es: Sí tú quieres, uso tu mesa.
+    en: Sí tú quieres, uso tu mesa.
+  porque:
+    es: El "si" de condición no lleva.
+    en: The conditional "si" has none.
+- texto:
+    es: Si tú quieres, uso tu mesa.
+    en: Si tú quieres, uso tu mesa.
+  correcta: true
+  porque:
+    es: El primero es la persona y el segundo indica de quién es.
+    en: The first is the person and the second says whose it is.
+- texto:
+    es: Si tu quieres, uso tú mesa.
+    en: Si tu quieres, uso tú mesa.
+  porque:
+    es: Están al revés.
+    en: They are the wrong way round.
+pistas:
+- es: '"Tú" es alguien; "tu" es de alguien.'
+  en: '"Tú" is someone; "tu" belongs to someone.'
+explicacion:
+  es: Es la [[tilde-diacritica|tilde diacrítica]].
+  en: It is the [[tilde-diacritica|distinguishing accent]].

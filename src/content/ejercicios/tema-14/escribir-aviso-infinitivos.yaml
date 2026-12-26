@@ -1,0 +1,33 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- infinitivo-suelto
+- deber-y-deber-de
+- expresiones-desaconsejadas
+enunciado:
+  es: Reescribe este aviso para que sea correcto y claro.
+  en: Rewrite this notice so that it is correct and clear.
+partida: En primer lugar, decir que, en base a las normas, los usuarios deben de apagar los equipos al
+  salir. Recordar también que a nivel de limpieza está prohibido comer en la sala. Por último, agradecer
+  vuestra colaboración.
+extension:
+  min: 25
+  max: 45
+criterios:
+- es: No empieza ninguna frase con un infinitivo de decir.
+  en: No sentence starts with an infinitive of saying.
+- es: La obligación se expresa sin "de".
+  en: The obligation is expressed without "de".
+- es: No quedan "en base a" ni "a nivel de".
+  en: '"En base a" and "a nivel de" are gone.'
+- es: Se conservan las dos normas y el agradecimiento.
+  en: The two rules and the thanks are kept.
+ejemplo: 'Las normas de la sala piden dos cosas: hay que apagar los equipos al salir y no se puede comer
+  dentro, para mantenerla limpia. Gracias por vuestra colaboración.'
+pistas:
+- es: Quita primero lo que no dice nada.
+  en: First remove what says nothing.
+explicacion:
+  es: Al quitar los [[infinitivo-suelto|infinitivos sueltos]] han desaparecido también los conectores
+    de relleno.
+  en: Removing the [[infinitivo-suelto|loose infinitives]] has also removed the filler connectors.

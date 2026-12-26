@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- haber-impersonal
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: Habían tres persona esperando.
+    en: Habían tres persona esperando.
+  porque:
+    es: El verbo va en singular y el nombre, en plural.
+    en: The verb is singular and the noun, plural.
+- texto:
+    es: Había tres personas esperando.
+    en: Había tres personas esperando.
+  correcta: true
+  porque:
+    es: '"Haber" va en singular.'
+    en: '"Haber" is singular.'
+- texto:
+    es: Avía tres personas esperando.
+    en: Avía tres personas esperando.
+  porque:
+    es: '"Haber" lleva hache y be.'
+    en: '"Haber" has an h and a b.'
+- texto:
+    es: Habían tres personas esperando.
+    en: Habían tres personas esperando.
+  porque:
+    es: No concuerda con "personas".
+    en: It does not agree with "personas".
+pistas:
+- es: 'Ponla en presente: ¿hay o han?'
+  en: 'Put it in the present: hay or han?'
+explicacion:
+  es: 'Igual que "hay tres personas": ver [[haber-impersonal|haber en singular]].'
+  en: 'Like "hay tres personas": see [[haber-impersonal|singular haber]].'

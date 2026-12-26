@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prefijos-unidos
+enunciado:
+  es: ¿Verdadero o falso? "Antivirus" y "exdirector" se escriben en una sola palabra.
+  en: True or false? "Antivirus" and "exdirector" are written as one word.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Son un prefijo y una palabra.
+  en: They are a prefix and a word.
+explicacion:
+  es: Los [[prefijos-unidos|prefijos]] van pegados.
+  en: '[[prefijos-unidos|Prefixes]] are attached.'

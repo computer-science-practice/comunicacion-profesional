@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- expresiones-desaconsejadas
+enunciado:
+  es: ¿En qué frase está bien usado "a nivel"?
+  en: In which sentence is "a nivel" used correctly?
+opciones:
+- texto:
+    es: A nivel de precio, está bien.
+    en: A nivel de precio, está bien.
+  porque:
+    es: Basta "de precio".
+    en: '"De precio" is enough.'
+- texto:
+    es: El acuerdo se firmó a nivel nacional.
+    en: El acuerdo se firmó a nivel nacional.
+  correcta: true
+  porque:
+    es: 'Hay un rango: nacional, regional, local.'
+    en: 'There is a rank: national, regional, local.'
+- texto:
+    es: Fallamos a nivel de comunicación.
+    en: Fallamos a nivel de comunicación.
+  porque:
+    es: Basta "en la comunicación".
+    en: '"En la comunicación" is enough.'
+- texto:
+    es: A nivel de colores, prefiero el azul.
+    en: A nivel de colores, prefiero el azul.
+  porque:
+    es: Basta "en cuanto a los colores".
+    en: '"En cuanto a los colores" is enough.'
+pistas:
+- es: ¿Dónde hay una escala de más alto a más bajo?
+  en: Where is there a scale from higher to lower?
+explicacion:
+  es: Con altura o rango es correcto; como relleno es una [[expresiones-desaconsejadas|expresión desaconsejada]].
+  en: With height or rank it is correct; as filler it is an [[expresiones-desaconsejadas|expression to
+    avoid]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- de-que-y-que
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: Estoy segura que han recibido el aviso.
+    en: Estoy segura que han recibido el aviso.
+  porque:
+    es: Falta "de".
+    en: '"De" is missing.'
+- texto:
+    es: Pienso de que han recibido el aviso.
+    en: Pienso de que han recibido el aviso.
+  porque:
+    es: Se dice "pienso eso".
+    en: You say "pienso eso".
+- texto:
+    es: Estoy segura de qué han recibido el aviso.
+    en: Estoy segura de qué han recibido el aviso.
+  porque:
+    es: No hay ninguna pregunta.
+    en: There is no question.
+- texto:
+    es: Estoy segura de que han recibido el aviso.
+    en: Estoy segura de que han recibido el aviso.
+  correcta: true
+  porque:
+    es: Se dice "estoy segura de eso".
+    en: You say "estoy segura de eso".
+pistas:
+- es: Cambia "que han recibido el aviso" por "eso".
+  en: Replace "que han recibido el aviso" with "eso".
+explicacion:
+  es: La prueba de "eso" resuelve casi todos los casos de [[de-que-y-que|dequeísmo y queísmo]].
+  en: The "eso" test solves almost every case of [[de-que-y-que|dequeísmo and queísmo]].

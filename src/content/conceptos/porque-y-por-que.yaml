@@ -1,0 +1,9 @@
+nombre: { es: "Porque, por qué, porqué", en: "Porque, por qué, porqué" }
+tipo: regla
+definicion:
+  es: "\"Por qué\" pregunta, \"porque\" responde, \"porqué\" es un nombre y \"por que\" equivale a \"por el que\"."
+  en: "\"Por qué\" asks, \"porque\" answers, \"porqué\" is a noun and \"por que\" is the same as \"por el que\"."
+ejemplo:
+  es: "\"No sé por qué falla. Falla porque no hay red\"."
+  en: "\"No sé por qué falla. Falla porque no hay red\"."
+relacionados: [conectores-de-causa-y-consecuencia]

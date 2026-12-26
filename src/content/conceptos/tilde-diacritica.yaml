@@ -1,0 +1,10 @@
+nombre: { es: "Tilde diacrítica", en: "Distinguishing accent" }
+tipo: definicion
+definicion:
+  es: "La que distingue dos palabras cortas iguales: él y el, tú y tu, sí y si. \"Solo\" y \"este\" se escriben normalmente sin ella."
+  en: "The one that tells two identical short words apart: él and el, tú and tu, sí and si. \"Solo\" and \"este\" are normally written without it."
+ejemplo:
+  es: "\"Si tú quieres, sí\"."
+  en: "\"Si tú quieres, sí\"."
+alias: { es: ["solo con tilde", "éste"], en: ["solo with accent"] }
+relacionados: [reglas-de-la-tilde]

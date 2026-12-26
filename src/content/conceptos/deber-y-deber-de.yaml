@@ -1,0 +1,8 @@
+nombre: { es: "Deber y deber de", en: "Deber and deber de" }
+tipo: regla
+definicion:
+  es: "\"Deber\" expresa obligación; \"deber de\", suposición."
+  en: "\"Deber\" expresses obligation; \"deber de\", supposition."
+ejemplo:
+  es: "\"Debes cerrar la sesión\". \"Deben de ser las nueve\"."
+  en: "\"Debes cerrar la sesión\". \"Deben de ser las nueve\"."

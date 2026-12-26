@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- palabras-que-suenan-igual
+enunciado:
+  es: '"Ya está ___ el cartel". ¿Qué falta?'
+  en: '"Ya está ___ el cartel". What is missing?'
+opciones:
+- texto:
+    es: echó
+    en: echó
+  porque:
+    es: Es "echar" en pasado.
+    en: It is "echar" in the past.
+- texto:
+    es: echo
+    en: echo
+  porque:
+    es: Viene de "echar".
+    en: It comes from "echar".
+- texto:
+    es: hecho
+    en: hecho
+  correcta: true
+  porque:
+    es: Viene de "hacer".
+    en: It comes from "hacer".
+- texto:
+    es: hechó
+    en: hechó
+  porque:
+    es: No existe.
+    en: It does not exist.
+pistas:
+- es: ¿De qué verbo viene?
+  en: Which verb does it come from?
+explicacion:
+  es: '"Echar" no lleva hache nunca; "hacer", siempre. Ver [[palabras-que-suenan-igual|palabras que suenan
+    igual]].'
+  en: '"Echar" never has an h; "hacer" always does. See [[palabras-que-suenan-igual|words that sound the
+    same]].'

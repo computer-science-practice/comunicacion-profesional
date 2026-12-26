@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- si-no-y-sino
+- porque-y-por-que
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: Sino sabes por qué falla, pregunta a Pablo, no a Marta, sino a él.
+    en: Sino sabes por qué falla, pregunta a Pablo, no a Marta, sino a él.
+  porque:
+    es: La primera es una condición.
+    en: The first is a condition.
+- texto:
+    es: Si no sabes por qué falla, pregunta a Pablo, no a Marta, sino a él.
+    en: Si no sabes por qué falla, pregunta a Pablo, no a Marta, sino a él.
+  correcta: true
+  porque:
+    es: Condición, pregunta y corrección, cada una con su forma.
+    en: Condition, question and correction, each with its form.
+- texto:
+    es: Si no sabes porque falla, pregunta a Pablo, no a Marta, sino a él.
+    en: Si no sabes porque falla, pregunta a Pablo, no a Marta, sino a él.
+  porque:
+    es: 'Es una pregunta: "por qué".'
+    en: 'It is a question: "por qué".'
+- texto:
+    es: Si no sabes por qué falla, pregunta a Pablo, no a Marta, si no a él.
+    en: Si no sabes por qué falla, pregunta a Pablo, no a Marta, si no a él.
+  porque:
+    es: 'La segunda corrige: "sino".'
+    en: 'The second corrects: "sino".'
+pistas:
+- es: Prueba a meter "tú" entre "si" y "no".
+  en: Try putting "tú" between "si" and "no".
+explicacion:
+  es: La misma frase puede llevar [[si-no-y-sino|las dos formas]].
+  en: The same sentence can have [[si-no-y-sino|both forms]].

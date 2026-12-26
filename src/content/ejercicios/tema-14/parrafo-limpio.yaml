@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- de-que-y-que
+- haber-impersonal
+- concordancia
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: Creo que hubo dos fallos, y me alegro que ya estén resueltos.
+    en: Creo que hubo dos fallos, y me alegro que ya estén resueltos.
+  porque:
+    es: Se dice "me alegro de eso".
+    en: You say "me alegro de eso".
+- texto:
+    es: Creo de que hubo dos fallos, y me alegro de que ya estén resueltos.
+    en: Creo de que hubo dos fallos, y me alegro de que ya estén resueltos.
+  porque:
+    es: Se dice "creo eso".
+    en: You say "creo eso".
+- texto:
+    es: Creo que hubo dos fallos, y me alegro de que ya estén resueltos.
+    en: Creo que hubo dos fallos, y me alegro de que ya estén resueltos.
+  correcta: true
+  porque:
+    es: Cumple tres reglas a la vez.
+    en: It follows three rules at once.
+- texto:
+    es: Creo que hubieron dos fallos, y me alegro de que ya estén resueltos.
+    en: Creo que hubieron dos fallos, y me alegro de que ya estén resueltos.
+  porque:
+    es: '"Haber" va en singular.'
+    en: '"Haber" is singular.'
+pistas:
+- es: Aplica la prueba de "eso" dos veces y la de "hay" una.
+  en: Apply the "eso" test twice and the "hay" test once.
+explicacion:
+  es: Reúne [[de-que-y-que|que y de que]] y [[haber-impersonal|haber en singular]].
+  en: It combines [[de-que-y-que|que and de que]] and [[haber-impersonal|singular haber]].

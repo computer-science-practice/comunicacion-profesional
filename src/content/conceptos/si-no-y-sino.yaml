@@ -1,0 +1,9 @@
+nombre: { es: "Si no y sino", en: "Si no and sino" }
+tipo: regla
+definicion:
+  es: "\"Si no\" pone una condición; \"sino\" corrige lo que se acaba de negar."
+  en: "\"Si no\" sets a condition; \"sino\" corrects what has just been denied."
+ejemplo:
+  es: "\"Si no hay red, espera\". \"No es un error, sino una prueba\"."
+  en: "\"Si no hay red, espera\". \"No es un error, sino una prueba\"."
+relacionados: [coma-con-conectores]

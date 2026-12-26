@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- si-no-y-sino
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: No es el martes, sino el jueves.
+    en: No es el martes, sino el jueves.
+  correcta: true
+  porque:
+    es: Corrige lo que se ha negado.
+    en: It corrects what has been denied.
+- texto:
+    es: No es el martes, sí no el jueves.
+    en: No es el martes, sí no el jueves.
+  porque:
+    es: No se afirma nada.
+    en: Nothing is being affirmed.
+- texto:
+    es: No es el martes, si no el jueves.
+    en: No es el martes, si no el jueves.
+  porque:
+    es: No hay ninguna condición.
+    en: There is no condition.
+- texto:
+    es: No es el martes, sinó el jueves.
+    en: No es el martes, sinó el jueves.
+  porque:
+    es: '"Sino" no lleva tilde.'
+    en: '"Sino" has no accent.'
+pistas:
+- es: ¿Cabe otra palabra entre "si" y "no"?
+  en: Does another word fit between "si" and "no"?
+explicacion:
+  es: '[[si-no-y-sino|Sino]] corrige; "si no" pone una condición.'
+  en: '[[si-no-y-sino|Sino]] corrects; "si no" sets a condition.'

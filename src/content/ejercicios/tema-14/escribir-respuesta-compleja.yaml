@@ -1,0 +1,52 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- porque-y-por-que
+- haber-impersonal
+- deber-y-deber-de
+- tilde-en-las-preguntas
+enunciado:
+  es: 'Un usuario pregunta qué pasó ayer con las reservas y si perdió la suya. Contéstale con los datos:
+    hubo dos cortes, el segundo de una hora; no se sabe la causa; las reservas se guardaron; tiene que
+    volver a entrar con su código.'
+  en: 'A user asks what happened yesterday with the reservations and whether theirs was lost. Answer with
+    these facts: there were two outages, the second lasting an hour; the cause is unknown; the reservations
+    were saved; they have to log in again with their code.'
+extension:
+  min: 50
+  max: 100
+criterios:
+- es: Lo que más le importa, si perdió la reserva, está al principio.
+  en: What matters most to them, whether the reservation was lost, is at the beginning.
+- es: Aparecen "hubo" y "por qué", bien escritos.
+  en: '"Hubo" and "por qué" appear, correctly written.'
+- es: La obligación no lleva "de".
+  en: The obligation has no "de".
+- es: No se afirma ninguna causa.
+  en: No cause is stated.
+- es: El trato es el mismo de principio a fin.
+  en: The form of address is the same from start to finish.
+ejemplo: 'Buenos días:
+
+
+  Su reserva no se ha perdido. Solo debe volver a entrar en la aplicación con su código.
+
+
+  Ayer hubo dos cortes, y el segundo duró una hora. Durante ese tiempo no se podía entrar, pero todas
+  las reservas estaban guardadas. Todavía no sabemos por qué ocurrió; lo estamos revisando.
+
+
+  Lamentamos las molestias.
+
+
+  Un saludo,
+
+  Irene Lagos'
+pistas:
+- es: Empieza por la respuesta a su pregunta.
+  en: Start with the answer to their question.
+explicacion:
+  es: 'Une este tema con los anteriores: [[lo-principal-primero|lo principal primero]], tono formal y
+    las dudas resueltas. "Todavía no sabemos por qué" es más honrado que inventar una causa.'
+  en: 'It joins this topic to the earlier ones: [[lo-principal-primero|the main point first]], a formal
+    tone and the doubts resolved. "Todavía no sabemos por qué" is more honest than inventing a cause.'

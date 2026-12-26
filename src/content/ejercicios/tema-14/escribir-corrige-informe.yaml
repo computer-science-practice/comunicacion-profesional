@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- de-que-y-que
+- haber-impersonal
+- concordancia
+- le-lo-la
+enunciado:
+  es: Corrige este párrafo de un informe.
+  en: Correct this paragraph from a report.
+partida: El responsable de las bibliotecas piensan de que hubieron pocos avisos. A la directora la enviamos
+  el detalle el lunes. Nos informaron que el listado de quejas están en la carpeta. Estamos seguros que
+  la mayoría de los usuarios están contentos.
+extension:
+  min: 38
+  max: 50
+criterios:
+- es: El verbo de la primera frase va en singular y sin "de que".
+  en: The verb in the first sentence is singular and without "de que".
+- es: '"Haber" y "le" están corregidos.'
+  en: '"Haber" and "le" are corrected.'
+- es: '"Listado" lleva el verbo en singular.'
+  en: '"Listado" has a singular verb.'
+- es: '"Seguros" lleva "de que".'
+  en: '"Seguros" has "de que".'
+- es: No se ha corregido lo que ya estaba bien.
+  en: Nothing that was already right has been corrected.
+ejemplo: El responsable de las bibliotecas piensa que hubo pocos avisos. A la directora le enviamos el
+  detalle el lunes. Nos informaron de que el listado de quejas está en la carpeta. Estamos seguros de
+  que la mayoría de los usuarios están contentos.
+pistas:
+- es: Busca el sujeto de cada verbo y haz la prueba de "eso".
+  en: Look for the subject of each verb and do the "eso" test.
+explicacion:
+  es: 'Había una trampa: "la mayoría de los usuarios están" es [[concordancia|correcto]]. "Nos informaron
+    que" también se admite, aunque en España se prefiere "de que".'
+  en: 'There was a trap: "la mayoría de los usuarios están" is [[concordancia|correct]]. "Nos informaron
+    que" is also accepted, although in Spain "de que" is preferred.'

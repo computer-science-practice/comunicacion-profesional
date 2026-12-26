@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- expresiones-desaconsejadas
+enunciado:
+  es: ¿Cómo se mejora "En base a la encuesta, abriremos los sábados"?
+  en: How would you improve "En base a la encuesta, abriremos los sábados"?
+opciones:
+- texto:
+    es: Basándonos en base a la encuesta, abriremos los sábados.
+    en: Basándonos en base a la encuesta, abriremos los sábados.
+  porque:
+    es: La repite y la alarga.
+    en: It repeats it and makes it longer.
+- texto:
+    es: A partir de la encuesta, abriremos los sábados.
+    en: A partir de la encuesta, abriremos los sábados.
+  correcta: true
+  porque:
+    es: Dice lo mismo con una forma admitida.
+    en: It says the same with an accepted form.
+- texto:
+    es: A nivel de la encuesta, abriremos los sábados.
+    en: A nivel de la encuesta, abriremos los sábados.
+  porque:
+    es: '"A nivel de" tampoco sirve aquí.'
+    en: '"A nivel de" does not work here either.'
+- texto:
+    es: En base de la encuesta, abriremos los sábados.
+    en: En base de la encuesta, abriremos los sábados.
+  porque:
+    es: No es una expresión del español.
+    en: It is not a Spanish expression.
+pistas:
+- es: También valdría "según".
+  en: '"Según" would also work.'
+explicacion:
+  es: '"En base a" es una de las [[expresiones-desaconsejadas|expresiones que la norma desaconseja]].'
+  en: '"En base a" is one of the [[expresiones-desaconsejadas|expressions the norm advises against]].'

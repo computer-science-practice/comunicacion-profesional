@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- infinitivo-suelto
+enunciado:
+  es: '"Por último, recordar que la sala cierra a las ocho". ¿Qué le falta?'
+  en: '"Por último, recordar que la sala cierra a las ocho". What is missing?'
+opciones:
+- texto:
+    es: 'Nada: es la forma recomendada'
+    en: 'Nothing: it is the recommended form'
+  porque:
+    es: Se recomienda evitarla.
+    en: It is best avoided.
+- texto:
+    es: La palabra "de" delante de "que"
+    en: The word "de" before "que"
+  porque:
+    es: Se dice "recordar eso".
+    en: You say "recordar eso".
+- texto:
+    es: Un verbo que diga quién lo recuerda
+    en: A verb that says who is reminding
+  correcta: true
+  porque:
+    es: '"Les recordamos que…".'
+    en: '"Les recordamos que…".'
+- texto:
+    es: Una tilde en "último"
+    en: An accent on "último"
+  porque:
+    es: Ya la lleva.
+    en: It already has it.
+pistas:
+- es: ¿Quién habla?
+  en: Who is speaking?
+explicacion:
+  es: 'Es un [[infinitivo-suelto|infinitivo suelto]]: "Les recordamos que la sala cierra a las ocho".'
+  en: 'It is a [[infinitivo-suelto|loose infinitive]]: "Les recordamos que la sala cierra a las ocho".'

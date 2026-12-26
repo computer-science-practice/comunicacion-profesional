@@ -1,0 +1,9 @@
+nombre: { es: "Infinitivos que conviene evitar", en: "Infinitives to avoid" }
+tipo: regla
+definicion:
+  es: "No se usa el infinitivo para mandar algo a personas concretas ni para empezar una frase con \"recordar que\" o \"decir que\"."
+  en: "The infinitive is not used to tell specific people to do something or to start a sentence with \"recordar que\" or \"decir que\"."
+ejemplo:
+  es: "No: \"Recordar que cerramos\". Sí: \"Les recordamos que cerramos\"."
+  en: "No: \"Recordar que cerramos\". Yes: \"Les recordamos que cerramos\"."
+relacionados: [dar-instrucciones]

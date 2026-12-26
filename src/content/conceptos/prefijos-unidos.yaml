@@ -1,0 +1,9 @@
+nombre: { es: "Prefijos unidos", en: "Joined prefixes" }
+tipo: regla
+definicion:
+  es: "Los prefijos se escriben pegados a la palabra; con guion ante mayúscula o cifra y separados si la base son varias palabras."
+  en: "Prefixes are attached to the word; with a hyphen before a capital or a figure, and separate if the base is several words."
+ejemplo:
+  es: "\"Exdirectora\", \"antivirus\", \"ex primera ministra\"."
+  en: "\"Exdirectora\", \"antivirus\", \"ex primera ministra\"."
+relacionados: [guion-o-raya]

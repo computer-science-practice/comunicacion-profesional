@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tilde-en-las-preguntas
+enunciado:
+  es: ¿En qué frase lleva tilde "cuando"?
+  en: In which sentence does "cuando" have an accent?
+opciones:
+- texto:
+    es: Avísame cuando llegues.
+    en: Avísame cuando llegues.
+  porque:
+    es: Indica un momento, no pregunta.
+    en: It gives a moment; it does not ask.
+- texto:
+    es: Pregúntale cuando llega el pedido.
+    en: Pregúntale cuando llega el pedido.
+  correcta: true
+  porque:
+    es: 'Es una pregunta sin signos: "cuándo".'
+    en: 'It is a question without marks: "cuándo".'
+- texto:
+    es: Cuando hay prisa, se escribe peor.
+    en: Cuando hay prisa, se escribe peor.
+  porque:
+    es: Equivale a "si hay prisa".
+    en: It means "if there is a rush".
+- texto:
+    es: Lo haremos cuando se pueda.
+    en: Lo haremos cuando se pueda.
+  porque:
+    es: No pregunta nada.
+    en: It asks nothing.
+pistas:
+- es: En las cuatro está escrita sin ella; una está mal.
+  en: In all four it is written without one; one is wrong.
+explicacion:
+  es: '"Pregúntale cuándo (exactamente) llega": ver [[tilde-en-las-preguntas|tilde en las preguntas]].'
+  en: '"Pregúntale cuándo (exactamente) llega": see [[tilde-en-las-preguntas|accent in questions]].'

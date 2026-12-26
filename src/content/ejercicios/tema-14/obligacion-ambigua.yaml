@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- deber-y-deber-de
+enunciado:
+  es: 'Un aviso dice: "Los usuarios deben de devolver el equipo el viernes". ¿Por qué hay que cambiarlo?'
+  en: 'A notice says: "Los usuarios deben de devolver el equipo el viernes". Why does it have to be changed?'
+opciones:
+- texto:
+    es: '"Deben" tendría que ir en singular'
+    en: '"Deben" should be singular'
+  porque:
+    es: Los usuarios son varios.
+    en: There are several users.
+- texto:
+    es: Parece una suposición, y es una obligación
+    en: It looks like a supposition, and it is an obligation
+  correcta: true
+  porque:
+    es: '"Deben devolver" no deja dudas.'
+    en: '"Deben devolver" leaves no doubt.'
+- texto:
+    es: '"Los usuarios" necesita una coma detrás'
+    en: '"Los usuarios" needs a comma after it'
+  porque:
+    es: Separaría el sujeto del verbo.
+    en: It would separate the subject from the verb.
+- texto:
+    es: '"Equipo" necesita una tilde'
+    en: '"Equipo" needs an accent'
+  porque:
+    es: No la lleva.
+    en: It has none.
+pistas:
+- es: ¿Es una orden o alguien lo supone?
+  en: Is it an order or is someone supposing it?
+explicacion:
+  es: Para una orden, [[deber-y-deber-de|"deber"]] sin "de". En un aviso o un contrato esa palabra importa.
+  en: For an order, [[deber-y-deber-de|"deber"]] without "de". In a notice or a contract that word matters.

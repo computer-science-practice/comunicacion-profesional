@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- porque-y-por-que
+enunciado:
+  es: ¿Qué serie completa "No entiendo ___ falla. El ___ no está claro. Quizá sea ___ no hay memoria"?
+  en: Which series completes "No entiendo ___ falla. El ___ no está claro. Quizá sea ___ no hay memoria"?
+opciones:
+- texto:
+    es: por qué · porqué · porque
+    en: por qué · porqué · porque
+  correcta: true
+  porque:
+    es: Pregunta, nombre y causa.
+    en: Question, noun and cause.
+- texto:
+    es: porque · porqué · por qué
+    en: porque · porqué · por qué
+  porque:
+    es: La causa es la tercera.
+    en: The cause is the third.
+- texto:
+    es: por qué · porque · porqué
+    en: por qué · porque · porqué
+  porque:
+    es: Tras "el" va el nombre.
+    en: After "el" comes the noun.
+- texto:
+    es: porqué · por qué · porque
+    en: porqué · por qué · porque
+  porque:
+    es: El nombre es el segundo.
+    en: The noun is the second.
+pistas:
+- es: El que lleva "el" delante es un nombre.
+  en: The one with "el" before it is a noun.
+explicacion:
+  es: 'Tres formas y tres pruebas: "razón", "el motivo" y "ya que". Ver [[porque-y-por-que|porque y por
+    qué]].'
+  en: 'Three forms and three tests: "razón", "el motivo" and "ya que". See [[porque-y-por-que|porque and
+    por qué]].'

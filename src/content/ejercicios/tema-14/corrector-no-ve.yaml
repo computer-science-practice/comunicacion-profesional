@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-del-corrector
+enunciado:
+  es: ¿Qué error deja pasar un corrector que solo busca palabras que no existen?
+  en: Which mistake gets past a spellchecker that only looks for words that do not exist?
+opciones:
+- texto:
+    es: La salla está cerrada.
+    en: La salla está cerrada.
+  porque:
+    es: '"Salla" no existe.'
+    en: '"Salla" does not exist.'
+- texto:
+    es: La sala está cerrda.
+    en: La sala está cerrda.
+  porque:
+    es: '"Cerrda" no existe.'
+    en: '"Cerrda" does not exist.'
+- texto:
+    es: La sala estta cerrada.
+    en: La sala estta cerrada.
+  porque:
+    es: '"Estta" no existe.'
+    en: '"Estta" does not exist.'
+- texto:
+    es: La sala esta cerrada.
+    en: La sala esta cerrada.
+  correcta: true
+  porque:
+    es: '"Esta" existe.'
+    en: '"Esta" exists.'
+pistas:
+- es: Busca una palabra real en el sitio equivocado.
+  en: Look for a real word in the wrong place.
+explicacion:
+  es: Las palabras que existen son el [[limites-del-corrector|punto ciego]] del corrector.
+  en: Words that exist are the spellchecker's [[limites-del-corrector|blind spot]].

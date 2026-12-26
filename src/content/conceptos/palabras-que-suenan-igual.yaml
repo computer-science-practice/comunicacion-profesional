@@ -1,0 +1,7 @@
+nombre: { es: "Palabras que suenan igual", en: "Words that sound the same" }
+tipo: definicion
+definicion:
+  es: "Parejas como \"a ver\" y \"haber\", \"hay\" y \"ahí\", \"hecho\" y \"echo\". El corrector no las distingue."
+  en: "Pairs such as \"a ver\" and \"haber\", \"hay\" and \"ahí\", \"hecho\" and \"echo\". The spellchecker does not tell them apart."
+alias: { es: ["homófonos", "haya y halla"], en: ["homophones"] }
+relacionados: [limites-del-corrector]

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- infinitivo-suelto
+enunciado:
+  es: ¿En qué frase es adecuado el infinitivo?
+  en: In which sentence is the infinitive appropriate?
+opciones:
+- texto:
+    es: Marta, mandarme el acta, por favor.
+    en: Marta, mandarme el acta, por favor.
+  porque:
+    es: 'Se le pide a ella: "mándame".'
+    en: 'She is being asked: "mándame".'
+- texto:
+    es: Empujar para abrir (en una puerta)
+    en: Empujar para abrir (en una puerta)
+  correcta: true
+  porque:
+    es: Es una instrucción para cualquiera.
+    en: It is an instruction for anyone.
+- texto:
+    es: Chicos, venir a las nueve.
+    en: Chicos, venir a las nueve.
+  porque:
+    es: 'Se dirige a personas concretas: "venid".'
+    en: 'It addresses specific people: "venid".'
+- texto:
+    es: Añadir que el servicio es gratuito.
+    en: Añadir que el servicio es gratuito.
+  porque:
+    es: 'Falta quien lo añade: "Añadimos que…".'
+    en: 'Whoever adds it is missing: "Añadimos que…".'
+pistas:
+- es: ¿En cuál no se habla a nadie en concreto?
+  en: Which one is not addressed to anyone in particular?
+explicacion:
+  es: En carteles e instrucciones es normal; para hablar con alguien, no. Ver [[infinitivo-suelto|infinitivos
+    que conviene evitar]].
+  en: It is normal on signs and in instructions; not when talking to someone. See [[infinitivo-suelto|infinitives
+    to avoid]].

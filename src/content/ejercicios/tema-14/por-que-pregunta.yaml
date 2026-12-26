@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- porque-y-por-que
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: No sé porque no carga la página.
+    en: No sé porque no carga la página.
+  porque:
+    es: '"Porque" responde, no pregunta.'
+    en: '"Porque" answers, it does not ask.'
+- texto:
+    es: No sé por que no carga la página.
+    en: No sé por que no carga la página.
+  porque:
+    es: Falta la tilde.
+    en: The accent is missing.
+- texto:
+    es: No sé porqué no carga la página.
+    en: No sé porqué no carga la página.
+  porque:
+    es: '"Porqué" es un nombre y pediría "el".'
+    en: '"Porqué" is a noun and would need "el".'
+- texto:
+    es: No sé por qué no carga la página.
+    en: No sé por qué no carga la página.
+  correcta: true
+  porque:
+    es: Es una pregunta sin signos.
+    en: It is a question without marks.
+pistas:
+- es: ¿Cabe "razón" detrás?
+  en: Does "razón" fit after it?
+explicacion:
+  es: '"No sé por qué (razón) no carga": ver [[porque-y-por-que|porque y por qué]].'
+  en: '"No sé por qué (razón) no carga": see [[porque-y-por-que|porque and por qué]].'

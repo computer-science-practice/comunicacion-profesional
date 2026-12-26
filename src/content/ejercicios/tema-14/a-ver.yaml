@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- palabras-que-suenan-igual
+enunciado:
+  es: ¿Qué frase está bien escrita?
+  en: Which sentence is correctly written?
+opciones:
+- texto:
+    es: A ver si mañana puede haber reunión.
+    en: A ver si mañana puede haber reunión.
+  correcta: true
+  porque:
+    es: Primero se prueba, luego algo existe.
+    en: First something is tried, then something exists.
+- texto:
+    es: Haber si mañana puede a ver reunión.
+    en: Haber si mañana puede a ver reunión.
+  porque:
+    es: Están cambiadas.
+    en: They are swapped.
+- texto:
+    es: A ver si mañana puede a ver reunión.
+    en: A ver si mañana puede a ver reunión.
+  porque:
+    es: La segunda es el verbo "haber".
+    en: The second is the verb "haber".
+- texto:
+    es: Haber si mañana puede haber reunión.
+    en: Haber si mañana puede haber reunión.
+  porque:
+    es: La primera es "a ver".
+    en: The first is "a ver".
+pistas:
+- es: ¿Cuál puedes cambiar por "vamos a mirar"?
+  en: Which one can you replace with "vamos a mirar"?
+explicacion:
+  es: Son [[palabras-que-suenan-igual|dos palabras que suenan igual]] y el corrector no avisa.
+  en: They are [[palabras-que-suenan-igual|two words that sound the same]] and the spellchecker does not
+    warn you.

@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- limites-del-corrector
+- palabras-que-suenan-igual
+enunciado:
+  es: Elige una duda de ortografía que tengas a menudo y explícasela a un compañero con una prueba rápida
+    y dos ejemplos.
+  en: Choose a Spanish spelling doubt you often have and explain it to a colleague with a quick test and
+    two examples.
+extension:
+  min: 45
+  max: 95
+criterios:
+- es: La duda es una sola.
+  en: There is only one doubt.
+- es: La prueba se puede hacer sin saber gramática.
+  en: The test can be done without knowing grammar.
+- es: Hay un ejemplo de cada forma y los dos son correctos.
+  en: There is an example of each form and both are correct.
+- es: Dice si el corrector avisa o no.
+  en: It says whether the spellchecker warns or not.
+ejemplo: 'Siempre dudo entre "haya" y "halla". La prueba es cambiarla por "encuentra". Si funciona, es
+  "halla", con elle: "El programa halla la ruta más corta". Si no funciona, es "haya": "Avísame cuando
+  haya sitio".
+
+
+  En los correos casi siempre es la segunda. El corrector no ayuda, porque las dos palabras existen.'
+pistas:
+- es: Comprueba tu regla en un diccionario antes de explicarla.
+  en: Check your rule in a dictionary before explaining it.
+explicacion:
+  es: 'Añade algo que un manual no suele decir: cuál de las dos es más probable en ese tipo de texto.'
+  en: 'It adds something a handbook does not usually say: which of the two is more likely in that kind
+    of text.'

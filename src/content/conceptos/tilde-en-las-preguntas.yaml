@@ -1,0 +1,9 @@
+nombre: { es: "Tilde en qué, cómo, cuándo", en: "Accent on qué, cómo, cuándo" }
+tipo: regla
+definicion:
+  es: "Llevan tilde cuando preguntan o exclaman, aunque no haya signos de interrogación."
+  en: "They have an accent when they ask or exclaim, even without question marks."
+ejemplo:
+  es: "\"No sé cuándo vendrá\", pero \"avisa cuando llegues\"."
+  en: "\"No sé cuándo vendrá\", but \"avisa cuando llegues\"."
+relacionados: [interrogacion-y-exclamacion]

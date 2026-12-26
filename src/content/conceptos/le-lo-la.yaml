@@ -1,0 +1,10 @@
+nombre: { es: "Le, lo, la", en: "Le, lo, la" }
+tipo: regla
+definicion:
+  es: "\"Le\" es para la persona a quien se da o se dice algo; \"lo\" y \"la\", para lo que se da, se ve o se busca."
+  en: "\"Le\" is for the person to whom something is given or said; \"lo\" and \"la\" for what is given, seen or looked for."
+ejemplo:
+  es: "\"A Marta le envié el acta\". \"El acta la envié ayer\"."
+  en: "\"A Marta le envié el acta\". \"El acta la envié ayer\"."
+alias: { es: ["leísmo", "laísmo", "loísmo"], en: ["object pronouns"] }
+relacionados: [referencia-en-el-texto]

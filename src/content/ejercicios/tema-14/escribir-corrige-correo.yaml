@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- palabras-que-suenan-igual
+- haber-impersonal
+enunciado:
+  es: Corrige las seis palabras o expresiones mal escritas de este mensaje.
+  en: Correct the six misspelt words or expressions in this message.
+partida: 'Hola, Marta:
+
+
+  Ayer habían muchos usuarios en la sala. No se si podremos abrir mañana, por que falta un tecnico. Haber
+  si viene. Ya he echo el cartel.'
+extension:
+  min: 26
+  max: 32
+criterios:
+- es: Están corregidos los seis errores.
+  en: All six mistakes are corrected.
+- es: No se ha estropeado ninguna palabra que estaba bien.
+  en: No correct word has been spoilt.
+- es: El mensaje dice lo mismo.
+  en: The message says the same.
+ejemplo: 'Hola, Marta:
+
+
+  Ayer había muchos usuarios en la sala. No sé si podremos abrir mañana, porque falta un técnico. A ver
+  si viene. Ya he hecho el cartel.'
+pistas:
+- es: Hay tres en la segunda frase y uno en cada una de las otras.
+  en: There are three in the second sentence and one in each of the others.
+explicacion:
+  es: '"Había", "sé", "porque", "técnico", "a ver" y "hecho". Un corrector sencillo solo vería "tecnico".'
+  en: '"Había", "sé", "porque", "técnico", "a ver" and "hecho". A simple spellchecker would only see "tecnico".'

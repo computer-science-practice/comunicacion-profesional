@@ -1,0 +1,6 @@
+nombre: { es: "Expresiones desaconsejadas", en: "Expressions to avoid" }
+tipo: definicion
+definicion:
+  es: "Construcciones frecuentes que la norma rechaza, como \"en base a\", \"a nivel de\" sin altura ni rango y \"delante mío\"."
+  en: "Frequent constructions the norm rejects, such as \"en base a\", \"a nivel de\" with no height or rank and \"delante mío\"."
+relacionados: [rodeos, calcos]

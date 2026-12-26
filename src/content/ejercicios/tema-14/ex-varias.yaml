@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prefijos-unidos
+enunciado:
+  es: ¿Qué forma está bien escrita?
+  en: Which form is correctly written?
+opciones:
+- texto:
+    es: ex-jefa
+    en: ex-jefa
+  porque:
+    es: 'Con una sola palabra va unido: "exjefa".'
+    en: 'With a single word it is joined: "exjefa".'
+- texto:
+    es: ex jefa
+    en: ex jefa
+  porque:
+    es: 'Con una sola palabra va unido: "exjefa".'
+    en: 'With a single word it is joined: "exjefa".'
+- texto:
+    es: super-rápido
+    en: super-rápido
+  porque:
+    es: 'Va unido: "superrápido".'
+    en: 'It is joined: "superrápido".'
+- texto:
+    es: ex jefa de sala
+    en: ex jefa de sala
+  correcta: true
+  porque:
+    es: 'La base son varias palabras: va separado.'
+    en: 'The base is several words: it is separate.'
+pistas:
+- es: Mira cuántas palabras hay detrás del prefijo.
+  en: Look at how many words come after the prefix.
+explicacion:
+  es: '"Exjefa", pero "ex jefa de sala": ver [[prefijos-unidos|prefijos]].'
+  en: '"Exjefa", but "ex jefa de sala": see [[prefijos-unidos|prefixes]].'

@@ -1,0 +1,8 @@
+nombre: { es: "Dequeísmo y queísmo", en: "Dequeísmo and queísmo" }
+tipo: regla
+definicion:
+  es: "Poner \"de\" donde sobra o quitarlo donde hace falta. Se comprueba cambiando la frase por \"eso\" o \"de eso\"."
+  en: "Adding \"de\" where it is not needed or dropping it where it is. Check by replacing the clause with \"eso\" or \"de eso\"."
+ejemplo:
+  es: "\"Pienso que funciona\". \"Me alegro de que funcione\"."
+  en: "\"Pienso que funciona\". \"Me alegro de que funcione\"."

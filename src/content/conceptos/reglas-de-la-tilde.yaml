@@ -1,0 +1,10 @@
+nombre: { es: "Reglas de la tilde", en: "Rules for the written accent" }
+tipo: regla
+definicion:
+  es: "Última sílaba fuerte: tilde si acaba en vocal, \"n\" o \"s\". Penúltima: si no acaba así. Antes: siempre. También en mayúsculas."
+  en: "Last syllable strong: accent if it ends in a vowel, \"n\" or \"s\". Second last: if it does not. Earlier: always. On capitals too."
+ejemplo:
+  es: "\"Sesión\", \"móvil\", \"código\"; sin tilde, \"guion\" y \"examen\"."
+  en: "\"Sesión\", \"móvil\", \"código\"; without one, \"guion\" and \"examen\"."
+alias: { es: ["acento", "agudas, llanas y esdrújulas"], en: ["accent marks", "stress"] }
+relacionados: [tilde-diacritica, tilde-en-las-preguntas]

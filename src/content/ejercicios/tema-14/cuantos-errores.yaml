@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- palabras-que-suenan-igual
+- haber-impersonal
+- porque-y-por-que
+enunciado:
+  es: ¿Cuántas palabras están mal escritas en este mensaje?
+  en: How many words are misspelt in this message?
+figura:
+  texto: Ayer hubieron problemas con la red. No sabemos porque, pero ahí que revisarla. A ver si hoy no
+    falla.
+opciones:
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: Repasa las tres frases.
+    en: Check all three sentences.
+- texto:
+    es: Cuatro
+    en: Four
+  porque:
+    es: '"A ver" está bien.'
+    en: '"A ver" is right.'
+- texto:
+    es: Tres
+    en: Three
+  correcta: true
+  porque:
+    es: '"Hubo", "por qué" y "hay".'
+    en: '"Hubo", "por qué" and "hay".'
+- texto:
+    es: Dos
+    en: Two
+  porque:
+    es: Mira también "ahí que".
+    en: Look at "ahí que" too.
+pistas:
+- es: Comprueba "hubieron", "porque", "ahí" y "a ver" con su prueba.
+  en: Check "hubieron", "porque", "ahí" and "a ver" with their tests.
+explicacion:
+  es: '"Ayer hubo problemas con la red. No sabemos por qué, pero hay que revisarla. A ver si hoy no falla".
+    Un corrector sencillo no marcaría ninguna.'
+  en: '"Ayer hubo problemas con la red. No sabemos por qué, pero hay que revisarla. A ver si hoy no falla".
+    A simple spellchecker would mark none.'

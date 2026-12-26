@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- tilde-diacritica
+enunciado:
+  es: ¿Verdadero o falso? En "Solo quedan dos sillas", la Academia obliga a poner tilde en "solo".
+  en: True or false? In "Solo quedan dos sillas", the Academy requires an accent on "solo".
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se puede entender de dos maneras?
+  en: Can it be understood in two ways?
+explicacion:
+  es: No obliga nunca; solo la permite si quien escribe ve un doble sentido. Lo normal es [[tilde-diacritica|no
+    ponerla]].
+  en: It never requires it; it only allows it if the writer sees a double meaning. The normal thing is
+    [[tilde-diacritica|not to use it]].
