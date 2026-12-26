@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-con-conectores
+- coma-de-enumeracion
+- coma-de-inciso
+enunciado:
+  es: ¿Cuántas comas faltan?
+  en: How many commas are missing?
+figura:
+  texto: Además la biblioteca que está recién pintada tiene mesas sillas y enchufes nuevos.
+opciones:
+- texto:
+    es: Dos
+    en: Two
+  porque:
+    es: El inciso ya necesita dos.
+    en: The aside alone needs two.
+- texto:
+    es: Tres
+    en: Three
+  porque:
+    es: Repasa el comienzo y la enumeración.
+    en: Check the beginning and the list.
+- texto:
+    es: Cinco
+    en: Five
+  porque:
+    es: Ante la última "y" no va.
+    en: None goes before the last "y".
+- texto:
+    es: Cuatro
+    en: Four
+  correcta: true
+  porque:
+    es: Tras "Además", dos del inciso y una entre "mesas" y "sillas".
+    en: After "Además", two for the aside and one between "mesas" and "sillas".
+pistas:
+- es: 'Solo hay una biblioteca: "que está recién pintada" es una aclaración.'
+  en: 'There is only one library: "que está recién pintada" is a clarification.'
+explicacion:
+  es: '"Además, la biblioteca, que está recién pintada, tiene mesas, sillas y enchufes nuevos".'
+  en: '"Además, la biblioteca, que está recién pintada, tiene mesas, sillas y enchufes nuevos".'

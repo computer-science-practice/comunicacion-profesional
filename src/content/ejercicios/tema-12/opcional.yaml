@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-de-lo-antepuesto
+enunciado:
+  es: ¿En qué frase se puede elegir entre poner la coma o no?
+  en: In which sentence can you choose whether to use the comma?
+opciones:
+- texto:
+    es: El martes (,) abriremos a las ocho.
+    en: El martes (,) abriremos a las ocho.
+  correcta: true
+  porque:
+    es: Es un dato breve de tiempo al comienzo.
+    en: It is a short detail of time at the beginning.
+- texto:
+    es: 'Hola (,) Marta:'
+    en: 'Hola (,) Marta:'
+  porque:
+    es: Es obligatoria.
+    en: It is compulsory.
+- texto:
+    es: Los técnicos (,) abrieron la caja.
+    en: Los técnicos (,) abrieron la caja.
+  porque:
+    es: Está prohibida.
+    en: It is forbidden.
+- texto:
+    es: Si no viene nadie antes de las ocho (,) cerraremos la sala.
+    en: Si no viene nadie antes de las ocho (,) cerraremos la sala.
+  porque:
+    es: Una condición así de larga, delante, la lleva.
+    en: A condition this long, at the beginning, takes it.
+pistas:
+- es: Tres tienen regla fija.
+  en: Three have a fixed rule.
+explicacion:
+  es: Con lo [[coma-de-lo-antepuesto|antepuesto]] corto se elige; lo importante es mantener el criterio.
+  en: With a short [[coma-de-lo-antepuesto|fronted]] detail you choose; what matters is keeping to the
+    criterion.

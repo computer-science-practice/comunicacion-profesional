@@ -1,0 +1,10 @@
+nombre: { es: "Coma del verbo omitido", en: "Comma for an omitted verb" }
+tipo: regla
+definicion:
+  es: "Cuando se quita un verbo que ya ha salido, se recomienda poner una coma en su lugar."
+  en: "When a verb that has already appeared is left out, a comma in its place is recommended."
+ejemplo:
+  es: "\"La sala 2 tiene ocho sillas; la 3, doce\"."
+  en: "\"La sala 2 tiene ocho sillas; la 3, doce\"."
+alias: { es: ["coma elíptica", "elipsis"], en: ["gapping comma", "ellipsis"] }
+relacionados: [coma-entre-sujeto-y-verbo]

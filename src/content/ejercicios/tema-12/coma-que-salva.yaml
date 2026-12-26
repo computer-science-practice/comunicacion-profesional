@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-de-lo-antepuesto
+enunciado:
+  es: ¿Qué frase obliga a volver atrás para entenderla?
+  en: Which sentence forces you to go back to understand it?
+opciones:
+- texto:
+    es: Cuando terminen de comer los técnicos revisarán la sala.
+    en: Cuando terminen de comer los técnicos revisarán la sala.
+  correcta: true
+  porque:
+    es: Se lee "terminen de comer los técnicos" y luego sobra el verbo.
+    en: You read "terminen de comer los técnicos" and then there is a verb left over.
+- texto:
+    es: Cuando terminen de comer, los técnicos revisarán la sala.
+    en: Cuando terminen de comer, los técnicos revisarán la sala.
+  porque:
+    es: La coma enseña dónde acaba la primera parte.
+    en: The comma shows where the first part ends.
+- texto:
+    es: Después de comer, los técnicos revisarán la sala.
+    en: Después de comer, los técnicos revisarán la sala.
+  porque:
+    es: No hay tropiezo.
+    en: There is no stumble.
+- texto:
+    es: Los técnicos revisarán la sala cuando terminen de comer.
+    en: Los técnicos revisarán la sala cuando terminen de comer.
+  porque:
+    es: En el orden normal no hace falta coma.
+    en: In the normal order no comma is needed.
+pistas:
+- es: Léelas en voz alta sin haberlas preparado.
+  en: Read them aloud without preparing.
+explicacion:
+  es: Lo [[coma-de-lo-antepuesto|antepuesto]] se cierra con coma para que el lector no se pase de largo.
+  en: What is [[coma-de-lo-antepuesto|fronted]] is closed with a comma so that the reader does not overshoot.

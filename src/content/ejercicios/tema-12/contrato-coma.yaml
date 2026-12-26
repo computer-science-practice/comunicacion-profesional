@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicativas-y-especificativas
+enunciado:
+  es: 'Un acuerdo dice: "Los ordenadores que tengan más de cinco años se cambiarán". Alguien lo copia
+    así: "Los ordenadores, que tienen más de cinco años, se cambiarán". ¿Qué ha cambiado?'
+  en: 'An agreement says: "Los ordenadores que tengan más de cinco años se cambiarán". Someone copies
+    it like this: "Los ordenadores, que tienen más de cinco años, se cambiarán". What has changed?'
+opciones:
+- texto:
+    es: 'Nada: las comas solo ayudan a respirar'
+    en: 'Nothing: the commas just help you breathe'
+  porque:
+    es: Cambian de qué ordenadores se habla.
+    en: They change which computers are meant.
+- texto:
+    es: Ahora solo se cambian los que tienen justo cinco años
+    en: Now only those exactly five years old are replaced
+  porque:
+    es: Dice "más de cinco".
+    en: It says "more than five".
+- texto:
+    es: Ahora hay que cambiarlos todos, no solo los viejos
+    en: Now all of them have to be replaced, not just the old ones
+  correcta: true
+  porque:
+    es: Y además afirma que todos son viejos.
+    en: And it also claims that they are all old.
+- texto:
+    es: Ahora ya no es obligatorio cambiarlos
+    en: Now replacing them is no longer compulsory
+  porque:
+    es: '"Se cambiarán" sigue igual.'
+    en: '"Se cambiarán" is still the same.'
+pistas:
+- es: ¿Cuántos ordenadores hay que comprar en cada caso?
+  en: How many computers have to be bought in each case?
+explicacion:
+  es: 'Dos comas pueden costar mucho dinero: ver [[explicativas-y-especificativas|explicativas y especificativas]].'
+  en: 'Two commas can cost a lot of money: see [[explicativas-y-especificativas|explanatory and defining
+    clauses]].'

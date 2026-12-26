@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-de-inciso
+enunciado:
+  es: ¿Verdadero o falso? Un inciso en medio de la frase puede llevar solo la coma de apertura si es corto.
+  en: True or false? An aside in the middle of the sentence can have only the opening comma if it is short.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Abrirías un paréntesis sin cerrarlo?
+  en: Would you open a bracket without closing it?
+explicacion:
+  es: Siempre son [[coma-de-inciso|dos]], salvo que la frase acabe ahí y el punto haga de cierre.
+  en: There are always [[coma-de-inciso|two]], unless the sentence ends there and the full stop closes
+    it.

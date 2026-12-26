@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- repasar-las-comas
+- longitud-de-la-frase
+enunciado:
+  es: Esta frase tiene todas sus comas bien puestas. ¿Qué conviene hacer con ella?
+  en: This sentence has all its commas in the right place. What should be done with it?
+figura:
+  texto: Marta, que volvió el lunes, dijo que, si no llegaban las pantallas, la formación, que estaba
+    prevista para el martes, tendría que aplazarse, aunque, en su opinión, era una pena.
+opciones:
+- texto:
+    es: Partirla en dos o tres frases
+    en: Split it into two or three sentences
+  correcta: true
+  porque:
+    es: Es correcta, y agota.
+    en: It is correct, and exhausting.
+- texto:
+    es: Cambiar la mitad de las comas por paréntesis
+    en: Change half the commas to brackets
+  porque:
+    es: Seguiría llena de desvíos.
+    en: It would still be full of detours.
+- texto:
+    es: Dejarla, porque no tiene ningún error
+    en: Leave it, because it has no mistakes
+  porque:
+    es: Correcto no quiere decir claro.
+    en: Correct does not mean clear.
+- texto:
+    es: Quitar las comas de los incisos
+    en: Remove the commas from the asides
+  porque:
+    es: Entonces sería incorrecta.
+    en: Then it would be incorrect.
+pistas:
+- es: Cuenta las comas.
+  en: Count the commas.
+explicacion:
+  es: '"Marta volvió el lunes. Dijo que, si no llegaban las pantallas, habría que aplazar la formación
+    del martes, y que era una pena". Cumplir las reglas es lo mínimo.'
+  en: '"Marta volvió el lunes. Dijo que, si no llegaban las pantallas, habría que aplazar la formación
+    del martes, y que era una pena". Following the rules is the minimum.'

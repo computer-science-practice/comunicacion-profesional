@@ -27,7 +27,7 @@ A full explanation of each topic in the subject.
 
 ## Correcting it
 
-12. The comma
+12. [The comma](tema-12/)
 13. The other punctuation marks
 14. Spelling and grammar doubts
 15. Capitals, italics, numbers and lists

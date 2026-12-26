@@ -30,3 +30,7 @@ IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarl
 9. [Frases claras](tema-9/)
 10. [Conectores](tema-10/)
 11. [Palabras precisas, términos y extranjerismos](tema-11/)
+
+## Corregirlo
+
+12. [La coma](tema-12/)

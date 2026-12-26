@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-del-verbo-omitido
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: El Puerto abre a las nueve; Montes a las, diez.
+    en: El Puerto abre a las nueve; Montes a las, diez.
+  porque:
+    es: La coma está en un sitio sin sentido.
+    en: The comma is in a meaningless place.
+- texto:
+    es: El Puerto, abre a las nueve; Montes a las diez.
+    en: El Puerto, abre a las nueve; Montes a las diez.
+  porque:
+    es: Pone la coma donde está prohibida y no donde hace falta.
+    en: It puts the comma where it is forbidden and not where it is needed.
+- texto:
+    es: El Puerto abre a las nueve, Montes, a las diez.
+    en: El Puerto abre a las nueve, Montes, a las diez.
+  porque:
+    es: Con una coma en el centro no se ve dónde acaba cada parte.
+    en: With a comma in the middle you cannot see where each part ends.
+- texto:
+    es: El Puerto abre a las nueve; Montes, a las diez.
+    en: El Puerto abre a las nueve; Montes, a las diez.
+  correcta: true
+  porque:
+    es: La coma ocupa el lugar de "abre".
+    en: The comma takes the place of "abre".
+pistas:
+- es: ¿Qué verbo falta en la segunda parte?
+  en: Which verb is missing in the second part?
+explicacion:
+  es: '"Montes (abre) a las diez": la [[coma-del-verbo-omitido|coma]] lo sustituye.'
+  en: '"Montes (abre) a las diez": the [[coma-del-verbo-omitido|comma]] replaces it.'

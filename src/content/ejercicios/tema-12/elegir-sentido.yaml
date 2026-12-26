@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- explicativas-y-especificativas
+enunciado:
+  es: Hay ocho bibliotecas y solo tres tienen ascensor. Irene quiere decir que esas tres participarán.
+    ¿Qué escribe?
+  en: There are eight libraries and only three have a lift. Irene wants to say that those three will take
+    part. What does she write?
+opciones:
+- texto:
+    es: Participarán las bibliotecas que tienen ascensor.
+    en: Participarán las bibliotecas que tienen ascensor.
+  correcta: true
+  porque:
+    es: Sin coma, elige las tres.
+    en: Without a comma, it picks out the three.
+- texto:
+    es: Las bibliotecas que tienen ascensor, participarán.
+    en: Las bibliotecas que tienen ascensor, participarán.
+  porque:
+    es: Elige bien, pero separa el sujeto del verbo.
+    en: It picks out the right ones, but separates the subject from the verb.
+- texto:
+    es: Participarán las bibliotecas, que tienen ascensor.
+    en: Participarán las bibliotecas, que tienen ascensor.
+  porque:
+    es: Dice que participan todas y que todas lo tienen.
+    en: It says that they all take part and they all have one.
+- texto:
+    es: Las bibliotecas, que tienen ascensor, participarán.
+    en: Las bibliotecas, que tienen ascensor, participarán.
+  porque:
+    es: Dice lo mismo que la anterior.
+    en: It says the same as the previous one.
+pistas:
+- es: Son algunas, no todas.
+  en: They are some, not all.
+explicacion:
+  es: 'Dos pasos: sin comas, porque se [[explicativas-y-especificativas|eligen algunas]], y sin coma ante
+    el verbo.'
+  en: 'Two steps: no commas, because [[explicativas-y-especificativas|some are picked out]], and no comma
+    before the verb.'

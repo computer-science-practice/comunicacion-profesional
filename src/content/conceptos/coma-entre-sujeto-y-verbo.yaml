@@ -1,0 +1,13 @@
+nombre: { es: "Sin coma entre sujeto y verbo", en: "No comma between subject and verb" }
+tipo: regla
+definicion:
+  es: "No se pone coma entre el sujeto y el verbo, aunque el sujeto sea largo y se haga una pausa al leer."
+  en: "There is no comma between the subject and the verb, even if the subject is long and you pause when reading."
+ejemplo:
+  es: "\"Las personas que no tengan código deben llamar\"."
+  en: "\"Las personas que no tengan código deben llamar\"."
+alias: { es: ["coma criminal", "coma asesina"], en: ["forbidden comma", "comma after the subject"] }
+relacionados: [coma-de-inciso, orden-de-la-frase]
+errores:
+  - es: "Ponerla \"porque ahí se respira\"."
+    en: "Putting it in \"because that is where you breathe\"."

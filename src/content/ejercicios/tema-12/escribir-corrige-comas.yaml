@@ -1,0 +1,35 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- coma-entre-sujeto-y-verbo
+- repasar-las-comas
+enunciado:
+  es: 'Corrige las comas de este párrafo: hay algunas que sobran y otras que faltan. No cambies las palabras.'
+  en: 'Correct the commas in this paragraph: some are not needed and others are missing. Do not change
+    the words.'
+partida: El equipo que preparó la formación, quiere repetirla. La sala 2 que es la más grande, estará
+  libre el martes. Si alguien necesita otra fecha puede pedirla, a Irene. La de abril en cambio, está
+  completa pero, quizá haya otra en mayo.
+extension:
+  min: 35
+  max: 45
+criterios:
+- es: Ninguna coma separa un sujeto de su verbo.
+  en: No comma separates a subject from its verb.
+- es: Los incisos y "en cambio" van entre dos comas.
+  en: The asides and "en cambio" go between two commas.
+- es: '"Pero" lleva la coma delante.'
+  en: '"Pero" has the comma before it.'
+- es: No ha cambiado ninguna palabra.
+  en: No word has changed.
+ejemplo: El equipo que preparó la formación quiere repetirla. La sala 2, que es la más grande, estará
+  libre el martes. Si alguien necesita otra fecha, puede pedirla a Irene. La de abril, en cambio, está
+  completa, pero quizá haya otra en mayo.
+pistas:
+- es: Repasa frase a frase con las cuatro preguntas del tema.
+  en: Go sentence by sentence with the four questions of the topic.
+explicacion:
+  es: '"El equipo que preparó la formación" elige un equipo entre varios, así que no lleva comas; "la
+    sala 2, que es la más grande," añade un dato sobre una sala ya identificada.'
+  en: '"El equipo que preparó la formación" picks out one team among several, so it has no commas; "la
+    sala 2, que es la más grande," adds a fact about a room already identified.'

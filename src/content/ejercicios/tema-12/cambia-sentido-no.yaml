@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- repasar-las-comas
+enunciado:
+  es: ¿Qué diferencia hay entre "No funciona" y "No, funciona"?
+  en: What is the difference between "No funciona" and "No, funciona"?
+opciones:
+- texto:
+    es: La segunda está mal puntuada
+    en: The second is wrongly punctuated
+  porque:
+    es: Es correcta, con otro sentido.
+    en: It is correct, with another meaning.
+- texto:
+    es: La primera es una pregunta y la segunda no
+    en: The first is a question and the second is not
+  porque:
+    es: Ninguna lo es.
+    en: Neither is.
+- texto:
+    es: 'Ninguna: la segunda solo es más expresiva'
+    en: 'None: the second is just more expressive'
+  porque:
+    es: Dicen lo contrario.
+    en: They say the opposite.
+- texto:
+    es: La primera dice que no funciona; la segunda, que sí
+    en: The first says it does not work; the second, that it does
+  correcta: true
+  porque:
+    es: En la segunda, "no" contesta a otra cosa.
+    en: In the second, "no" is answering something else.
+pistas:
+- es: 'Imagina que te preguntan: "¿Está roto?".'
+  en: 'Imagine you are asked: "¿Está roto?".'
+explicacion:
+  es: Por eso merece la pena [[repasar-las-comas|repasarlas]].
+  en: That is why it is worth [[repasar-las-comas|checking them]].

@@ -1,0 +1,6 @@
+nombre: { es: "Repasar las comas", en: "Checking the commas" }
+tipo: metodo
+definicion:
+  es: "Cuatro preguntas: ¿separo sujeto y verbo?, ¿cierro los incisos?, ¿llevan coma los nombres y los conectores?, ¿hay demasiadas comas y falta un punto?"
+  en: "Four questions: do I separate subject and verb? do I close the asides? do names and connectors have a comma? are there too many commas and a full stop missing?"
+relacionados: [coma-entre-sujeto-y-verbo, coma-de-inciso, longitud-de-la-frase]

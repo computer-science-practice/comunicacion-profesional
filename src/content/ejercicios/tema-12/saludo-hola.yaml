@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-del-vocativo
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Hola Marta,
+    en: Hola Marta,
+  porque:
+    es: Falta la coma delante del nombre.
+    en: The comma before the name is missing.
+- texto:
+    es: 'Hola Marta:'
+    en: 'Hola Marta:'
+  porque:
+    es: Falta la coma del vocativo.
+    en: The comma of the vocative is missing.
+- texto:
+    es: 'Hola, Marta:'
+    en: 'Hola, Marta:'
+  correcta: true
+  porque:
+    es: El nombre de la persona a la que se saluda va tras coma.
+    en: The name of the person being greeted goes after a comma.
+- texto:
+    es: 'Hola: Marta'
+    en: 'Hola: Marta'
+  porque:
+    es: Los dos puntos van al final.
+    en: The colon goes at the end.
+pistas:
+- es: ¿A quién llamas?
+  en: Who are you calling?
+explicacion:
+  es: Es un [[coma-del-vocativo|vocativo]]. Los dos puntos cierran el saludo.
+  en: It is a [[coma-del-vocativo|vocative]]. The colon closes the greeting.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-del-vocativo
+enunciado:
+  es: ¿Qué frase le pide algo a Álvaro?
+  en: Which sentence asks Álvaro for something?
+opciones:
+- texto:
+    es: Álvaro revisa los avisos.
+    en: Álvaro revisa los avisos.
+  porque:
+    es: Cuenta lo que hace.
+    en: It tells what he does.
+- texto:
+    es: Los avisos los revisa Álvaro.
+    en: Los avisos los revisa Álvaro.
+  porque:
+    es: Cuenta quién lo hace.
+    en: It tells who does it.
+- texto:
+    es: Revisa los avisos de Álvaro.
+    en: Revisa los avisos de Álvaro.
+  porque:
+    es: Se lo pide a otra persona.
+    en: It asks someone else.
+- texto:
+    es: Álvaro, revisa los avisos.
+    en: Álvaro, revisa los avisos.
+  correcta: true
+  porque:
+    es: Lo llama y le pide que lo haga.
+    en: It calls him and asks him to do it.
+pistas:
+- es: ¿En cuál lo llaman por su nombre?
+  en: In which one is he called by name?
+explicacion:
+  es: Sin la coma del [[coma-del-vocativo|vocativo]], la petición se convierte en una noticia.
+  en: Without the comma of the [[coma-del-vocativo|vocative]], the request becomes a piece of news.

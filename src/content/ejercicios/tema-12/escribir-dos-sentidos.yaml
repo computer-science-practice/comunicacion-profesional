@@ -1,0 +1,31 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- explicativas-y-especificativas
+enunciado:
+  es: Escribe dos frases con las mismas palabras y distinto sentido, una con comas y otra sin ellas, y
+    explica en una línea qué dice cada una.
+  en: Write two sentences with the same words and different meanings, one with commas and the other without,
+    and explain in one line what each one says.
+extension:
+  min: 25
+  max: 70
+criterios:
+- es: Las dos frases tienen las mismas palabras.
+  en: The two sentences have the same words.
+- es: Las dos están bien puntuadas.
+  en: Both are correctly punctuated.
+- es: La explicación dice de quién o de qué se habla en cada una.
+  en: The explanation says who or what each one is about.
+ejemplo: 'Los alumnos que aprobaron fueron a la excursión. (Solo fueron los aprobados.)
+
+
+  Los alumnos, que aprobaron, fueron a la excursión. (Aprobaron todos y fueron todos.)'
+pistas:
+- es: Piensa en un grupo del que se pueda hablar entero o en parte.
+  en: Think of a group you can talk about as a whole or in part.
+explicacion:
+  es: 'Es la diferencia entre [[explicativas-y-especificativas|elegir y añadir]]. Hay otras posibles:
+    "No, espera" y "No espera".'
+  en: 'It is the difference between [[explicativas-y-especificativas|picking out and adding]]. There are
+    other options: "No, espera" and "No espera".'

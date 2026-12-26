@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-de-lo-antepuesto
+- coma-de-inciso
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Cuando llegue el pedido que será el jueves, avisa a Marta.
+    en: Cuando llegue el pedido que será el jueves, avisa a Marta.
+  porque:
+    es: Falta abrir el inciso.
+    en: The aside is not opened.
+- texto:
+    es: Cuando llegue, el pedido, que será el jueves, avisa a Marta.
+    en: Cuando llegue, el pedido, que será el jueves, avisa a Marta.
+  porque:
+    es: Separa el verbo de su sujeto.
+    en: It separates the verb from its subject.
+- texto:
+    es: Cuando llegue el pedido, que será el jueves, avisa a Marta.
+    en: Cuando llegue el pedido, que será el jueves, avisa a Marta.
+  correcta: true
+  porque:
+    es: Una coma cierra lo que se adelanta y dos encierran el inciso.
+    en: One comma closes what is moved to the front and two enclose the aside.
+- texto:
+    es: Cuando llegue el pedido, que será el jueves avisa a Marta.
+    en: Cuando llegue el pedido, que será el jueves avisa a Marta.
+  porque:
+    es: Falta cerrar el inciso.
+    en: The aside is not closed.
+pistas:
+- es: La segunda coma hace dos trabajos a la vez.
+  en: The second comma does two jobs at once.
+explicacion:
+  es: 'La que cierra el [[coma-de-inciso|inciso]] sirve también para cerrar lo [[coma-de-lo-antepuesto|antepuesto]]:
+    no se ponen dos seguidas.'
+  en: 'The one that closes the [[coma-de-inciso|aside]] also closes what was [[coma-de-lo-antepuesto|fronted]]:
+    you do not put two in a row.'

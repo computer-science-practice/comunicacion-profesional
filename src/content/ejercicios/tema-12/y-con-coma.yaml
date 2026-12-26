@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-de-enumeracion
+enunciado:
+  es: ¿En qué frase es correcta la coma delante de "y"?
+  en: In which sentence is the comma before "y" correct?
+opciones:
+- texto:
+    es: Compramos papel, tinta, y sobres.
+    en: Compramos papel, tinta, y sobres.
+  porque:
+    es: Es una serie sencilla.
+    en: It is a simple series.
+- texto:
+    es: Marta, y Pablo hablaron una hora.
+    en: Marta, y Pablo hablaron una hora.
+  porque:
+    es: Separa dos sujetos unidos.
+    en: It separates two joined subjects.
+- texto:
+    es: Llegó, y saludó.
+    en: Llegó, y saludó.
+  porque:
+    es: 'Nada lo pide: son dos acciones seguidas del mismo sujeto.'
+    en: 'Nothing calls for it: they are two actions in a row by the same subject.'
+- texto:
+    es: Marta, la directora, y Pablo hablaron una hora.
+    en: Marta, la directora, y Pablo hablaron una hora.
+  correcta: true
+  porque:
+    es: Cierra el inciso "la directora".
+    en: It closes the aside "la directora".
+pistas:
+- es: ¿En cuál la coma forma pareja con otra?
+  en: In which one does the comma pair up with another?
+explicacion:
+  es: La coma no es de la "y", sino del [[coma-de-inciso|inciso]].
+  en: The comma does not belong to "y" but to the [[coma-de-inciso|aside]].

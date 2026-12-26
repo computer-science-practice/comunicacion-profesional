@@ -1,0 +1,10 @@
+nombre: { es: "Coma en la enumeración", en: "Comma in a list" }
+tipo: regla
+definicion:
+  es: "Separa los elementos; el último se une con \"y\", \"o\" o \"ni\" sin coma, salvo que lo que sigue no sea un elemento más o se cierre un inciso."
+  en: "It separates the items; the last is joined with \"y\", \"o\" or \"ni\" with no comma, unless what follows is not one more item or an aside is closing."
+ejemplo:
+  es: "\"Trae el carné, el código y un bolígrafo\"."
+  en: "\"Trae el carné, el código y un bolígrafo\"."
+alias: { es: ["coma antes de y", "lista", "etcétera"], en: ["comma before and", "serial comma"] }
+relacionados: [coma-de-inciso]

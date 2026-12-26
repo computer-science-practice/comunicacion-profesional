@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-con-conectores
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: La sala 4, en cambio, está libre.
+    en: La sala 4, en cambio, está libre.
+  correcta: true
+  porque:
+    es: En medio de la frase, el conector va entre dos comas.
+    en: In the middle of the sentence, the connector goes between two commas.
+- texto:
+    es: La sala 4, en cambio está libre.
+    en: La sala 4, en cambio está libre.
+  porque:
+    es: Falta la segunda.
+    en: The second is missing.
+- texto:
+    es: La sala 4 en cambio, está libre.
+    en: La sala 4 en cambio, está libre.
+  porque:
+    es: Falta la primera.
+    en: The first is missing.
+- texto:
+    es: La sala 4 en, cambio, está libre.
+    en: La sala 4 en, cambio, está libre.
+  porque:
+    es: Parte el conector.
+    en: It breaks the connector.
+pistas:
+- es: Quítalo y comprueba que la frase sigue completa.
+  en: Remove it and check that the sentence is still complete.
+explicacion:
+  es: 'Se trata como un inciso: ver [[coma-con-conectores|conectores]].'
+  en: 'It is treated like an aside: see [[coma-con-conectores|connectors]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- coma-entre-sujeto-y-verbo
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Quien no pueda asistir a la formación, tendrá otra fecha en abril.
+    en: Quien no pueda asistir a la formación, tendrá otra fecha en abril.
+  porque:
+    es: Separa el sujeto del verbo.
+    en: It separates the subject from the verb.
+- texto:
+    es: Quien no pueda asistir a la formación tendrá otra fecha en abril.
+    en: Quien no pueda asistir a la formación tendrá otra fecha en abril.
+  correcta: true
+  porque:
+    es: '"Quien no pueda asistir a la formación" es el sujeto.'
+    en: '"Quien no pueda asistir a la formación" is the subject.'
+- texto:
+    es: Quien, no pueda asistir a la formación, tendrá otra fecha en abril.
+    en: Quien, no pueda asistir a la formación, tendrá otra fecha en abril.
+  porque:
+    es: Separa "quien" de su verbo.
+    en: It separates "quien" from its verb.
+- texto:
+    es: Quien no pueda asistir, a la formación tendrá otra fecha en abril.
+    en: Quien no pueda asistir, a la formación tendrá otra fecha en abril.
+  porque:
+    es: Parte el sujeto.
+    en: It breaks the subject.
+pistas:
+- es: ¿Quién tendrá otra fecha?
+  en: Who will have another date?
+explicacion:
+  es: La pausa existe al hablar; la [[coma-entre-sujeto-y-verbo|coma]], no.
+  en: The pause exists in speech; the [[coma-entre-sujeto-y-verbo|comma]] does not.

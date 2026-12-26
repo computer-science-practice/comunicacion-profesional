@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-de-lo-antepuesto
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Si pierde, el carné, avise en el mostrador.
+    en: Si pierde, el carné, avise en el mostrador.
+  porque:
+    es: Separa "pierde" de lo que se pierde.
+    en: It separates "pierde" from what is lost.
+- texto:
+    es: Si, pierde el carné, avise en el mostrador.
+    en: Si, pierde el carné, avise en el mostrador.
+  porque:
+    es: Separa "si" de su verbo.
+    en: It separates "si" from its verb.
+- texto:
+    es: Si pierde el carné, avise en el mostrador.
+    en: Si pierde el carné, avise en el mostrador.
+  correcta: true
+  porque:
+    es: La condición va delante y se separa.
+    en: The condition goes first and is separated.
+- texto:
+    es: Si pierde el carné avise, en el mostrador.
+    en: Si pierde el carné avise, en el mostrador.
+  porque:
+    es: La coma está en otro sitio.
+    en: The comma is in the wrong place.
+pistas:
+- es: ¿Dónde acaba la condición?
+  en: Where does the condition end?
+explicacion:
+  es: Lo que se [[coma-de-lo-antepuesto|adelanta]] se marca con una coma.
+  en: What is [[coma-de-lo-antepuesto|moved to the front]] is marked with a comma.

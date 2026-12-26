@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-con-conectores
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: No fue un error, sino, una prueba; por tanto no hay que corregirlo.
+    en: No fue un error, sino, una prueba; por tanto no hay que corregirlo.
+  porque:
+    es: Sobra la de detrás de "sino" y falta la de "por tanto".
+    en: The one after "sino" is not needed and the one for "por tanto" is missing.
+- texto:
+    es: No fue un error, sino una prueba; por tanto, no hay que corregirlo.
+    en: No fue un error, sino una prueba; por tanto, no hay que corregirlo.
+  correcta: true
+  porque:
+    es: '"Sino" la lleva delante y "por tanto", detrás.'
+    en: '"Sino" has it before and "por tanto", after.'
+- texto:
+    es: No fue un error sino una prueba; por tanto no, hay que corregirlo.
+    en: No fue un error sino una prueba; por tanto no, hay que corregirlo.
+  porque:
+    es: 'Dice lo contrario: "no, hay que corregirlo".'
+    en: 'It says the opposite: "no, hay que corregirlo".'
+- texto:
+    es: No, fue un error, sino una prueba; por tanto, no hay que corregirlo.
+    en: No, fue un error, sino una prueba; por tanto, no hay que corregirlo.
+  porque:
+    es: Al separar "no" se afirma que fue un error.
+    en: Separating "no" claims that it was a mistake.
+pistas:
+- es: Mira también qué le pasa al "no" en cada versión.
+  en: Look also at what happens to "no" in each version.
+explicacion:
+  es: Dos [[coma-con-conectores|conectores]], dos sitios para la coma.
+  en: Two [[coma-con-conectores|connectors]], two places for the comma.

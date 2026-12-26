@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- repasar-las-comas
+- coma-del-vocativo
+- coma-con-conectores
+enunciado:
+  es: ¿Cuántas comas hay que añadir o quitar en este mensaje?
+  en: How many commas have to be added or removed in this message?
+figura:
+  texto: 'Buenos días Nuria:
+
+
+    La prueba del martes, salió bien. Sin embargo hay que cambiar un botón.'
+opciones:
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Hay errores en las tres frases.
+    en: There are mistakes in all three sentences.
+- texto:
+    es: Tres
+    en: Three
+  correcta: true
+  porque:
+    es: Añadir la de "Buenos días," y la de "Sin embargo,", y quitar la de "martes".
+    en: Add the ones after "Buenos días" and "Sin embargo", and remove the one after "martes".
+- texto:
+    es: Una
+    en: One
+  porque:
+    es: Hay más.
+    en: There are more.
+- texto:
+    es: Dos
+    en: Two
+  porque:
+    es: Comprueba el saludo, el sujeto y el conector.
+    en: Check the greeting, the subject and the connector.
+pistas:
+- es: Usa las cuatro preguntas del repaso.
+  en: Use the four checking questions.
+explicacion:
+  es: '"Buenos días, Nuria: La prueba del martes salió bien. Sin embargo, hay que cambiar un botón".'
+  en: '"Buenos días, Nuria: La prueba del martes salió bien. Sin embargo, hay que cambiar un botón".'

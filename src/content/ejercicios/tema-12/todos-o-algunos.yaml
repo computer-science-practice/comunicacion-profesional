@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- explicativas-y-especificativas
+enunciado:
+  es: '"Las bibliotecas, que abren los sábados, tendrán una persona más". ¿Cuáles tendrán una persona
+    más?'
+  en: '"Las bibliotecas, que abren los sábados, tendrán una persona más". Which ones will have one more
+    person?'
+opciones:
+- texto:
+    es: Todas, y todas abren los sábados
+    en: All of them, and they all open on Saturdays
+  correcta: true
+  porque:
+    es: Con comas se añade un dato sobre el conjunto.
+    en: With commas a fact is added about the whole set.
+- texto:
+    es: Solo las que no abren los sábados
+    en: Only those that do not open on Saturdays
+  porque:
+    es: Ninguna de las dos versiones lo dice.
+    en: Neither version says so.
+- texto:
+    es: No se puede saber
+    en: There is no way to know
+  porque:
+    es: Las comas lo dicen.
+    en: The commas say so.
+- texto:
+    es: Solo las que abren los sábados
+    en: Only those that open on Saturdays
+  porque:
+    es: Eso se diría sin comas.
+    en: That would be said without commas.
+pistas:
+- es: Quita lo que hay entre comas.
+  en: Remove what is between the commas.
+explicacion:
+  es: Sin comas, "Las bibliotecas que abren los sábados tendrán una persona más" se refiere solo a [[explicativas-y-especificativas|algunas]].
+    Es una diferencia de sueldos.
+  en: Without commas, "Las bibliotecas que abren los sábados tendrán una persona más" refers only to [[explicativas-y-especificativas|some]].
+    It is a difference in wages.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- explicativas-y-especificativas
+- coma-de-inciso
+enunciado:
+  es: ¿Por qué son obligatorias las comas en "Nuria, que dirige el equipo, está de viaje"?
+  en: Why are the commas compulsory in "Nuria, que dirige el equipo, está de viaje"?
+opciones:
+- texto:
+    es: Porque se llama a Nuria para decirle algo
+    en: Because Nuria is being called to be told something
+  porque:
+    es: Se habla de ella, no con ella.
+    en: They are talking about her, not to her.
+- texto:
+    es: Porque es un nombre propio y siempre lleva coma
+    en: Because it is a proper name and always takes a comma
+  porque:
+    es: '"Nuria está de viaje" no la lleva.'
+    en: '"Nuria está de viaje" has none.'
+- texto:
+    es: Porque solo hay una Nuria y el dato no sirve para elegirla
+    en: Because there is only one Nuria and the fact is not used to pick her out
+  correcta: true
+  porque:
+    es: Es una explicación añadida.
+    en: It is an added explanation.
+- texto:
+    es: Porque la frase tiene dos verbos
+    en: Because the sentence has two verbs
+  porque:
+    es: Hay frases con dos verbos y sin comas.
+    en: There are sentences with two verbs and no commas.
+pistas:
+- es: ¿Hay que distinguirla de otra Nuria?
+  en: Does she have to be told apart from another Nuria?
+explicacion:
+  es: Con un nombre que ya señala a una sola persona, solo cabe la [[explicativas-y-especificativas|explicativa]].
+  en: With a name that already points to a single person, only the [[explicativas-y-especificativas|explanatory]]
+    clause is possible.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-con-conectores
+enunciado:
+  es: ¿Dónde va la coma en "Sin embargo la prueba salió bien"?
+  en: Where does the comma go in "Sin embargo la prueba salió bien"?
+opciones:
+- texto:
+    es: Después de "prueba"
+    en: After "prueba"
+  porque:
+    es: Separaría el sujeto del verbo.
+    en: It would separate the subject from the verb.
+- texto:
+    es: Después de "embargo"
+    en: After "embargo"
+  correcta: true
+  porque:
+    es: El conector del comienzo se separa.
+    en: The connector at the beginning is separated.
+- texto:
+    es: En ningún sitio
+    en: Nowhere
+  porque:
+    es: El conector la pide.
+    en: The connector calls for it.
+- texto:
+    es: Después de "salió"
+    en: After "salió"
+  porque:
+    es: Separaría el verbo de "bien".
+    en: It would separate the verb from "bien".
+pistas:
+- es: ¿Qué parte se podría quitar?
+  en: Which part could be removed?
+explicacion:
+  es: '"Sin embargo, la prueba salió bien": ver [[coma-con-conectores|conectores]].'
+  en: '"Sin embargo, la prueba salió bien": see [[coma-con-conectores|connectors]].'

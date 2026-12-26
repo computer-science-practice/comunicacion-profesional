@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-del-vocativo
+enunciado:
+  es: 'Pablo recibe este mensaje de Nuria: "Voy a llamar Pablo". ¿Qué le falta?'
+  en: 'Pablo gets this message from Nuria: "Voy a llamar Pablo". What is missing?'
+opciones:
+- texto:
+    es: 'Una coma: "Voy a llamar, Pablo"'
+    en: 'A comma: "Voy a llamar, Pablo"'
+  correcta: true
+  porque:
+    es: Se lo dice a él.
+    en: She is telling him.
+- texto:
+    es: 'Una coma: "Voy, a llamar Pablo"'
+    en: 'A comma: "Voy, a llamar Pablo"'
+  porque:
+    es: Parte el verbo.
+    en: It breaks the verb.
+- texto:
+    es: Nada, porque se entiende
+    en: Nothing, because it is clear
+  porque:
+    es: 'También podría faltar "a": "Voy a llamar a Pablo".'
+    en: '"A" could also be missing: "Voy a llamar a Pablo".'
+- texto:
+    es: Una tilde en "llamar"
+    en: An accent mark on "llamar"
+  porque:
+    es: No lleva.
+    en: It has none.
+pistas:
+- es: ¿Habla con Pablo o de Pablo?
+  en: Is she talking to Pablo or about Pablo?
+explicacion:
+  es: Sin coma no se sabe si le habla a él o si falta una palabra. La [[coma-del-vocativo|coma del vocativo]]
+    lo aclara.
+  en: Without the comma you cannot tell whether she is talking to him or a word is missing. The [[coma-del-vocativo|comma
+    of the vocative]] makes it clear.

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-entre-sujeto-y-verbo
+enunciado:
+  es: ¿Verdadero o falso? La coma se pone en todos los sitios en los que se hace una pausa al leer.
+  en: True or false? A comma goes wherever you pause when reading.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Lee en voz alta un sujeto muy largo.
+  en: Read a very long subject aloud.
+explicacion:
+  es: Tras un sujeto largo se suele hacer una pausa y [[coma-entre-sujeto-y-verbo|no hay coma]].
+  en: After a long subject you usually pause and [[coma-entre-sujeto-y-verbo|there is no comma]].

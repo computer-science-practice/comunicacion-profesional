@@ -1,0 +1,10 @@
+nombre: { es: "Coma de lo que se adelanta", en: "Comma for what is moved to the front" }
+tipo: regla
+definicion:
+  es: "Las frases con \"si\", \"cuando\", \"aunque\" o \"como\" delante de la principal llevan coma. Los datos cortos de tiempo o lugar pueden no llevarla."
+  en: "Clauses with \"si\", \"cuando\", \"aunque\" or \"como\" before the main one take a comma. Short details of time or place may go without it."
+ejemplo:
+  es: "\"Si no puede venir, avise\"."
+  en: "\"Si no puede venir, avise\"."
+alias: { es: ["coma después de si", "circunstancial"], en: ["comma after if"] }
+relacionados: [orden-de-la-frase]

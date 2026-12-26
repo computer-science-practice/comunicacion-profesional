@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- repasar-las-comas
+enunciado:
+  es: Este mensaje ha perdido las comas. Ponlas.
+  en: This message has lost its commas. Put them in.
+partida: 'Hola Marta:
+
+
+  Ya tenemos los carteles los folletos y las guías. Mañana si te parece bien los llevamos a la biblioteca.
+  Pablo que tiene coche pasará a las diez. Sin embargo los carnés no han llegado.
+
+
+  Gracias por todo Marta.'
+extension:
+  min: 35
+  max: 45
+criterios:
+- es: No se ha cambiado ninguna palabra.
+  en: No word has been changed.
+- es: Están las comas del saludo y de la despedida.
+  en: The commas of the greeting and the farewell are there.
+- es: Los dos incisos se abren y se cierran.
+  en: The two asides open and close.
+- es: La lista no lleva coma ante la "y".
+  en: The list has no comma before "y".
+ejemplo: 'Hola, Marta:
+
+
+  Ya tenemos los carteles, los folletos y las guías. Mañana, si te parece bien, los llevamos a la biblioteca.
+  Pablo, que tiene coche, pasará a las diez. Sin embargo, los carnés no han llegado.
+
+
+  Gracias por todo, Marta.'
+pistas:
+- es: Son ocho.
+  en: There are eight.
+explicacion:
+  es: 'Saludo, lista, inciso con "si", inciso con "que", conector y [[coma-del-vocativo|vocativo]] final:
+    1 + 1 + 2 + 2 + 1 + 1.'
+  en: 'Greeting, list, aside with "si", aside with "que", connector and final [[coma-del-vocativo|vocative]]:
+    1 + 1 + 2 + 2 + 1 + 1.'

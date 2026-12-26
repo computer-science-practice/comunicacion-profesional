@@ -1,0 +1,10 @@
+nombre: { es: "Explicativas y especificativas", en: "Explanatory and defining clauses" }
+tipo: definicion
+definicion:
+  es: "Con comas, \"que\" añade un dato sobre todos; sin comas, elige a algunos."
+  en: "With commas, \"que\" adds a fact about all of them; without, it picks out some."
+ejemplo:
+  es: "\"Los usuarios, que tienen carné, entran\" (todos lo tienen)."
+  en: "\"Los usuarios, que tienen carné, entran\" (they all have one)."
+alias: { es: ["oraciones de relativo", "coma antes de que"], en: ["relative clauses", "defining and non-defining"] }
+relacionados: [coma-de-inciso]

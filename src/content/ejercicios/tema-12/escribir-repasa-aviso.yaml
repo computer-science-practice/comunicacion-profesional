@@ -1,0 +1,47 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- repasar-las-comas
+- longitud-de-la-frase
+enunciado:
+  es: Este aviso tiene errores de comas y frases demasiado largas. Corrígelo y divide las frases que lo
+    necesiten.
+  en: This notice has comma mistakes and sentences that are too long. Correct it and split the sentences
+    that need it.
+partida: 'Estimados usuarios:
+
+
+  Las salas de estudio de la segunda planta, estarán cerradas desde el lunes, ya que, como algunos sabéis,
+  el ascensor que es muy antiguo se estropeó, y aunque ya se ha pedido la pieza, que viene de otra ciudad,
+  tardará una semana, por lo tanto quienes tengan una reserva, recibirán un correo, con una sala nueva.
+  Si no lo recibís avisad, en el mostrador.'
+extension:
+  min: 45
+  max: 80
+criterios:
+- es: Ninguna coma separa el sujeto del verbo, ni el verbo de lo que lo completa.
+  en: No comma separates the subject from the verb, or the verb from what completes it.
+- es: Todos los incisos están cerrados, o se han convertido en frases.
+  en: All the asides are closed, or have been turned into sentences.
+- es: Ninguna frase pasa de unas 25 palabras.
+  en: No sentence goes over about 25 words.
+- es: El trato es el mismo en todo el aviso.
+  en: The form of address is the same throughout the notice.
+- es: No falta información útil.
+  en: No useful information is missing.
+ejemplo: 'Estimados usuarios:
+
+
+  Las salas de estudio de la segunda planta estarán cerradas desde el lunes, porque se ha estropeado el
+  ascensor. La pieza tardará una semana en llegar.
+
+
+  Quienes tengan una reserva recibirán un correo con una sala nueva. Si no lo reciben, avisen en el mostrador.'
+pistas:
+- es: Empieza por partir; quedarán pocas comas que corregir.
+  en: Start by splitting; there will be few commas left to correct.
+explicacion:
+  es: De una frase larguísima han salido tres. Al partirla han desaparecido casi todas las comas dudosas.
+    El aviso mezclaba "estimados usuarios" con "sabéis"; ahora va de ustedes en todo.
+  en: Three sentences have come out of one endless one. When it was split, almost all the doubtful commas
+    disappeared. The notice mixed "estimados usuarios" with "sabéis"; now it uses ustedes throughout.

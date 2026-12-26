@@ -1,0 +1,48 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- coma-entre-sujeto-y-verbo
+- coma-de-inciso
+enunciado:
+  es: Un compañero dice que las comas se ponen "donde se respira". Escríbele un mensaje que le explique,
+    con dos ejemplos propios, por qué no es así.
+  en: A colleague says that commas go "where you breathe". Write a message explaining, with two examples
+    of your own, why this is not so.
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: Hay un ejemplo de pausa sin coma.
+  en: There is an example of a pause without a comma.
+- es: Hay un ejemplo de coma que cambia el sentido o que sigue una regla.
+  en: There is an example of a comma that changes the meaning or follows a rule.
+- es: El tono es el de un compañero, sin sermones.
+  en: The tone is that of a colleague, without lecturing.
+- es: Las comas del propio mensaje están bien puestas.
+  en: The commas in the message itself are correct.
+ejemplo: 'Hola, Álvaro:
+
+
+  Le he dado vueltas a lo de respirar. Prueba a leer en voz alta "Los tres ordenadores que llegaron ayer
+  no funcionan". Casi todo el mundo se para después de "ayer" y, sin embargo, ahí no puede ir una coma,
+  porque separaría el sujeto del verbo.
+
+
+  También pasa al revés. "Gracias, Marta" se dice sin parar, y la coma es obligatoria.
+
+
+  Lo que sí ayuda es mirar qué trabajo hace cada parte de la frase. Si quieres, un día repasamos juntos
+  un informe.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Busca una frase con un sujeto muy largo.
+  en: Look for a sentence with a very long subject.
+explicacion:
+  es: 'Los dos ejemplos van en sentidos contrarios: pausa sin coma y coma sin pausa. Con eso la idea de
+    "respirar" queda contestada por los dos lados.'
+  en: 'The two examples go in opposite directions: a pause without a comma and a comma without a pause.
+    That answers the "breathing" idea from both sides.'

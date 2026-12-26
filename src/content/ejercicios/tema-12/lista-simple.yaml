@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-de-enumeracion
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Hay que revisar los avisos, las salas, y los carnés.
+    en: Hay que revisar los avisos, las salas, y los carnés.
+  porque:
+    es: En una serie sencilla no hay coma ante la "y".
+    en: In a simple series there is no comma before "y".
+- texto:
+    es: Hay que revisar los avisos las salas y los carnés.
+    en: Hay que revisar los avisos las salas y los carnés.
+  porque:
+    es: Falta separar los dos primeros.
+    en: The first two are not separated.
+- texto:
+    es: Hay que revisar los avisos, las salas y los carnés.
+    en: Hay que revisar los avisos, las salas y los carnés.
+  correcta: true
+  porque:
+    es: Coma entre los elementos y ninguna ante la última "y".
+    en: Commas between the items and none before the last "y".
+- texto:
+    es: Hay que revisar, los avisos, las salas y los carnés.
+    en: Hay que revisar, los avisos, las salas y los carnés.
+  porque:
+    es: Separa el verbo de lo que lo completa.
+    en: It separates the verb from what completes it.
+pistas:
+- es: La "y" ya hace el trabajo de la última coma.
+  en: The "y" already does the job of the last comma.
+explicacion:
+  es: 'A diferencia de cierto uso del inglés, en español esa última coma no se pone: ver [[coma-de-enumeracion|enumeración]].'
+  en: 'Unlike some English usage, in Spanish that last comma is not used: see [[coma-de-enumeracion|list]].'

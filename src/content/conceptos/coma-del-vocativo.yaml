@@ -1,0 +1,13 @@
+nombre: { es: "Coma del vocativo", en: "Comma with the vocative" }
+tipo: regla
+definicion:
+  es: "La palabra con la que se llama a alguien va siempre separada por comas."
+  en: "The word you use to call someone is always separated by commas."
+ejemplo:
+  es: "\"Hola, Marta\". \"Gracias, Pablo\"."
+  en: "\"Hola, Marta\". \"Gracias, Pablo\"."
+alias: { es: ["saludo", "hola coma", "nombre"], en: ["greeting", "direct address"] }
+relacionados: [coma-de-inciso]
+errores:
+  - es: "\"Hola Marta\", sin coma."
+    en: "\"Hola Marta\", without a comma."

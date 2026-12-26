@@ -1,0 +1,34 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- coma-de-enumeracion
+- coma-de-inciso
+- coma-de-lo-antepuesto
+enunciado:
+  es: Escribe un párrafo sobre tu última semana de trabajo o de clase en el que aparezcan una enumeración,
+    un inciso y una frase que empiece por "si" o "cuando".
+  en: Write a paragraph about your last week at work or in class that includes a list, an aside and a
+    sentence starting with "si" or "cuando".
+extension:
+  min: 40
+  max: 85
+criterios:
+- es: La enumeración no lleva coma ante la última "y".
+  en: The list has no comma before the last "y".
+- es: El inciso lleva dos comas.
+  en: The aside has two commas.
+- es: La frase con "si" o "cuando" delante lleva coma.
+  en: The clause with "si" or "cuando" at the front takes a comma.
+- es: Ninguna coma separa sujeto y verbo.
+  en: No comma separates subject and verb.
+- es: Ninguna frase tiene más de cuatro comas.
+  en: No sentence has more than four commas.
+ejemplo: Esta semana hemos tenido dos entregas, un examen y una charla. La charla, que duró casi dos horas,
+  fue lo mejor. Vino una ingeniera que diseña puentes y nos contó sus errores. Cuando terminó, le hicimos
+  tantas preguntas que perdimos el autobús.
+pistas:
+- es: Escribe sin pensar en las comas y repásalas después.
+  en: Write without thinking about the commas and check them afterwards.
+explicacion:
+  es: '"Una ingeniera que diseña puentes" va sin comas, porque dice qué clase de ingeniera era.'
+  en: '"Una ingeniera que diseña puentes" has no commas, because it says what kind of engineer she was.'

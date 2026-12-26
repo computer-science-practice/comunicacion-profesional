@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-entre-sujeto-y-verbo
+- coma-de-inciso
+enunciado:
+  es: Este párrafo parece correcto. ¿En qué frase hay una coma mal puesta?
+  en: This paragraph looks correct. Which sentence has a misplaced comma?
+figura:
+  texto: (1) La aplicación, que se abrió en marzo, ya tiene 640 usuarios. (2) Todos los que han contestado
+    la encuesta, prefieren el móvil. (3) Por eso, la próxima versión se verá mejor en él. (4) Si todo
+    va bien, estará lista en mayo.
+opciones:
+- texto:
+    es: En la 3
+    en: In sentence 3
+  porque:
+    es: Tras "por eso", la coma es posible.
+    en: After "por eso", the comma is possible.
+- texto:
+    es: En la 4
+    en: In sentence 4
+  porque:
+    es: La condición delante lleva coma.
+    en: The condition at the beginning takes a comma.
+- texto:
+    es: En la 1
+    en: In sentence 1
+  porque:
+    es: El inciso está bien cerrado.
+    en: The aside is properly closed.
+- texto:
+    es: En la 2
+    en: In sentence 2
+  correcta: true
+  porque:
+    es: '"Todos los que han contestado la encuesta" es el sujeto de "prefieren".'
+    en: '"Todos los que han contestado la encuesta" is the subject of "prefieren".'
+pistas:
+- es: Pregunta "¿quién?" a cada verbo.
+  en: Ask "who?" of each verb.
+explicacion:
+  es: Es una pausa natural y una [[coma-entre-sujeto-y-verbo|coma prohibida]].
+  en: It is a natural pause and a [[coma-entre-sujeto-y-verbo|forbidden comma]].

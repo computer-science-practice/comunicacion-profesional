@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-entre-sujeto-y-verbo
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: La directora de la biblioteca de Montes, llega mañana.
+    en: La directora de la biblioteca de Montes, llega mañana.
+  porque:
+    es: Separa el sujeto del verbo.
+    en: It separates the subject from the verb.
+- texto:
+    es: La directora de la biblioteca de Montes llega mañana.
+    en: La directora de la biblioteca de Montes llega mañana.
+  correcta: true
+  porque:
+    es: El sujeto, aunque largo, va unido al verbo.
+    en: The subject, although long, goes together with the verb.
+- texto:
+    es: La directora, de la biblioteca de Montes llega mañana.
+    en: La directora, de la biblioteca de Montes llega mañana.
+  porque:
+    es: Parte el sujeto y no cierra.
+    en: It breaks the subject and does not close.
+- texto:
+    es: La directora de la biblioteca de Montes llega, mañana.
+    en: La directora de la biblioteca de Montes llega, mañana.
+  porque:
+    es: Separa el verbo de lo que lo completa sin motivo.
+    en: It separates the verb from what completes it for no reason.
+pistas:
+- es: ¿Quién llega? No lo separes de "llega".
+  en: Who arrives? Do not separate it from "llega".
+explicacion:
+  es: Es la [[coma-entre-sujeto-y-verbo|coma prohibida]] más frecuente.
+  en: It is the most frequent [[coma-entre-sujeto-y-verbo|forbidden comma]].

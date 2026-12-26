@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-con-conectores
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: La sala es pequeña, pero tiene mucha luz.
+    en: La sala es pequeña, pero tiene mucha luz.
+  correcta: true
+  porque:
+    es: La coma va delante de "pero".
+    en: The comma goes before "pero".
+- texto:
+    es: La sala es pequeña, pero, tiene mucha luz.
+    en: La sala es pequeña, pero, tiene mucha luz.
+  porque:
+    es: Sobra la segunda.
+    en: The second is not needed.
+- texto:
+    es: La sala es pequeña pero, tiene mucha luz.
+    en: La sala es pequeña pero, tiene mucha luz.
+  porque:
+    es: La coma no va detrás de "pero".
+    en: The comma does not go after "pero".
+- texto:
+    es: La sala, es pequeña, pero tiene mucha luz.
+    en: La sala, es pequeña, pero tiene mucha luz.
+  porque:
+    es: Separa el sujeto del verbo.
+    en: It separates the subject from the verb.
+pistas:
+- es: ¿Dónde empieza la segunda parte?
+  en: Where does the second part begin?
+explicacion:
+  es: '"Pero", "sino" y "así que" llevan la [[coma-con-conectores|coma]] delante.'
+  en: '"Pero", "sino" and "así que" have the [[coma-con-conectores|comma]] before them.'

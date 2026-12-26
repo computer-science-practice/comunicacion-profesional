@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-de-enumeracion
+enunciado:
+  es: ¿Por qué lleva coma la "y" de esta frase?
+  en: Why does the "y" in this sentence take a comma?
+figura:
+  texto: Irene llamó a las bibliotecas, apuntó las quejas, y al día siguiente todo estaba resuelto.
+opciones:
+- texto:
+    es: Porque la frase es larga y hay que respirar
+    en: Because the sentence is long and you have to breathe
+  porque:
+    es: La longitud no es el motivo.
+    en: Length is not the reason.
+- texto:
+    es: Porque en una serie de tres elementos siempre se pone
+    en: Because in a series of three items it is always used
+  porque:
+    es: En una serie sencilla no se pone.
+    en: In a simple series it is not.
+- texto:
+    es: Porque no añade otra acción de Irene, sino el final de todo lo anterior
+    en: Because it does not add another action by Irene but the outcome of everything before
+  correcta: true
+  porque:
+    es: 'Cambia el sujeto: "todo estaba resuelto".'
+    en: 'The subject changes: "todo estaba resuelto".'
+- texto:
+    es: 'Está mal: ante "y" no puede haber nunca coma'
+    en: 'It is wrong: there can never be a comma before "y"'
+  porque:
+    es: Hay casos en que es correcta.
+    en: There are cases where it is correct.
+pistas:
+- es: ¿Quién hace la tercera cosa?
+  en: Who does the third thing?
+explicacion:
+  es: Lo que sigue a la [[coma-de-enumeracion|"y"]] se une a todo lo anterior, no a la serie.
+  en: What follows [[coma-de-enumeracion|"y"]] is joined to everything before, not to the series.

@@ -1,0 +1,12 @@
+nombre: { es: "Coma con conectores", en: "Comma with connectors" }
+tipo: regla
+definicion:
+  es: "Los que abren la frase llevan coma detrás (sin embargo, además); los que unen dos partes, delante (pero, sino, así que)."
+  en: "Those that open the sentence have a comma after them (sin embargo, además); those that join two parts, before them (pero, sino, así que)."
+ejemplo:
+  es: "\"Es antiguo, pero funciona\". \"Sin embargo, funciona\"."
+  en: "\"Es antiguo, pero funciona\". \"Sin embargo, funciona\"."
+relacionados: [conector, conectores-de-oposicion]
+errores:
+  - es: "\"Es antiguo pero, funciona\"."
+    en: "\"Es antiguo pero, funciona\"."

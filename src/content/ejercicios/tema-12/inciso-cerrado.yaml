@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-de-inciso
+enunciado:
+  es: ¿Qué frase está bien puntuada?
+  en: Which sentence is correctly punctuated?
+opciones:
+- texto:
+    es: Pablo el técnico, cambiará el disco.
+    en: Pablo el técnico, cambiará el disco.
+  porque:
+    es: Falta la primera.
+    en: The first is missing.
+- texto:
+    es: Pablo, el técnico, cambiará, el disco.
+    en: Pablo, el técnico, cambiará, el disco.
+  porque:
+    es: 'Sobra la tercera: separa el verbo de lo que lo completa.'
+    en: 'The third is not needed: it separates the verb from what completes it.'
+- texto:
+    es: Pablo, el técnico cambiará el disco.
+    en: Pablo, el técnico cambiará el disco.
+  porque:
+    es: Falta la segunda coma.
+    en: The second comma is missing.
+- texto:
+    es: Pablo, el técnico, cambiará el disco.
+    en: Pablo, el técnico, cambiará el disco.
+  correcta: true
+  porque:
+    es: El inciso se abre y se cierra.
+    en: The aside opens and closes.
+pistas:
+- es: Quita "el técnico" y mira qué comas se van con él.
+  en: Remove "el técnico" and see which commas go with it.
+explicacion:
+  es: Un [[coma-de-inciso|inciso]] lleva dos comas, como un paréntesis.
+  en: An [[coma-de-inciso|aside]] takes two commas, like brackets.

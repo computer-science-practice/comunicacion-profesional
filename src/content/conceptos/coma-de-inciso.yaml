@@ -1,0 +1,12 @@
+nombre: { es: "Dos comas para un inciso", en: "Two commas for an aside" }
+tipo: regla
+definicion:
+  es: "Un inciso va entre dos comas. Si se quita lo que hay entre ellas, la frase sigue completa."
+  en: "An aside goes between two commas. If you remove what is between them, the sentence is still complete."
+ejemplo:
+  es: "\"La sala 2, que está en la planta baja, será la elegida\"."
+  en: "\"La sala 2, que está en la planta baja, será la elegida\"."
+relacionados: [incisos, explicativas-y-especificativas, coma-entre-sujeto-y-verbo]
+errores:
+  - es: "Olvidar la segunda coma."
+    en: "Forgetting the second comma."
