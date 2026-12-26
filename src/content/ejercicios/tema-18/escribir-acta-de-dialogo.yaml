@@ -1,0 +1,63 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- acta
+- tono-del-acta
+enunciado:
+  es: Escribe el punto del acta que corresponde a esta conversación, con su acuerdo y sus tareas.
+  en: Write the item in the minutes for this conversation, with its agreement and its tasks.
+partida: 'Nuria: ¿Abrimos los sábados o no?
+
+  Pablo: Yo no pienso venir los sábados, lo digo ya.
+
+  Marta: Los usuarios lo piden. En la encuesta, 52 de 80.
+
+  Nuria: ¿Y si probamos en abril con una sola biblioteca?
+
+  Marta: En el Puerto puedo. Tengo personal hasta las 14:00.
+
+  Pablo: Si la aplicación falla, que me llamen, pero a la biblioteca no voy.
+
+  Nuria: Vale. Abril, el Puerto, de 10 a 14. Irene, ¿haces el cartel? Para el viernes 27.
+
+  Irene: Sí.
+
+  Nuria: Y en mayo miramos cuánta gente ha venido.'
+extension:
+  min: 60
+  max: 120
+criterios:
+- es: El acuerdo dice dónde, cuándo y a qué horas.
+  en: The agreement says where, when and at what times.
+- es: Se conserva el dato que lo explica.
+  en: The fact that explains it is kept.
+- es: Las palabras de Pablo quedan como un hecho, sin juzgarlo.
+  en: Pablo's words become a fact, without judging him.
+- es: Hay tareas con nombre y fecha.
+  en: There are tasks with a name and a date.
+- es: No aparece el diálogo.
+  en: The dialogue does not appear.
+ejemplo: '1. Apertura los sábados
+
+
+  En la encuesta, 52 de los 80 usuarios pidieron abrir los sábados. Marta tiene personal en el Puerto
+  hasta las 14:00 h. Pablo atenderá por teléfono los fallos de la aplicación, pero no irá a la biblioteca.
+
+
+  Acuerdo: en abril se abrirá los sábados, como prueba, solo en el Puerto, de 10:00 a 14:00 h.
+
+
+  Tareas
+
+  - Irene: hacer el cartel. Viernes 27 de marzo.
+
+
+  Pendiente: en mayo se revisará cuántas personas han ido.'
+pistas:
+- es: Busca primero la decisión y escribe el resto alrededor.
+  en: Find the decision first and write the rest around it.
+explicacion:
+  es: Lo de mayo no es todavía una tarea, porque nadie quedó en contar a los usuarios. Al enviar el acta
+    conviene preguntarlo.
+  en: The May item is not yet a task, because nobody agreed to count the users. It is worth asking when
+    sending the minutes.

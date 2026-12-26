@@ -42,3 +42,4 @@ for the AI" copies the task, the criteria and what you have written, ready to pa
 ## Texts at work
 
 17. [The professional email](tema-17/)
+18. [The meeting notice and the minutes](tema-18/)

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convocatoria
+- orden-del-dia
+enunciado:
+  es: Esta convocatoria parece completa. ¿Qué hará que la reunión fracase?
+  en: This meeting notice looks complete. What will make the meeting fail?
+figura:
+  texto: 'Reunión el martes 17 de marzo, de 9:00 a 9:30 h, sala 2.
+
+    1. Elegir empresa de limpieza (15 min)
+
+    2. Aprobar el horario de verano (15 min)
+
+    Asistentes: Nuria, Pablo, Marta'
+opciones:
+- texto:
+    es: No adjunta los presupuestos ni el horario
+    en: It does not attach the quotations or the timetable
+  correcta: true
+  porque:
+    es: Los leerán allí, y no hay tiempo.
+    en: They will read them there, and there is no time.
+- texto:
+    es: Tiene demasiados puntos
+    en: It has too many items
+  porque:
+    es: Dos no son muchos.
+    en: Two are not many.
+- texto:
+    es: No dice para qué es la reunión
+    en: It does not say what the meeting is for
+  porque:
+    es: Los dos puntos lo dicen.
+    en: The two items say so.
+- texto:
+    es: No dice a qué hora acaba
+    en: It does not say when it ends
+  porque:
+    es: A las 9:30 h.
+    en: At 9:30.
+pistas:
+- es: ¿Qué necesita saber alguien antes de elegir?
+  en: What does someone need to know before choosing?
+explicacion:
+  es: Para decidir hay que llegar con [[convocatoria|los documentos leídos]].
+  en: To decide, people have to arrive with [[convocatoria|the documents read]].

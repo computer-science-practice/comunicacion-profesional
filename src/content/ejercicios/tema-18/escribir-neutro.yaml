@@ -1,0 +1,30 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- tono-del-acta
+enunciado:
+  es: Reescribe este fragmento para que pueda ir en un acta.
+  en: Rewrite this fragment so that it can go in the minutes.
+partida: Álvaro llegó tarde, como de costumbre, y soltó que la guía era un desastre. Pablo le contestó
+  bastante mal. Al final, menos mal, Nuria puso orden y se decidió rehacer el capítulo 2, que es el peor.
+extension:
+  min: 12
+  max: 35
+criterios:
+- es: Recoge la propuesta o el problema y la decisión.
+  en: It records the proposal or the problem and the decision.
+- es: No queda ninguna palabra que valore a las personas.
+  en: No word judging the people is left.
+- es: Está en pasado y en tercera persona.
+  en: It is in the past and in the third person.
+ejemplo: 'Álvaro señaló que la guía tiene problemas, sobre todo en el capítulo 2.
+
+  Acuerdo: se rehará el capítulo 2.'
+pistas:
+- es: ¿Qué necesita saber quien no fue?
+  en: What does someone who was not there need to know?
+explicacion:
+  es: 'Quien no estuvo no necesita saber que hubo una discusión, pero sí por qué se rehace el capítulo.
+    Falta la tarea: ¿quién lo rehace?'
+  en: 'Someone who was not there does not need to know that there was an argument, but does need to know
+    why the chapter is being redone. The task is missing: who will redo it?'

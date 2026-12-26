@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- aprobar-el-acta
+enunciado:
+  es: Pablo lee el acta y ve que su tarea tiene una fecha equivocada. ¿Qué hace?
+  en: Pablo reads the minutes and sees that his task has the wrong date. What does he do?
+opciones:
+- texto:
+    es: 'Lo deja: vale lo que se dijo, no lo escrito'
+    en: 'He leaves it: what counts is what was said, not what was written'
+  porque:
+    es: Dentro de un mes valdrá lo escrito.
+    en: In a month what is written will count.
+- texto:
+    es: Lo dice dentro del plazo, e Irene envía la versión corregida
+    en: He says so within the deadline, and Irene sends the corrected version
+  correcta: true
+  porque:
+    es: Para eso está el plazo.
+    en: That is what the deadline is for.
+- texto:
+    es: Espera a la siguiente reunión para quejarse
+    en: He waits for the next meeting to complain
+  porque:
+    es: Entonces ya habrá pasado la fecha.
+    en: By then the date will have passed.
+- texto:
+    es: Cambia el archivo compartido sin decir nada
+    en: He changes the shared file without saying anything
+  porque:
+    es: Los demás no lo sabrán.
+    en: The others will not know.
+pistas:
+- es: ¿Quién más usa esa fecha?
+  en: Who else uses that date?
+explicacion:
+  es: Ver [[aprobar-el-acta|aprobar el acta]].
+  en: See [[aprobar-el-acta|approving the minutes]].

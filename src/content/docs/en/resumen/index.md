@@ -36,7 +36,7 @@ A condensed version of each topic, for revision.
 ## Texts at work
 
 17. [The professional email](tema-17/)
-18. The meeting notice and the minutes
+18. [The meeting notice and the minutes](tema-18/)
 19. The project proposal
 20. The final report
 21. Technical documentation

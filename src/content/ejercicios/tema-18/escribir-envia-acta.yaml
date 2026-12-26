@@ -1,0 +1,43 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- aprobar-el-acta
+enunciado:
+  es: Escribe el correo con el que envías el acta de la reunión del día 19 a los asistentes y a quien
+    faltó.
+  en: Write the email in which you send the minutes of the meeting on the 19th to those who attended and
+    to the person who was absent.
+extension:
+  min: 30
+  max: 75
+criterios:
+- es: El asunto permite encontrarla.
+  en: The subject makes it possible to find them.
+- es: Se destaca lo más urgente.
+  en: The most urgent thing is highlighted.
+- es: Hay un plazo para corregirla.
+  en: There is a deadline for corrections.
+- es: Se anuncia el archivo adjunto.
+  en: The attachment is announced.
+ejemplo: 'Asunto: Acta de la reunión del 19 de marzo
+
+
+  Hola a todos:
+
+
+  Os adjunto el acta de ayer. Lo que nos afecta a todos: hay que enviar a Nuria las fechas de vacaciones
+  antes del viernes 27.
+
+
+  Si veis algún error, decídmelo antes del martes. Álvaro, si te queda alguna duda, te llamo.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: ¿Qué pasa si alguien no abre el adjunto?
+  en: What happens if someone does not open the attachment?
+explicacion:
+  es: La tarea común está en el correo por si nadie abre el archivo.
+  en: The shared task is in the email in case nobody opens the file.

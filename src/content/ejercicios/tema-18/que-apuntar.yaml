@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- notas-de-una-reunion
+enunciado:
+  es: ¿Qué hay que apuntar sin falta en una reunión?
+  en: What must be written down without fail in a meeting?
+opciones:
+- texto:
+    es: Lo que se decide y quién lo hará
+    en: What is decided and who will do it
+  correcta: true
+  porque:
+    es: Es lo que se olvida.
+    en: It is what gets forgotten.
+- texto:
+    es: Solo lo que dice quien manda
+    en: Only what the person in charge says
+  porque:
+    es: Se perderían datos de los demás.
+    en: The others' facts would be lost.
+- texto:
+    es: Las bromas, para animar el acta
+    en: The jokes, to liven up the minutes
+  porque:
+    es: No van en el acta.
+    en: They do not go in the minutes.
+- texto:
+    es: Todo lo que dice cada persona
+    en: Everything each person says
+  porque:
+    es: Es imposible y no hace falta.
+    en: It is impossible and unnecessary.
+pistas:
+- es: ¿Qué te preguntarán el lunes?
+  en: What will you be asked on Monday?
+explicacion:
+  es: 'Acuerdos, tareas, datos y dudas: ver [[notas-de-una-reunion|notas]].'
+  en: 'Agreements, tasks, facts and doubts: see [[notas-de-una-reunion|notes]].'

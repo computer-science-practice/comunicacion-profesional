@@ -1,0 +1,46 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- cuando-convocar
+- cuerpo-del-correo
+enunciado:
+  es: Álvaro quiere reunir a ocho personas una hora para contar los resultados de una encuesta. Escríbele
+    para proponerle otra cosa.
+  en: Álvaro wants to bring eight people together for an hour to tell them the results of a survey. Write
+    to him to suggest something else.
+extension:
+  min: 40
+  max: 90
+criterios:
+- es: La propuesta está al comienzo.
+  en: The proposal is at the beginning.
+- es: El motivo es concreto, no una queja.
+  en: The reason is specific, not a complaint.
+- es: Se dice cuándo sí haría falta la reunión.
+  en: It says when the meeting would be needed.
+- es: El tono es amable.
+  en: The tone is kind.
+ejemplo: 'Hola, Álvaro:
+
+
+  ¿Y si envías los resultados por correo, con las tres conclusiones al comienzo? Somos ocho, así que la
+  reunión nos cuesta un día entero de trabajo, y todavía no hay nada que decidir.
+
+
+  Si después de leerlos hay dudas sobre qué hacer con los sábados, nos juntamos veinte minutos los que
+  lo llevamos.
+
+
+  Si quieres, te ayudo con el resumen.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: Calcula cuántas horas de trabajo son.
+  en: Work out how many hours of work it is.
+explicacion:
+  es: Ocho personas por una hora son ocho horas. El dato convence más que "hay demasiadas reuniones".
+  en: Eight people for one hour is eight hours. The figure is more convincing than "there are too many
+    meetings".

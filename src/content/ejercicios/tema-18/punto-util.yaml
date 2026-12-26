@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-del-dia
+enunciado:
+  es: ¿Qué punto del orden del día ayuda más a prepararse?
+  en: Which agenda item helps most to prepare?
+opciones:
+- texto:
+    es: Decidir si abrimos los sábados
+    en: Decidir si abrimos los sábados
+  correcta: true
+  porque:
+    es: Dice qué se espera.
+    en: It says what is expected.
+- texto:
+    es: Varios
+    en: Varios
+  porque:
+    es: No dice nada.
+    en: It says nothing.
+- texto:
+    es: Hablar de los horarios
+    en: Hablar de los horarios
+  porque:
+    es: No se sabe si hay que decidir algo.
+    en: It is not clear whether anything has to be decided.
+- texto:
+    es: Sábados
+    en: Sábados
+  porque:
+    es: Puede ser cualquier cosa.
+    en: It could be anything.
+pistas:
+- es: ¿Con cuál sabrías qué pensar antes de ir?
+  en: Which one would tell you what to think about beforehand?
+explicacion:
+  es: Un buen [[orden-del-dia|punto]] empieza por un verbo como "decidir" o "elegir".
+  en: A good [[orden-del-dia|item]] starts with a verb such as "decidir" or "elegir".

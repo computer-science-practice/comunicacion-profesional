@@ -1,0 +1,6 @@
+nombre: { es: "Notas de una reunión", en: "Meeting notes" }
+tipo: metodo
+definicion:
+  es: "Apuntar acuerdos, tareas, datos y dudas, y leer en voz alta cada acuerdo para confirmarlo."
+  en: "Writing down agreements, tasks, facts and doubts, and reading each agreement aloud to confirm it."
+relacionados: [acta, acuerdo-y-tarea]

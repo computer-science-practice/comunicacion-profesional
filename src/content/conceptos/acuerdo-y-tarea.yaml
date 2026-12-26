@@ -1,0 +1,9 @@
+nombre: { es: "Acuerdo y tarea", en: "Agreement and task" }
+tipo: definicion
+definicion:
+  es: "Un acuerdo es una decisión tomada. Una tarea es algo que hace una persona concreta para una fecha."
+  en: "An agreement is a decision that has been taken. A task is something a specific person does by a date."
+ejemplo:
+  es: "\"Pablo compra los alargadores antes del viernes 20\"."
+  en: "\"Pablo compra los alargadores antes del viernes 20\"."
+relacionados: [acta]

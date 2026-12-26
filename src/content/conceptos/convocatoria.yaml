@@ -1,0 +1,6 @@
+nombre: { es: "Convocatoria", en: "Meeting notice" }
+tipo: definicion
+definicion:
+  es: "Mensaje que invita a una reunión y dice para qué es, cuándo empieza y acaba, dónde, quién va, qué se tratará y qué hay que traer."
+  en: "Message that invites people to a meeting and says what it is for, when it starts and ends, where, who goes, what will be dealt with and what has to be brought."
+relacionados: [orden-del-dia, acta, fechas-y-horas]

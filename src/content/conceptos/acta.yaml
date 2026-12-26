@@ -1,0 +1,6 @@
+nombre: { es: "Acta", en: "Minutes" }
+tipo: definicion
+definicion:
+  es: "Texto que deja constancia de una reunión: quién estuvo, qué se trató, qué se decidió y qué tiene que hacer cada uno."
+  en: "Text that leaves a record of a meeting: who was there, what was discussed, what was decided and what each person has to do."
+relacionados: [acuerdo-y-tarea, tono-del-acta, convocatoria]

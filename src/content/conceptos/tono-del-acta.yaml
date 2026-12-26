@@ -1,0 +1,6 @@
+nombre: { es: "Tono del acta", en: "Tone of the minutes" }
+tipo: regla
+definicion:
+  es: "Neutro, en pasado y en tercera persona. Se cuenta lo que pasó sin valorar a nadie."
+  en: "Neutral, in the past and in the third person. It tells what happened without judging anyone."
+relacionados: [hechos-y-opiniones, palabras-que-valoran]

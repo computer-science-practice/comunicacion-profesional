@@ -1,0 +1,6 @@
+nombre: { es: "Aprobar el acta", en: "Approving the minutes" }
+tipo: metodo
+definicion:
+  es: "Enviarla a todos con un plazo para corregirla o, en reuniones formales, aprobarla al comienzo de la siguiente."
+  en: "Sending them to everyone with a deadline for corrections or, in formal meetings, approving them at the start of the next one."
+relacionados: [acta]

@@ -42,3 +42,4 @@ IA" se copian el encargo, los criterios y lo que has escrito, listos para pegarl
 ## Textos del trabajo
 
 17. [El correo profesional](tema-17/)
+18. [La convocatoria y el acta de reunión](tema-18/)

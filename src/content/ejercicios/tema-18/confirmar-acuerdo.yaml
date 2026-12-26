@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- notas-de-una-reunion
+enunciado:
+  es: Todos parecen de acuerdo y ya hablan de otra cosa. ¿Qué hace quien toma notas?
+  en: Everyone seems to agree and they are already talking about something else. What does the note-taker
+    do?
+opciones:
+- texto:
+    es: Escribe lo que cree y no interrumpe
+    en: Writes what they think and does not interrupt
+  porque:
+    es: Los errores saldrán después.
+    en: Mistakes will come out later.
+- texto:
+    es: Lee en voz alta lo que ha entendido
+    en: Reads aloud what they have understood
+  correcta: true
+  porque:
+    es: Si alguien no estaba de acuerdo, lo dirá.
+    en: If anyone did not agree, they will say so.
+- texto:
+    es: Lo pregunta por correo a la semana siguiente
+    en: Asks by email the following week
+  porque:
+    es: Ya nadie lo recordará igual.
+    en: Nobody will remember it in the same way.
+- texto:
+    es: Apunta solo el nombre del tema
+    en: Writes only the name of the topic
+  porque:
+    es: Falta el acuerdo.
+    en: The agreement is missing.
+pistas:
+- es: Son diez segundos.
+  en: It takes ten seconds.
+explicacion:
+  es: Ver [[notas-de-una-reunion|tomar notas]].
+  en: See [[notas-de-una-reunion|taking notes]].

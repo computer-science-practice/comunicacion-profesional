@@ -1,0 +1,51 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- acta
+- acuerdo-y-tarea
+- tono-del-acta
+enunciado:
+  es: Esta acta no sirve para saber qué hay que hacer. Reescríbela con los datos que da y añade al final
+    una línea con lo que falta por preguntar.
+  en: These minutes are no use for knowing what has to be done. Rewrite them with the facts they give
+    and add a line at the end with what still has to be asked.
+partida: Reunión del martes. Estuvimos casi todos. Pablo explicó muy bien lo del servidor nuevo, que es
+  carísimo (900 €) pero hace falta porque el viejo se para cada semana. Todos lo vimos claro. También
+  se habló de la web y hubo un rato tenso. Alguien se encargará de pedir el servidor pronto.
+extension:
+  min: 50
+  max: 105
+criterios:
+- es: El acuerdo se ve de un vistazo.
+  en: The agreement can be seen at a glance.
+- es: Los datos útiles se conservan y las valoraciones desaparecen.
+  en: Useful facts are kept and judgements disappear.
+- es: Lo que no se sabe no se inventa.
+  en: What is not known is not made up.
+- es: La última línea hace preguntas concretas.
+  en: The last line asks specific questions.
+ejemplo: 'Acta de la reunión del martes
+
+
+  1. Servidor nuevo
+
+  Pablo explicó que el servidor actual se para cada semana y que uno nuevo cuesta 900 €.
+
+  Acuerdo: se comprará un servidor nuevo.
+
+
+  2. Web
+
+  Se trató el estado de la web. No consta ningún acuerdo.
+
+
+  Por preguntar: ¿qué día fue y quiénes asistieron?, ¿quién pide el servidor y para cuándo?, ¿se decidió
+  algo sobre la web?'
+pistas:
+- es: Subraya los hechos y tacha las opiniones.
+  en: Underline the facts and cross out the opinions.
+explicacion:
+  es: '"Todos lo vimos claro" se ha entendido como un acuerdo; conviene confirmarlo también. Un acta con
+    huecos señalados es mejor que una que los disimula.'
+  en: '"Todos lo vimos claro" has been taken as an agreement; it is worth confirming that too. Minutes
+    with the gaps marked are better than minutes that hide them.'

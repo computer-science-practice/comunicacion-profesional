@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-del-dia
+enunciado:
+  es: ¿Verdadero o falso? Si en "Ruegos y preguntas" alguien plantea una compra importante, lo mejor es
+    decidirla en ese momento.
+  en: True or false? If someone raises an important purchase in "Ruegos y preguntas", it is best to decide
+    on it there and then.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Alguien ha podido prepararlo?
+  en: Has anyone been able to prepare for it?
+explicacion:
+  es: Nadie lo esperaba, y quizá falte quien más sabe. Se apunta para el próximo [[orden-del-dia]].
+  en: Nobody was expecting it, and the person who knows most may be missing. It is noted for the next
+    [[orden-del-dia|agenda]].

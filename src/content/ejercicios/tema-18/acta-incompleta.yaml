@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- acta
+- acuerdo-y-tarea
+enunciado:
+  es: ¿Qué error grave tiene este punto de un acta?
+  en: What serious mistake does this item of the minutes have?
+figura:
+  texto: '2. Compra de pantallas
+
+    Se estudiaron las tres ofertas. La primera es la más barata; la segunda tiene mejor garantía. Hubo
+    opiniones a favor de las dos. Nuria recordó que hay 1200 € para esta compra.'
+opciones:
+- texto:
+    es: Da demasiados detalles de las ofertas
+    en: It gives too many details of the quotations
+  porque:
+    es: Son pocos.
+    en: They are few.
+- texto:
+    es: No cuenta quién prefería cada oferta
+    en: It does not say who preferred each quotation
+  porque:
+    es: No es imprescindible.
+    en: It is not essential.
+- texto:
+    es: No dice qué se decidió, ni si se decidió algo
+    en: It does not say what was decided, or whether anything was
+  correcta: true
+  porque:
+    es: Es lo primero que se buscará.
+    en: It is the first thing people will look for.
+- texto:
+    es: Nombra a Nuria, y eso no se hace
+    en: It names Nuria, and that is not done
+  porque:
+    es: Se puede.
+    en: It can be done.
+pistas:
+- es: Busca la palabra "acuerdo".
+  en: Look for the word "acuerdo".
+explicacion:
+  es: 'Si no hubo decisión, también se escribe: "Se decidirá en la próxima reunión". Ver [[acta]].'
+  en: 'If there was no decision, that is written too: "Se decidirá en la próxima reunión". See [[acta|minutes]].'

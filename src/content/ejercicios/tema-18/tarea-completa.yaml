@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- acuerdo-y-tarea
+enunciado:
+  es: ¿Qué tarea está bien escrita en un acta?
+  en: Which task is well written in the minutes?
+opciones:
+- texto:
+    es: 'Álvaro: enviar la guía a Marta. Lunes 23.'
+    en: 'Álvaro: enviar la guía a Marta. Lunes 23.'
+  correcta: true
+  porque:
+    es: Qué, quién y cuándo.
+    en: What, who and when.
+- texto:
+    es: Enviar la guía cuanto antes.
+    en: Enviar la guía cuanto antes.
+  porque:
+    es: No dice quién.
+    en: It does not say who.
+- texto:
+    es: Álvaro se encarga de la guía.
+    en: Álvaro se encarga de la guía.
+  porque:
+    es: No dice para cuándo ni qué es "encargarse".
+    en: It does not say by when or what "encargarse" means.
+- texto:
+    es: Hay que ver lo de la guía.
+    en: Hay que ver lo de la guía.
+  porque:
+    es: No dice casi nada.
+    en: It says almost nothing.
+pistas:
+- es: Busca un nombre y una fecha.
+  en: Look for a name and a date.
+explicacion:
+  es: Sin nombre o sin fecha, [[acuerdo-y-tarea|nadie la hará]].
+  en: With no name or no date, [[acuerdo-y-tarea|nobody will do it]].

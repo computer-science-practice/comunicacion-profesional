@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-del-dia
+enunciado:
+  es: La reunión dura 45 minutos. ¿Qué punto pones primero?
+  en: The meeting lasts 45 minutes. Which item do you put first?
+opciones:
+- texto:
+    es: Decidir la fecha de apertura
+    en: Deciding the opening date
+  correcta: true
+  porque:
+    es: Es lo más importante.
+    en: It is the most important.
+- texto:
+    es: Contar cómo fue la semana
+    en: Telling how the week went
+  porque:
+    es: Se come el tiempo.
+    en: It eats up the time.
+- texto:
+    es: Elegir el color del cartel
+    en: Choosing the colour of the sign
+  porque:
+    es: Puede esperar.
+    en: It can wait.
+- texto:
+    es: Ruegos y preguntas
+    en: Any other business
+  porque:
+    es: Va al final.
+    en: It goes last.
+pistas:
+- es: Si solo diera tiempo a uno, ¿cuál sería?
+  en: If there were only time for one, which would it be?
+explicacion:
+  es: Lo que hay que decidir, [[orden-del-dia|al comienzo]].
+  en: What has to be decided, [[orden-del-dia|at the beginning]].

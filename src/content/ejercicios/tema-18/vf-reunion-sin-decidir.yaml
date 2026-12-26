@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-convocar
+enunciado:
+  es: ¿Verdadero o falso? Una reunión que acaba sin ninguna decisión ni tarea podría haberse evitado en
+    muchos casos.
+  en: True or false? A meeting that ends without any decision or task could have been avoided in many
+    cases.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué se podría haber escrito en su lugar?
+  en: What could have been written instead?
+explicacion:
+  es: A veces hablar ya es útil, pero la [[cuando-convocar|pregunta]] conviene hacérsela antes.
+  en: Sometimes just talking is useful, but the [[cuando-convocar|question]] is best asked beforehand.

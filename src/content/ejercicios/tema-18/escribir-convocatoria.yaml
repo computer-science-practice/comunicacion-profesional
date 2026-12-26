@@ -1,0 +1,59 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- convocatoria
+- orden-del-dia
+enunciado:
+  es: Convoca al equipo para decidir si la aplicación tendrá versión en inglés. Inventa la fecha, la sala
+    y quién asiste.
+  en: Call the team to decide whether the application will have an English version. Make up the date,
+    the room and who attends.
+extension:
+  min: 50
+  max: 105
+criterios:
+- es: Se dice qué se quiere decidir.
+  en: It says what is to be decided.
+- es: Hay fecha con día de la semana, hora de comienzo y de final, y lugar.
+  en: There is a date with the day of the week, start and end time, and place.
+- es: El orden del día tiene dos o tres puntos que dicen qué se espera.
+  en: The agenda has two or three items that say what is expected.
+- es: Se dice qué hay que traer o leer.
+  en: It says what has to be brought or read.
+ejemplo: 'Asunto: Reunión del miércoles 18: ¿versión en inglés?
+
+
+  Hola a todos:
+
+
+  Nos reunimos para decidir si la aplicación tendrá versión en inglés.
+
+
+  Día: miércoles 18 de marzo de 2026
+
+  Hora: de 12:00 a 12:30 h
+
+  Lugar: sala 1
+
+  Convocados: Nuria, Álvaro, Pablo e Irene
+
+
+  Orden del día:
+
+  1. Ver cuántos usuarios la usarían (10 min)
+
+  2. Decidir si se hace y cuándo (20 min)
+
+
+  Os adjunto los datos de uso; leedlos antes, por favor. Si no podéis venir, avisadme el martes.
+
+
+  Un saludo,
+
+  Irene'
+pistas:
+- es: 'Completa antes: "Al acabar, habremos decidido…".'
+  en: 'First complete: "Al acabar, habremos decidido…".'
+explicacion:
+  es: Los datos van adjuntos para que el primer punto dure diez minutos y no treinta.
+  en: The data is attached so that the first item lasts ten minutes and not thirty.

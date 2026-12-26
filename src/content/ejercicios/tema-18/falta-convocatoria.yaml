@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convocatoria
+enunciado:
+  es: ¿Qué dato imprescindible falta en esta convocatoria?
+  en: Which essential fact is missing in this meeting notice?
+figura:
+  texto: Os convoco a una reunión el jueves 12 de marzo, de 10:00 a 10:45 h, en la sala 1. Asistirán Nuria,
+    Pablo y Álvaro.
+opciones:
+- texto:
+    es: Cuándo acaba
+    en: When it ends
+  porque:
+    es: A las 10:45 h.
+    en: At 10:45.
+- texto:
+    es: Para qué es
+    en: What it is for
+  correcta: true
+  porque:
+    es: Nadie sabe qué preparar.
+    en: Nobody knows what to prepare.
+- texto:
+    es: Quién tiene que ir
+    en: Who has to go
+  porque:
+    es: Los tres que se nombran.
+    en: The three who are named.
+- texto:
+    es: Dónde se celebra
+    en: Where it is held
+  porque:
+    es: En la sala 1.
+    en: In room 1.
+pistas:
+- es: 'Repasa: para qué, cuándo, dónde, quién.'
+  en: 'Go through: what for, when, where, who.'
+explicacion:
+  es: Sin objetivo ni orden del día, la [[convocatoria]] solo es una cita.
+  en: With no aim or agenda, the [[convocatoria|meeting notice]] is only an appointment.

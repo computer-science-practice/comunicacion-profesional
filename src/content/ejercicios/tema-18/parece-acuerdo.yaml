@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- acuerdo-y-tarea
+enunciado:
+  es: ¿Cuál de estas frases recoge de verdad un acuerdo?
+  en: Which of these sentences really records an agreement?
+opciones:
+- texto:
+    es: Convendría estudiar si se abre los sábados.
+    en: Convendría estudiar si se abre los sábados.
+  porque:
+    es: Nadie ha decidido nada.
+    en: Nobody has decided anything.
+- texto:
+    es: Se abrirá los sábados desde abril.
+    en: Se abrirá los sábados desde abril.
+  correcta: true
+  porque:
+    es: Es una decisión con fecha.
+    en: It is a decision with a date.
+- texto:
+    es: A todos les pareció interesante abrir los sábados.
+    en: A todos les pareció interesante abrir los sábados.
+  porque:
+    es: Gustar no es decidir.
+    en: Liking is not deciding.
+- texto:
+    es: Se habló largo rato de los sábados.
+    en: Se habló largo rato de los sábados.
+  porque:
+    es: Cuenta un tema, no una decisión.
+    en: It tells a topic, not a decision.
+pistas:
+- es: ¿Con cuál podrías cambiar ya el cartel?
+  en: Which one would let you change the sign at once?
+explicacion:
+  es: Un [[acuerdo-y-tarea|acuerdo]] se puede cumplir o incumplir.
+  en: An [[acuerdo-y-tarea|agreement]] can be kept or broken.

@@ -1,0 +1,67 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- acta
+- acuerdo-y-tarea
+enunciado:
+  es: Con estas notas, escribe el acta.
+  en: Write the minutes from these notes.
+partida: 'jue 19 marzo, 9-9:35, sala 2. Nuria, Irene, Pablo. Álvaro enfermo.
+
+  1) copias de seguridad: ahora 1 por semana, el disco falló y se perdieron 3 días. P. propone cada noche.
+  sí, desde el lunes 23. lo hace P.
+
+  2) vacaciones: N. pide las fechas antes del vie 27. todos.'
+extension:
+  min: 65
+  max: 125
+criterios:
+- es: Están los datos de la reunión, con asistentes y ausentes.
+  en: The meeting details are there, with those present and absent.
+- es: Cada punto separa lo tratado del acuerdo.
+  en: Each item separates the discussion from the agreement.
+- es: Las tareas llevan nombre y fecha.
+  en: The tasks have a name and a date.
+- es: El tono es neutro.
+  en: The tone is neutral.
+- es: No se ha inventado nada.
+  en: Nothing has been made up.
+ejemplo: 'Acta de la reunión de equipo
+
+
+  Fecha: jueves 19 de marzo de 2026, de 9:00 a 9:35 h
+
+  Lugar: sala 2
+
+  Asistentes: Nuria, Irene y Pablo
+
+  Ausente: Álvaro
+
+
+  1. Copias de seguridad
+
+  Ahora se hace una por semana. Al fallar un disco se perdieron tres días de trabajo.
+
+  Acuerdo: desde el lunes 23 se hará una copia cada noche.
+
+
+  2. Vacaciones
+
+  Nuria necesita las fechas de cada persona.
+
+
+  Tareas
+
+  - Pablo: preparar la copia diaria. Lunes 23 de marzo.
+
+  - Todos: enviar a Nuria las fechas de vacaciones. Antes del viernes 27 de marzo.
+
+
+  Escribe el acta: Irene Lagos'
+pistas:
+- es: Escribe primero los datos; lo demás sale de los dos puntos.
+  en: Write the details first; the rest comes from the two items.
+explicacion:
+  es: 'De Álvaro se dice que faltó, no que está enfermo: es un dato de salud y el acta la lee más gente.'
+  en: 'It says that Álvaro was absent, not that he is ill: that is health data and more people read the
+    minutes.'

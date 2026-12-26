@@ -1,0 +1,38 @@
+tipo: redactar
+dificultad: baja
+conceptos:
+- acuerdo-y-tarea
+enunciado:
+  es: Convierte estas notas en una lista de tareas de un acta.
+  en: Turn these notes into the task list of some minutes.
+partida: '- lo del cartel, Álvaro, que esté para el lunes 23
+
+  - alguien llama a Marta? Irene dice que vale, mañana (viernes 13)
+
+  - Pablo mira los enchufes cuando vaya a Montes el martes 17'
+extension:
+  min: 20
+  max: 40
+criterios:
+- es: Cada tarea tiene un nombre, una acción y una fecha.
+  en: Each task has a name, an action and a date.
+- es: Todas siguen la misma forma.
+  en: They all follow the same form.
+- es: No se ha inventado nada.
+  en: Nothing has been made up.
+ejemplo: 'Tareas
+
+
+  - Irene: llamar a Marta. Viernes 13 de marzo.
+
+  - Pablo: revisar los enchufes de Montes. Martes 17 de marzo.
+
+  - Álvaro: terminar el cartel. Lunes 23 de marzo.'
+pistas:
+- es: Ordénalas por fecha.
+  en: Sort them by date.
+explicacion:
+  es: 'El orden por fecha enseña qué va primero. En las notas no decía para qué se llama a Marta: habría
+    que preguntarlo antes de enviar el acta.'
+  en: 'Sorting by date shows what comes first. The notes did not say why Marta is being called: that should
+    be asked before sending the minutes.'

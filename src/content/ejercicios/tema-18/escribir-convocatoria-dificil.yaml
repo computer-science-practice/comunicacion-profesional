@@ -1,0 +1,64 @@
+tipo: redactar
+dificultad: alta
+conceptos:
+- convocatoria
+- adecuacion
+enunciado:
+  es: 'Hay que reunir a Marta, clienta, con tu equipo: el proyecto va dos semanas tarde y hay que elegir
+    qué se entrega primero. Escribe la convocatoria.'
+  en: 'You have to bring Marta, a client, together with your team: the project is two weeks late and you
+    have to choose what is delivered first. Write the meeting notice.'
+extension:
+  min: 80
+  max: 150
+criterios:
+- es: El retraso se dice con claridad y sin dramatismo.
+  en: The delay is stated clearly and without drama.
+- es: El objetivo es una decisión, no dar explicaciones.
+  en: The aim is a decision, not giving explanations.
+- es: El orden del día está pensado para llegar a ella.
+  en: The agenda is designed to reach it.
+- es: Se dice qué debe pensar Marta antes.
+  en: It says what Marta should think about beforehand.
+- es: El tratamiento es el de una clienta.
+  en: The form of address is suited to a client.
+ejemplo: 'Asunto: Reunión del martes 17 para decidir qué se entrega primero
+
+
+  Estimada Marta:
+
+
+  El proyecto va dos semanas por detrás de lo previsto. Para que la biblioteca pueda abrir en la fecha
+  anunciada, le proponemos una reunión en la que decidir qué partes se entregan primero.
+
+
+  Día: martes 17 de marzo de 2026
+
+  Hora: de 11:00 a 12:00 h
+
+  Lugar: sala 1 de Brújula o videollamada, como prefiera
+
+  Asistentes: Marta Soler, Nuria, Álvaro e Irene
+
+
+  Orden del día:
+
+  1. Ver qué está terminado y qué falta (15 min)
+
+  2. Decidir qué se entrega primero (30 min)
+
+  3. Fijar las nuevas fechas (15 min)
+
+
+  Le adjuntamos la lista de partes pendientes. ¿Puede marcar antes las tres que más necesita para abrir?
+
+
+  Un saludo,
+
+  Nuria'
+pistas:
+- es: ¿Con qué quieres que salga Marta de la sala?
+  en: What do you want Marta to leave the room with?
+explicacion:
+  es: Marcar tres partes antes convierte una reunión de quejas en una de decisiones.
+  en: Marking three parts beforehand turns a meeting of complaints into one of decisions.

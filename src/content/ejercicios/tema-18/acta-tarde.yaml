@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- acta
+- notas-de-una-reunion
+enunciado:
+  es: Irene escribe el acta tres semanas después. ¿Qué es lo peor que puede pasar?
+  en: Irene writes the minutes three weeks later. What is the worst that can happen?
+opciones:
+- texto:
+    es: Que nadie la lea hasta la próxima reunión
+    en: That nobody reads them until the next meeting
+  porque:
+    es: Es malo, pero no lo peor.
+    en: It is bad, but not the worst.
+- texto:
+    es: Que recoja lo que ahora cree que se decidió
+    en: That they record what she now thinks was decided
+  correcta: true
+  porque:
+    es: La memoria rellena huecos.
+    en: Memory fills in gaps.
+- texto:
+    es: Que salga más corta que otras veces
+    en: That they turn out shorter than usual
+  porque:
+    es: Eso no es un problema.
+    en: That is not a problem.
+- texto:
+    es: Que tenga que ponerle la fecha de hoy
+    en: That she has to put today's date on them
+  porque:
+    es: Lleva la fecha de la reunión.
+    en: They have the date of the meeting.
+pistas:
+- es: ¿De dónde saldrán los datos?
+  en: Where will the facts come from?
+explicacion:
+  es: Y quien tenía una tarea ya habrá perdido el plazo. El [[acta]], el mismo día o al siguiente.
+  en: And whoever had a task will already have missed the deadline. [[acta|Minutes]], on the same day
+    or the next.

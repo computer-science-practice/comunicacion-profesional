@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- aprobar-el-acta
+enunciado:
+  es: ¿Verdadero o falso? El acta se envía solo a quienes fueron a la reunión.
+  en: True or false? The minutes are sent only to those who went to the meeting.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién la necesita más?
+  en: Who needs them most?
+explicacion:
+  es: 'Los ausentes son quienes más la necesitan: ver [[aprobar-el-acta|aprobar el acta]].'
+  en: 'Those absent are the ones who need them most: see [[aprobar-el-acta|approving the minutes]].'

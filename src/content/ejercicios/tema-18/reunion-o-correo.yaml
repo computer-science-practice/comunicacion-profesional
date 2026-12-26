@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-convocar
+enunciado:
+  es: ¿Para qué merece la pena reunirse?
+  en: What is it worth meeting for?
+opciones:
+- texto:
+    es: Para avisar de un cambio de sala
+    en: To announce a change of room
+  porque:
+    es: Basta un mensaje.
+    en: A message is enough.
+- texto:
+    es: Para elegir entre dos presupuestos
+    en: To choose between two quotations
+  correcta: true
+  porque:
+    es: Hay que comparar y decidir juntos.
+    en: You have to compare and decide together.
+- texto:
+    es: Para enviar un informe terminado
+    en: To send a finished report
+  porque:
+    es: Basta un correo.
+    en: An email is enough.
+- texto:
+    es: Para recordar una fecha
+    en: To remind people of a date
+  porque:
+    es: Basta un mensaje.
+    en: A message is enough.
+pistas:
+- es: ¿Dónde hay algo que discutir?
+  en: Where is there something to discuss?
+explicacion:
+  es: '*Al acabar, habremos decidido…*: ver [[cuando-convocar|cuándo hace falta]].'
+  en: '*Al acabar, habremos decidido…*: see [[cuando-convocar|when it is needed]].'

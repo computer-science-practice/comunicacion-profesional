@@ -1,0 +1,6 @@
+nombre: { es: "Cuándo hace falta una reunión", en: "When a meeting is needed" }
+tipo: regla
+definicion:
+  es: "Cuando hay algo que decidir o discutir entre varios. Para informar suele bastar un correo."
+  en: "When there is something to decide or discuss among several people. To inform, an email is usually enough."
+relacionados: [convocatoria, correo-o-mensaje]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- acuerdo-y-tarea
+enunciado:
+  es: Al escribir el acta, Irene ve que nadie se ofreció a llamar al electricista. ¿Qué pone?
+  en: When writing the minutes, Irene sees that nobody offered to call the electrician. What does she
+    put?
+opciones:
+- texto:
+    es: Que llamará Pablo, porque suele hacerlo
+    en: That Pablo will call, because he usually does
+  porque:
+    es: Nadie se lo ha pedido.
+    en: Nobody has asked him.
+- texto:
+    es: Nada, para no dejar mal a nadie
+    en: Nothing, so as not to make anyone look bad
+  porque:
+    es: Se perdería la tarea.
+    en: The task would be lost.
+- texto:
+    es: Que se llamará al electricista
+    en: That the electrician will be called
+  porque:
+    es: Esconde que no hay nadie.
+    en: It hides that there is nobody.
+- texto:
+    es: Que queda pendiente decidir quién llama
+    en: That it is still to be decided who calls
+  correcta: true
+  porque:
+    es: Es lo que pasó.
+    en: That is what happened.
+pistas:
+- es: El acta cuenta; no decide.
+  en: Minutes record; they do not decide.
+explicacion:
+  es: 'Y puede preguntarlo al enviarla: "Falta decidir quién llama. ¿Alguien puede?". Ver [[acuerdo-y-tarea|tarea]].'
+  en: 'And she can ask when sending them: "Falta decidir quién llama. ¿Alguien puede?". See [[acuerdo-y-tarea|task]].'

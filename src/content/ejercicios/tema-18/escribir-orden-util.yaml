@@ -1,0 +1,40 @@
+tipo: redactar
+dificultad: media
+conceptos:
+- orden-del-dia
+enunciado:
+  es: Convierte este orden del día en uno útil para una reunión de 40 minutos. Puedes inventar lo que
+    falte.
+  en: Turn this agenda into a useful one for a 40-minute meeting. You can make up what is missing.
+partida: '1. Montes
+
+  2. La web
+
+  3. Varios
+
+  4. Presupuesto'
+extension:
+  min: 20
+  max: 50
+criterios:
+- es: Cada punto dice qué se espera.
+  en: Each item says what is expected.
+- es: Lo que hay que decidir va primero.
+  en: What has to be decided goes first.
+- es: Los tiempos suman 40 minutos o menos.
+  en: The times add up to 40 minutes or less.
+- es: Los puntos empiezan igual.
+  en: The items start in the same way.
+ejemplo: '1. Decidir si se compran las ocho pantallas (15 min)
+
+  2. Elegir la fecha de apertura de Montes (10 min)
+
+  3. Revisar los fallos de la web (10 min)
+
+  4. Responder ruegos y preguntas (5 min)'
+pistas:
+- es: Empieza cada punto con un verbo.
+  en: Start each item with a verb.
+explicacion:
+  es: 'El presupuesto ha subido del cuarto puesto al primero: era lo que había que decidir.'
+  en: 'The budget has gone up from fourth place to first: it was what had to be decided.'

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- acta
+enunciado:
+  es: ¿Verdadero o falso? Un acta es mejor cuanto más se parece a una transcripción de lo que se dijo.
+  en: True or false? Minutes are better the more they resemble a transcript of what was said.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién leería veinte páginas para encontrar una fecha?
+  en: Who would read twenty pages to find a date?
+explicacion:
+  es: 'El [[acta]] resume: lo tratado, los acuerdos y las tareas.'
+  en: '[[acta|Minutes]] summarise: what was discussed, the agreements and the tasks.'

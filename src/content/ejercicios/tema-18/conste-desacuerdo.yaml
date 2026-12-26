@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tono-del-acta
+enunciado:
+  es: Álvaro votó en contra y pide que conste. ¿Qué escribe Irene?
+  en: Álvaro voted against and asks for it to be recorded. What does Irene write?
+opciones:
+- texto:
+    es: Álvaro, como siempre, votó en contra.
+    en: Álvaro, como siempre, votó en contra.
+  porque:
+    es: Lo juzga.
+    en: It judges him.
+- texto:
+    es: Todos estuvieron de acuerdo, salvo una persona.
+    en: Todos estuvieron de acuerdo, salvo una persona.
+  porque:
+    es: Es confuso y esconde quién.
+    en: It is confusing and hides who.
+- texto:
+    es: Hubo algún voto en contra.
+    en: Hubo algún voto en contra.
+  porque:
+    es: No recoge lo que ha pedido.
+    en: It does not record what he asked for.
+- texto:
+    es: Álvaro votó en contra, por el precio.
+    en: Álvaro votó en contra, por el precio.
+  correcta: true
+  porque:
+    es: El hecho y el motivo que dio.
+    en: The fact and the reason he gave.
+pistas:
+- es: Ha pedido que se sepa que fue él.
+  en: He has asked for it to be known that it was him.
+explicacion:
+  es: Se recoge con el mismo [[tono-del-acta|tono neutro]] que lo demás.
+  en: It is recorded in the same [[tono-del-acta|neutral tone]] as the rest.

@@ -1,0 +1,10 @@
+nombre: { es: "Orden del día", en: "Agenda" }
+tipo: definicion
+definicion:
+  es: "Lista ordenada de los asuntos de una reunión. Cada punto dice qué se espera de él."
+  en: "Ordered list of the matters of a meeting. Each item says what is expected of it."
+ejemplo:
+  es: "\"Elegir la fecha de la formación (10 min)\"."
+  en: "\"Elegir la fecha de la formación (10 min)\"."
+alias: { es: ["ruegos y preguntas"], en: ["any other business"] }
+relacionados: [convocatoria, elementos-paralelos]

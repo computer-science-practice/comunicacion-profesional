@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- tono-del-acta
+enunciado:
+  es: ¿Qué frase puede ir en un acta?
+  en: Which sentence can go in the minutes?
+opciones:
+- texto:
+    es: Pablo propuso aplazar la compra; no se aceptó.
+    en: Pablo propuso aplazar la compra; no se aceptó.
+  correcta: true
+  porque:
+    es: Cuenta el hecho y el resultado.
+    en: It tells the fact and the result.
+- texto:
+    es: Pablo no entendió por qué había que comprar.
+    en: Pablo no entendió por qué había que comprar.
+  porque:
+    es: Interpreta lo que pensaba.
+    en: It interprets what he was thinking.
+- texto:
+    es: Pablo insistió otra vez en aplazar la compra.
+    en: Pablo insistió otra vez en aplazar la compra.
+  porque:
+    es: '"Insistió otra vez" lo juzga.'
+    en: '"Insistió otra vez" judges him.'
+- texto:
+    es: Por suerte, no se aplazó la compra.
+    en: Por suerte, no se aplazó la compra.
+  porque:
+    es: Es una opinión.
+    en: It is an opinion.
+pistas:
+- es: Quita las palabras que valoran.
+  en: Remove the words that judge.
+explicacion:
+  es: El [[tono-del-acta|acta]] la leerá también Pablo.
+  en: Pablo will read the [[tono-del-acta|minutes]] too.

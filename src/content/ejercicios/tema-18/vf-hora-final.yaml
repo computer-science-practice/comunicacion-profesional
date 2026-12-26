@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convocatoria
+enunciado:
+  es: ¿Verdadero o falso? Una convocatoria debe decir también a qué hora acaba la reunión.
+  en: True or false? A meeting notice should also say what time the meeting ends.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cómo organizas lo que tienes después?
+  en: How do you organise what you have afterwards?
+explicacion:
+  es: 'La hora de final ayuda a organizarse y a no alargarse: ver [[convocatoria]].'
+  en: 'The end time helps people to organise themselves and not to run over: see [[convocatoria|meeting
+    notice]].'
